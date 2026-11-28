@@ -207,7 +207,7 @@ async function main() {
   const filters = { filters: (due.length ? due : zones).map(tz => ({ field: "subscriber.metadata.timezone", operator: "equals", value: tz })), groups: [], predicate: "or" };
   if (process.env.DRY_RUN === "1") {
     // Check that Buttondown accepts the time-zone filter by saving it on a draft, then delete the draft.
-    const draft = await api("POST", "/emails", { subject: `[test] ${subject}`, body, status: "draft", filters });
+    const draft = await api("POST", "/emails", { subject: `[test] ${subject}`, body, status: "draft", filters, archival_mode: "disabled" });
     console.log(`::notice::Filter accepted: ${JSON.stringify(draft.filters)}`);
     await api("DELETE", `/emails/${draft.id}`);
     return;
@@ -218,8 +218,22 @@ async function main() {
   const ageHours = (Date.now() - Date.parse(data.fetchedAt)) / 36e5;
   if (ageHours > MAX_DATA_AGE_HOURS) throw new Error(`The data is ${Math.round(ageHours)} hours old (last update ${data.fetchedAt}), so the email was not sent. Check the Update data runs.`);
 
-  await api("POST", "/emails", { subject, body, status: "about_to_send", filters }, { "X-Buttondown-Live-Dangerously": "true" });
-  console.log(`::notice::Sent to ${due.join(", ")}.`);
+  // The email goes out once per time zone, and every send would otherwise be its own entry on the public
+  // archive page. Only the day's first send is archived, under the slug daily-YYYY-MM-DD (UTC, the date
+  // printed in the email). Buttondown refuses a slug that's taken, so a later send that day is sent
+  // with archival switched off instead: subscribers still get it, the archive keeps one copy a day.
+  const live = { "X-Buttondown-Live-Dangerously": "true" };
+  const today = now.toISOString().slice(0, 10), slug = `daily-${today}`;
+  const sentToday = await api("GET", `/emails?publish_date__start=${today}T00:00:00Z`).then(p => p.results || [], () => []);
+  try {
+    if (sentToday.some(e => e.slug === slug)) throw new Error("slug taken");
+    await api("POST", "/emails", { subject, body, status: "about_to_send", filters, slug, archival_mode: "enabled" }, live);
+    console.log(`::notice::Sent to ${due.join(", ")} (archived as ${slug}).`);
+  } catch (e) {
+    if (!/slug|duplicate/i.test(e.message)) throw e;
+    await api("POST", "/emails", { subject, body, status: "about_to_send", filters, archival_mode: "disabled" }, live);
+    console.log(`::notice::Sent to ${due.join(", ")} (not archived: today's copy is already there).`);
+  }
   // Mark who got today's email, so later runs this morning skip them. Someone who joins a zone after
   // this point isn't marked, but the zone no longer counts as due (see "waiting"), so they start tomorrow.
   for (const s of subs.filter(s => due.includes(s.metadata.timezone))) {
