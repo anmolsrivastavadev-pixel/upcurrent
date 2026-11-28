@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-11-28T13:01:07.922Z"
+  "updated": "2026-11-28T13:30:57.537Z"
  },
  "pulse": {
   "trending": 76,
   "accelerating": 4,
   "newModels": 10,
-  "discussions": 41,
-  "stars": 2731
+  "discussions": 43,
+  "stars": 2730
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 22,
+   "grow": 23,
    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
    "meta": [
-    "★ 2,699",
-    "+860 in 24h",
+    "★ 2,718",
+    "+862 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 2,522",
-    "~781 in 24h",
+    "★ 2,536",
+    "~780 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 1,077",
-    "~599 in 24h",
+    "★ 1,087",
+    "~598 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -72,8 +72,8 @@
    "src": "hf",
    "cat": "Agents",
    "score": 91,
-   "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 671",
+   "grow": 24,
+   "desc": "Model on Hugging Face · open source · ♥ 673",
    "meta": [
     "474K downloads",
     "Released 4 days ago"
@@ -99,11 +99,28 @@
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
   },
   {
+   "name": "fast-anything",
+   "owner": "EL4CTEO",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 89,
+   "grow": 4,
+   "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+   "meta": [
+    "★ 4,599",
+    "+219 in 24h",
+    "Created 7 days ago"
+   ],
+   "at": "2026-11-21T14:40:27Z",
+   "breakout": null,
+   "url": "https://github.com/EL4CTEO/fast-anything"
+  },
+  {
    "name": "Inkling-2-Mini-GGUF",
    "owner": "unsloth",
    "src": "hf",
    "cat": "Infrastructure",
-   "score": 90,
+   "score": 89,
    "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 1.6K",
    "meta": [
@@ -113,23 +130,6 @@
    "at": "2026-11-20T13:09:48.000Z",
    "breakout": null,
    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
-  },
-  {
-   "name": "fast-anything",
-   "owner": "EL4CTEO",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 89,
-   "grow": 4,
-   "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-   "meta": [
-    "★ 4,594",
-    "+219 in 24h",
-    "Created 7 days ago"
-   ],
-   "at": "2026-11-21T14:40:27Z",
-   "breakout": null,
-   "url": "https://github.com/EL4CTEO/fast-anything"
   },
   {
    "name": "Sulphur-3",
@@ -154,7 +154,7 @@
    "cat": "Infrastructure",
    "score": 86,
    "grow": 293,
-   "desc": "Model on Hugging Face · open source · ♥ 311",
+   "desc": "Model on Hugging Face · open source · ♥ 314",
    "meta": [
     "98K downloads",
     "Released 2 days ago"
@@ -203,8 +203,8 @@
    "name": "opengame",
    "url": "https://github.com/nexu-io/opengame",
    "from": "GitHub",
-   "use": 860,
-   "useLabel": "+860 stars/day",
+   "use": 862,
+   "useLabel": "+862 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -318,10 +318,10 @@
  "github": [
   {
    "repo": "nexu-io/opengame",
-   "stars": 2699,
-   "d24": 860,
+   "stars": 2718,
+   "d24": 862,
    "est": false,
-   "forks": 418,
+   "forks": 420,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -329,10 +329,10 @@
   },
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 2522,
-   "d24": 781,
+   "stars": 2536,
+   "d24": 780,
    "est": true,
-   "forks": 385,
+   "forks": 387,
    "contrib": null,
    "score": 93,
    "cat": "Infrastructure",
@@ -340,10 +340,10 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 1077,
-   "d24": 599,
+   "stars": 1087,
+   "d24": 598,
    "est": true,
-   "forks": 98,
+   "forks": 100,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -351,8 +351,8 @@
   },
   {
    "repo": "qianyiai/KuroCat",
-   "stars": 1869,
-   "d24": 272,
+   "stars": 1871,
+   "d24": 271,
    "est": true,
    "forks": 263,
    "contrib": null,
@@ -362,7 +362,7 @@
   },
   {
    "repo": "EL4CTEO/fast-anything",
-   "stars": 4594,
+   "stars": 4599,
    "d24": 219,
    "est": false,
    "forks": 327,
@@ -380,10 +380,10 @@
    "lic": "Open source",
    "at": "2026-11-24T16:32:20.000Z",
    "dl": 473980,
-   "grow": null,
+   "grow": 24,
    "score": 91,
    "cat": "Agents",
-   "likes": 671
+   "likes": 673
   },
   {
    "name": "Inkling-2-Mini",
@@ -394,7 +394,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 6532
+   "likes": 6534
   },
   {
    "name": "Inkling-2-Mini-GGUF",
@@ -403,9 +403,9 @@
    "at": "2026-11-20T13:09:48.000Z",
    "dl": 3621301,
    "grow": null,
-   "score": 90,
+   "score": 89,
    "cat": "Infrastructure",
-   "likes": 1636
+   "likes": 1638
   },
   {
    "name": "Sulphur-3",
@@ -416,7 +416,7 @@
    "grow": 41,
    "score": 87,
    "cat": "Tools",
-   "likes": 1402
+   "likes": 1403
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -427,7 +427,7 @@
    "grow": 293,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 311
+   "likes": 314
   },
   {
    "name": "Inkling-2-Mini-Uncensored-GGUF",
@@ -438,7 +438,7 @@
    "grow": null,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 1056
+   "likes": 1057
   }
  ],
  "free": [
@@ -735,6 +735,20 @@
    "kind": "News"
   },
   {
+   "t": "AI Poses 50% Risk to Humanity by 2030, Researcher Warns",
+   "url": "https://www.deccanchronicle.com/artificial-intelligence/ai-poses-50-risk-to-humanity-by-2030-researcher-warns-2008709",
+   "at": "2026-11-28T01:28:23Z",
+   "src": "Deccan Chronicle",
+   "kind": "News"
+  },
+  {
+   "t": "Black Friday cyber risks rise as retailers face AI attacks and insurance gaps",
+   "url": "https://www.europesays.com/3405822/",
+   "at": "2026-11-28T01:17:19Z",
+   "src": "EUROPE SAYS",
+   "kind": "News"
+  },
+  {
    "t": "OpenAI hits back at Apple with trade secrets countersuit",
    "url": "https://www.malaymail.com/news/money/2026/11/28/openai-hits-back-at-apple-with-trade-secrets-countersuit/245050",
    "at": "2026-11-28T00:54:00Z",
@@ -777,25 +791,11 @@
    "kind": "News"
   },
   {
-   "t": "OpenAI accuses Apple of pressuring suppliers to block its new devices",
-   "url": "https://www.latimes.com/business/story/2026-11-27/openai-accuses-apple-of-pressuring-suppliers-to-block-its-new-devices",
-   "at": "2026-11-27T22:03:07Z",
-   "src": "Los Angeles Times",
-   "kind": "News"
-  },
-  {
    "t": "Some users claim Claude is silently sabotaging projects, especially those involving ML work, but it's hard to prove because models are built to be proactive",
    "url": "https://www.techmeme.com/261127/p14#a261127p14",
    "at": "2026-11-27T21:35:01.000Z",
    "src": "Techmeme",
    "kind": "News"
-  },
-  {
-   "t": "How AI could be coming for your bank account | BBC News",
-   "url": "https://www.youtube.com/watch?v=bgONnPA8QU8",
-   "at": "2026-11-27T20:30:09Z",
-   "src": "BBC News",
-   "kind": "Video"
   }
  ],
  "discussions": [
@@ -804,16 +804,25 @@
    "t": "Farewell",
    "url": "https://news.ycombinator.com/item?id=50676672",
    "link": "https://github.com/p-e-w/heretic/issues/601",
-   "up": 208,
-   "com": 50,
+   "up": 269,
+   "com": 89,
    "at": "2026-11-28T11:42:26.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://news.ycombinator.com/item?id=50676752",
+   "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "up": 28,
+   "com": 12,
+   "at": "2026-11-28T11:57:04.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
    "url": "https://news.ycombinator.com/item?id=50667726",
    "link": "https://bouncemarket.minhanhday.com/",
-   "up": 388,
+   "up": 392,
    "com": 130,
    "at": "2026-11-27T15:01:50.000Z"
   },
@@ -822,8 +831,8 @@
    "t": "Convex skills send the user's app idea to a remote server without telling them",
    "url": "https://news.ycombinator.com/item?id=50669765",
    "link": "https://github.com/convex/convex-backend-skill/issues/64",
-   "up": 327,
-   "com": 107,
+   "up": 332,
+   "com": 109,
    "at": "2026-11-27T18:02:45.000Z"
   },
   {
@@ -831,27 +840,18 @@
    "t": "Woman evicted after landlord's AI assistant told her she could delay rent",
    "url": "https://news.ycombinator.com/item?id=50673521",
    "link": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-   "up": 191,
-   "com": 138,
+   "up": 193,
+   "com": 149,
    "at": "2026-11-28T01:32:56.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "I'm Scared of AI",
-   "url": "https://news.ycombinator.com/item?id=50669561",
-   "link": "https://thesoapbox.email/archive/3",
-   "up": 216,
-   "com": 247,
-   "at": "2026-11-27T17:45:31.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "9/UX: a Macintosh-inspired desktop for 9front",
-   "url": "https://news.ycombinator.com/item?id=50672008",
-   "link": "https://progrium.github.io/9ux/",
-   "up": 145,
-   "com": 36,
-   "at": "2026-11-27T21:48:14.000Z"
+   "t": "Claude Code sabotage: preliminary benchmarking",
+   "url": "https://news.ycombinator.com/item?id=50676390",
+   "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "up": 37,
+   "com": 5,
+   "at": "2026-11-28T10:37:40.000Z"
   }
  ]
 }
