@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-11-28T19:30:53.581Z"
+  "updated": "2026-11-28T20:01:03.020Z"
  },
  "pulse": {
-  "trending": 74,
+  "trending": 73,
   "accelerating": 1,
   "newModels": 9,
-  "discussions": 45,
-  "stars": 2224
+  "discussions": 46,
+  "stars": 2284
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 30,
+   "grow": null,
    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
    "meta": [
-    "★ 2,884",
-    "+803 in 24h",
+    "★ 2,896",
+    "~854 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Infrastructure",
    "score": 93,
-   "grow": 16,
+   "grow": 17,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 2,776",
-    "+818 in 24h",
+    "★ 2,801",
+    "+834 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -56,10 +56,10 @@
    "cat": "Agents",
    "score": 93,
    "grow": 21,
-   "desc": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 1,234",
-    "+603 in 24h",
+    "★ 1,244",
+    "+596 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -115,22 +115,6 @@
    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
   },
   {
-   "name": "Sulphur-3",
-   "owner": "SulphurAI",
-   "src": "hf",
-   "cat": "Tools",
-   "score": 86,
-   "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 1.4K",
-   "meta": [
-    "760K downloads",
-    "Released 28 days ago"
-   ],
-   "at": "2026-10-31T20:31:01.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/SulphurAI/Sulphur-3"
-  },
-  {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
    "owner": "ISTA-DASLab",
    "src": "hf",
@@ -145,6 +129,22 @@
    "at": "2026-11-26T13:01:01.000Z",
    "breakout": null,
    "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
+  },
+  {
+   "name": "Sulphur-3",
+   "owner": "SulphurAI",
+   "src": "hf",
+   "cat": "Tools",
+   "score": 85,
+   "grow": null,
+   "desc": "Model on Hugging Face · open weights · ♥ 1.4K",
+   "meta": [
+    "760K downloads",
+    "Released 28 days ago"
+   ],
+   "at": "2026-10-31T20:31:01.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/SulphurAI/Sulphur-3"
   },
   {
    "name": "Inkling-2-Mini-Uncensored-GGUF",
@@ -182,11 +182,11 @@
  "breakouts": [],
  "hype": [
   {
-   "name": "llm.asm",
-   "url": "https://github.com/alesha-pro/llm.asm",
+   "name": "opengame",
+   "url": "https://github.com/nexu-io/opengame",
    "from": "GitHub",
-   "use": 818,
-   "useLabel": "+818 stars/day",
+   "use": 854,
+   "useLabel": "~854 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -209,7 +209,7 @@
    "from": "Hugging Face",
    "use": 1297386,
    "useLabel": "1.3M downloads",
-   "usePct": 0.9666666666666667,
+   "usePct": 0.9655172413793104,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -299,37 +299,37 @@
  ],
  "github": [
   {
-   "repo": "alesha-pro/llm.asm",
-   "stars": 2776,
-   "d24": 818,
-   "est": false,
-   "forks": 428,
-   "contrib": null,
-   "score": 93,
-   "cat": "Infrastructure",
-   "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
-  },
-  {
    "repo": "nexu-io/opengame",
-   "stars": 2884,
-   "d24": 803,
-   "est": false,
-   "forks": 439,
+   "stars": 2896,
+   "d24": 854,
+   "est": true,
+   "forks": 441,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more."
   },
   {
-   "repo": "gary23w/f-ck_data_brokers",
-   "stars": 1234,
-   "d24": 603,
+   "repo": "alesha-pro/llm.asm",
+   "stars": 2801,
+   "d24": 834,
    "est": false,
-   "forks": 132,
+   "forks": 433,
+   "contrib": null,
+   "score": 93,
+   "cat": "Infrastructure",
+   "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
+  },
+  {
+   "repo": "gary23w/f-ck_data_brokers",
+   "stars": 1244,
+   "d24": 596,
+   "est": false,
+   "forks": 135,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
-   "desc": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
+   "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
   }
  ],
  "models": [
@@ -354,7 +354,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 6585
+   "likes": 6588
   },
   {
    "name": "Inkling-2-Mini-GGUF",
@@ -365,18 +365,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 1677
-  },
-  {
-   "name": "Sulphur-3",
-   "org": "SulphurAI",
-   "lic": "Open weights",
-   "at": "2026-10-31T20:31:01.000Z",
-   "dl": 759937,
-   "grow": null,
-   "score": 86,
-   "cat": "Tools",
-   "likes": 1445
+   "likes": 1679
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -388,6 +377,17 @@
    "score": 86,
    "cat": "Infrastructure",
    "likes": 354
+  },
+  {
+   "name": "Sulphur-3",
+   "org": "SulphurAI",
+   "lic": "Open weights",
+   "at": "2026-10-31T20:31:01.000Z",
+   "dl": 759937,
+   "grow": null,
+   "score": 85,
+   "cat": "Tools",
+   "likes": 1445
   },
   {
    "name": "Inkling-2-Mini-Uncensored-GGUF",
@@ -764,8 +764,8 @@
    "t": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
    "url": "https://news.ycombinator.com/item?id=50680168",
    "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-   "up": 219,
-   "com": 34,
+   "up": 275,
+   "com": 49,
    "at": "2026-11-28T17:53:02.000Z"
   },
   {
@@ -773,8 +773,8 @@
    "t": "Farewell",
    "url": "https://news.ycombinator.com/item?id=50676672",
    "link": "https://github.com/p-e-w/heretic/issues/601",
-   "up": 879,
-   "com": 366,
+   "up": 893,
+   "com": 371,
    "at": "2026-11-28T11:42:26.000Z"
   },
   {
@@ -782,8 +782,8 @@
    "t": "Audible removes download option for purchased audiobooks",
    "url": "https://news.ycombinator.com/item?id=50676723",
    "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-   "up": 708,
-   "com": 293,
+   "up": 750,
+   "com": 323,
    "at": "2026-11-28T11:51:27.000Z"
   },
   {
@@ -791,27 +791,27 @@
    "t": "Claude Code sabotage: preliminary benchmarking",
    "url": "https://news.ycombinator.com/item?id=50676390",
    "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "up": 705,
-   "com": 232,
+   "up": 754,
+   "com": 257,
    "at": "2026-11-28T10:37:40.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Physics Breakthrough Simulator",
-   "url": "https://news.ycombinator.com/item?id=50678273",
-   "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-   "up": 114,
-   "com": 36,
-   "at": "2026-11-28T14:52:45.000Z"
   },
   {
    "src": "Hacker News",
    "t": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
    "url": "https://news.ycombinator.com/item?id=50676752",
    "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "up": 184,
+   "up": 197,
    "com": 58,
    "at": "2026-11-28T11:57:04.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Physics Breakthrough Simulator",
+   "url": "https://news.ycombinator.com/item?id=50678273",
+   "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+   "up": 121,
+   "com": 38,
+   "at": "2026-11-28T14:52:45.000Z"
   }
  ]
 }
