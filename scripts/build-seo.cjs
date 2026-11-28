@@ -98,12 +98,12 @@ const STABLE_SINCE = {
   "promote/launch-platforms/": "2026-11-22", "github-trending-api/": "2026-11-22"
 };
 
-function page({ title, description, canonical, body, ld, ogType = "article", up = "../", noindex = false }) {
+function page({ title, description, canonical, body, ld, ogType = "article", up = "../", noindex = false, h1 = null }) {
   // On-page rules: title under 60 characters (drop the brand suffix when it would push it over),
   // and the single H1 mirrors the title.
   const bare = title.replace(/\s*\|\s*Upcurrent.*$/, "");
   if (title.length > 60) title = bare;
-  body = body.replace(/<h1>[\s\S]*?<\/h1>/, `<h1>${esc(bare)}</h1>`);
+  body = body.replace(/<h1>[\s\S]*?<\/h1>/, `<h1>${esc(h1 || bare)}</h1>`);
   body = body.replace(/(<figure class="chart"><img [^>]*?) loading="lazy"/, "$1 fetchpriority=\"high\""); // first chart is often the largest thing on screen, so load it straight away
   if (ALERT_PAGES.has(canonical.replace(SITE, "/"))) body = body.replace(/(<section id="picks"|<section id="take"|<section id="list"|<section class="share")/, `${ALERT_FORM}\n$1`);
   if (MID_CTA_RE.test(canonical.replace(SITE, "/")) && !body.includes('id="next"')) body = body.replace(/<\/section>/, `</section>\n${MID_CTA}`);
@@ -402,7 +402,7 @@ ${faqHtml(qa)}`;
 <section id="list"><h2>Every trending AI repo in ${esc(name)}</h2><ol class="rows">${repos.map(r => rowHtml(r, "../../")).join("")}</ol></section>
 <section><h2>More months</h2><p>${prev && collect(days.filter(d => d.startsWith(prev))).length >= 10 ? `<a href="../${prev}/">GitHub trending ${esc(monthName(prev))}</a> · ` : ""}${next ? `<a href="../${next}/">GitHub trending ${esc(monthName(next))}</a> · ` : ""}<a href="../../github-trending-archive/">Every day in the GitHub trending archive</a> · <a href="../../trending-ai-github-repos/">GitHub trending repositories today</a></p></section>
 ${faqHtml(qa)}`;
-      out[`github-trending/${m}`] = page({ title: `GitHub Trending Repositories ${name}: Top ${repos.length} AI Repos`, description: clip(lede, 160), canonical: url, body, up: "../../",
+      out[`github-trending/${m}`] = page({ title: `GitHub Trending Repositories ${name}: Top ${repos.length} AI Repos`, description: clip(`The ${repos.length} AI repos that trended on GitHub in ${name}, ranked day by day. #1 ${sofar ? "so far" : "that month"}: ${repos[0].repo} with ${repos[0].est ? "about " : ""}${fmt(repos[0].best)} stars in one day.`, 160), canonical: url, body, up: "../../",
         ld: [{ "@context": "https://schema.org", "@type": "ItemList", name: `GitHub trending ${name}`, url, numberOfItems: repos.length, itemListElement: repos.map((r, k) => ({ "@type": "ListItem", position: k + 1, name: r.repo, url: "https://github.com/" + r.repo })) }, faq(qa), breadcrumb([["Upcurrent", SITE], ["GitHub trending archive", SITE + "github-trending-archive/"], [name, url]])] });
     });
 
@@ -1703,8 +1703,9 @@ const REPO_KEYWORDS = {
 // Hugging Face models people search by a short name (GSC queries): title, description, first FAQ.
 const MODEL_KEYWORDS = {
   "thinkingmachines/Inkling-2-Mini": {
-    title: "Inkling 2 Mini: Thinking Machines' Open Vision Model",
-    description: "Inkling 2 Mini is an open source vision model from Thinking Machines on Hugging Face. What it is, how popular it is, and where to get GGUF versions.",
+    title: "Inkling 2 Mini: Download GGUF & Run It Locally (Thinking Machines)",
+    h1: "Inkling 2 Mini: Thinking Machines' Open Vision Model",
+    description: "Inkling 2 Mini is Thinking Machines' open source vision model. Where to download it, the GGUF versions to run it locally and how fast downloads are growing.",
     q: "What is Inkling 2 Mini?",
     variants: /^Inkling-2-Mini.*gguf/i,
   },
@@ -1788,7 +1789,8 @@ function explainerPage(it, all) {
   const GG = F.gone ? GONE_GUIDE[`${it.owner}/${it.name}`] : null;
   const ghTitle = GG ? GG.title : it.src === "gh" && F.gone ? `${it.name} GitHub: What It Was (Now Removed)` : it.src === "gh" ? [
     ...(KW ? [`${it.name} GitHub: ${KW.tag}, How to Install${ghStars ? ` (${ghStars})` : ""}`, `${it.name} GitHub: ${KW.tag}${ghStars ? ` (${ghStars})` : ""}`] : []),
-    `${it.name} GitHub: What It Is & How to Download${ghStars ? ` (${ghStars})` : ""}`,
+    `${it.name} GitHub: What It Does & How to Install${ghStars ? ` (${ghStars})` : ""}`,
+    `${it.name} GitHub: What It Does & How to Install`,
     `${it.name} on GitHub: What It Is & How to Install${ghStars ? ` (${ghStars})` : ""}`,
     `${it.name} on GitHub: What It Is & How to Install`,
     `${it.name} GitHub: What It Is${ghStars ? ` (${ghStars})` : ""}`,
@@ -1797,7 +1799,13 @@ function explainerPage(it, all) {
   const MK = it.src === "hf" ? MODEL_KEYWORDS[`${it.owner}/${it.name}`] : null;
   const title = MK ? MK.title : ghTitle ? ghTitle : it.src === "paper" ? `${clip(it.name, 52)}: paper explained | Upcurrent` : [`What is ${it.name}? ${kindShort}${it.owner ? ` by ${it.owner}` : ""} | Upcurrent`, ...(it.owner ? [`What is ${it.name}? By ${it.owner} | Upcurrent`] : []), `What is ${it.name.length <= 40 ? it.name : it.name.slice(0, 39) + "…"}? | Upcurrent`].find(t => t.length <= 66) || `What is ${it.name.slice(0, 39)}…? | Upcurrent`;
   const description = MK ? MK.description : GG ? GG.description : it.src === "gh" && F.gone ? clip(`${it.name} was a GitHub project by ${it.owner} that has since been removed or made private. ${summary}`, 160) : it.src === "gh" && summary
-    ? clip(`${nowStars != null ? `${fmt(nowStars)} GitHub stars${first.stars != null && nowStars > first.stars && it.hist.length > 1 ? ` (+${fmt(nowStars - first.stars)} since ${shortDate(first.day).replace(/ \d{4}$/, "")})` : ""}. ` : ""}What it does, how to install it, who made it: ${summary}`.replace(/\s+/g, " "), 160)
+    ? (() => { // audit 28 Nov: lead with what it is, then what the page has that GitHub doesn't
+        const tail = ` How to install it, who made it, if it's safe and how fast it's growing${nowStars != null ? ` (${fmt(nowStars)}★)` : ""}.`;
+        const latin = (summary.match(/[A-Za-z]/g) || []).length >= summary.replace(/\s/g, "").length * 0.6; // non-English summaries get a plain English line
+        const head = latin ? `${it.name}: ${summary.replace(/[.\s]+$/, "")}.` : `${it.name}: a fast-rising AI project on GitHub.`;
+        const room = 160 - tail.length;
+        return (head.length <= room ? head : clip(head, room)) + tail;
+      })().replace(/\s+/g, " ")
     : clip(`${what} ${summary ? summary + " " : ""}${latestNums ? `Latest: ${latestNums}.` : ""}`.replace(/\s+/g, " "), 160);
   const related = all.filter(o => o !== it && o.cat && o.cat === it.cat).sort((a, b) => b.hist[b.hist.length - 1].day.localeCompare(a.hist[a.hist.length - 1].day)).slice(0, 6);
   const qa = [
@@ -1850,7 +1858,7 @@ ${faqHtml(qa)}
     breadcrumb([["Upcurrent", SITE], ["Explained", SITE + "what-is/"], [clip(label, 60), url]])
   ];
   const into = MERGE_INTO[it.slug] && all.some(o => o.slug === MERGE_INTO[it.slug]) ? MERGE_INTO[it.slug] : null;
-  return page({ title, description, canonical: into ? `${SITE}what-is/${into}/` : url, body, ld, up: "../../", noindex: (!!F.gone && !GG) || NOINDEX_SLUGS.has(it.slug) });
+  return page({ title, description, h1: MK?.h1 || null, canonical: into ? `${SITE}what-is/${into}/` : url, body, ld, up: "../../", noindex: (!!F.gone && !GG) || NOINDEX_SLUGS.has(it.slug) });
 }
 
 function explainerIndex(items) {
