@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-11-28T18:31:02.188Z"
+  "updated": "2026-11-28T19:01:10.526Z"
  },
  "pulse": {
   "trending": 74,
   "accelerating": 2,
-  "newModels": 10,
+  "newModels": 9,
   "discussions": 45,
-  "stars": 2216
+  "stars": 2223
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 29,
+   "grow": 30,
    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
    "meta": [
-    "★ 2,866",
-    "+822 in 24h",
+    "★ 2,876",
+    "+813 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Infrastructure",
    "score": 93,
-   "grow": 15,
+   "grow": 16,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 2,730",
-    "+791 in 24h",
+    "★ 2,755",
+    "+809 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 93,
-   "grow": 18,
+   "grow": 19,
    "desc": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 1,209",
-    "+603 in 24h",
+    "★ 1,221",
+    "+601 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -73,7 +73,7 @@
    "cat": "Agents",
    "score": 92,
    "grow": 24,
-   "desc": "Model on Hugging Face · open source · ♥ 690",
+   "desc": "Model on Hugging Face · open source · ♥ 693",
    "meta": [
     "474K downloads",
     "Released 4 days ago"
@@ -137,7 +137,7 @@
    "cat": "Infrastructure",
    "score": 86,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 327",
+   "desc": "Model on Hugging Face · open source · ♥ 330",
    "meta": [
     "98K downloads",
     "Released 2 days ago"
@@ -182,28 +182,11 @@
  "breakouts": [],
  "hype": [
   {
-   "name": "Inkling-2-Mini",
-   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "from": "Hugging Face",
-   "use": 177012,
-   "useLabel": "177K downloads",
-   "usePct": 0.7666666666666667,
-   "talk": [
-    {
-     "src": "Hacker News",
-     "t": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-     "url": "https://news.ycombinator.com/item?id=50670443"
-    }
-   ],
-   "buzz": 1,
-   "verdict": "The hype matches real use"
-  },
-  {
    "name": "opengame",
    "url": "https://github.com/nexu-io/opengame",
    "from": "GitHub",
-   "use": 822,
-   "useLabel": "+822 stars/day",
+   "use": 813,
+   "useLabel": "+813 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -317,10 +300,10 @@
  "github": [
   {
    "repo": "nexu-io/opengame",
-   "stars": 2866,
-   "d24": 822,
+   "stars": 2876,
+   "d24": 813,
    "est": false,
-   "forks": 437,
+   "forks": 438,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -328,10 +311,10 @@
   },
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 2730,
-   "d24": 791,
+   "stars": 2755,
+   "d24": 809,
    "est": false,
-   "forks": 419,
+   "forks": 428,
    "contrib": null,
    "score": 93,
    "cat": "Infrastructure",
@@ -339,10 +322,10 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 1209,
-   "d24": 603,
+   "stars": 1221,
+   "d24": 601,
    "est": false,
-   "forks": 130,
+   "forks": 131,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -360,7 +343,7 @@
    "grow": 24,
    "score": 92,
    "cat": "Agents",
-   "likes": 690
+   "likes": 693
   },
   {
    "name": "Inkling-2-Mini",
@@ -371,7 +354,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 6560
+   "likes": 6561
   },
   {
    "name": "Inkling-2-Mini-GGUF",
@@ -393,7 +376,7 @@
    "grow": null,
    "score": 86,
    "cat": "Tools",
-   "likes": 1425
+   "likes": 1429
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -404,7 +387,7 @@
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 327
+   "likes": 330
   },
   {
    "name": "Inkling-2-Mini-Uncensored-GGUF",
@@ -663,6 +646,13 @@
  },
  "headlines": [
   {
+   "t": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+   "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+   "at": "2026-11-28T18:37:22Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Google told to cease building Belgian datacentre over lack of planning permit",
    "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
    "at": "2026-11-28T17:09:41Z",
@@ -712,10 +702,38 @@
    "kind": "News"
   },
   {
+   "t": "Are AI labs hiding AI breakthrough that could crack the world's encryption?",
+   "url": "https://www.thenews.com.pk/latest/1425501-are-ai-labs-hiding-ai-breakthrough-that-could-crack-the-worlds-encryption",
+   "at": "2026-11-28T07:01:00Z",
+   "src": "The News International",
+   "kind": "News"
+  },
+  {
    "t": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst",
    "url": "https://www.theguardian.com/commentisfree/2026/nov/28/grand-theft-anthropic-gta-fightback-against-ai",
    "at": "2026-11-28T07:00:34Z",
    "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "based screening to shape future of employee verification: KPMG",
+   "url": "https://www.tribuneindia.com/news/business/ai-led-analytics-risk-based-screening-to-shape-future-of-employee-verification-kpmg/",
+   "at": "2026-11-28T06:42:34Z",
+   "src": "The Tribune",
+   "kind": "News"
+  },
+  {
+   "t": "based screening to shape future of employee background verification: KPMG report",
+   "url": "https://www.lokmattimes.com/business/ai-and-risk-based-screening-to-shape-future-of-employee-background-verification-kpmg-report-a001-w01/",
+   "at": "2026-11-28T06:37:26Z",
+   "src": "Lokmat Times",
+   "kind": "News"
+  },
+  {
+   "t": "AI-led analytics, risk-based screening to shape future of employee verification: KPMG",
+   "url": "https://www.aninews.in/news/business/ai-led-analytics-risk-based-screening-to-shape-future-of-employee-verification-kpmg20261128120726/",
+   "at": "2026-11-28T06:37:26Z",
+   "src": "ANI (Asian News International)",
    "kind": "News"
   },
   {
@@ -738,51 +756,25 @@
    "at": "2026-11-28T06:09:00Z",
    "src": "The News International",
    "kind": "News"
-  },
-  {
-   "t": "Elon Musk takes u-turn on Anthropic months after ‘misanthropic and evil’ post, says ‘maybe there are …’",
-   "url": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-takes-u-turn-on-anthropic-months-after-misanthropic-and-evil-post-says-maybe-there-are-/articleshow/136239377.cms",
-   "at": "2026-11-28T06:01:00Z",
-   "src": "Times of India",
-   "kind": "News"
-  },
-  {
-   "t": "Microsoft faces AI challenge: Windows 12 release date remains elusive amid user frustration over artificial intelligence",
-   "url": "https://www.livemint.com/technology/tech-news/microsoft-faces-ai-challenge-windows-12-release-date-remains-elusive-amid-user-frustration-over-artificial-intelligence-11795844211604.html",
-   "at": "2026-11-28T05:48:41Z",
-   "src": "Livemint",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI countersues Apple, accuses iPhone maker of stealing trade secrets",
-   "url": "https://indianexpress.com/article/technology/openai-countersues-apple-accuses-iphone-maker-of-stealing-trade-secrets-10982117/",
-   "at": "2026-11-28T05:42:05Z",
-   "src": "The Indian Express",
-   "kind": "News"
-  },
-  {
-   "t": "How AI Video Generation Is Transforming Digital Content Creation",
-   "url": "https://techbullion.com/how-ai-video-generation-is-transforming-digital-content-creation/",
-   "at": "2026-11-28T05:00:54Z",
-   "src": "TechBullion",
-   "kind": "News"
-  },
-  {
-   "t": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-   "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-   "at": "2026-11-28T05:00:30Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
   {
    "src": "Hacker News",
+   "t": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+   "url": "https://news.ycombinator.com/item?id=50680168",
+   "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+   "up": 156,
+   "com": 20,
+   "at": "2026-11-28T17:53:02.000Z"
+  },
+  {
+   "src": "Hacker News",
    "t": "Farewell",
    "url": "https://news.ycombinator.com/item?id=50676672",
    "link": "https://github.com/p-e-w/heretic/issues/601",
-   "up": 834,
-   "com": 352,
+   "up": 855,
+   "com": 362,
    "at": "2026-11-28T11:42:26.000Z"
   },
   {
@@ -790,26 +782,17 @@
    "t": "Audible removes download option for purchased audiobooks",
    "url": "https://news.ycombinator.com/item?id=50676723",
    "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-   "up": 608,
-   "com": 255,
+   "up": 662,
+   "com": 269,
    "at": "2026-11-28T11:51:27.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-   "url": "https://news.ycombinator.com/item?id=50680168",
-   "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-   "up": 86,
-   "com": 4,
-   "at": "2026-11-28T17:53:02.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Claude Code sabotage: preliminary benchmarking",
    "url": "https://news.ycombinator.com/item?id=50676390",
    "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "up": 624,
-   "com": 206,
+   "up": 660,
+   "com": 223,
    "at": "2026-11-28T10:37:40.000Z"
   },
   {
@@ -817,8 +800,8 @@
    "t": "Physics Breakthrough Simulator",
    "url": "https://news.ycombinator.com/item?id=50678273",
    "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-   "up": 102,
-   "com": 27,
+   "up": 106,
+   "com": 32,
    "at": "2026-11-28T14:52:45.000Z"
   },
   {
@@ -826,8 +809,8 @@
    "t": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
    "url": "https://news.ycombinator.com/item?id=50676752",
    "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "up": 158,
-   "com": 55,
+   "up": 167,
+   "com": 58,
    "at": "2026-11-28T11:57:04.000Z"
   }
  ]
