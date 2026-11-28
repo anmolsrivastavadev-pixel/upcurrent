@@ -1,0 +1,28 @@
+name: Tidy email archive
+
+# Run by hand once: hides repeat time-zone copies and free model alerts from the public email archive,
+# keeping one morning email per day. Only changes archive visibility; never sends anything.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only list what would be hidden"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  tidy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/tidy-archive.cjs
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}

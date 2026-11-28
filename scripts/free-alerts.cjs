@@ -57,7 +57,8 @@ async function main() {
 
   const headers = { Authorization: `Token ${key}`, "Content-Type": "application/json", "X-Buttondown-Live-Dangerously": "true" };
   const r = await fetch(API + "/emails", { method: "POST", headers, body: JSON.stringify({
-    subject, body, status: "about_to_send", slug: `free-model-alert-${dayStr(y)}`,
+    // Kept off the public archive page, which shows the morning email only (one per day).
+    subject, body, status: "about_to_send", slug: `free-model-alert-${dayStr(y)}`, archival_mode: "disabled",
     filters: { filters: [{ field: "subscriber.metadata.free_alerts", operator: "equals", value: "yes" }], groups: [], predicate: "and" },
     metadata: { kind: "free-alert", day: dayStr(y) } }) });
   const t = await r.text();
