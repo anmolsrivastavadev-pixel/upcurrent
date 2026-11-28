@@ -136,9 +136,7 @@ section.block.is-empty .empty { padding: 14px 0; }
 .typo { flex-basis: 100%; font-size: 13.5px; color: var(--muted); }
 .typo button { font: inherit; color: var(--link); text-decoration: underline; background: none; border: 0; padding: 0; cursor: pointer; }
 .signup p a { color: inherit; }
-.nudge { position: fixed; z-index: 30; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); transform: translate(-50%, 0); width: min(720px, calc(100% - 24px)); display: flex; align-items: center; gap: 10px 16px; flex-wrap: wrap; padding: 12px 44px 12px 18px; background: var(--band); color: var(--band-ink); border-radius: 14px; box-shadow: 0 14px 40px rgba(0,0,0,.28); animation: nudge-in .35s ease-out; }
-@keyframes nudge-in { from { transform: translate(-50%, 24px); opacity: 0; } }
-@media (prefers-reduced-motion: reduce) { .nudge { animation: none; } }
+.nudge { display: flex; align-items: center; gap: 10px 16px; flex-wrap: wrap; margin: 8px 0 28px; padding: 16px 18px; background: var(--band); color: var(--band-ink); border-radius: 14px; }
 .nudge-text { flex: 1 1 220px; font-size: 14.5px; }
 .nudge-text a { color: inherit; opacity: .8; }
 .nudge-form { display: flex; gap: 6px; flex: 1 1 280px; flex-wrap: wrap; }
@@ -146,7 +144,6 @@ section.block.is-empty .empty { padding: 14px 0; }
 .nudge-form input::placeholder { color: color-mix(in srgb, var(--band-ink) 55%, transparent); }
 .nudge-form button { padding: 9px 15px; border: 0; border-radius: 8px; background: var(--warm); color: #1b1206; font: 700 14px var(--font-body); cursor: pointer; }
 .nudge-form .ok { flex-basis: 100%; font-size: 13.5px; }
-.nudge-x { position: absolute; top: 4px; right: 4px; width: 40px; height: 40px; border: 0; background: none; color: var(--band-ink); font-size: 22px; line-height: 1; opacity: .7; cursor: pointer; }
 @media (max-width: 720px) { .signup { grid-template-columns: 1fr; } }
 
 .sec-head { display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
@@ -537,6 +534,14 @@ font[style] { background: none !important; box-shadow: none !important; }
     <ol class="receipts" id="rcList"></ol>
   </section>
 
+  <section class="nudge" id="nudge" aria-label="Get the morning email">
+    <div class="nudge-text"><b>Want the next ones early? Get them at 7am, free.</b> <a href="email.html">See today's email</a></div>
+    <form class="nl-form nudge-form" method="post" target="_blank">
+      <input type="email" name="email" required placeholder="you@example.com" aria-label="Email address" autocomplete="email">
+      <button type="submit">Get it free</button>
+      <div class="ok" hidden>Almost done: open the email we just sent and click Confirm. Not there in a minute? Check Promotions or Spam.</div>
+    </form>
+  </section>
   <section class="block" id="models">
     <div class="sec-head"><div><div class="eyebrow">Hugging Face</div><h2>Models on the move</h2><p>New and trending.</p></div></div>
     <div class="models" id="modelGrid"></div>
@@ -578,15 +583,6 @@ font[style] { background: none !important; box-shadow: none !important; }
   </section>
 </main>
 
-<aside class="nudge" id="nudge" hidden aria-label="Get the morning email">
-  <div class="nudge-text"><b>Get this by email at 7am, free.</b> <a href="email.html">See today's email</a></div>
-  <form class="nl-form nudge-form" method="post" target="_blank">
-    <input type="email" name="email" required placeholder="you@example.com" aria-label="Email address" autocomplete="email">
-    <button type="submit">Get it free</button>
-    <div class="ok" hidden>Almost done: open the email we just sent and click Confirm. Not there in a minute? Check Promotions or Spam.</div>
-  </form>
-  <button type="button" class="nudge-x" id="nudgeX" aria-label="Close and don't show this for a week">×</button>
-</aside>
 
 <footer>
   <div class="wrap">
@@ -784,23 +780,6 @@ if (NEWSLETTER) {
     const html = cells.map(([v, l]) => `<div><b>${f(v)}</b><span>${l}</span></div>`).join("");
     document.querySelectorAll(".nl-proof").forEach(el => { el.innerHTML = html; el.hidden = false; });
   }).catch(() => {});
-  // Ask once, after the reader has scrolled past a few sections and clearly likes the page.
-  // Never if they already subscribed or closed it this week; hidden while the main signup box is on screen.
-  const nudge = $("nudge"), closedAt = store.get("uc-nudge-closed");
-  const nudgeOk = () => !store.get("uc-subscribed") && !(closedAt && Date.now() - closedAt < 7 * 864e5);
-  if (nudgeOk() && "IntersectionObserver" in window) {
-    let shown = false, signupVisible = false;
-    new IntersectionObserver(es => es.forEach(e => {
-      if (e.target.id === "signup") signupVisible = e.isIntersecting;
-      else if (e.isIntersecting || e.boundingClientRect.top < 0) shown = true;
-      nudge.hidden = !(shown && !signupVisible && nudgeOk());
-    })).observe($("receipts"));
-    new IntersectionObserver(es => es.forEach(e => {
-      signupVisible = e.isIntersecting;
-      nudge.hidden = !(shown && !signupVisible && nudgeOk());
-    })).observe($("signup"));
-    $("nudgeX").addEventListener("click", () => { store.set("uc-nudge-closed", Date.now()); nudge.hidden = true; });
-  }
 }
 // One-question reader poll. Answers are counted as GoatCounter events (no cookies, no personal data), once per browser.
 if (!store.get("uc-poll")) {
