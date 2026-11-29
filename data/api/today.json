@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-11-29T02:30:52.286Z"
+  "updated": "2026-11-29T03:00:24.461Z"
  },
  "pulse": {
   "trending": 73,
   "accelerating": 1,
   "newModels": 9,
-  "discussions": 41,
-  "stars": 1815
+  "discussions": 43,
+  "stars": 1801
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 4,
    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
    "meta": [
-    "★ 3,004",
-    "+399 in 24h",
+    "★ 3,010",
+    "+391 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -38,10 +38,10 @@
    "src": "gh",
    "cat": "Infrastructure",
    "score": 93,
-   "grow": 27,
+   "grow": 28,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 3,032",
+    "★ 3,049",
     "+841 in 24h",
     "Created 4 days ago"
    ],
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 93,
-   "grow": 36,
+   "grow": 37,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 1,392",
-    "+575 in 24h",
+    "★ 1,400",
+    "+569 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -73,7 +73,7 @@
    "cat": "Agents",
    "score": 91,
    "grow": 24,
-   "desc": "Model on Hugging Face · open source · ♥ 739",
+   "desc": "Model on Hugging Face · open source · ♥ 740",
    "meta": [
     "474K downloads",
     "Released 4 days ago"
@@ -121,7 +121,7 @@
    "cat": "Infrastructure",
    "score": 86,
    "grow": 0,
-   "desc": "Model on Hugging Face · open source · ♥ 367",
+   "desc": "Model on Hugging Face · open source · ♥ 368",
    "meta": [
     "98K downloads",
     "Released 3 days ago"
@@ -300,10 +300,10 @@
  "github": [
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 3032,
+   "stars": 3049,
    "d24": 841,
    "est": false,
-   "forks": 472,
+   "forks": 476,
    "contrib": null,
    "score": 93,
    "cat": "Infrastructure",
@@ -311,10 +311,10 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 1392,
-   "d24": 575,
+   "stars": 1400,
+   "d24": 569,
    "est": false,
-   "forks": 152,
+   "forks": 153,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -322,8 +322,8 @@
   },
   {
    "repo": "nexu-io/opengame",
-   "stars": 3004,
-   "d24": 399,
+   "stars": 3010,
+   "d24": 391,
    "est": false,
    "forks": 460,
    "contrib": null,
@@ -343,7 +343,7 @@
    "grow": 24,
    "score": 91,
    "cat": "Agents",
-   "likes": 739
+   "likes": 740
   },
   {
    "name": "Inkling-2-Mini",
@@ -354,7 +354,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 6618
+   "likes": 6619
   },
   {
    "name": "Inkling-2-Mini-GGUF",
@@ -376,7 +376,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 367
+   "likes": 368
   },
   {
    "name": "Sulphur-3",
@@ -387,7 +387,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Tools",
-   "likes": 1455
+   "likes": 1458
   },
   {
    "name": "Inkling-2-Mini-Uncensored-GGUF",
@@ -646,6 +646,13 @@
  },
  "headlines": [
   {
+   "t": "Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive",
+   "url": "https://www.techmeme.com/261128/p11#a261128p11",
+   "at": "2026-11-29T02:40:09.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash",
    "url": "https://www.techmeme.com/261128/p9#a261128p9",
    "at": "2026-11-28T19:30:01.000Z",
@@ -678,6 +685,20 @@
    "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
    "at": "2026-11-28T16:00:43Z",
    "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Greece, an EU Laggard on AI, Bets $174 Million on Small Businesses",
+   "url": "https://www.iefimerida.gr/english/greece-eu-laggard-ai-bets-174-million-small-businesses",
+   "at": "2026-11-28T14:47:51Z",
+   "src": "iefimerida",
+   "kind": "News"
+  },
+  {
+   "t": "Geniatech Launches APC3588-V2 Edge AI Box, Bringing Local LLM and VLM Inference to the RK3588 Platform with Integrated RK1828",
+   "url": "https://www.manilatimes.net/2026/11/28/tmt-newswire/plentisoft/geniatech-launches-apc3588-v2-edge-ai-box-bringing-local-llm-and-vlm-inference-to-the-rk3588-platform-with-integrated-rk1828/2479492",
+   "at": "2026-11-28T14:40:47Z",
+   "src": "The Manila Times",
    "kind": "News"
   },
   {
@@ -735,27 +756,6 @@
    "at": "2026-11-28T13:10:00Z",
    "src": "Kiplinger",
    "kind": "News"
-  },
-  {
-   "t": "OpenAI and Apple accuse each other of committing trade secret theft, OpenAI countersues",
-   "url": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues",
-   "at": "2026-11-28T13:05:25Z",
-   "src": "Euronews",
-   "kind": "News"
-  },
-  {
-   "t": "Power operators are using sensors and software to dynamically adjust grid safety limits, boosting existing network capacity amid rising AI-driven energy demand",
-   "url": "https://www.techmeme.com/261128/p5#a261128p5",
-   "at": "2026-11-28T12:40:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Autonomous weapons are here. Can we control them? | BBC News",
-   "url": "https://www.youtube.com/watch?v=T3HI3a0BTCA",
-   "at": "2026-11-28T12:00:29Z",
-   "src": "BBC News",
-   "kind": "Video"
   }
  ],
  "discussions": [
@@ -764,8 +764,8 @@
    "t": "Audible removes download option for purchased audiobooks",
    "url": "https://news.ycombinator.com/item?id=50676723",
    "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-   "up": 1128,
-   "com": 440,
+   "up": 1155,
+   "com": 444,
    "at": "2026-11-28T11:51:27.000Z"
   },
   {
@@ -773,8 +773,8 @@
    "t": "Farewell",
    "url": "https://news.ycombinator.com/item?id=50676672",
    "link": "https://github.com/p-e-w/heretic/issues/601",
-   "up": 1033,
-   "com": 412,
+   "up": 1043,
+   "com": 416,
    "at": "2026-11-28T11:42:26.000Z"
   },
   {
@@ -782,7 +782,7 @@
    "t": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
    "url": "https://news.ycombinator.com/item?id=50676390",
    "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "up": 919,
+   "up": 924,
    "com": 359,
    "at": "2026-11-28T10:37:40.000Z"
   },
@@ -791,8 +791,8 @@
    "t": "Show HN: I made a tiny live replica of SFO",
    "url": "https://news.ycombinator.com/item?id=50681616",
    "link": "https://tinysfo.com/",
-   "up": 314,
-   "com": 105,
+   "up": 326,
+   "com": 108,
    "at": "2026-11-28T20:19:37.000Z"
   },
   {
@@ -800,8 +800,8 @@
    "t": "PocketBase has moved off GitHub",
    "url": "https://news.ycombinator.com/item?id=50682659",
    "link": "https://github.com/pocketbase/pocketbase/issues/7872",
-   "up": 192,
-   "com": 79,
+   "up": 206,
+   "com": 89,
    "at": "2026-11-28T22:12:15.000Z"
   },
   {
@@ -809,7 +809,7 @@
    "t": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
    "url": "https://news.ycombinator.com/item?id=50676752",
    "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "up": 264,
+   "up": 271,
    "com": 88,
    "at": "2026-11-28T11:57:04.000Z"
   }
