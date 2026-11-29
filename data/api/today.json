@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-11-29T10:30:51.970Z"
+  "updated": "2026-11-29T11:01:05.400Z"
  },
  "pulse": {
   "trending": 74,
   "accelerating": 0,
   "newModels": 9,
-  "discussions": 39,
-  "stars": 2172
+  "discussions": 37,
+  "stars": 2239
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Infrastructure",
    "score": 93,
-   "grow": null,
+   "grow": 8,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 3,316",
-    "~804 in 24h",
+    "★ 3,331",
+    "+864 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -41,8 +41,8 @@
    "grow": 10,
    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
    "meta": [
-    "★ 3,175",
-    "+462 in 24h",
+    "★ 3,190",
+    "+470 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 1,517",
-    "~563 in 24h",
+    "★ 1,523",
+    "~561 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -73,7 +73,7 @@
    "cat": "Agents",
    "score": 91,
    "grow": 17,
-   "desc": "Model on Hugging Face · open source · ♥ 766",
+   "desc": "Model on Hugging Face · open source · ♥ 768",
    "meta": [
     "554K downloads",
     "Released 5 days ago"
@@ -91,8 +91,8 @@
    "grow": null,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 929",
-    "~343 in 24h",
+    "★ 939",
+    "~344 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -186,8 +186,8 @@
    "name": "llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
    "from": "GitHub",
-   "use": 804,
-   "useLabel": "~804 stars/day",
+   "use": 864,
+   "useLabel": "+864 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -301,10 +301,10 @@
  "github": [
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 3316,
-   "d24": 804,
-   "est": true,
-   "forks": 509,
+   "stars": 3331,
+   "d24": 864,
+   "est": false,
+   "forks": 512,
    "contrib": null,
    "score": 93,
    "cat": "Infrastructure",
@@ -312,10 +312,10 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 1517,
-   "d24": 563,
+   "stars": 1523,
+   "d24": 561,
    "est": true,
-   "forks": 165,
+   "forks": 166,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -323,10 +323,10 @@
   },
   {
    "repo": "nexu-io/opengame",
-   "stars": 3175,
-   "d24": 462,
+   "stars": 3190,
+   "d24": 470,
    "est": false,
-   "forks": 477,
+   "forks": 478,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -334,8 +334,8 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 929,
-   "d24": 343,
+   "stars": 939,
+   "d24": 344,
    "est": true,
    "forks": 110,
    "contrib": null,
@@ -355,7 +355,7 @@
    "grow": 17,
    "score": 91,
    "cat": "Agents",
-   "likes": 766
+   "likes": 768
   },
   {
    "name": "Inkling-2-Mini",
@@ -366,7 +366,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 6659
+   "likes": 6660
   },
   {
    "name": "Inkling-2-Mini-GGUF",
@@ -377,7 +377,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 1704
+   "likes": 1705
   },
   {
    "name": "Sulphur-3",
@@ -388,7 +388,7 @@
    "grow": 17,
    "score": 85,
    "cat": "Tools",
-   "likes": 1470
+   "likes": 1473
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -700,6 +700,13 @@
    "kind": "News"
   },
   {
+   "t": "Trump erupts at Fox host for not using ‘SI’ when talking about artificial intelligence",
+   "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-super-artificial-intelligence-fox-b3093332.html",
+   "at": "2026-11-28T22:45:40Z",
+   "src": "The Independent",
+   "kind": "News"
+  },
+  {
    "t": "BHC summit explores tech, AI and global ambitions",
    "url": "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-poised-to-become-global-healthcare-reference-point-says-experts-4235025",
    "at": "2026-11-28T22:10:01Z",
@@ -756,13 +763,6 @@
    "kind": "News"
   },
   {
-   "t": "OpenAI counter sues Apple over alleged theft of trade secrets",
-   "url": "https://www.nation.com.pk/29-Nov-2026/openai-counter-sues-apple-alleged-theft-trade-secrets",
-   "at": "2026-11-28T20:04:00Z",
-   "src": "The Nation",
-   "kind": "News"
-  },
-  {
    "t": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash",
    "url": "https://www.techmeme.com/261128/p9#a261128p9",
    "at": "2026-11-28T19:30:01.000Z",
@@ -776,8 +776,8 @@
    "t": "Audible removes download option for purchased audiobooks",
    "url": "https://news.ycombinator.com/item?id=50676723",
    "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-   "up": 1336,
-   "com": 499,
+   "up": 1346,
+   "com": 500,
    "at": "2026-11-28T11:51:27.000Z"
   },
   {
@@ -785,26 +785,17 @@
    "t": "Farewell",
    "url": "https://news.ycombinator.com/item?id=50676672",
    "link": "https://github.com/p-e-w/heretic/issues/601",
-   "up": 1113,
-   "com": 429,
+   "up": 1114,
+   "com": 430,
    "at": "2026-11-28T11:42:26.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-   "url": "https://news.ycombinator.com/item?id=50676390",
-   "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "up": 967,
-   "com": 382,
-   "at": "2026-11-28T10:37:40.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Show HN: I made a tiny live replica of SFO",
    "url": "https://news.ycombinator.com/item?id=50681616",
    "link": "https://tinysfo.com/",
-   "up": 475,
-   "com": 141,
+   "up": 478,
+   "com": 142,
    "at": "2026-11-28T20:19:37.000Z"
   },
   {
@@ -812,8 +803,8 @@
    "t": "PocketBase has moved off GitHub",
    "url": "https://news.ycombinator.com/item?id=50682659",
    "link": "https://github.com/pocketbase/pocketbase/issues/7872",
-   "up": 323,
-   "com": 143,
+   "up": 335,
+   "com": 144,
    "at": "2026-11-28T22:12:15.000Z"
   },
   {
@@ -824,6 +815,14 @@
    "up": 308,
    "com": 94,
    "at": "2026-11-28T11:57:04.000Z"
+  },
+  {
+   "src": "DEV",
+   "t": "What If Necoz Built Its Own AI Model? A Community of Developers, One Big Vision.",
+   "url": "https://dev.to/necoz/what-if-necoz-built-its-own-ai-model-a-community-of-developers-one-big-vision-23ji",
+   "up": 22,
+   "com": 1,
+   "at": "2026-11-29T08:54:08Z"
   }
  ]
 }
