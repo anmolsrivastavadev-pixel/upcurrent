@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-11-29T04:01:07.341Z"
+  "updated": "2026-11-29T04:30:52.884Z"
  },
  "pulse": {
   "trending": 72,
-  "accelerating": 1,
+  "accelerating": 0,
   "newModels": 9,
   "discussions": 42,
-  "stars": 1817
+  "stars": 1778
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 5,
    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
    "meta": [
-    "★ 3,033",
-    "+411 in 24h",
+    "★ 3,043",
+    "+415 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Infrastructure",
    "score": 93,
-   "grow": 29,
+   "grow": null,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 3,083",
-    "+839 in 24h",
+    "★ 3,097",
+    "~799 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 93,
-   "grow": 39,
+   "grow": 40,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 1,422",
-    "+567 in 24h",
+    "★ 1,432",
+    "+564 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -186,8 +186,8 @@
    "name": "llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
    "from": "GitHub",
-   "use": 839,
-   "useLabel": "+839 stars/day",
+   "use": 799,
+   "useLabel": "~799 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -301,10 +301,10 @@
  "github": [
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 3083,
-   "d24": 839,
-   "est": false,
-   "forks": 482,
+   "stars": 3097,
+   "d24": 799,
+   "est": true,
+   "forks": 483,
    "contrib": null,
    "score": 93,
    "cat": "Infrastructure",
@@ -312,10 +312,10 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 1422,
-   "d24": 567,
+   "stars": 1432,
+   "d24": 564,
    "est": false,
-   "forks": 156,
+   "forks": 158,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -323,10 +323,10 @@
   },
   {
    "repo": "nexu-io/opengame",
-   "stars": 3033,
-   "d24": 411,
+   "stars": 3043,
+   "d24": 415,
    "est": false,
-   "forks": 463,
+   "forks": 465,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -355,7 +355,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 6625
+   "likes": 6626
   },
   {
    "name": "Inkling-2-Mini-GGUF",
@@ -377,7 +377,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Tools",
-   "likes": 1459
+   "likes": 1460
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -682,6 +682,20 @@
    "kind": "News"
   },
   {
+   "t": "DepEd provides laptops, AI training to teachers",
+   "url": "https://www.manilatimes.net/2026/11/29/news/deped-provides-laptops-ai-training-to-teachers/2479475",
+   "at": "2026-11-28T16:09:00Z",
+   "src": "The Manila Times",
+   "kind": "News"
+  },
+  {
+   "t": "Govt guarantees boost Pinoy business financing",
+   "url": "https://www.manilatimes.net/2026/11/29/business/sunday-business-it/govt-guarantees-boost-pinoy-business-financing/2479381",
+   "at": "2026-11-28T16:03:00Z",
+   "src": "The Manila Times",
+   "kind": "News"
+  },
+  {
    "t": "How Burnham’s 10-year plan can turn more happiness into higher growth",
    "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
    "at": "2026-11-28T16:00:43Z",
@@ -743,20 +757,6 @@
    "at": "2026-11-28T13:30:00Z",
    "src": "Times of India",
    "kind": "News"
-  },
-  {
-   "t": "KIMS conclave highlights AI's growing role in transforming future of healthcare",
-   "url": "https://www.aninews.in/news/national/general-news/kims-conclave-highlights-ais-growing-role-in-transforming-future-of-healthcare20261128185157/",
-   "at": "2026-11-28T13:21:57Z",
-   "src": "ANI (Asian News International)",
-   "kind": "News"
-  },
-  {
-   "t": "AI may shrink traditional IT maintenance, call centre markets: Nasscom",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-may-shrink-traditional-it-maintenance-call-centre-markets-nasscom/articleshow/136247989.cms",
-   "at": "2026-11-28T13:15:43Z",
-   "src": "The Economic Times",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -765,8 +765,8 @@
    "t": "Audible removes download option for purchased audiobooks",
    "url": "https://news.ycombinator.com/item?id=50676723",
    "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-   "up": 1196,
-   "com": 457,
+   "up": 1212,
+   "com": 461,
    "at": "2026-11-28T11:51:27.000Z"
   },
   {
@@ -774,8 +774,8 @@
    "t": "Farewell",
    "url": "https://news.ycombinator.com/item?id=50676672",
    "link": "https://github.com/p-e-w/heretic/issues/601",
-   "up": 1062,
-   "com": 419,
+   "up": 1069,
+   "com": 421,
    "at": "2026-11-28T11:42:26.000Z"
   },
   {
@@ -783,8 +783,8 @@
    "t": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
    "url": "https://news.ycombinator.com/item?id=50676390",
    "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "up": 939,
-   "com": 362,
+   "up": 944,
+   "com": 365,
    "at": "2026-11-28T10:37:40.000Z"
   },
   {
@@ -792,7 +792,7 @@
    "t": "Show HN: I made a tiny live replica of SFO",
    "url": "https://news.ycombinator.com/item?id=50681616",
    "link": "https://tinysfo.com/",
-   "up": 348,
+   "up": 356,
    "com": 113,
    "at": "2026-11-28T20:19:37.000Z"
   },
@@ -801,8 +801,8 @@
    "t": "PocketBase has moved off GitHub",
    "url": "https://news.ycombinator.com/item?id=50682659",
    "link": "https://github.com/pocketbase/pocketbase/issues/7872",
-   "up": 241,
-   "com": 97,
+   "up": 246,
+   "com": 100,
    "at": "2026-11-28T22:12:15.000Z"
   },
   {
@@ -810,7 +810,7 @@
    "t": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
    "url": "https://news.ycombinator.com/item?id=50676752",
    "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "up": 285,
+   "up": 288,
    "com": 90,
    "at": "2026-11-28T11:57:04.000Z"
   }
