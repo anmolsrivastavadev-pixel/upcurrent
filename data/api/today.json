@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-11-29T16:30:53.496Z"
+  "updated": "2026-11-29T17:01:09.371Z"
  },
  "pulse": {
-  "trending": 74,
+  "trending": 73,
   "accelerating": 0,
   "newModels": 9,
-  "discussions": 36,
-  "stars": 2639
+  "discussions": 32,
+  "stars": 2644
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Infrastructure",
    "score": 93,
-   "grow": 13,
+   "grow": 14,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 3,508",
-    "+822 in 24h",
+    "★ 3,521",
+    "+814 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
    "meta": [
-    "★ 3,329",
-    "~784 in 24h",
+    "★ 3,341",
+    "~783 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": 10,
+   "grow": 11,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 1,628",
-    "+392 in 24h",
+    "★ 1,646",
+    "+417 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -73,7 +73,7 @@
    "cat": "Agents",
    "score": 92,
    "grow": 17,
-   "desc": "Model on Hugging Face · open source · ♥ 797",
+   "desc": "Model on Hugging Face · open source · ♥ 802",
    "meta": [
     "554K downloads",
     "Released 5 days ago"
@@ -88,11 +88,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 90,
-   "grow": 21,
+   "grow": 22,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,095",
-    "+641 in 24h",
+    "★ 1,105",
+    "+630 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -132,6 +132,22 @@
    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
   },
   {
+   "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
+   "owner": "ISTA-DASLab",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 86,
+   "grow": null,
+   "desc": "Model on Hugging Face · open source · ♥ 390",
+   "meta": [
+    "140K downloads",
+    "Released 3 days ago"
+   ],
+   "at": "2026-11-26T13:01:01.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
+  },
+  {
    "name": "Sulphur-3",
    "owner": "SulphurAI",
    "src": "hf",
@@ -146,22 +162,6 @@
    "at": "2026-10-31T20:31:01.000Z",
    "breakout": null,
    "url": "https://huggingface.co/SulphurAI/Sulphur-3"
-  },
-  {
-   "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
-   "owner": "ISTA-DASLab",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 85,
-   "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 389",
-   "meta": [
-    "140K downloads",
-    "Released 3 days ago"
-   ],
-   "at": "2026-11-26T13:01:01.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
   },
   {
    "name": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
@@ -186,8 +186,8 @@
    "name": "llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
    "from": "GitHub",
-   "use": 822,
-   "useLabel": "+822 stars/day",
+   "use": 814,
+   "useLabel": "+814 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -210,7 +210,7 @@
    "from": "Hugging Face",
    "use": 1470331,
    "useLabel": "1.5M downloads",
-   "usePct": 0.9655172413793104,
+   "usePct": 0.9642857142857143,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -301,10 +301,10 @@
  "github": [
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 3508,
-   "d24": 822,
+   "stars": 3521,
+   "d24": 814,
    "est": false,
-   "forks": 543,
+   "forks": 546,
    "contrib": null,
    "score": 93,
    "cat": "Infrastructure",
@@ -312,10 +312,10 @@
   },
   {
    "repo": "nexu-io/opengame",
-   "stars": 3329,
-   "d24": 784,
+   "stars": 3341,
+   "d24": 783,
    "est": true,
-   "forks": 508,
+   "forks": 513,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -323,10 +323,10 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1095,
-   "d24": 641,
+   "stars": 1105,
+   "d24": 630,
    "est": false,
-   "forks": 132,
+   "forks": 136,
    "contrib": null,
    "score": 90,
    "cat": "Agents",
@@ -334,10 +334,10 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 1628,
-   "d24": 392,
+   "stars": 1646,
+   "d24": 417,
    "est": false,
-   "forks": 182,
+   "forks": 184,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -355,7 +355,7 @@
    "grow": 17,
    "score": 92,
    "cat": "Agents",
-   "likes": 797
+   "likes": 802
   },
   {
    "name": "Inkling-2-Mini",
@@ -366,7 +366,7 @@
    "grow": 20,
    "score": 90,
    "cat": "Vision",
-   "likes": 6695
+   "likes": 6700
   },
   {
    "name": "Inkling-2-Mini-GGUF",
@@ -377,7 +377,18 @@
    "grow": 8,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 1721
+   "likes": 1722
+  },
+  {
+   "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
+   "org": "ISTA-DASLab",
+   "lic": "Open source",
+   "at": "2026-11-26T13:01:01.000Z",
+   "dl": 139677,
+   "grow": null,
+   "score": 86,
+   "cat": "Infrastructure",
+   "likes": 390
   },
   {
    "name": "Sulphur-3",
@@ -388,18 +399,7 @@
    "grow": null,
    "score": 85,
    "cat": "Tools",
-   "likes": 1486
-  },
-  {
-   "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
-   "org": "ISTA-DASLab",
-   "lic": "Open source",
-   "at": "2026-11-26T13:01:01.000Z",
-   "dl": 139677,
-   "grow": null,
-   "score": 85,
-   "cat": "Infrastructure",
-   "likes": 389
+   "likes": 1488
   },
   {
    "name": "Inkling-2-Mini-Uncensored-GGUF",
@@ -410,7 +410,7 @@
    "grow": 13,
    "score": 84,
    "cat": "Infrastructure",
-   "likes": 1124
+   "likes": 1126
   }
  ],
  "free": [
@@ -721,6 +721,20 @@
    "kind": "News"
   },
   {
+   "t": "Trump to Break Ground on TSMC’s Arizona Expansion, Expected to Generate 21,000 Jobs",
+   "url": "https://www.republicworld.com/world-news/trump-to-break-ground-on-tsmcs-arizona-expansion-expected-to-generate-21000-jobs-2026-11-29-142111",
+   "at": "2026-11-29T04:44:30Z",
+   "src": "Republic World",
+   "kind": "News"
+  },
+  {
+   "t": "Astronomers slam approval for SpaceX to launch one million satellites into orbit",
+   "url": "https://www.ukrinform.net/rubric-society/4189545-astronomers-slam-approval-for-spacex-to-launch-one-million-satellites-into-orbit.html",
+   "at": "2026-11-29T04:36:00Z",
+   "src": "Ukrinform",
+   "kind": "News"
+  },
+  {
    "t": "P versus NP problem: AI close to solving maths' biggest mystery that could put the world's secrets at risk - report",
    "url": "https://timesofindia.indiatimes.com/world/rest-of-world/p-versus-np-problem-ai-close-to-solving-maths-biggest-mystery-that-could-put-the-worlds-secrets-at-risk-report/articleshow/136259075.cms",
    "at": "2026-11-29T04:10:00Z",
@@ -754,20 +768,6 @@
    "at": "2026-11-29T02:53:00Z",
    "src": "THE WEEK",
    "kind": "News"
-  },
-  {
-   "t": "Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive",
-   "url": "https://www.techmeme.com/261128/p11#a261128p11",
-   "at": "2026-11-29T02:40:09.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Understanding the impact of AI on the job market - Ahmad Ibrahim",
-   "url": "https://www.malaymail.com/news/what-you-think/2026/11/29/understanding-the-impact-of-ai-on-the-job-market-ahmad-ibrahim/245191",
-   "at": "2026-11-29T02:10:00Z",
-   "src": "Malay Mail",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -776,8 +776,8 @@
    "t": "Google account banned due to Gemini usage",
    "url": "https://news.ycombinator.com/item?id=50687973",
    "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-   "up": 346,
-   "com": 206,
+   "up": 405,
+   "com": 237,
    "at": "2026-11-29T14:01:07.000Z"
   },
   {
@@ -785,17 +785,17 @@
    "t": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
    "url": "https://news.ycombinator.com/item?id=50686688",
    "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-   "up": 383,
-   "com": 187,
+   "up": 413,
+   "com": 203,
    "at": "2026-11-29T10:46:31.000Z"
   },
   {
-   "src": "Mastodon",
-   "t": "Anyone else still trying to work out how we went from “go paperless to save trees” and “reduce your carbon footprint” to cutting down forests to build giant …",
-   "url": "https://mastodon.social/@greenpeace/117700461268864234",
-   "up": 51,
-   "com": 3,
-   "at": "2026-11-29T15:35:11.063Z"
+   "src": "DEV",
+   "t": "Seedance 2.5 accepts a 30,000-character prompt. What that actually buys",
+   "url": "https://dev.to/chet103cc/seedance-25-accepts-a-30000-character-prompt-what-that-actually-buys-3obc",
+   "up": 45,
+   "com": 6,
+   "at": "2026-11-29T16:08:08Z"
   },
   {
    "src": "DEV",
