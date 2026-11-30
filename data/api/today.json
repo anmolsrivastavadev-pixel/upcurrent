@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-11-30T00:30:54.330Z"
+  "updated": "2026-11-30T01:01:02.152Z"
  },
  "pulse": {
   "trending": 74,
   "accelerating": 0,
   "newModels": 10,
-  "discussions": 37,
-  "stars": 2536
+  "discussions": 36,
+  "stars": 2557
  },
  "rising": [
   {
@@ -20,12 +20,12 @@
    "owner": "alesha-pro",
    "src": "gh",
    "cat": "Infrastructure",
-   "score": 94,
+   "score": 93,
    "grow": null,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 3,702",
-    "~786 in 24h",
+    "★ 3,713",
+    "~785 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 93,
-   "grow": 7,
+   "grow": 8,
    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
    "meta": [
-    "★ 3,544",
-    "+650 in 24h",
+    "★ 3,564",
+    "+667 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 93,
-   "grow": 32,
+   "grow": 33,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 1,950",
-    "+662 in 24h",
+    "★ 1,971",
+    "+672 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -73,7 +73,7 @@
    "cat": "Agents",
    "score": 92,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 860",
+   "desc": "Model on Hugging Face · open source · ♥ 866",
    "meta": [
     "554K downloads",
     "Released 5 days ago"
@@ -88,11 +88,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 90,
-   "grow": 30,
+   "grow": 31,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,182",
-    "+438 in 24h",
+    "★ 1,188",
+    "+433 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -122,10 +122,10 @@
    "cat": "Infrastructure",
    "score": 89,
    "grow": 0,
-   "desc": "Model on Hugging Face · open source · ♥ 428",
+   "desc": "Model on Hugging Face · open source · ♥ 429",
    "meta": [
     "140K downloads",
-    "Released 3 days ago"
+    "Released 4 days ago"
    ],
    "at": "2026-11-26T13:01:01.000Z",
    "breakout": null,
@@ -148,6 +148,22 @@
    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
   },
   {
+   "name": "Kandinsky-ImageSR-2.0",
+   "owner": "kandinskylab",
+   "src": "hf",
+   "cat": "Vision",
+   "score": 86,
+   "grow": null,
+   "desc": "Vision on Hugging Face · open source · ♥ 401",
+   "meta": [
+    "1.7K downloads",
+    "Released 6 days ago"
+   ],
+   "at": "2026-11-24T08:51:19.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+  },
+  {
    "name": "Sulphur-3",
    "owner": "SulphurAI",
    "src": "hf",
@@ -162,22 +178,6 @@
    "at": "2026-10-31T20:31:01.000Z",
    "breakout": null,
    "url": "https://huggingface.co/SulphurAI/Sulphur-3"
-  },
-  {
-   "name": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-   "owner": "Paper",
-   "src": "paper",
-   "url": "https://huggingface.co/papers/2611.34232",
-   "cat": "Research",
-   "score": 85,
-   "grow": null,
-   "desc": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions.",
-   "meta": [
-    "▲ 116 upvotes",
-    "Hugging Face Papers"
-   ],
-   "at": "2026-11-24T19:00:00.000Z",
-   "breakout": null
   }
  ],
  "breakouts": [],
@@ -186,8 +186,8 @@
    "name": "llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
    "from": "GitHub",
-   "use": 786,
-   "useLabel": "~786 stars/day",
+   "use": 785,
+   "useLabel": "~785 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -301,21 +301,21 @@
  "github": [
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 3702,
-   "d24": 786,
+   "stars": 3713,
+   "d24": 785,
    "est": true,
    "forks": 571,
    "contrib": null,
-   "score": 94,
+   "score": 93,
    "cat": "Infrastructure",
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 1950,
-   "d24": 662,
+   "stars": 1971,
+   "d24": 672,
    "est": false,
-   "forks": 220,
+   "forks": 223,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -323,10 +323,10 @@
   },
   {
    "repo": "nexu-io/opengame",
-   "stars": 3544,
-   "d24": 650,
+   "stars": 3564,
+   "d24": 667,
    "est": false,
-   "forks": 547,
+   "forks": 550,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -334,8 +334,8 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1182,
-   "d24": 438,
+   "stars": 1188,
+   "d24": 433,
    "est": false,
    "forks": 149,
    "contrib": null,
@@ -355,7 +355,7 @@
    "grow": null,
    "score": 92,
    "cat": "Agents",
-   "likes": 860
+   "likes": 866
   },
   {
    "name": "Inkling-2-Mini",
@@ -366,7 +366,7 @@
    "grow": 20,
    "score": 90,
    "cat": "Vision",
-   "likes": 6761
+   "likes": 6766
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -377,7 +377,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 428
+   "likes": 429
   },
   {
    "name": "Inkling-2-Mini-GGUF",
@@ -388,7 +388,18 @@
    "grow": 8,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 1751
+   "likes": 1753
+  },
+  {
+   "name": "Kandinsky-ImageSR-2.0",
+   "org": "kandinskylab",
+   "lic": "Open source",
+   "at": "2026-11-24T08:51:19.000Z",
+   "dl": 1744,
+   "grow": null,
+   "score": 86,
+   "cat": "Vision",
+   "likes": 401
   },
   {
    "name": "Sulphur-3",
@@ -399,18 +410,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Tools",
-   "likes": 1518
-  },
-  {
-   "name": "Inkling-2-Mini-Uncensored-GGUF",
-   "org": "AtomicChat",
-   "lic": "Open source",
-   "at": "2026-11-20T20:42:23.000Z",
-   "dl": 1470331,
-   "grow": 13,
-   "score": 82,
-   "cat": "Infrastructure",
-   "likes": 1156
+   "likes": 1519
   }
  ],
  "free": [
@@ -707,6 +707,13 @@
    "kind": "News"
   },
   {
+   "t": "Dale Caldwell: N.J. must embrace the thrive mindset to lead the AI revolution",
+   "url": "https://www.nj.com/mosaic/commentary/2026/11/nj-must-embrace-the-thrive-mindset-to-lead-the-ai-revolution-opinion.html",
+   "at": "2026-11-29T13:00:00Z",
+   "src": "NJ.com",
+   "kind": "News"
+  },
+  {
    "t": "OpenAI Accuses Apple (AAPL) of Stealing Trade Secrets and Blocking Its AI Hardware Plans",
    "url": "https://markets.businessinsider.com/news/stocks/openai-accuses-apple-aapl-of-stealing-trade-secrets-and-blocking-its-ai-hardware-plans-1036807038",
    "at": "2026-11-29T12:25:37Z",
@@ -761,13 +768,6 @@
    "at": "2026-11-29T11:22:58Z",
    "src": "Newstalk",
    "kind": "News"
-  },
-  {
-   "t": "driven chip shortage pushes up consumer electronics prices in India: Finance Ministry",
-   "url": "https://www.tribuneindia.com/news/business/ai-driven-chip-shortage-pushes-up-consumer-electronics-prices-in-india-finance-ministry/",
-   "at": "2026-11-29T11:22:29Z",
-   "src": "The Tribune",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -776,8 +776,8 @@
    "t": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
    "url": "https://news.ycombinator.com/item?id=50692564",
    "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-   "up": 268,
-   "com": 155,
+   "up": 276,
+   "com": 168,
    "at": "2026-11-29T21:46:02.000Z"
   },
   {
@@ -786,16 +786,25 @@
    "url": "https://news.ycombinator.com/item?id=50687973",
    "link": "https://twitter.com/complex_maths/status/2126864616538165581",
    "up": 555,
-   "com": 355,
+   "com": 357,
    "at": "2026-11-29T14:01:07.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Claude and I found a dwarf planet candidate",
+   "url": "https://news.ycombinator.com/item?id=50693649",
+   "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "up": 57,
+   "com": 35,
+   "at": "2026-11-29T23:39:37.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
    "url": "https://news.ycombinator.com/item?id=50686688",
    "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-   "up": 585,
-   "com": 293,
+   "up": 590,
+   "com": 294,
    "at": "2026-11-29T10:46:31.000Z"
   },
   {
@@ -803,25 +812,16 @@
    "t": "Four federal cases trace $974M in Nvidia chips and servers to China",
    "url": "https://news.ycombinator.com/item?id=50690625",
    "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
-   "up": 197,
-   "com": 84,
+   "up": 207,
+   "com": 87,
    "at": "2026-11-29T18:28:11.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Claude and I Found a Dwarf Planet Candidate",
-   "url": "https://news.ycombinator.com/item?id=50693649",
-   "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-   "up": 27,
-   "com": 11,
-   "at": "2026-11-29T23:39:37.000Z"
   },
   {
    "src": "Hacker News",
    "t": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
    "url": "https://news.ycombinator.com/item?id=50689903",
    "link": "https://arxiv.org/abs/2611.27425",
-   "up": 183,
+   "up": 186,
    "com": 67,
    "at": "2026-11-29T17:12:02.000Z"
   }
