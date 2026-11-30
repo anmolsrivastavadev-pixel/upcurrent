@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-11-29T23:30:59.789Z"
+  "updated": "2026-11-30T00:01:13.610Z"
  },
  "pulse": {
   "trending": 74,
   "accelerating": 0,
   "newModels": 10,
   "discussions": 37,
-  "stars": 2504
+  "stars": 2479
  },
  "rising": [
   {
@@ -20,12 +20,12 @@
    "owner": "alesha-pro",
    "src": "gh",
    "cat": "Infrastructure",
-   "score": 93,
+   "score": 94,
    "grow": 19,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 3,682",
-    "+739 in 24h",
+    "★ 3,689",
+    "+728 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -33,33 +33,16 @@
    "url": "https://github.com/alesha-pro/llm.asm"
   },
   {
-   "name": "f-ck_data_brokers",
-   "owner": "gary23w",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 93,
-   "grow": 30,
-   "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-   "meta": [
-    "★ 1,920",
-    "+658 in 24h",
-    "Created 3 days ago"
-   ],
-   "at": "2026-11-26T17:53:07Z",
-   "breakout": null,
-   "url": "https://github.com/gary23w/f-ck_data_brokers"
-  },
-  {
    "name": "opengame",
    "owner": "nexu-io",
    "src": "gh",
    "cat": "Agents",
-   "score": 92,
-   "grow": 6,
+   "score": 93,
+   "grow": 7,
    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
    "meta": [
-    "★ 3,521",
-    "+663 in 24h",
+    "★ 3,532",
+    "+654 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -67,13 +50,30 @@
    "url": "https://github.com/nexu-io/opengame"
   },
   {
+   "name": "f-ck_data_brokers",
+   "owner": "gary23w",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 93,
+   "grow": 31,
+   "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "meta": [
+    "★ 1,936",
+    "+662 in 24h",
+    "Created 3 days ago"
+   ],
+   "at": "2026-11-26T17:53:07Z",
+   "breakout": null,
+   "url": "https://github.com/gary23w/f-ck_data_brokers"
+  },
+  {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
    "owner": "prism-ml",
    "src": "hf",
    "cat": "Agents",
    "score": 92,
-   "grow": 17,
-   "desc": "Model on Hugging Face · open source · ♥ 856",
+   "grow": null,
+   "desc": "Model on Hugging Face · open source · ♥ 857",
    "meta": [
     "554K downloads",
     "Released 5 days ago"
@@ -91,8 +91,8 @@
    "grow": 29,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,167",
-    "+444 in 24h",
+    "★ 1,171",
+    "+435 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -138,7 +138,7 @@
    "cat": "Infrastructure",
    "score": 87,
    "grow": 8,
-   "desc": "Model on Hugging Face · open source · ♥ 1.7K",
+   "desc": "Model on Hugging Face · open source · ♥ 1.8K",
    "meta": [
     "3.9M downloads",
     "Released 9 days ago"
@@ -186,8 +186,8 @@
    "name": "llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
    "from": "GitHub",
-   "use": 739,
-   "useLabel": "+739 stars/day",
+   "use": 728,
+   "useLabel": "+728 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -301,30 +301,19 @@
  "github": [
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 3682,
-   "d24": 739,
+   "stars": 3689,
+   "d24": 728,
    "est": false,
-   "forks": 567,
+   "forks": 569,
    "contrib": null,
-   "score": 93,
+   "score": 94,
    "cat": "Infrastructure",
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
   },
   {
-   "repo": "nexu-io/opengame",
-   "stars": 3521,
-   "d24": 663,
-   "est": false,
-   "forks": 540,
-   "contrib": null,
-   "score": 92,
-   "cat": "Agents",
-   "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more."
-  },
-  {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 1920,
-   "d24": 658,
+   "stars": 1936,
+   "d24": 662,
    "est": false,
    "forks": 216,
    "contrib": null,
@@ -333,11 +322,22 @@
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
   },
   {
-   "repo": "sol1560/Captae",
-   "stars": 1167,
-   "d24": 444,
+   "repo": "nexu-io/opengame",
+   "stars": 3532,
+   "d24": 654,
    "est": false,
-   "forks": 146,
+   "forks": 545,
+   "contrib": null,
+   "score": 93,
+   "cat": "Agents",
+   "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more."
+  },
+  {
+   "repo": "sol1560/Captae",
+   "stars": 1171,
+   "d24": 435,
+   "est": false,
+   "forks": 148,
    "contrib": null,
    "score": 90,
    "cat": "Agents",
@@ -352,10 +352,10 @@
    "lic": "Open source",
    "at": "2026-11-24T16:32:20.000Z",
    "dl": 554366,
-   "grow": 17,
+   "grow": null,
    "score": 92,
    "cat": "Agents",
-   "likes": 856
+   "likes": 857
   },
   {
    "name": "Inkling-2-Mini",
@@ -366,7 +366,7 @@
    "grow": 20,
    "score": 90,
    "cat": "Vision",
-   "likes": 6752
+   "likes": 6756
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -388,7 +388,7 @@
    "grow": 8,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 1749
+   "likes": 1751
   },
   {
    "name": "Sulphur-3",
@@ -399,7 +399,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Tools",
-   "likes": 1516
+   "likes": 1517
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -410,7 +410,7 @@
    "grow": null,
    "score": 83,
    "cat": "Vision",
-   "likes": 394
+   "likes": 395
   }
  ],
  "free": [
@@ -714,6 +714,27 @@
    "kind": "News"
   },
   {
+   "t": "Roberts: Let the chips fall where they may",
+   "url": "https://www.shawlocal.com/ogle-county-news/2026/11/29/roberts-let-the-chips-fall-where-they-may/",
+   "at": "2026-11-29T12:00:00Z",
+   "src": "Shaw Local Enewspapers",
+   "kind": "News"
+  },
+  {
+   "t": "Trump sparks free speech concerns with latest ‘super intelligence’ push",
+   "url": "https://www.indy100.com/politics/trump/trump-super-intelligence-ai-fox-news",
+   "at": "2026-11-29T11:53:58Z",
+   "src": "indy100",
+   "kind": "News"
+  },
+  {
+   "t": "Is it fine to let ChatGPT text your boyfriend? How AI is changing personal relationships",
+   "url": "https://www.firstpost.com/explainers/is-it-fine-to-let-chatgpt-text-your-boyfriend-how-ai-is-changing-personal-relationships14062267-14062267.html",
+   "at": "2026-11-29T11:48:23Z",
+   "src": "Firstpost",
+   "kind": "News"
+  },
+  {
    "t": "Google files patent for AI TV channel starring the person watching",
    "url": "https://www.newstalk.com/news/google-ai-tv-channel-2327422",
    "at": "2026-11-29T11:22:58Z",
@@ -747,27 +768,6 @@
    "at": "2026-11-29T11:00:07Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "AI can aggravate medical bias against women, domestic violence, MPs told",
-   "url": "https://www.baytoday.ca/national-news/ai-can-aggravate-medical-bias-against-women-domestic-violence-mps-told-13071647",
-   "at": "2026-11-29T11:00:07Z",
-   "src": "BayToday",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI Countersues Apple For Stealing Trade Secrets",
-   "url": "https://www.deccanchronicle.com/technology/openai-countersues-apple-for-stealing-trade-secrets-2009087",
-   "at": "2026-11-29T10:27:31Z",
-   "src": "Deccan Chronicle",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI Hiring Leaders Share How to Land a Job in AI Now",
-   "url": "https://www.businessinsider.com/openai-hiring-leaders-how-to-land-a-job-in-ai-2026-11",
-   "at": "2026-11-29T10:00:01Z",
-   "src": "Business Insider",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -776,8 +776,8 @@
    "t": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
    "url": "https://news.ycombinator.com/item?id=50692564",
    "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-   "up": 183,
-   "com": 94,
+   "up": 232,
+   "com": 127,
    "at": "2026-11-29T21:46:02.000Z"
   },
   {
@@ -785,8 +785,8 @@
    "t": "Google account banned due to Gemini usage?",
    "url": "https://news.ycombinator.com/item?id=50687973",
    "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-   "up": 550,
-   "com": 352,
+   "up": 554,
+   "com": 355,
    "at": "2026-11-29T14:01:07.000Z"
   },
   {
@@ -794,7 +794,7 @@
    "t": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
    "url": "https://news.ycombinator.com/item?id=50686688",
    "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-   "up": 574,
+   "up": 582,
    "com": 291,
    "at": "2026-11-29T10:46:31.000Z"
   },
@@ -803,8 +803,8 @@
    "t": "Four federal cases trace $974M in Nvidia chips and servers to China",
    "url": "https://news.ycombinator.com/item?id=50690625",
    "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
-   "up": 173,
-   "com": 77,
+   "up": 189,
+   "com": 81,
    "at": "2026-11-29T18:28:11.000Z"
   },
   {
@@ -812,15 +812,15 @@
    "t": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
    "url": "https://news.ycombinator.com/item?id=50689903",
    "link": "https://arxiv.org/abs/2611.27425",
-   "up": 177,
-   "com": 65,
+   "up": 182,
+   "com": 67,
    "at": "2026-11-29T17:12:02.000Z"
   },
   {
    "src": "Mastodon",
    "t": "Ren Labs Ltd. takes out 4000 job ads on the Swedish Labour Agency's web site and conducts 6000 job interviews. Automated job interviews. There were no actual…",
    "url": "https://archaeo.social/@mrundkvist/117701570926306435",
-   "up": 72,
+   "up": 76,
    "com": 14,
    "at": "2026-11-29T20:17:23.000Z"
   }
