@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-11-30T18:01:08.959Z"
+  "updated": "2026-11-30T18:31:36.292Z"
  },
  "pulse": {
   "trending": 76,
   "accelerating": 2,
   "newModels": 10,
-  "discussions": 45,
-  "stars": 3396
+  "discussions": 43,
+  "stars": 2958
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 50,
+   "grow": 51,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 3,119",
-    "+1,713 in 24h",
+    "★ 3,140",
+    "+1,689 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": null,
+   "grow": 2,
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "meta": [
-    "★ 4,055",
-    "~764 in 24h",
+    "★ 4,059",
+    "+361 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -58,8 +58,8 @@
    "grow": 10,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 4,078",
-    "+516 in 24h",
+    "★ 4,090",
+    "+517 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -73,7 +73,7 @@
    "cat": "Agents",
    "score": 91,
    "grow": 19,
-   "desc": "Model on Hugging Face · open source · ♥ 954",
+   "desc": "Model on Hugging Face · open source · ♥ 957",
    "meta": [
     "659K downloads",
     "Released 6 days ago"
@@ -91,8 +91,8 @@
    "grow": 16,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,501",
-    "+403 in 24h",
+    "★ 1,503",
+    "+391 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -154,7 +154,7 @@
    "cat": "Vision",
    "score": 87,
    "grow": 70,
-   "desc": "Vision on Hugging Face · open source · ♥ 479",
+   "desc": "Vision on Hugging Face · open source · ♥ 481",
    "meta": [
     "3K downloads",
     "Released 6 days ago"
@@ -208,8 +208,8 @@
    "name": "f-ck_data_brokers",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
    "from": "GitHub",
-   "use": 1713,
-   "useLabel": "+1,713 stars/day",
+   "use": 1689,
+   "useLabel": "+1,689 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -323,32 +323,21 @@
  "github": [
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 3119,
-   "d24": 1713,
+   "stars": 3140,
+   "d24": 1689,
    "est": false,
-   "forks": 316,
+   "forks": 319,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
   },
   {
-   "repo": "nexu-io/opengame",
-   "stars": 4055,
-   "d24": 764,
-   "est": true,
-   "forks": 619,
-   "contrib": 17,
-   "score": 92,
-   "cat": "Agents",
-   "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
-  },
-  {
    "repo": "alesha-pro/llm.asm",
-   "stars": 4078,
-   "d24": 516,
+   "stars": 4090,
+   "d24": 517,
    "est": false,
-   "forks": 620,
+   "forks": 622,
    "contrib": 17,
    "score": 91,
    "cat": "Infrastructure",
@@ -356,14 +345,25 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1501,
-   "d24": 403,
+   "stars": 1503,
+   "d24": 391,
    "est": false,
    "forks": 198,
    "contrib": null,
    "score": 90,
    "cat": "Agents",
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
+  },
+  {
+   "repo": "nexu-io/opengame",
+   "stars": 4059,
+   "d24": 361,
+   "est": false,
+   "forks": 620,
+   "contrib": 17,
+   "score": 92,
+   "cat": "Agents",
+   "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
   }
  ],
  "models": [
@@ -377,7 +377,7 @@
    "grow": 19,
    "score": 91,
    "cat": "Agents",
-   "likes": 954
+   "likes": 957
   },
   {
    "name": "Inkling-2-Mini",
@@ -388,7 +388,7 @@
    "grow": 14,
    "score": 90,
    "cat": "Vision",
-   "likes": 6881
+   "likes": 6884
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -410,7 +410,7 @@
    "grow": 8,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 1789
+   "likes": 1790
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -421,7 +421,7 @@
    "grow": 70,
    "score": 87,
    "cat": "Vision",
-   "likes": 479
+   "likes": 481
   },
   {
    "name": "Sulphur-3",
@@ -680,6 +680,13 @@
  },
  "headlines": [
   {
+   "t": "Nvidia announces an AI infrastructure buildout in Israel, working with Crusoe, Highrise AI, Nebius, and SDS AI to deploy 200,000+ advanced chips by 2030",
+   "url": "https://www.techmeme.com/261130/p36#a261130p36",
+   "at": "2026-11-30T18:15:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Google backtracks on its AI training policy, giving users granular controls to decouple their search history from the data that is used for AI training",
    "url": "https://www.techmeme.com/261130/p34#a261130p34",
    "at": "2026-11-30T17:50:03.000Z",
@@ -722,7 +729,7 @@
    "kind": "Lab blog"
   },
   {
-   "t": "Sources: Nvidia weighs overhauling its board by expanding or replacing current members, in response to criticism about its handling of Huang's ouster and affair",
+   "t": "News @semafor: Nvidia weighing sweeping changes to board, either expanding or replacing current board members, as response to criticism about company's handling of Jensen's ouster, return, and extramarital affair — sources $NVDA",
    "url": "https://www.techmeme.com/261130/p28#a261130p28",
    "at": "2026-11-30T16:15:00.000Z",
    "src": "Techmeme",
@@ -771,13 +778,6 @@
    "kind": "News"
   },
   {
-   "t": "Dario Amodei says Anthropic delayed the pretraining of its next model by at least six weeks to January to improve the model's security and alignment",
-   "url": "https://www.techmeme.com/261130/p21#a261130p21",
-   "at": "2026-11-30T14:05:43.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "AutoFA: Towards Targeted AI Improvement",
    "url": "https://huggingface.co/blog/nvidia/autofa",
    "at": "2026-11-30T13:56:10.000Z",
@@ -785,10 +785,10 @@
    "kind": "Lab blog"
   },
   {
-   "t": "Dario Amodei releases a new \"pacing the frontier\" essay, urging Congress to pass laws on risk assessments and preventing full RSI, and details Anthropic's moves",
-   "url": "https://www.techmeme.com/261130/p20#a261130p20",
-   "at": "2026-11-30T13:42:10.000Z",
-   "src": "Techmeme",
+   "t": "In the west, people think AI will destroy the world. In China, they see it very differently | Lavender Au",
+   "url": "https://www.theguardian.com/commentisfree/2026/nov/30/europe-america-ai-destroy-world-china-adapting",
+   "at": "2026-11-30T12:23:38Z",
+   "src": "The Guardian",
    "kind": "News"
   }
  ],
@@ -798,8 +798,8 @@
    "t": "People report Claude sabotages any ML-related projects/tasks",
    "url": "https://news.ycombinator.com/item?id=50698797",
    "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-   "up": 842,
-   "com": 269,
+   "up": 895,
+   "com": 285,
    "at": "2026-11-30T12:09:28.000Z"
   },
   {
@@ -807,8 +807,8 @@
    "t": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
    "url": "https://news.ycombinator.com/item?id=50698903",
    "link": "https://github.com/QuixiAI/nvdriver",
-   "up": 447,
-   "com": 250,
+   "up": 516,
+   "com": 286,
    "at": "2026-11-30T12:24:47.000Z"
   },
   {
@@ -816,7 +816,7 @@
    "t": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
    "url": "https://news.ycombinator.com/item?id=50697631",
    "link": "",
-   "up": 662,
+   "up": 665,
    "com": 213,
    "at": "2026-11-30T09:28:41.000Z"
   },
@@ -825,8 +825,8 @@
    "t": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
    "url": "https://news.ycombinator.com/item?id=50699217",
    "link": "https://weights-as-code.pages.dev/",
-   "up": 359,
-   "com": 123,
+   "up": 381,
+   "com": 128,
    "at": "2026-11-30T13:00:19.000Z"
   },
   {
@@ -834,8 +834,8 @@
    "t": "Anthropic is pausing the release of advanced AI models to improve safety",
    "url": "https://news.ycombinator.com/item?id=50702803",
    "link": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
-   "up": 35,
-   "com": 51,
+   "up": 43,
+   "com": 60,
    "at": "2026-11-30T17:23:22.000Z"
   },
   {
@@ -843,8 +843,8 @@
    "t": "Claude and I found a dwarf planet candidate",
    "url": "https://news.ycombinator.com/item?id=50693649",
    "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-   "up": 487,
-   "com": 181,
+   "up": 494,
+   "com": 183,
    "at": "2026-11-29T23:39:37.000Z"
   }
  ]
