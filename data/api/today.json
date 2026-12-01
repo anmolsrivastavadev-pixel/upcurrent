@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-01T06:01:05.305Z"
+  "updated": "2026-12-01T06:30:55.326Z"
  },
  "pulse": {
   "trending": 76,
   "accelerating": 0,
   "newModels": 12,
-  "discussions": 50,
-  "stars": 1890
+  "discussions": 51,
+  "stars": 1483
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": null,
+   "grow": 3,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 3,381",
-    "~750 in 24h",
+    "★ 3,386",
+    "+325 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -41,8 +41,8 @@
    "grow": 7,
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "meta": [
-    "★ 4,232",
-    "+361 in 24h",
+    "★ 4,242",
+    "+365 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Infrastructure",
    "score": 91,
-   "grow": 4,
+   "grow": 5,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 4,300",
-    "+432 in 24h",
+    "★ 4,315",
+    "+446 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -88,7 +88,7 @@
    "src": "hf",
    "cat": "Vision",
    "score": 90,
-   "grow": null,
+   "grow": 0,
    "desc": "Vision on Hugging Face · open source · ♥ 7K",
    "meta": [
     "242K downloads",
@@ -107,7 +107,7 @@
    "grow": null,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,571",
+    "★ 1,575",
     "~347 in 24h",
     "Created 5 days ago"
    ],
@@ -153,7 +153,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 86,
-   "grow": null,
+   "grow": 0,
    "desc": "Model on Hugging Face · open source · ♥ 1.8K",
    "meta": [
     "4.2M downloads",
@@ -205,11 +205,11 @@
    "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "f-ck_data_brokers",
-   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "name": "llm.asm",
+   "url": "https://github.com/alesha-pro/llm.asm",
    "from": "GitHub",
-   "use": 750,
-   "useLabel": "~750 stars/day",
+   "use": 446,
+   "useLabel": "+446 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -322,22 +322,11 @@
  ],
  "github": [
   {
-   "repo": "gary23w/f-ck_data_brokers",
-   "stars": 3381,
-   "d24": 750,
-   "est": true,
-   "forks": 341,
-   "contrib": null,
-   "score": 94,
-   "cat": "Agents",
-   "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
-  },
-  {
    "repo": "alesha-pro/llm.asm",
-   "stars": 4300,
-   "d24": 432,
+   "stars": 4315,
+   "d24": 446,
    "est": false,
-   "forks": 660,
+   "forks": 662,
    "contrib": 19,
    "score": 91,
    "cat": "Infrastructure",
@@ -345,8 +334,8 @@
   },
   {
    "repo": "nexu-io/opengame",
-   "stars": 4232,
-   "d24": 361,
+   "stars": 4242,
+   "d24": 365,
    "est": false,
    "forks": 654,
    "contrib": 17,
@@ -356,14 +345,25 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1571,
+   "stars": 1575,
    "d24": 347,
    "est": true,
-   "forks": 203,
+   "forks": 204,
    "contrib": null,
    "score": 89,
    "cat": "Agents",
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
+  },
+  {
+   "repo": "gary23w/f-ck_data_brokers",
+   "stars": 3386,
+   "d24": 325,
+   "est": false,
+   "forks": 344,
+   "contrib": null,
+   "score": 94,
+   "cat": "Agents",
+   "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
   }
  ],
  "models": [
@@ -377,7 +377,7 @@
    "grow": 0,
    "score": 91,
    "cat": "Agents",
-   "likes": 1027
+   "likes": 1028
   },
   {
    "name": "Inkling-2-Mini",
@@ -385,10 +385,10 @@
    "lic": "Open source",
    "at": "2026-11-17T00:26:57.000Z",
    "dl": 241735,
-   "grow": null,
+   "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 6981
+   "likes": 6988
   },
   {
    "name": "Sulphur-3",
@@ -399,7 +399,7 @@
    "grow": null,
    "score": 87,
    "cat": "Tools",
-   "likes": 1586
+   "likes": 1587
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -418,10 +418,10 @@
    "lic": "Open source",
    "at": "2026-11-20T13:09:48.000Z",
    "dl": 4246128,
-   "grow": null,
+   "grow": 0,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 1827
+   "likes": 1828
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -680,6 +680,20 @@
  },
  "headlines": [
   {
+   "t": "Sources: Nscale has ~$3B in compute leasing deals with Chinese customers including ByteDance and Tencent; Tencent will access 6K Nvidia GB300 chips in Indonesia",
+   "url": "https://www.techmeme.com/261201/p2#a261201p2",
+   "at": "2026-12-01T06:15:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "AI experts to be embedded around England to link up public services",
+   "url": "https://www.theguardian.com/technology/2026/dec/01/ai-experts-to-be-embedded-england-public-services",
+   "at": "2026-12-01T06:00:15Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation, having cut its $30B target at $1.4T+ and extended the deadline for investors",
    "url": "https://www.techmeme.com/261201/p1#a261201p1",
    "at": "2026-12-01T05:41:24.000Z",
@@ -776,20 +790,6 @@
    "at": "2026-11-30T22:30:00.000Z",
    "src": "Techmeme",
    "kind": "News"
-  },
-  {
-   "t": "State of Open Source on Hugging Face: Fall 2026",
-   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-   "at": "2026-11-30T22:15:02.000Z",
-   "src": "Hugging Face",
-   "kind": "Lab blog"
-  },
-  {
-   "t": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
-   "at": "2026-11-30T19:48:14Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -798,8 +798,8 @@
    "t": "People report Claude sabotages any ML-related projects/tasks",
    "url": "https://news.ycombinator.com/item?id=50698797",
    "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-   "up": 1047,
-   "com": 351,
+   "up": 1051,
+   "com": 352,
    "at": "2026-11-30T12:09:28.000Z"
   },
   {
@@ -807,7 +807,7 @@
    "t": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
    "url": "https://news.ycombinator.com/item?id=50698903",
    "link": "https://github.com/QuixiAI/nvdriver",
-   "up": 851,
+   "up": 852,
    "com": 419,
    "at": "2026-11-30T12:24:47.000Z"
   },
@@ -816,8 +816,8 @@
    "t": "CrowdGPT – A Collaboratively Trained AI",
    "url": "https://news.ycombinator.com/item?id=50705136",
    "link": "https://www.crowdgpt.net/",
-   "up": 388,
-   "com": 145,
+   "up": 397,
+   "com": 148,
    "at": "2026-11-30T19:48:01.000Z"
   },
   {
@@ -834,8 +834,8 @@
    "t": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
    "url": "https://news.ycombinator.com/item?id=50707904",
    "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-   "up": 219,
-   "com": 113,
+   "up": 227,
+   "com": 117,
    "at": "2026-11-30T23:00:42.000Z"
   },
   {
@@ -843,7 +843,7 @@
    "t": "A 5090 has more transistors than existed on the planet in 1972",
    "url": "https://news.ycombinator.com/item?id=50703799",
    "link": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-   "up": 356,
+   "up": 359,
    "com": 148,
    "at": "2026-11-30T18:28:15.000Z"
   }
