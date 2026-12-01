@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-01T03:07:22.550Z"
+  "updated": "2026-12-01T03:30:54.607Z"
  },
  "pulse": {
   "trending": 75,
   "accelerating": 1,
-  "newModels": 9,
-  "discussions": 54,
-  "stars": 1929
+  "newModels": 10,
+  "discussions": 53,
+  "stars": 1934
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 3,348",
-    "~764 in 24h",
+    "★ 3,351",
+    "~761 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -41,8 +41,8 @@
    "grow": 6,
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "meta": [
-    "★ 4,180",
-    "+348 in 24h",
+    "★ 4,192",
+    "+358 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -58,8 +58,8 @@
    "grow": 3,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 4,257",
-    "+465 in 24h",
+    "★ 4,264",
+    "+463 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -107,7 +107,7 @@
    "grow": null,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,548",
+    "★ 1,553",
     "~352 in 24h",
     "Created 4 days ago"
    ],
@@ -170,7 +170,7 @@
    "cat": "Vision",
    "score": 86,
    "grow": 0,
-   "desc": "Vision on Hugging Face · open source · ♥ 518",
+   "desc": "Vision on Hugging Face · open source · ♥ 519",
    "meta": [
     "3K downloads",
     "Released 7 days ago"
@@ -208,8 +208,8 @@
    "name": "f-ck_data_brokers",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
    "from": "GitHub",
-   "use": 764,
-   "useLabel": "~764 stars/day",
+   "use": 761,
+   "useLabel": "~761 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -323,8 +323,8 @@
  "github": [
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 3348,
-   "d24": 764,
+   "stars": 3351,
+   "d24": 761,
    "est": true,
    "forks": 337,
    "contrib": null,
@@ -334,18 +334,29 @@
   },
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 4257,
-   "d24": 465,
+   "stars": 4264,
+   "d24": 463,
    "est": false,
-   "forks": 651,
+   "forks": 653,
    "contrib": 19,
    "score": 91,
    "cat": "Infrastructure",
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
   },
   {
+   "repo": "nexu-io/opengame",
+   "stars": 4192,
+   "d24": 358,
+   "est": false,
+   "forks": 640,
+   "contrib": 17,
+   "score": 92,
+   "cat": "Agents",
+   "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
+  },
+  {
    "repo": "sol1560/Captae",
-   "stars": 1548,
+   "stars": 1553,
    "d24": 352,
    "est": true,
    "forks": 201,
@@ -353,17 +364,6 @@
    "score": 89,
    "cat": "Agents",
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
-  },
-  {
-   "repo": "nexu-io/opengame",
-   "stars": 4180,
-   "d24": 348,
-   "est": false,
-   "forks": 638,
-   "contrib": 17,
-   "score": 92,
-   "cat": "Agents",
-   "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
   }
  ],
  "models": [
@@ -377,7 +377,7 @@
    "grow": 0,
    "score": 91,
    "cat": "Agents",
-   "likes": 1015
+   "likes": 1017
   },
   {
    "name": "Inkling-2-Mini",
@@ -388,7 +388,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 6963
+   "likes": 6965
   },
   {
    "name": "Sulphur-3",
@@ -399,7 +399,7 @@
    "grow": 9,
    "score": 87,
    "cat": "Tools",
-   "likes": 1579
+   "likes": 1581
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -421,7 +421,7 @@
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 1824
+   "likes": 1825
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -432,7 +432,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Vision",
-   "likes": 518
+   "likes": 519
   }
  ],
  "free": [
@@ -680,6 +680,13 @@
  },
  "headlines": [
   {
+   "t": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+   "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+   "at": "2026-12-01T03:19:08Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Core Scientific says it has secured a $1.1B bridge loan to finance its data center buildout, as elevated yields on AI debt narrow long-term financing options",
    "url": "https://www.techmeme.com/261130/p55#a261130p55",
    "at": "2026-12-01T03:05:03.000Z",
@@ -783,13 +790,6 @@
    "at": "2026-11-30T20:15:03.000Z",
    "src": "Techmeme",
    "kind": "News"
-  },
-  {
-   "t": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
-   "at": "2026-11-30T19:48:14Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -798,8 +798,8 @@
    "t": "People report Claude sabotages any ML-related projects/tasks",
    "url": "https://news.ycombinator.com/item?id=50698797",
    "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-   "up": 1037,
-   "com": 348,
+   "up": 1039,
+   "com": 350,
    "at": "2026-11-30T12:09:28.000Z"
   },
   {
@@ -807,36 +807,27 @@
    "t": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
    "url": "https://news.ycombinator.com/item?id=50698903",
    "link": "https://github.com/QuixiAI/nvdriver",
-   "up": 816,
-   "com": 412,
+   "up": 821,
+   "com": 415,
    "at": "2026-11-30T12:24:47.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-   "url": "https://news.ycombinator.com/item?id=50707904",
-   "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-   "up": 187,
-   "com": 74,
-   "at": "2026-11-30T23:00:42.000Z"
   },
   {
    "src": "Hacker News",
    "t": "CrowdGPT – A Collaboratively Trained AI",
    "url": "https://news.ycombinator.com/item?id=50705136",
    "link": "https://www.crowdgpt.net/",
-   "up": 328,
-   "com": 127,
+   "up": 340,
+   "com": 129,
    "at": "2026-11-30T19:48:01.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "A 5090 has more transistors than existed on the planet in 1972",
-   "url": "https://news.ycombinator.com/item?id=50703799",
-   "link": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-   "up": 334,
-   "com": 146,
-   "at": "2026-11-30T18:28:15.000Z"
+   "t": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+   "url": "https://news.ycombinator.com/item?id=50707904",
+   "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+   "up": 189,
+   "com": 83,
+   "at": "2026-11-30T23:00:42.000Z"
   },
   {
    "src": "Hacker News",
@@ -846,6 +837,15 @@
    "up": 680,
    "com": 222,
    "at": "2026-11-30T09:28:41.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "A 5090 has more transistors than existed on the planet in 1972",
+   "url": "https://news.ycombinator.com/item?id=50703799",
+   "link": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+   "up": 340,
+   "com": 147,
+   "at": "2026-11-30T18:28:15.000Z"
   }
  ]
 }
