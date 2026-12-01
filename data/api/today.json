@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-01T07:01:07.169Z"
+  "updated": "2026-12-01T07:30:57.023Z"
  },
  "pulse": {
   "trending": 76,
   "accelerating": 0,
   "newModels": 12,
-  "discussions": 44,
-  "stars": 1506
+  "discussions": 50,
+  "stars": 1509
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 3,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 3,390",
-    "+316 in 24h",
+    "★ 3,394",
+    "+307 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -41,8 +41,8 @@
    "grow": 8,
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "meta": [
-    "★ 4,260",
-    "+378 in 24h",
+    "★ 4,274",
+    "+385 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -58,8 +58,8 @@
    "grow": 5,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 4,333",
-    "+466 in 24h",
+    "★ 4,345",
+    "+471 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -107,7 +107,7 @@
    "grow": null,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,580",
+    "★ 1,585",
     "~346 in 24h",
     "Created 5 days ago"
    ],
@@ -183,33 +183,11 @@
  "breakouts": [],
  "hype": [
   {
-   "name": "Gemini 4",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "Hacker News",
-     "t": "I built an LLM where Gemini 4 wrote the initial weights as code",
-     "url": "https://news.ycombinator.com/item?id=50699217"
-    },
-    {
-     "src": "YouTube",
-     "t": "Gemini 4 Helium, Google RSI CONFIRMED, Claude Opus & Haiku 5.6, Grok 5, Step 5! AI NEWS",
-     "url": "https://www.youtube.com/watch?v=IEnJLQ6KbR8"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
-  },
-  {
    "name": "llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
    "from": "GitHub",
-   "use": 466,
-   "useLabel": "+466 stars/day",
+   "use": 471,
+   "useLabel": "+471 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -323,10 +301,10 @@
  "github": [
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 4333,
-   "d24": 466,
+   "stars": 4345,
+   "d24": 471,
    "est": false,
-   "forks": 663,
+   "forks": 664,
    "contrib": 19,
    "score": 91,
    "cat": "Infrastructure",
@@ -334,8 +312,8 @@
   },
   {
    "repo": "nexu-io/opengame",
-   "stars": 4260,
-   "d24": 378,
+   "stars": 4274,
+   "d24": 385,
    "est": false,
    "forks": 656,
    "contrib": 17,
@@ -345,7 +323,7 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1580,
+   "stars": 1585,
    "d24": 346,
    "est": true,
    "forks": 205,
@@ -356,8 +334,8 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 3390,
-   "d24": 316,
+   "stars": 3394,
+   "d24": 307,
    "est": false,
    "forks": 344,
    "contrib": null,
@@ -377,7 +355,7 @@
    "grow": 0,
    "score": 91,
    "cat": "Agents",
-   "likes": 1028
+   "likes": 1029
   },
   {
    "name": "Inkling-2-Mini",
@@ -388,7 +366,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 6988
+   "likes": 6991
   },
   {
    "name": "Sulphur-3",
@@ -399,7 +377,7 @@
    "grow": null,
    "score": 87,
    "cat": "Tools",
-   "likes": 1587
+   "likes": 1588
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -798,7 +776,7 @@
    "t": "People report Claude sabotages any ML-related projects/tasks",
    "url": "https://news.ycombinator.com/item?id=50698797",
    "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-   "up": 1054,
+   "up": 1057,
    "com": 353,
    "at": "2026-11-30T12:09:28.000Z"
   },
@@ -807,16 +785,25 @@
    "t": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
    "url": "https://news.ycombinator.com/item?id=50698903",
    "link": "https://github.com/QuixiAI/nvdriver",
-   "up": 861,
-   "com": 420,
+   "up": 865,
+   "com": 422,
    "at": "2026-11-30T12:24:47.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "CrowdGPT – A Collaboratively Trained AI",
+   "url": "https://news.ycombinator.com/item?id=50705136",
+   "link": "https://www.crowdgpt.net/",
+   "up": 419,
+   "com": 154,
+   "at": "2026-11-30T19:48:01.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
    "url": "https://news.ycombinator.com/item?id=50697631",
    "link": "",
-   "up": 685,
+   "up": 686,
    "com": 222,
    "at": "2026-11-30T09:28:41.000Z"
   },
@@ -825,8 +812,8 @@
    "t": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
    "url": "https://news.ycombinator.com/item?id=50707904",
    "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-   "up": 238,
-   "com": 121,
+   "up": 241,
+   "com": 122,
    "at": "2026-11-30T23:00:42.000Z"
   },
   {
@@ -834,18 +821,9 @@
    "t": "A 5090 has more transistors than existed on the planet in 1972",
    "url": "https://news.ycombinator.com/item?id=50703799",
    "link": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-   "up": 361,
+   "up": 362,
    "com": 150,
    "at": "2026-11-30T18:28:15.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "I built an LLM where Gemini 4 wrote the initial weights as code",
-   "url": "https://news.ycombinator.com/item?id=50699217",
-   "link": "https://weights-as-code.pages.dev/",
-   "up": 506,
-   "com": 168,
-   "at": "2026-11-30T13:00:19.000Z"
   }
  ]
 }
