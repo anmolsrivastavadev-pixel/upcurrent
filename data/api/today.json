@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-01T00:01:13.671Z"
+  "updated": "2026-12-01T00:30:56.189Z"
  },
  "pulse": {
   "trending": 75,
   "accelerating": 1,
   "newModels": 8,
   "discussions": 54,
-  "stars": 2099
+  "stars": 2086
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 3,298",
-    "~775 in 24h",
+    "★ 3,304",
+    "~773 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -33,38 +33,38 @@
    "url": "https://github.com/gary23w/f-ck_data_brokers"
   },
   {
-   "name": "opengame",
-   "owner": "nexu-io",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 92,
-   "grow": 4,
-   "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-   "meta": [
-    "★ 4,105",
-    "+288 in 24h",
-    "Created 6 days ago"
-   ],
-   "at": "2026-11-25T10:35:45Z",
-   "breakout": null,
-   "url": "https://github.com/nexu-io/opengame"
-  },
-  {
    "name": "llm.asm",
    "owner": "alesha-pro",
    "src": "gh",
    "cat": "Infrastructure",
-   "score": 91,
+   "score": 92,
    "grow": null,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 4,198",
-    "~738 in 24h",
+    "★ 4,205",
+    "~736 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
    "breakout": null,
    "url": "https://github.com/alesha-pro/llm.asm"
+  },
+  {
+   "name": "opengame",
+   "owner": "nexu-io",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 91,
+   "grow": 4,
+   "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+   "meta": [
+    "★ 4,109",
+    "+284 in 24h",
+    "Created 6 days ago"
+   ],
+   "at": "2026-11-25T10:35:45Z",
+   "breakout": null,
+   "url": "https://github.com/nexu-io/opengame"
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -107,8 +107,8 @@
    "grow": 18,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,521",
-    "+298 in 24h",
+    "★ 1,523",
+    "+293 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -180,31 +180,7 @@
    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
   }
  ],
- "breakouts": [
-  {
-   "key": "fable 5.2",
-   "label": "Fable 5.2",
-   "n": 3,
-   "sources": [
-    {
-     "src": "Techmeme",
-     "t": "George Hotz says Astra 6.2, Gemini Neon, and Fable 5.2 outperformed him at some tasks and expects local AI \"that's clearly smarter than me\" in a year or two",
-     "url": "https://www.techmeme.com/261130/p39#a261130p39"
-    },
-    {
-     "src": "YouTube",
-     "t": "How I Use Seedance 2.5 & Claude Fable 5.2 For AI Filmmaking",
-     "url": "https://www.youtube.com/watch?v=OBZT227BVUU"
-    },
-    {
-     "src": "GitHub",
-     "t": "fengyiqicoder/awesome-fable-5.2",
-     "url": "https://github.com/fengyiqicoder/awesome-fable-5.2"
-    }
-   ],
-   "since": "2026-11-30T19:01:11.485Z"
-  }
- ],
+ "breakouts": [],
  "hype": [
   {
    "name": "Gemini 4",
@@ -229,33 +205,11 @@
    "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "Fable 5.2",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "Techmeme",
-     "t": "George Hotz says Astra 6.2, Gemini Neon, and Fable 5.2 outperformed him at some tasks and expects local AI \"that's clearly smarter than me\" in a year or two",
-     "url": "https://www.techmeme.com/261130/p39#a261130p39"
-    },
-    {
-     "src": "YouTube",
-     "t": "How I Use Seedance 2.5 & Claude Fable 5.2 For AI Filmmaking",
-     "url": "https://www.youtube.com/watch?v=OBZT227BVUU"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
-  },
-  {
    "name": "f-ck_data_brokers",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
    "from": "GitHub",
-   "use": 775,
-   "useLabel": "~775 stars/day",
+   "use": 773,
+   "useLabel": "~773 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -369,8 +323,8 @@
  "github": [
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 3298,
-   "d24": 775,
+   "stars": 3304,
+   "d24": 773,
    "est": true,
    "forks": 334,
    "contrib": null,
@@ -380,19 +334,19 @@
   },
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 4198,
-   "d24": 738,
+   "stars": 4205,
+   "d24": 736,
    "est": true,
-   "forks": 638,
+   "forks": 640,
    "contrib": 19,
-   "score": 91,
+   "score": 92,
    "cat": "Infrastructure",
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1521,
-   "d24": 298,
+   "stars": 1523,
+   "d24": 293,
    "est": false,
    "forks": 201,
    "contrib": null,
@@ -402,12 +356,12 @@
   },
   {
    "repo": "nexu-io/opengame",
-   "stars": 4105,
-   "d24": 288,
+   "stars": 4109,
+   "d24": 284,
    "est": false,
    "forks": 629,
    "contrib": 17,
-   "score": 92,
+   "score": 91,
    "cat": "Agents",
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
   }
@@ -434,7 +388,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 6941
+   "likes": 6942
   },
   {
    "name": "Sulphur-3",
@@ -726,6 +680,20 @@
  },
  "headlines": [
   {
+   "t": "Internal message: OpenAI's Mark Chen told researchers to stop using its AI on math that might break cryptography, as a breakthrough could \"melt the internet\"",
+   "url": "https://www.techmeme.com/261130/p52#a261130p52",
+   "at": "2026-12-01T00:30:09.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "The Cryptography Incident Review Group (CIRG) says Anthropic's attack needs far more computation than known attacks on NIST's PQC standards, urges alternatives",
+   "url": "https://www.techmeme.com/261130/p51#a261130p51",
+   "at": "2026-12-01T00:15:03.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Anthropic says it has cracked form of advanced data protection encryption",
    "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
    "at": "2026-12-01T00:00:21Z",
@@ -822,48 +790,34 @@
    "at": "2026-11-30T19:12:22Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "OpenAI proposes principles to keep human control of superintelligence: evolving limits on how smart it can get relative to people and shared safety standards",
-   "url": "https://www.techmeme.com/261130/p40#a261130p40",
-   "at": "2026-11-30T19:10:03.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "George Hotz says Astra 6.2, Gemini Neon, and Fable 5.2 outperformed him at some tasks and expects local AI \"that's clearly smarter than me\" in a year or two",
-   "url": "https://www.techmeme.com/261130/p39#a261130p39",
-   "at": "2026-11-30T18:55:08.000Z",
-   "src": "Techmeme",
-   "kind": "News"
   }
  ],
  "discussions": [
   {
    "src": "Hacker News",
-   "t": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-   "url": "https://news.ycombinator.com/item?id=50707904",
-   "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-   "up": 87,
-   "com": 30,
-   "at": "2026-11-30T23:00:42.000Z"
-  },
-  {
-   "src": "Hacker News",
    "t": "People report Claude sabotages any ML-related projects/tasks",
    "url": "https://news.ycombinator.com/item?id=50698797",
    "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-   "up": 1019,
+   "up": 1024,
    "com": 348,
    "at": "2026-11-30T12:09:28.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+   "url": "https://news.ycombinator.com/item?id=50707904",
+   "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+   "up": 111,
+   "com": 43,
+   "at": "2026-11-30T23:00:42.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
    "url": "https://news.ycombinator.com/item?id=50698903",
    "link": "https://github.com/QuixiAI/nvdriver",
-   "up": 767,
-   "com": 383,
+   "up": 776,
+   "com": 388,
    "at": "2026-11-30T12:24:47.000Z"
   },
   {
@@ -871,8 +825,8 @@
    "t": "CrowdGPT – A Collaboratively Trained AI",
    "url": "https://news.ycombinator.com/item?id=50705136",
    "link": "https://www.crowdgpt.net/",
-   "up": 254,
-   "com": 98,
+   "up": 270,
+   "com": 106,
    "at": "2026-11-30T19:48:01.000Z"
   },
   {
@@ -880,7 +834,7 @@
    "t": "A 5090 has more transistors than existed on the planet in 1972",
    "url": "https://news.ycombinator.com/item?id=50703799",
    "link": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-   "up": 301,
+   "up": 310,
    "com": 138,
    "at": "2026-11-30T18:28:15.000Z"
   },
@@ -889,7 +843,7 @@
    "t": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
    "url": "https://news.ycombinator.com/item?id=50697631",
    "link": "",
-   "up": 677,
+   "up": 678,
    "com": 222,
    "at": "2026-11-30T09:28:41.000Z"
   }
