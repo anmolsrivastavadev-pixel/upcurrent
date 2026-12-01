@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-01T11:30:55.252Z"
+  "updated": "2026-12-01T12:01:10.967Z"
  },
  "pulse": {
   "trending": 76,
   "accelerating": 3,
-  "newModels": 11,
+  "newModels": 10,
   "discussions": 54,
-  "stars": 1612
+  "stars": 1607
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 4,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 3,428",
-    "+271 in 24h",
+    "★ 3,432",
+    "+268 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -33,33 +33,16 @@
    "url": "https://github.com/gary23w/f-ck_data_brokers"
   },
   {
-   "name": "llm.asm",
-   "owner": "alesha-pro",
-   "src": "gh",
-   "cat": "Infrastructure",
-   "score": 91,
-   "grow": 7,
-   "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-   "meta": [
-    "★ 4,410",
-    "+450 in 24h",
-    "Created 6 days ago"
-   ],
-   "at": "2026-11-25T07:28:51Z",
-   "breakout": null,
-   "url": "https://github.com/alesha-pro/llm.asm"
-  },
-  {
    "name": "opengame",
    "owner": "nexu-io",
    "src": "gh",
    "cat": "Agents",
-   "score": 91,
+   "score": 92,
    "grow": null,
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "meta": [
-    "★ 4,366",
-    "~723 in 24h",
+    "★ 4,377",
+    "~722 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -81,6 +64,23 @@
    "at": "2026-11-24T16:32:20.000Z",
    "breakout": null,
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+  },
+  {
+   "name": "llm.asm",
+   "owner": "alesha-pro",
+   "src": "gh",
+   "cat": "Infrastructure",
+   "score": 90,
+   "grow": 7,
+   "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+   "meta": [
+    "★ 4,415",
+    "+443 in 24h",
+    "Created 6 days ago"
+   ],
+   "at": "2026-11-25T07:28:51Z",
+   "breakout": null,
+   "url": "https://github.com/alesha-pro/llm.asm"
   },
   {
    "name": "Inkling-2-Mini",
@@ -107,8 +107,8 @@
    "grow": 5,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,606",
-    "+168 in 24h",
+    "★ 1,612",
+    "+174 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -170,7 +170,7 @@
    "cat": "Vision",
    "score": 85,
    "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 391",
+   "desc": "Vision on Hugging Face · open source · ♥ 413",
    "meta": [
     "206 downloads",
     "Released 6 days ago"
@@ -183,33 +183,11 @@
  "breakouts": [],
  "hype": [
   {
-   "name": "Gemini 4",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "Hacker News",
-     "t": "I built an LLM where Gemini 4 wrote the initial weights as code",
-     "url": "https://news.ycombinator.com/item?id=50699217"
-    },
-    {
-     "src": "YouTube",
-     "t": "Gemini 4 Helium, Google RSI CONFIRMED, Claude Opus & Haiku 5.6, Grok 5, Step 5! AI NEWS",
-     "url": "https://www.youtube.com/watch?v=IEnJLQ6KbR8"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
-  },
-  {
    "name": "opengame",
    "url": "https://github.com/nexu-io/opengame",
    "from": "GitHub",
-   "use": 723,
-   "useLabel": "~723 stars/day",
+   "use": 722,
+   "useLabel": "~722 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -323,32 +301,32 @@
  "github": [
   {
    "repo": "nexu-io/opengame",
-   "stars": 4366,
-   "d24": 723,
+   "stars": 4377,
+   "d24": 722,
    "est": true,
-   "forks": 666,
+   "forks": 671,
    "contrib": 17,
-   "score": 91,
+   "score": 92,
    "cat": "Agents",
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
   },
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 4410,
-   "d24": 450,
+   "stars": 4415,
+   "d24": 443,
    "est": false,
    "forks": 681,
    "contrib": 19,
-   "score": 91,
+   "score": 90,
    "cat": "Infrastructure",
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 3428,
-   "d24": 271,
+   "stars": 3432,
+   "d24": 268,
    "est": false,
-   "forks": 347,
+   "forks": 348,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -356,8 +334,8 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1606,
-   "d24": 168,
+   "stars": 1612,
+   "d24": 174,
    "est": false,
    "forks": 208,
    "contrib": null,
@@ -377,7 +355,7 @@
    "grow": 20,
    "score": 91,
    "cat": "Agents",
-   "likes": 1044
+   "likes": 1045
   },
   {
    "name": "Inkling-2-Mini",
@@ -388,7 +366,7 @@
    "grow": 10,
    "score": 90,
    "cat": "Vision",
-   "likes": 7019
+   "likes": 7021
   },
   {
    "name": "Sulphur-3",
@@ -432,7 +410,7 @@
    "grow": null,
    "score": 85,
    "cat": "Vision",
-   "likes": 391
+   "likes": 413
   }
  ],
  "free": [
@@ -694,6 +672,13 @@
    "kind": "News"
   },
   {
+   "t": "California’s consumer czar Rohit Chopra is coming for the chatbots",
+   "url": "https://www.theguardian.com/us-news/2026/dec/01/rohit-chopra-consumers-chatbots-ai",
+   "at": "2026-12-01T11:00:51Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Investigation: Nvidia favored business as usual over US rules to limit China; $800M+ of chips went to Megaspeed after Nvidia added it to a \"block list\" in 2025",
    "url": "https://www.techmeme.com/261201/p13#a261201p13",
    "at": "2026-12-01T10:50:43.000Z",
@@ -783,13 +768,6 @@
    "at": "2026-12-01T10:00:02.000Z",
    "src": "NVIDIA",
    "kind": "Lab blog"
-  },
-  {
-   "t": "Berlin-based Reonic, which uses AI to help solar and heat pump installers quote, design, and manage projects, raised a €40M+ Series B led by Lazard Elaia",
-   "url": "https://www.techmeme.com/261201/p8#a261201p8",
-   "at": "2026-12-01T09:15:00.000Z",
-   "src": "Techmeme",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -798,8 +776,8 @@
    "t": "Hetzner Inference API",
    "url": "https://news.ycombinator.com/item?id=50712416",
    "link": "https://www.hetzner.com/ai/inference-api/",
-   "up": 199,
-   "com": 70,
+   "up": 232,
+   "com": 84,
    "at": "2026-12-01T08:51:47.000Z"
   },
   {
@@ -816,8 +794,8 @@
    "t": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
    "url": "https://news.ycombinator.com/item?id=50698903",
    "link": "https://github.com/QuixiAI/nvdriver",
-   "up": 894,
-   "com": 441,
+   "up": 898,
+   "com": 444,
    "at": "2026-11-30T12:24:47.000Z"
   },
   {
@@ -825,8 +803,8 @@
    "t": "CrowdGPT – A Collaboratively Trained AI",
    "url": "https://news.ycombinator.com/item?id=50705136",
    "link": "https://www.crowdgpt.net/",
-   "up": 482,
-   "com": 189,
+   "up": 490,
+   "com": 193,
    "at": "2026-11-30T19:48:01.000Z"
   },
   {
@@ -834,8 +812,8 @@
    "t": "We Must Pace the Frontier, Part 2",
    "url": "https://news.ycombinator.com/item?id=50699609",
    "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-   "up": 518,
-   "com": 1030,
+   "up": 522,
+   "com": 1049,
    "at": "2026-11-30T13:35:52.000Z"
   },
   {
@@ -843,7 +821,7 @@
    "t": "I built an LLM where Gemini 4 wrote the initial weights as code",
    "url": "https://news.ycombinator.com/item?id=50699217",
    "link": "https://weights-as-code.pages.dev/",
-   "up": 513,
+   "up": 514,
    "com": 174,
    "at": "2026-11-30T13:00:19.000Z"
   }
