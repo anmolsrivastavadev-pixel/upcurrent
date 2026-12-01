@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-01T21:30:55.093Z"
+  "updated": "2026-12-01T22:01:07.460Z"
  },
  "pulse": {
   "trending": 75,
   "accelerating": 0,
   "newModels": 6,
   "discussions": 36,
-  "stars": 1927
+  "stars": 2091
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 5,
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "meta": [
-    "★ 4,509",
-    "+398 in 24h",
+    "★ 4,511",
+    "+387 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -41,7 +41,7 @@
    "grow": null,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 3,582",
+    "★ 3,595",
     "~695 in 24h",
     "Created 5 days ago"
    ],
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 4,553",
-    "~691 in 24h",
+    "★ 4,559",
+    "~690 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -105,7 +105,7 @@
    "cat": "Vision",
    "score": 89,
    "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 728",
+   "desc": "Vision on Hugging Face · open source · ♥ 735",
    "meta": [
     "206 downloads",
     "Released 7 days ago"
@@ -120,11 +120,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 88,
-   "grow": 8,
+   "grow": null,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
     "★ 1,655",
-    "+143 in 24h",
+    "~319 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -154,7 +154,7 @@
    "cat": "Vision",
    "score": 85,
    "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 600",
+   "desc": "Vision on Hugging Face · open source · ♥ 601",
    "meta": [
     "4K downloads",
     "Released 8 days ago"
@@ -164,19 +164,19 @@
    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
   },
   {
-   "name": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+   "name": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
    "owner": "Paper",
    "src": "paper",
-   "url": "https://huggingface.co/papers/2611.41506",
+   "url": "https://huggingface.co/papers/2611.38050",
    "cat": "Research",
    "score": 85,
    "grow": null,
-   "desc": "Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling.",
+   "desc": "Coding agents have progressed from writing single functions to resolving issues in real repositories and, most recently, to building entire repositories from natural-language requirements.",
    "meta": [
-    "▲ 34 upvotes",
+    "▲ 13 upvotes",
     "Hugging Face Papers"
    ],
-   "at": "2026-11-29T19:00:00.000Z",
+   "at": "2026-11-24T19:00:00.000Z",
    "breakout": null
   }
  ],
@@ -323,10 +323,10 @@
  "github": [
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 3582,
+   "stars": 3595,
    "d24": 695,
    "est": true,
-   "forks": 354,
+   "forks": 356,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -334,10 +334,10 @@
   },
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 4553,
-   "d24": 691,
+   "stars": 4559,
+   "d24": 690,
    "est": true,
-   "forks": 708,
+   "forks": 710,
    "contrib": 19,
    "score": 90,
    "cat": "Infrastructure",
@@ -345,8 +345,8 @@
   },
   {
    "repo": "nexu-io/opengame",
-   "stars": 4509,
-   "d24": 398,
+   "stars": 4511,
+   "d24": 387,
    "est": false,
    "forks": 694,
    "contrib": 17,
@@ -357,8 +357,8 @@
   {
    "repo": "sol1560/Captae",
    "stars": 1655,
-   "d24": 143,
-   "est": false,
+   "d24": 319,
+   "est": true,
    "forks": 213,
    "contrib": null,
    "score": 88,
@@ -376,7 +376,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 7136
+   "likes": 7139
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -388,7 +388,7 @@
    "grow": null,
    "score": 90,
    "cat": "Agents",
-   "likes": 1132
+   "likes": 1133
   },
   {
    "name": "Unlimited-SVG",
@@ -399,7 +399,7 @@
    "grow": null,
    "score": 89,
    "cat": "Vision",
-   "likes": 728
+   "likes": 735
   },
   {
    "name": "Sulphur-3",
@@ -410,7 +410,7 @@
    "grow": 7,
    "score": 86,
    "cat": "Tools",
-   "likes": 1637
+   "likes": 1638
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -421,7 +421,7 @@
    "grow": null,
    "score": 85,
    "cat": "Vision",
-   "likes": 600
+   "likes": 601
   },
   {
    "name": "Ergo",
@@ -432,7 +432,7 @@
    "grow": null,
    "score": 83,
    "cat": "Coding",
-   "likes": 444
+   "likes": 487
   }
  ],
  "free": [
@@ -692,6 +692,20 @@
  },
  "headlines": [
   {
+   "t": "Sources: Nvidia VP of Healthcare Kimberly Powell, who reportedly had an affair with Jensen Huang, is on leave and hasn't been active on Slack in recent weeks",
+   "url": "https://www.techmeme.com/261201/p50#a261201p50",
+   "at": "2026-12-01T21:45:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Cerebras stock closes up 17.29% on Tuesday after the AI chipmaker announced a multiyear deal with Nvidia to speed up agentic work within AI systems",
+   "url": "https://www.techmeme.com/261201/p49#a261201p49",
+   "at": "2026-12-01T21:30:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "AWS launches Greenlight, an automated reasoning service that turns business rules into formal logic and blocks AI agents' actions that break them, in preview",
    "url": "https://www.techmeme.com/261201/p47#a261201p47",
    "at": "2026-12-01T21:10:00.000Z",
@@ -762,20 +776,6 @@
    "kind": "Lab blog"
   },
   {
-   "t": "Meta says its Muse Charm AI gadget costs $299 and users can order it now by asking their Muse AI agent; it comes with 12 months of free Verizon 5G service",
-   "url": "https://www.techmeme.com/261201/p35#a261201p35",
-   "at": "2026-12-01T17:47:16.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Mercedes-Benz partners with Meta to integrate smart glasses with vehicle infotainment systems, starting with routing audio for drivers wearing Meta AI glasses",
-   "url": "https://www.techmeme.com/261201/p34#a261201p34",
-   "at": "2026-12-01T17:30:02.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
    "at": "2026-12-01T17:01:46.000Z",
@@ -807,11 +807,20 @@
  "discussions": [
   {
    "src": "Hacker News",
+   "t": "GTA 6 and the Weaponization of Copyright",
+   "url": "https://news.ycombinator.com/item?id=50720975",
+   "link": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+   "up": 70,
+   "com": 45,
+   "at": "2026-12-01T21:01:18.000Z"
+  },
+  {
+   "src": "Hacker News",
    "t": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
    "url": "https://news.ycombinator.com/item?id=50717029",
    "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "up": 269,
-   "com": 114,
+   "up": 280,
+   "com": 120,
    "at": "2026-12-01T16:27:59.000Z"
   },
   {
@@ -819,8 +828,8 @@
    "t": "Hetzner Inference API",
    "url": "https://news.ycombinator.com/item?id=50712416",
    "link": "https://www.hetzner.com/ai/inference-api/",
-   "up": 508,
-   "com": 170,
+   "up": 515,
+   "com": 172,
    "at": "2026-12-01T08:51:47.000Z"
   },
   {
@@ -828,8 +837,8 @@
    "t": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "url": "https://news.ycombinator.com/item?id=50717614",
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-   "up": 126,
-   "com": 25,
+   "up": 135,
+   "com": 29,
    "at": "2026-12-01T17:06:27.000Z"
   },
   {
@@ -838,7 +847,7 @@
    "url": "https://news.ycombinator.com/item?id=50713966",
    "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
    "up": 213,
-   "com": 178,
+   "com": 180,
    "at": "2026-12-01T12:13:00.000Z"
   },
   {
@@ -849,15 +858,6 @@
    "up": 311,
    "com": 162,
    "at": "2026-11-30T23:00:42.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-   "url": "https://news.ycombinator.com/item?id=50707490",
-   "link": "https://bel.belfortlabs.com/",
-   "up": 253,
-   "com": 97,
-   "at": "2026-11-30T22:27:19.000Z"
   }
  ]
 }
