@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-01T17:31:00.253Z"
+  "updated": "2026-12-01T18:01:11.352Z"
  },
  "pulse": {
   "trending": 76,
   "accelerating": 0,
-  "newModels": 11,
-  "discussions": 47,
-  "stars": 1624
+  "newModels": 12,
+  "discussions": 46,
+  "stars": 1595
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 4,
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "meta": [
-    "★ 4,474",
-    "+478 in 24h",
+    "★ 4,477",
+    "+461 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -41,8 +41,8 @@
    "grow": 6,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 3,499",
-    "+276 in 24h",
+    "★ 3,500",
+    "+269 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -58,29 +58,13 @@
    "grow": null,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 4,508",
-    "~702 in 24h",
+    "★ 4,512",
+    "~701 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
    "breakout": null,
    "url": "https://github.com/alesha-pro/llm.asm"
-  },
-  {
-   "name": "Ternary-Bonsai-2.5-27B-GGUF",
-   "owner": "prism-ml",
-   "src": "hf",
-   "cat": "Agents",
-   "score": 91,
-   "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 1.1K",
-   "meta": [
-    "793K downloads",
-    "Released 7 days ago"
-   ],
-   "at": "2026-11-24T16:32:20.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
   },
   {
    "name": "Inkling-2-Mini",
@@ -99,20 +83,20 @@
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
   },
   {
-   "name": "Unlimited-SVG",
-   "owner": "baidu",
+   "name": "Ternary-Bonsai-2.5-27B-GGUF",
+   "owner": "prism-ml",
    "src": "hf",
-   "cat": "Vision",
+   "cat": "Agents",
    "score": 90,
    "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 626",
+   "desc": "Model on Hugging Face · open source · ♥ 1.1K",
    "meta": [
-    "206 downloads",
+    "793K downloads",
     "Released 7 days ago"
    ],
-   "at": "2026-11-25T03:40:42.000Z",
+   "at": "2026-11-24T16:32:20.000Z",
    "breakout": null,
-   "url": "https://huggingface.co/baidu/Unlimited-SVG"
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
   },
   {
    "name": "Captae",
@@ -123,13 +107,29 @@
    "grow": 7,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,648",
-    "+168 in 24h",
+    "★ 1,649",
+    "+164 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
    "breakout": null,
    "url": "https://github.com/sol1560/Captae"
+  },
+  {
+   "name": "Unlimited-SVG",
+   "owner": "baidu",
+   "src": "hf",
+   "cat": "Vision",
+   "score": 89,
+   "grow": null,
+   "desc": "Vision on Hugging Face · open source · ♥ 643",
+   "meta": [
+    "206 downloads",
+    "Released 7 days ago"
+   ],
+   "at": "2026-11-25T03:40:42.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/baidu/Unlimited-SVG"
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -138,7 +138,7 @@
    "cat": "Infrastructure",
    "score": 87,
    "grow": 18,
-   "desc": "Model on Hugging Face · open source · ♥ 504",
+   "desc": "Model on Hugging Face · open source · ♥ 505",
    "meta": [
     "202K downloads",
     "Released 5 days ago"
@@ -170,7 +170,7 @@
    "cat": "Vision",
    "score": 86,
    "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 560",
+   "desc": "Vision on Hugging Face · open source · ♥ 562",
    "meta": [
     "4K downloads",
     "Released 7 days ago"
@@ -186,8 +186,8 @@
    "name": "llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
    "from": "GitHub",
-   "use": 702,
-   "useLabel": "~702 stars/day",
+   "use": 701,
+   "useLabel": "~701 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -301,10 +301,10 @@
  "github": [
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 4508,
-   "d24": 702,
+   "stars": 4512,
+   "d24": 701,
    "est": true,
-   "forks": 699,
+   "forks": 701,
    "contrib": 19,
    "score": 91,
    "cat": "Infrastructure",
@@ -312,8 +312,8 @@
   },
   {
    "repo": "nexu-io/opengame",
-   "stars": 4474,
-   "d24": 478,
+   "stars": 4477,
+   "d24": 461,
    "est": false,
    "forks": 687,
    "contrib": 17,
@@ -323,8 +323,8 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 3499,
-   "d24": 276,
+   "stars": 3500,
+   "d24": 269,
    "est": false,
    "forks": 351,
    "contrib": null,
@@ -334,8 +334,8 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1648,
-   "d24": 168,
+   "stars": 1649,
+   "d24": 164,
    "est": false,
    "forks": 213,
    "contrib": null,
@@ -346,18 +346,6 @@
  ],
  "models": [
   {
-   "name": "Ternary-Bonsai-2.5-27B-GGUF",
-   "org": "prism-ml",
-   "size": "27B",
-   "lic": "Open source",
-   "at": "2026-11-24T16:32:20.000Z",
-   "dl": 793413,
-   "grow": null,
-   "score": 91,
-   "cat": "Agents",
-   "likes": 1072
-  },
-  {
    "name": "Inkling-2-Mini",
    "org": "thinkingmachines",
    "lic": "Open source",
@@ -366,7 +354,19 @@
    "grow": 10,
    "score": 90,
    "cat": "Vision",
-   "likes": 7063
+   "likes": 7066
+  },
+  {
+   "name": "Ternary-Bonsai-2.5-27B-GGUF",
+   "org": "prism-ml",
+   "size": "27B",
+   "lic": "Open source",
+   "at": "2026-11-24T16:32:20.000Z",
+   "dl": 793413,
+   "grow": null,
+   "score": 90,
+   "cat": "Agents",
+   "likes": 1075
   },
   {
    "name": "Unlimited-SVG",
@@ -375,9 +375,9 @@
    "at": "2026-11-25T03:40:42.000Z",
    "dl": 206,
    "grow": null,
-   "score": 90,
+   "score": 89,
    "cat": "Vision",
-   "likes": 626
+   "likes": 643
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -388,7 +388,7 @@
    "grow": 18,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 504
+   "likes": 505
   },
   {
    "name": "Sulphur-3",
@@ -399,7 +399,7 @@
    "grow": 7,
    "score": 86,
    "cat": "Tools",
-   "likes": 1601
+   "likes": 1603
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -410,7 +410,7 @@
    "grow": null,
    "score": 86,
    "cat": "Vision",
-   "likes": 560
+   "likes": 562
   }
  ],
  "free": [
@@ -676,7 +676,14 @@
  },
  "headlines": [
   {
-   "t": "Mercedes-Benz partners with Meta to integrate smart glasses with vehicle infotainment systems, starting with audio routing for drivers wearing Meta AI glasses",
+   "t": "Meta says its Muse Charm AI gadget costs $299 and users can order it now by asking their Muse AI agent; it comes with 12 months of free Verizon 5G service",
+   "url": "https://www.techmeme.com/261201/p35#a261201p35",
+   "at": "2026-12-01T17:47:16.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Mercedes-Benz partners with Meta to integrate smart glasses with vehicle infotainment systems, starting with routing audio for drivers wearing Meta AI glasses",
    "url": "https://www.techmeme.com/261201/p34#a261201p34",
    "at": "2026-12-01T17:30:02.000Z",
    "src": "Techmeme",
@@ -774,13 +781,6 @@
    "kind": "News"
   },
   {
-   "t": "Silent speech startup Tacit, which raised $68.5M in June and $20M in 2024, unveils test headphones that use radio waves and AI to turn mouthed words into text",
-   "url": "https://www.techmeme.com/261201/p20#a261201p20",
-   "at": "2026-12-01T13:35:56.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "‘Why are people’s bowels in an uproar?’ David Fincher defends using AI in The Further Mis-Adventures of Cliff Booth",
    "url": "https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth",
    "at": "2026-12-01T13:00:00Z",
@@ -794,8 +794,8 @@
    "t": "Hetzner Inference API",
    "url": "https://news.ycombinator.com/item?id=50712416",
    "link": "https://www.hetzner.com/ai/inference-api/",
-   "up": 455,
-   "com": 151,
+   "up": 472,
+   "com": 156,
    "at": "2026-12-01T08:51:47.000Z"
   },
   {
@@ -803,8 +803,8 @@
    "t": "Squashfs: Fix a lot of AI issues and AI style issues",
    "url": "https://news.ycombinator.com/item?id=50713966",
    "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-   "up": 197,
-   "com": 160,
+   "up": 205,
+   "com": 165,
    "at": "2026-12-01T12:13:00.000Z"
   },
   {
@@ -812,34 +812,36 @@
    "t": "CrowdGPT – A Collaboratively Trained AI",
    "url": "https://news.ycombinator.com/item?id=50705136",
    "link": "https://www.crowdgpt.net/",
-   "up": 568,
-   "com": 220,
+   "up": 574,
+   "com": 228,
    "at": "2026-11-30T19:48:01.000Z"
   },
   {
-   "src": "DEV",
-   "t": "I didn't know what a \"git forge\" was until last month",
-   "url": "https://dev.to/jess/i-didnt-know-what-a-git-forge-was-until-last-month-2g0k",
-   "up": 21,
-   "com": 2,
-   "at": "2026-12-01T16:31:17Z"
+   "src": "Hacker News",
+   "t": "Claude's 5-minute timer is 23% of your coding bill",
+   "url": "https://news.ycombinator.com/item?id=50717029",
+   "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "up": 40,
+   "com": 16,
+   "at": "2026-12-01T16:27:59.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Writing a paper is no longer a signal",
    "url": "https://news.ycombinator.com/item?id=50706635",
    "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-   "up": 359,
+   "up": 364,
    "com": 284,
    "at": "2026-11-30T21:27:13.000Z"
   },
   {
-   "src": "DEV",
-   "t": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
-   "url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
-   "up": 18,
-   "com": 0,
-   "at": "2026-12-01T16:30:00Z"
+   "src": "Hacker News",
+   "t": "A 5090 has more transistors than existed on the planet in 1972",
+   "url": "https://news.ycombinator.com/item?id=50703799",
+   "link": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+   "up": 385,
+   "com": 155,
+   "at": "2026-11-30T18:28:15.000Z"
   }
  ]
 }
