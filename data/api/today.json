@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-01T21:01:10.967Z"
+  "updated": "2026-12-01T21:30:55.093Z"
  },
  "pulse": {
   "trending": 75,
   "accelerating": 0,
   "newModels": 6,
-  "discussions": 38,
-  "stars": 1937
+  "discussions": 36,
+  "stars": 1927
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 5,
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "meta": [
-    "★ 4,505",
-    "+406 in 24h",
+    "★ 4,509",
+    "+398 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -41,7 +41,7 @@
    "grow": null,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 3,568",
+    "★ 3,582",
     "~695 in 24h",
     "Created 5 days ago"
    ],
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 4,541",
-    "~692 in 24h",
+    "★ 4,553",
+    "~691 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -99,30 +99,13 @@
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
   },
   {
-   "name": "Captae",
-   "owner": "sol1560",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 89,
-   "grow": 8,
-   "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-   "meta": [
-    "★ 1,653",
-    "+144 in 24h",
-    "Created 5 days ago"
-   ],
-   "at": "2026-11-26T17:28:47Z",
-   "breakout": null,
-   "url": "https://github.com/sol1560/Captae"
-  },
-  {
    "name": "Unlimited-SVG",
    "owner": "baidu",
    "src": "hf",
    "cat": "Vision",
    "score": 89,
    "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 717",
+   "desc": "Vision on Hugging Face · open source · ♥ 728",
    "meta": [
     "206 downloads",
     "Released 7 days ago"
@@ -130,6 +113,23 @@
    "at": "2026-11-25T03:40:42.000Z",
    "breakout": null,
    "url": "https://huggingface.co/baidu/Unlimited-SVG"
+  },
+  {
+   "name": "Captae",
+   "owner": "sol1560",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 88,
+   "grow": 8,
+   "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+   "meta": [
+    "★ 1,655",
+    "+143 in 24h",
+    "Created 5 days ago"
+   ],
+   "at": "2026-11-26T17:28:47Z",
+   "breakout": null,
+   "url": "https://github.com/sol1560/Captae"
   },
   {
    "name": "Sulphur-3",
@@ -323,7 +323,7 @@
  "github": [
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 3568,
+   "stars": 3582,
    "d24": 695,
    "est": true,
    "forks": 354,
@@ -334,10 +334,10 @@
   },
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 4541,
-   "d24": 692,
+   "stars": 4553,
+   "d24": 691,
    "est": true,
-   "forks": 707,
+   "forks": 708,
    "contrib": 19,
    "score": 90,
    "cat": "Infrastructure",
@@ -345,8 +345,8 @@
   },
   {
    "repo": "nexu-io/opengame",
-   "stars": 4505,
-   "d24": 406,
+   "stars": 4509,
+   "d24": 398,
    "est": false,
    "forks": 694,
    "contrib": 17,
@@ -356,12 +356,12 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1653,
-   "d24": 144,
+   "stars": 1655,
+   "d24": 143,
    "est": false,
    "forks": 213,
    "contrib": null,
-   "score": 89,
+   "score": 88,
    "cat": "Agents",
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
   }
@@ -376,7 +376,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 7130
+   "likes": 7136
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -388,7 +388,7 @@
    "grow": null,
    "score": 90,
    "cat": "Agents",
-   "likes": 1131
+   "likes": 1132
   },
   {
    "name": "Unlimited-SVG",
@@ -399,7 +399,7 @@
    "grow": null,
    "score": 89,
    "cat": "Vision",
-   "likes": 717
+   "likes": 728
   },
   {
    "name": "Sulphur-3",
@@ -410,7 +410,7 @@
    "grow": 7,
    "score": 86,
    "cat": "Tools",
-   "likes": 1636
+   "likes": 1637
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -432,7 +432,7 @@
    "grow": null,
    "score": 83,
    "cat": "Coding",
-   "likes": 413
+   "likes": 444
   }
  ],
  "free": [
@@ -692,6 +692,13 @@
  },
  "headlines": [
   {
+   "t": "AWS launches Greenlight, an automated reasoning service that turns business rules into formal logic and blocks AI agents' actions that break them, in preview",
+   "url": "https://www.techmeme.com/261201/p47#a261201p47",
+   "at": "2026-12-01T21:10:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Kernel, which builds cloud browser infrastructure to let AI agents navigate websites, maintain logins, and more, raised a $60M Series B at a $600M valuation",
    "url": "https://www.techmeme.com/261201/p46#a261201p46",
    "at": "2026-12-01T20:55:01.000Z",
@@ -769,13 +776,6 @@
    "kind": "News"
   },
   {
-   "t": "Google DeepMind releases CellGemma, an open foundation model for predicting cellular responses to therapeutic candidates, built on the Gemma 4 E4B architecture",
-   "url": "https://www.techmeme.com/261201/p32#a261201p32",
-   "at": "2026-12-01T17:10:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
    "at": "2026-12-01T17:01:46.000Z",
@@ -810,8 +810,8 @@
    "t": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
    "url": "https://news.ycombinator.com/item?id=50717029",
    "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "up": 259,
-   "com": 112,
+   "up": 269,
+   "com": 114,
    "at": "2026-12-01T16:27:59.000Z"
   },
   {
@@ -819,8 +819,8 @@
    "t": "Hetzner Inference API",
    "url": "https://news.ycombinator.com/item?id=50712416",
    "link": "https://www.hetzner.com/ai/inference-api/",
-   "up": 501,
-   "com": 168,
+   "up": 508,
+   "com": 170,
    "at": "2026-12-01T08:51:47.000Z"
   },
   {
@@ -828,8 +828,8 @@
    "t": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "url": "https://news.ycombinator.com/item?id=50717614",
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-   "up": 115,
-   "com": 22,
+   "up": 126,
+   "com": 25,
    "at": "2026-12-01T17:06:27.000Z"
   },
   {
@@ -838,17 +838,8 @@
    "url": "https://news.ycombinator.com/item?id=50713966",
    "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
    "up": 213,
-   "com": 179,
+   "com": 178,
    "at": "2026-12-01T12:13:00.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Writing a paper is no longer a signal",
-   "url": "https://news.ycombinator.com/item?id=50706635",
-   "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-   "up": 371,
-   "com": 295,
-   "at": "2026-11-30T21:27:13.000Z"
   },
   {
    "src": "Hacker News",
@@ -858,6 +849,15 @@
    "up": 311,
    "com": 162,
    "at": "2026-11-30T23:00:42.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+   "url": "https://news.ycombinator.com/item?id=50707490",
+   "link": "https://bel.belfortlabs.com/",
+   "up": 253,
+   "com": 97,
+   "at": "2026-11-30T22:27:19.000Z"
   }
  ]
 }
