@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-01T07:30:57.023Z"
+  "updated": "2026-12-01T08:01:12.356Z"
  },
  "pulse": {
   "trending": 76,
   "accelerating": 0,
   "newModels": 12,
   "discussions": 50,
-  "stars": 1509
+  "stars": 1692
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 3,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 3,394",
-    "+307 in 24h",
+    "★ 3,395",
+    "+291 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": 8,
+   "grow": null,
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "meta": [
-    "★ 4,274",
-    "+385 in 24h",
+    "★ 4,285",
+    "~727 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Infrastructure",
    "score": 91,
-   "grow": 5,
+   "grow": 6,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 4,345",
-    "+471 in 24h",
+    "★ 4,358",
+    "+478 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -104,11 +104,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 89,
-   "grow": null,
+   "grow": 3,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,585",
-    "~346 in 24h",
+    "★ 1,589",
+    "+196 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -138,7 +138,7 @@
    "cat": "Infrastructure",
    "score": 87,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 490",
+   "desc": "Model on Hugging Face · open source · ♥ 491",
    "meta": [
     "172K downloads",
     "Released 5 days ago"
@@ -170,7 +170,7 @@
    "cat": "Vision",
    "score": 86,
    "grow": 0,
-   "desc": "Vision on Hugging Face · open source · ♥ 530",
+   "desc": "Vision on Hugging Face · open source · ♥ 532",
    "meta": [
     "3K downloads",
     "Released 7 days ago"
@@ -183,11 +183,33 @@
  "breakouts": [],
  "hype": [
   {
-   "name": "llm.asm",
-   "url": "https://github.com/alesha-pro/llm.asm",
+   "name": "Gemini 4",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "I built an LLM where Gemini 4 wrote the initial weights as code",
+     "url": "https://news.ycombinator.com/item?id=50699217"
+    },
+    {
+     "src": "YouTube",
+     "t": "Gemini 4 Helium, Google RSI CONFIRMED, Claude Opus & Haiku 5.6, Grok 5, Step 5! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=IEnJLQ6KbR8"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
+   "name": "opengame",
+   "url": "https://github.com/nexu-io/opengame",
    "from": "GitHub",
-   "use": 471,
-   "useLabel": "+471 stars/day",
+   "use": 727,
+   "useLabel": "~727 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -300,48 +322,48 @@
  ],
  "github": [
   {
-   "repo": "alesha-pro/llm.asm",
-   "stars": 4345,
-   "d24": 471,
-   "est": false,
-   "forks": 664,
-   "contrib": 19,
-   "score": 91,
-   "cat": "Infrastructure",
-   "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
-  },
-  {
    "repo": "nexu-io/opengame",
-   "stars": 4274,
-   "d24": 385,
-   "est": false,
-   "forks": 656,
+   "stars": 4285,
+   "d24": 727,
+   "est": true,
+   "forks": 660,
    "contrib": 17,
    "score": 92,
    "cat": "Agents",
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
   },
   {
-   "repo": "sol1560/Captae",
-   "stars": 1585,
-   "d24": 346,
-   "est": true,
-   "forks": 205,
-   "contrib": null,
-   "score": 89,
-   "cat": "Agents",
-   "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
+   "repo": "alesha-pro/llm.asm",
+   "stars": 4358,
+   "d24": 478,
+   "est": false,
+   "forks": 665,
+   "contrib": 19,
+   "score": 91,
+   "cat": "Infrastructure",
+   "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 3394,
-   "d24": 307,
+   "stars": 3395,
+   "d24": 291,
    "est": false,
    "forks": 344,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
+  },
+  {
+   "repo": "sol1560/Captae",
+   "stars": 1589,
+   "d24": 196,
+   "est": false,
+   "forks": 206,
+   "contrib": null,
+   "score": 89,
+   "cat": "Agents",
+   "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
   }
  ],
  "models": [
@@ -355,7 +377,7 @@
    "grow": 0,
    "score": 91,
    "cat": "Agents",
-   "likes": 1029
+   "likes": 1031
   },
   {
    "name": "Inkling-2-Mini",
@@ -366,7 +388,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 6991
+   "likes": 6994
   },
   {
    "name": "Sulphur-3",
@@ -377,7 +399,7 @@
    "grow": null,
    "score": 87,
    "cat": "Tools",
-   "likes": 1588
+   "likes": 1589
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -388,7 +410,7 @@
    "grow": null,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 490
+   "likes": 491
   },
   {
    "name": "Inkling-2-Mini-GGUF",
@@ -399,7 +421,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 1829
+   "likes": 1830
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -410,7 +432,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Vision",
-   "likes": 530
+   "likes": 532
   }
  ],
  "free": [
@@ -658,6 +680,13 @@
  },
  "headlines": [
   {
+   "t": "Over 40 AI firms opened or announced offices in Singapore in 2026 with ~50% from the US and ~20% from Europe; most US firms chose it as their first Asian office",
+   "url": "https://www.techmeme.com/261201/p4#a261201p4",
+   "at": "2026-12-01T07:50:09.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "South Korea's November exports doubled YoY to $121.6B on AI-driven chip demand, with chips making up 51.8%; exports hit $1.05T YTD with $1.17T forecast for 2026",
    "url": "https://www.techmeme.com/261201/p3#a261201p3",
    "at": "2026-12-01T06:40:00.000Z",
@@ -761,13 +790,6 @@
    "at": "2026-11-30T23:40:00.000Z",
    "src": "Techmeme",
    "kind": "News"
-  },
-  {
-   "t": "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences",
-   "url": "https://www.techmeme.com/261130/p49#a261130p49",
-   "at": "2026-11-30T23:24:48.000Z",
-   "src": "Techmeme",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -776,7 +798,7 @@
    "t": "People report Claude sabotages any ML-related projects/tasks",
    "url": "https://news.ycombinator.com/item?id=50698797",
    "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-   "up": 1057,
+   "up": 1058,
    "com": 353,
    "at": "2026-11-30T12:09:28.000Z"
   },
@@ -785,8 +807,8 @@
    "t": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
    "url": "https://news.ycombinator.com/item?id=50698903",
    "link": "https://github.com/QuixiAI/nvdriver",
-   "up": 865,
-   "com": 422,
+   "up": 870,
+   "com": 430,
    "at": "2026-11-30T12:24:47.000Z"
   },
   {
@@ -794,8 +816,8 @@
    "t": "CrowdGPT – A Collaboratively Trained AI",
    "url": "https://news.ycombinator.com/item?id=50705136",
    "link": "https://www.crowdgpt.net/",
-   "up": 419,
-   "com": 154,
+   "up": 425,
+   "com": 158,
    "at": "2026-11-30T19:48:01.000Z"
   },
   {
@@ -804,7 +826,7 @@
    "url": "https://news.ycombinator.com/item?id=50697631",
    "link": "",
    "up": 686,
-   "com": 222,
+   "com": 224,
    "at": "2026-11-30T09:28:41.000Z"
   },
   {
@@ -812,7 +834,7 @@
    "t": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
    "url": "https://news.ycombinator.com/item?id=50707904",
    "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-   "up": 241,
+   "up": 245,
    "com": 122,
    "at": "2026-11-30T23:00:42.000Z"
   },
