@@ -5,13 +5,13 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-01T12:31:09.366Z"
+  "updated": "2026-12-01T13:01:09.715Z"
  },
  "pulse": {
-  "trending": 75,
-  "accelerating": 3,
-  "newModels": 10,
-  "discussions": 50,
+  "trending": 76,
+  "accelerating": 2,
+  "newModels": 11,
+  "discussions": 46,
   "stars": 1597
  },
  "rising": [
@@ -24,8 +24,8 @@
    "grow": 4,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 3,437",
-    "+267 in 24h",
+    "★ 3,445",
+    "+271 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "meta": [
-    "★ 4,389",
-    "~722 in 24h",
+    "★ 4,400",
+    "~721 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -74,8 +74,8 @@
    "grow": 7,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 4,420",
-    "+436 in 24h",
+    "★ 4,425",
+    "+430 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -107,8 +107,8 @@
    "grow": 5,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,615",
-    "+172 in 24h",
+    "★ 1,620",
+    "+175 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -132,29 +132,13 @@
    "url": "https://huggingface.co/SulphurAI/Sulphur-3"
   },
   {
-   "name": "Kandinsky-ImageSR-2.0",
-   "owner": "kandinskylab",
-   "src": "hf",
-   "cat": "Vision",
-   "score": 87,
-   "grow": 35,
-   "desc": "Vision on Hugging Face · open source · ♥ 546",
-   "meta": [
-    "4K downloads",
-    "Released 7 days ago"
-   ],
-   "at": "2026-11-24T08:51:19.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
-  },
-  {
    "name": "Unlimited-SVG",
    "owner": "baidu",
    "src": "hf",
    "cat": "Vision",
    "score": 87,
    "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 437",
+   "desc": "Vision on Hugging Face · open source · ♥ 452",
    "meta": [
     "206 downloads",
     "Released 6 days ago"
@@ -178,6 +162,22 @@
    "at": "2026-11-26T13:01:01.000Z",
    "breakout": null,
    "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
+  },
+  {
+   "name": "Kandinsky-ImageSR-2.0",
+   "owner": "kandinskylab",
+   "src": "hf",
+   "cat": "Vision",
+   "score": 86,
+   "grow": 35,
+   "desc": "Vision on Hugging Face · open source · ♥ 547",
+   "meta": [
+    "4K downloads",
+    "Released 7 days ago"
+   ],
+   "at": "2026-11-24T08:51:19.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
   }
  ],
  "breakouts": [],
@@ -191,9 +191,9 @@
    "usePct": null,
    "talk": [
     {
-     "src": "Hacker News",
-     "t": "I built an LLM where Gemini 4 wrote the initial weights as code",
-     "url": "https://news.ycombinator.com/item?id=50699217"
+     "src": "Pages.dev",
+     "t": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+     "url": "https://weights-as-code.pages.dev/"
     },
     {
      "src": "YouTube",
@@ -208,8 +208,8 @@
    "name": "opengame",
    "url": "https://github.com/nexu-io/opengame",
    "from": "GitHub",
-   "use": 722,
-   "useLabel": "~722 stars/day",
+   "use": 721,
+   "useLabel": "~721 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -232,7 +232,7 @@
    "from": "Hugging Face",
    "use": 1758702,
    "useLabel": "1.8M downloads",
-   "usePct": 0.9666666666666667,
+   "usePct": 0.967741935483871,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -323,10 +323,10 @@
  "github": [
   {
    "repo": "nexu-io/opengame",
-   "stars": 4389,
-   "d24": 722,
+   "stars": 4400,
+   "d24": 721,
    "est": true,
-   "forks": 672,
+   "forks": 675,
    "contrib": 17,
    "score": 92,
    "cat": "Agents",
@@ -334,10 +334,10 @@
   },
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 4420,
-   "d24": 436,
+   "stars": 4425,
+   "d24": 430,
    "est": false,
-   "forks": 683,
+   "forks": 686,
    "contrib": 19,
    "score": 90,
    "cat": "Infrastructure",
@@ -345,10 +345,10 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 3437,
-   "d24": 267,
+   "stars": 3445,
+   "d24": 271,
    "est": false,
-   "forks": 348,
+   "forks": 349,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -356,8 +356,8 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1615,
-   "d24": 172,
+   "stars": 1620,
+   "d24": 175,
    "est": false,
    "forks": 208,
    "contrib": null,
@@ -388,7 +388,7 @@
    "grow": 10,
    "score": 90,
    "cat": "Vision",
-   "likes": 7024
+   "likes": 7028
   },
   {
    "name": "Sulphur-3",
@@ -402,17 +402,6 @@
    "likes": 1595
   },
   {
-   "name": "Kandinsky-ImageSR-2.0",
-   "org": "kandinskylab",
-   "lic": "Open source",
-   "at": "2026-11-24T08:51:19.000Z",
-   "dl": 4002,
-   "grow": 35,
-   "score": 87,
-   "cat": "Vision",
-   "likes": 546
-  },
-  {
    "name": "Unlimited-SVG",
    "org": "baidu",
    "lic": "Open source",
@@ -421,7 +410,7 @@
    "grow": null,
    "score": 87,
    "cat": "Vision",
-   "likes": 437
+   "likes": 452
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -433,6 +422,17 @@
    "score": 87,
    "cat": "Infrastructure",
    "likes": 495
+  },
+  {
+   "name": "Kandinsky-ImageSR-2.0",
+   "org": "kandinskylab",
+   "lic": "Open source",
+   "at": "2026-11-24T08:51:19.000Z",
+   "dl": 4002,
+   "grow": 35,
+   "score": 86,
+   "cat": "Vision",
+   "likes": 547
   }
  ],
  "free": [
@@ -798,53 +798,54 @@
    "t": "Hetzner Inference API",
    "url": "https://news.ycombinator.com/item?id=50712416",
    "link": "https://www.hetzner.com/ai/inference-api/",
-   "up": 249,
-   "com": 91,
+   "up": 271,
+   "com": 96,
    "at": "2026-12-01T08:51:47.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Squashfs: Fix a lot of AI issues and AI style issues",
+   "url": "https://news.ycombinator.com/item?id=50713966",
+   "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+   "up": 41,
+   "com": 12,
+   "at": "2026-12-01T12:13:00.000Z"
   },
   {
    "src": "Hacker News",
    "t": "CrowdGPT – A Collaboratively Trained AI",
    "url": "https://news.ycombinator.com/item?id=50705136",
    "link": "https://www.crowdgpt.net/",
-   "up": 499,
-   "com": 193,
+   "up": 508,
+   "com": 195,
    "at": "2026-11-30T19:48:01.000Z"
-  },
-  {
-   "src": "DEV",
-   "t": "Your AI Can Write the Code. ReptClip Makes It Happen.",
-   "url": "https://dev.to/effessdev/your-ai-can-write-the-code-reptclip-makes-it-happen-1h4k",
-   "up": 28,
-   "com": 2,
-   "at": "2026-12-01T11:50:07Z"
   },
   {
    "src": "Hacker News",
    "t": "We Must Pace the Frontier, Part 2",
    "url": "https://news.ycombinator.com/item?id=50699609",
    "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-   "up": 529,
-   "com": 1061,
+   "up": 534,
+   "com": 1068,
    "at": "2026-11-30T13:35:52.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "I built an LLM where Gemini 4 wrote the initial weights as code",
-   "url": "https://news.ycombinator.com/item?id=50699217",
-   "link": "https://weights-as-code.pages.dev/",
-   "up": 514,
-   "com": 174,
-   "at": "2026-11-30T13:00:19.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
    "url": "https://news.ycombinator.com/item?id=50707904",
    "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-   "up": 279,
-   "com": 144,
+   "up": 284,
+   "com": 146,
    "at": "2026-11-30T23:00:42.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "A 5090 has more transistors than existed on the planet in 1972",
+   "url": "https://news.ycombinator.com/item?id=50703799",
+   "link": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+   "up": 375,
+   "com": 152,
+   "at": "2026-11-30T18:28:15.000Z"
   }
  ]
 }
