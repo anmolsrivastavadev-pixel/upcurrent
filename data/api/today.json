@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-01T20:01:12.731Z"
+  "updated": "2026-12-01T20:31:00.416Z"
  },
  "pulse": {
-  "trending": 76,
+  "trending": 75,
   "accelerating": 0,
-  "newModels": 7,
-  "discussions": 37,
-  "stars": 1561
+  "newModels": 6,
+  "discussions": 36,
+  "stars": 1954
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 5,
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "meta": [
-    "★ 4,498",
-    "+426 in 24h",
+    "★ 4,502",
+    "+417 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": 7,
+   "grow": null,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 3,538",
-    "+288 in 24h",
+    "★ 3,553",
+    "~695 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 4,530",
-    "~695 in 24h",
+    "★ 4,539",
+    "~694 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -72,7 +72,7 @@
    "src": "hf",
    "cat": "Vision",
    "score": 90,
-   "grow": 10,
+   "grow": null,
    "desc": "Vision on Hugging Face · open source · ♥ 7.1K",
    "meta": [
     "265K downloads",
@@ -108,7 +108,7 @@
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
     "★ 1,653",
-    "+152 in 24h",
+    "+148 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -122,7 +122,7 @@
    "cat": "Vision",
    "score": 89,
    "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 693",
+   "desc": "Vision on Hugging Face · open source · ♥ 704",
    "meta": [
     "206 downloads",
     "Released 7 days ago"
@@ -154,7 +154,7 @@
    "cat": "Vision",
    "score": 86,
    "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 587",
+   "desc": "Vision on Hugging Face · open source · ♥ 598",
    "meta": [
     "4K downloads",
     "Released 7 days ago"
@@ -205,8 +205,8 @@
    "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "llm.asm",
-   "url": "https://github.com/alesha-pro/llm.asm",
+   "name": "f-ck_data_brokers",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
    "from": "GitHub",
    "use": 695,
    "useLabel": "~695 stars/day",
@@ -232,7 +232,7 @@
    "from": "Hugging Face",
    "use": 1758702,
    "useLabel": "1.8M downloads",
-   "usePct": 0.967741935483871,
+   "usePct": 0.9666666666666667,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -322,11 +322,22 @@
  ],
  "github": [
   {
-   "repo": "alesha-pro/llm.asm",
-   "stars": 4530,
+   "repo": "gary23w/f-ck_data_brokers",
+   "stars": 3553,
    "d24": 695,
    "est": true,
-   "forks": 706,
+   "forks": 354,
+   "contrib": null,
+   "score": 92,
+   "cat": "Agents",
+   "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
+  },
+  {
+   "repo": "alesha-pro/llm.asm",
+   "stars": 4539,
+   "d24": 694,
+   "est": true,
+   "forks": 707,
    "contrib": 19,
    "score": 90,
    "cat": "Infrastructure",
@@ -334,30 +345,19 @@
   },
   {
    "repo": "nexu-io/opengame",
-   "stars": 4498,
-   "d24": 426,
+   "stars": 4502,
+   "d24": 417,
    "est": false,
-   "forks": 691,
+   "forks": 692,
    "contrib": 17,
    "score": 92,
    "cat": "Agents",
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
   },
   {
-   "repo": "gary23w/f-ck_data_brokers",
-   "stars": 3538,
-   "d24": 288,
-   "est": false,
-   "forks": 352,
-   "contrib": null,
-   "score": 92,
-   "cat": "Agents",
-   "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
-  },
-  {
    "repo": "sol1560/Captae",
    "stars": 1653,
-   "d24": 152,
+   "d24": 148,
    "est": false,
    "forks": 213,
    "contrib": null,
@@ -373,10 +373,10 @@
    "lic": "Open source",
    "at": "2026-11-17T00:26:57.000Z",
    "dl": 264829,
-   "grow": 10,
+   "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 7115
+   "likes": 7126
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -388,7 +388,7 @@
    "grow": null,
    "score": 90,
    "cat": "Agents",
-   "likes": 1104
+   "likes": 1125
   },
   {
    "name": "Unlimited-SVG",
@@ -399,7 +399,7 @@
    "grow": null,
    "score": 89,
    "cat": "Vision",
-   "likes": 693
+   "likes": 704
   },
   {
    "name": "Sulphur-3",
@@ -410,7 +410,7 @@
    "grow": 7,
    "score": 86,
    "cat": "Tools",
-   "likes": 1626
+   "likes": 1636
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -421,7 +421,7 @@
    "grow": null,
    "score": 86,
    "cat": "Vision",
-   "likes": 587
+   "likes": 598
   },
   {
    "name": "Ergo",
@@ -430,9 +430,9 @@
    "at": "2026-11-23T19:59:25.000Z",
    "dl": 41,
    "grow": null,
-   "score": 84,
+   "score": 83,
    "cat": "Coding",
-   "likes": 298
+   "likes": 362
   }
  ],
  "free": [
@@ -545,18 +545,6 @@
    "ctx": 262144,
    "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
    "caps": [
-    "reasoning",
-    "tools"
-   ],
-   "added": false
-  },
-  {
-   "name": "Particle-1",
-   "prov": "OpenRouter",
-   "ctx": 1048576,
-   "url": "https://openrouter.ai/particle-ai/particle-1:free",
-   "caps": [
-    "image",
     "reasoning",
     "tools"
    ],
@@ -697,6 +685,13 @@
  },
  "headlines": [
   {
+   "t": "Secretary of State Marco Rubio says the possibility that Nvidia chips were diverted to China is a national security concern that should be investigated",
+   "url": "https://www.techmeme.com/261201/p45#a261201p45",
+   "at": "2026-12-01T20:00:56.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "AWS says it has the \"world's largest fleet of Nvidia GPUs\", plans to add 2M more by the end of 2028, and is installing an AI chip every 14 seconds",
    "url": "https://www.techmeme.com/261201/p43#a261201p43",
    "at": "2026-12-01T19:35:03.000Z",
@@ -800,13 +795,6 @@
    "at": "2026-12-01T15:56:55.000Z",
    "src": "Hugging Face",
    "kind": "Lab blog"
-  },
-  {
-   "t": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-   "at": "2026-12-01T15:50:26.000Z",
-   "src": "Hugging Face",
-   "kind": "Lab blog"
   }
  ],
  "discussions": [
@@ -815,8 +803,8 @@
    "t": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
    "url": "https://news.ycombinator.com/item?id=50717029",
    "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "up": 232,
-   "com": 97,
+   "up": 248,
+   "com": 105,
    "at": "2026-12-01T16:27:59.000Z"
   },
   {
@@ -824,8 +812,8 @@
    "t": "Hetzner Inference API",
    "url": "https://news.ycombinator.com/item?id=50712416",
    "link": "https://www.hetzner.com/ai/inference-api/",
-   "up": 495,
-   "com": 164,
+   "up": 497,
+   "com": 166,
    "at": "2026-12-01T08:51:47.000Z"
   },
   {
@@ -833,8 +821,8 @@
    "t": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "url": "https://news.ycombinator.com/item?id=50717614",
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-   "up": 84,
-   "com": 10,
+   "up": 96,
+   "com": 16,
    "at": "2026-12-01T17:06:27.000Z"
   },
   {
@@ -842,8 +830,8 @@
    "t": "Squashfs: Fix a lot of AI issues and AI style issues",
    "url": "https://news.ycombinator.com/item?id=50713966",
    "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-   "up": 210,
-   "com": 173,
+   "up": 212,
+   "com": 175,
    "at": "2026-12-01T12:13:00.000Z"
   },
   {
@@ -851,8 +839,8 @@
    "t": "Writing a paper is no longer a signal",
    "url": "https://news.ycombinator.com/item?id=50706635",
    "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-   "up": 370,
-   "com": 292,
+   "up": 371,
+   "com": 293,
    "at": "2026-11-30T21:27:13.000Z"
   },
   {
@@ -860,7 +848,7 @@
    "t": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
    "url": "https://news.ycombinator.com/item?id=50707904",
    "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-   "up": 310,
+   "up": 311,
    "com": 161,
    "at": "2026-11-30T23:00:42.000Z"
   }
