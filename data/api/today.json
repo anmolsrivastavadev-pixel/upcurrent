@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-01T18:01:11.352Z"
+  "updated": "2026-12-01T18:30:55.979Z"
  },
  "pulse": {
   "trending": 76,
   "accelerating": 0,
-  "newModels": 12,
-  "discussions": 46,
-  "stars": 1595
+  "newModels": 11,
+  "discussions": 43,
+  "stars": 1581
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": 4,
+   "grow": 5,
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "meta": [
-    "★ 4,477",
-    "+461 in 24h",
+    "★ 4,483",
+    "+453 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -41,8 +41,8 @@
    "grow": 6,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 3,500",
-    "+269 in 24h",
+    "★ 3,504",
+    "+267 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 4,512",
-    "~701 in 24h",
+    "★ 4,514",
+    "~699 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -107,8 +107,8 @@
    "grow": 7,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,649",
-    "+164 in 24h",
+    "★ 1,651",
+    "+162 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -122,7 +122,7 @@
    "cat": "Vision",
    "score": 89,
    "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 643",
+   "desc": "Vision on Hugging Face · open source · ♥ 653",
    "meta": [
     "206 downloads",
     "Released 7 days ago"
@@ -170,7 +170,7 @@
    "cat": "Vision",
    "score": 86,
    "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 562",
+   "desc": "Vision on Hugging Face · open source · ♥ 563",
    "meta": [
     "4K downloads",
     "Released 7 days ago"
@@ -180,14 +180,65 @@
    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
   }
  ],
- "breakouts": [],
+ "breakouts": [
+  {
+   "key": "gpt 6",
+   "label": "GPT-6",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Hacker News",
+     "t": "GPT-6 Astra sabotages AI safety efforts",
+     "url": "https://news.ycombinator.com/item?id=50708911"
+    },
+    {
+     "src": "Techmeme",
+     "t": "GPT-6 Astra and GPT-6.2 Astra autonomously solved AISI's \"Zero Energy\" cyber range, a hardened network simulation with no deliberately planted attack paths",
+     "url": "https://www.techmeme.com/261201/p37#a261201p37"
+    },
+    {
+     "src": "YouTube",
+     "t": "NOTICIAS IA: Claude y OpenAI demuestran VP ≠ VNP, GPT-6 crea proteínas y OpenAI demanda a Apple",
+     "url": "https://www.youtube.com/watch?v=ztiVYh82qGQ"
+    }
+   ],
+   "since": "2026-11-25T00:01:02.723Z"
+  }
+ ],
  "hype": [
+  {
+   "name": "GPT-6",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "GPT-6 Astra sabotages AI safety efforts",
+     "url": "https://news.ycombinator.com/item?id=50708911"
+    },
+    {
+     "src": "Techmeme",
+     "t": "GPT-6 Astra and GPT-6.2 Astra autonomously solved AISI's \"Zero Energy\" cyber range, a hardened network simulation with no deliberately planted attack paths",
+     "url": "https://www.techmeme.com/261201/p37#a261201p37"
+    },
+    {
+     "src": "YouTube",
+     "t": "NOTICIAS IA: Claude y OpenAI demuestran VP ≠ VNP, GPT-6 crea proteínas y OpenAI demanda a Apple",
+     "url": "https://www.youtube.com/watch?v=ztiVYh82qGQ"
+    }
+   ],
+   "buzz": 3,
+   "verdict": "Talk only, no public usage numbers"
+  },
   {
    "name": "llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
    "from": "GitHub",
-   "use": 701,
-   "useLabel": "~701 stars/day",
+   "use": 699,
+   "useLabel": "~699 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -301,8 +352,8 @@
  "github": [
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 4512,
-   "d24": 701,
+   "stars": 4514,
+   "d24": 699,
    "est": true,
    "forks": 701,
    "contrib": 19,
@@ -312,10 +363,10 @@
   },
   {
    "repo": "nexu-io/opengame",
-   "stars": 4477,
-   "d24": 461,
+   "stars": 4483,
+   "d24": 453,
    "est": false,
-   "forks": 687,
+   "forks": 690,
    "contrib": 17,
    "score": 92,
    "cat": "Agents",
@@ -323,8 +374,8 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 3500,
-   "d24": 269,
+   "stars": 3504,
+   "d24": 267,
    "est": false,
    "forks": 351,
    "contrib": null,
@@ -334,8 +385,8 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1649,
-   "d24": 164,
+   "stars": 1651,
+   "d24": 162,
    "est": false,
    "forks": 213,
    "contrib": null,
@@ -354,7 +405,7 @@
    "grow": 10,
    "score": 90,
    "cat": "Vision",
-   "likes": 7066
+   "likes": 7070
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -366,7 +417,7 @@
    "grow": null,
    "score": 90,
    "cat": "Agents",
-   "likes": 1075
+   "likes": 1077
   },
   {
    "name": "Unlimited-SVG",
@@ -377,7 +428,7 @@
    "grow": null,
    "score": 89,
    "cat": "Vision",
-   "likes": 643
+   "likes": 653
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -399,7 +450,7 @@
    "grow": 7,
    "score": 86,
    "cat": "Tools",
-   "likes": 1603
+   "likes": 1605
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -410,7 +461,7 @@
    "grow": null,
    "score": 86,
    "cat": "Vision",
-   "likes": 562
+   "likes": 563
   }
  ],
  "free": [
@@ -676,6 +727,27 @@
  },
  "headlines": [
   {
+   "t": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+   "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+   "at": "2026-12-01T18:07:21Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "GPT-6 Astra and GPT-6.2 Astra autonomously solved AISI's \"Zero Energy\" cyber range, a hardened network simulation with no deliberately planted attack paths",
+   "url": "https://www.techmeme.com/261201/p37#a261201p37",
+   "at": "2026-12-01T18:00:44.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "at": "2026-12-01T18:00:22.000Z",
+   "src": "NVIDIA",
+   "kind": "Lab blog"
+  },
+  {
    "t": "Meta says its Muse Charm AI gadget costs $299 and users can order it now by asking their Muse AI agent; it comes with 12 months of free Verizon 5G service",
    "url": "https://www.techmeme.com/261201/p35#a261201p35",
    "at": "2026-12-01T17:47:16.000Z",
@@ -760,30 +832,9 @@
    "kind": "Lab blog"
   },
   {
-   "t": "Eon, a cloud backup startup that simulates customers' companies to help mitigate AI agent risks, raised a $250M Series E at a $7B valuation, up from $4B in 2025",
-   "url": "https://www.techmeme.com/261201/p24#a261201p24",
-   "at": "2026-12-01T15:40:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Jensen Huang faces congressional scrutiny as AI breakthroughs raise new concerns ",
    "url": "https://www.theguardian.com/global/2026/nov/30/nvidia-jensen-huang-congressional-scrutiny-ai-breakthroughs",
    "at": "2026-12-01T14:52:12Z",
-   "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "Prepared remarks: Jensen Huang says Nvidia complied with all US export controls and \"Megaspeed did not divert chips to China, to the best of my knowledge\"",
-   "url": "https://www.techmeme.com/261201/p22#a261201p22",
-   "at": "2026-12-01T13:58:43.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "‘Why are people’s bowels in an uproar?’ David Fincher defends using AI in The Further Mis-Adventures of Cliff Booth",
-   "url": "https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth",
-   "at": "2026-12-01T13:00:00Z",
    "src": "The Guardian",
    "kind": "News"
   }
@@ -794,17 +845,26 @@
    "t": "Hetzner Inference API",
    "url": "https://news.ycombinator.com/item?id=50712416",
    "link": "https://www.hetzner.com/ai/inference-api/",
-   "up": 472,
-   "com": 156,
+   "up": 482,
+   "com": 159,
    "at": "2026-12-01T08:51:47.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Claude's 5-minute timer is 23% of your coding bill",
+   "url": "https://news.ycombinator.com/item?id=50717029",
+   "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "up": 94,
+   "com": 31,
+   "at": "2026-12-01T16:27:59.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Squashfs: Fix a lot of AI issues and AI style issues",
    "url": "https://news.ycombinator.com/item?id=50713966",
    "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-   "up": 205,
-   "com": 165,
+   "up": 208,
+   "com": 166,
    "at": "2026-12-01T12:13:00.000Z"
   },
   {
@@ -812,36 +872,27 @@
    "t": "CrowdGPT – A Collaboratively Trained AI",
    "url": "https://news.ycombinator.com/item?id=50705136",
    "link": "https://www.crowdgpt.net/",
-   "up": 574,
-   "com": 228,
+   "up": 575,
+   "com": 230,
    "at": "2026-11-30T19:48:01.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Claude's 5-minute timer is 23% of your coding bill",
-   "url": "https://news.ycombinator.com/item?id=50717029",
-   "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "up": 40,
-   "com": 16,
-   "at": "2026-12-01T16:27:59.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Writing a paper is no longer a signal",
    "url": "https://news.ycombinator.com/item?id=50706635",
    "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-   "up": 364,
-   "com": 284,
+   "up": 365,
+   "com": 285,
    "at": "2026-11-30T21:27:13.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "A 5090 has more transistors than existed on the planet in 1972",
-   "url": "https://news.ycombinator.com/item?id=50703799",
-   "link": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-   "up": 385,
-   "com": 155,
-   "at": "2026-11-30T18:28:15.000Z"
+   "t": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+   "url": "https://news.ycombinator.com/item?id=50707904",
+   "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+   "up": 306,
+   "com": 158,
+   "at": "2026-11-30T23:00:42.000Z"
   }
  ]
 }
