@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-02T18:01:10.508Z"
+  "updated": "2026-12-02T18:31:11.407Z"
  },
  "pulse": {
   "trending": 74,
   "accelerating": 2,
-  "newModels": 8,
-  "discussions": 31,
-  "stars": 956
+  "newModels": 9,
+  "discussions": 32,
+  "stars": 954
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 3,982",
-    "~663 in 24h",
+    "★ 3,990",
+    "~662 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -74,7 +74,7 @@
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
     "★ 1,767",
-    "~293 in 24h",
+    "~292 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -119,8 +119,8 @@
    "src": "hf",
    "cat": "Vision",
    "score": 85,
-   "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 520",
+   "grow": 0,
+   "desc": "Vision on Hugging Face · open source · ♥ 522",
    "meta": [
     "5.5K downloads",
     "Released 8 days ago"
@@ -128,22 +128,6 @@
    "at": "2026-11-24T08:51:19.000Z",
    "breakout": null,
    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
-  },
-  {
-   "name": "Steering What VLMs Should See Beyond the Limits of Prompting",
-   "owner": "Paper",
-   "src": "paper",
-   "url": "https://huggingface.co/papers/2611.39630",
-   "cat": "Research",
-   "score": 85,
-   "grow": null,
-   "desc": "Models inevitably pick up biases from their training, which may be misaligned with the task at hand at test time.",
-   "meta": [
-    "▲ 10 upvotes",
-    "Hugging Face Papers"
-   ],
-   "at": "2026-11-28T19:00:00.000Z",
-   "breakout": null
   },
   {
    "name": "Obvious",
@@ -155,8 +139,8 @@
    "grow": null,
    "desc": "Build your dream software factory",
    "meta": [
-    "▲ 349 votes",
-    "63 comments",
+    "▲ 351 votes",
+    "64 comments",
     "Launched yesterday"
    ],
    "at": "2026-12-01T08:01:00Z",
@@ -169,7 +153,7 @@
    "cat": "Infrastructure",
    "score": 84,
    "grow": 14,
-   "desc": "Model on Hugging Face · open source · ♥ 414",
+   "desc": "Model on Hugging Face · open source · ♥ 415",
    "meta": [
     "230K downloads",
     "Released 6 days ago"
@@ -177,16 +161,54 @@
    "at": "2026-11-26T13:01:01.000Z",
    "breakout": null,
    "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
+  },
+  {
+   "name": "Sulphur-3",
+   "owner": "SulphurAI",
+   "src": "hf",
+   "cat": "Tools",
+   "score": 83,
+   "grow": 7,
+   "desc": "Model on Hugging Face · open weights · ♥ 1.3K",
+   "meta": [
+    "1.1M downloads",
+    "Released 32 days ago"
+   ],
+   "at": "2026-10-31T20:31:01.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/SulphurAI/Sulphur-3"
   }
  ],
  "breakouts": [],
  "hype": [
   {
+   "name": "Gemini 4",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "Gemini 4 Live and Gemini 4 Live Translate",
+     "url": "https://news.ycombinator.com/item?id=50732125"
+    },
+    {
+     "src": "Techmeme",
+     "t": "Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half",
+     "url": "https://www.techmeme.com/261202/p30#a261202p30"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
    "name": "f-ck_data_brokers",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
    "from": "GitHub",
-   "use": 663,
-   "useLabel": "~663 stars/day",
+   "use": 662,
+   "useLabel": "~662 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -300,10 +322,10 @@
  "github": [
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 3982,
-   "d24": 663,
+   "stars": 3990,
+   "d24": 662,
    "est": true,
-   "forks": 385,
+   "forks": 388,
    "contrib": 13,
    "score": 91,
    "cat": "Agents",
@@ -312,7 +334,7 @@
   {
    "repo": "sol1560/Captae",
    "stars": 1767,
-   "d24": 293,
+   "d24": 292,
    "est": true,
    "forks": 224,
    "contrib": null,
@@ -331,7 +353,7 @@
    "grow": null,
    "score": 90,
    "cat": "Coding",
-   "likes": 1371
+   "likes": 1386
   },
   {
    "name": "Unlimited-SVG",
@@ -342,7 +364,7 @@
    "grow": 2623,
    "score": 90,
    "cat": "Vision",
-   "likes": 1193
+   "likes": 1206
   },
   {
    "name": "Inkling-2-Mini",
@@ -353,7 +375,7 @@
    "grow": null,
    "score": 87,
    "cat": "Vision",
-   "likes": 3834
+   "likes": 3842
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -365,7 +387,7 @@
    "grow": null,
    "score": 87,
    "cat": "Agents",
-   "likes": 1024
+   "likes": 1026
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -373,10 +395,10 @@
    "lic": "Open source",
    "at": "2026-11-24T08:51:19.000Z",
    "dl": 5452,
-   "grow": null,
+   "grow": 0,
    "score": 85,
    "cat": "Vision",
-   "likes": 520
+   "likes": 522
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -387,7 +409,7 @@
    "grow": 14,
    "score": 84,
    "cat": "Infrastructure",
-   "likes": 414
+   "likes": 415
   }
  ],
  "free": [
@@ -682,7 +704,7 @@
    "kind": "Lab blog"
   },
   {
-   "t": "Jensen Huang makes a surprise appearance at Nvidia's GTC conference in Washington DC; he had been absent on GTC's first day as he testified on Capitol Hill",
+   "t": "Jensen Huang makes a surprise appearance at Nvidia's GTC conference in Washington, DC; he had been absent on GTC's first day as he testified on Capitol Hill",
    "url": "https://www.techmeme.com/261202/p25#a261202p25",
    "at": "2026-12-02T15:37:19.000Z",
    "src": "Techmeme",
@@ -745,10 +767,10 @@
    "kind": "News"
   },
   {
-   "t": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
-   "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
-   "at": "2026-12-02T06:00:25Z",
-   "src": "The Guardian",
+   "t": "weights AI model Ergo for commercial use, targets enterprise software development",
+   "url": "https://www.tribuneindia.com/news/business/amazon-launches-open-weights-ai-model-ergo-for-commercial-use-targets-enterprise-software-development/",
+   "at": "2026-12-02T06:17:48Z",
+   "src": "The Tribune",
    "kind": "News"
   }
  ],
@@ -758,54 +780,54 @@
    "t": "Objections to \"AI\"",
    "url": "https://news.ycombinator.com/item?id=50729515",
    "link": "https://eugenrochko.com/robots",
-   "up": 403,
-   "com": 560,
+   "up": 418,
+   "com": 582,
    "at": "2026-12-02T14:34:39.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-   "url": "https://news.ycombinator.com/item?id=50729675",
-   "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-   "up": 152,
-   "com": 125,
-   "at": "2026-12-02T14:48:05.000Z"
   },
   {
    "src": "Hacker News",
    "t": "The Bitter Lesson Ate Your AI Factory",
    "url": "https://news.ycombinator.com/item?id=50727922",
    "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-   "up": 289,
-   "com": 238,
+   "up": 299,
+   "com": 245,
    "at": "2026-12-02T11:52:13.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "AI 'Prepping' for the Medium Term",
+   "t": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+   "url": "https://news.ycombinator.com/item?id=50729675",
+   "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "up": 160,
+   "com": 142,
+   "at": "2026-12-02T14:48:05.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "AI 'prepping' for the medium term",
    "url": "https://news.ycombinator.com/item?id=50730923",
    "link": "https://anil.recoil.org/notes/ai-prepping",
-   "up": 88,
-   "com": 84,
+   "up": 102,
+   "com": 100,
    "at": "2026-12-02T16:04:33.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Gemini 4 Live and Gemini 4 Live Translate",
+   "url": "https://news.ycombinator.com/item?id=50732125",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "up": 39,
+   "com": 1,
+   "at": "2026-12-02T17:13:01.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Code-driven AI illustrations are more useful than images from image models",
    "url": "https://news.ycombinator.com/item?id=50724017",
    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "up": 417,
-   "com": 187,
+   "up": 424,
+   "com": 193,
    "at": "2026-12-02T01:56:11.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-   "url": "https://news.ycombinator.com/item?id=50731275",
-   "link": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
-   "up": 34,
-   "com": 2,
-   "at": "2026-12-02T16:23:29.000Z"
   }
  ]
 }
