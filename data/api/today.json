@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-02T10:01:10.479Z"
+  "updated": "2026-12-02T10:31:06.291Z"
  },
  "pulse": {
   "trending": 75,
   "accelerating": 0,
   "newModels": 7,
-  "discussions": 37,
-  "stars": 1358
+  "discussions": 40,
+  "stars": 1167
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": 8,
+   "grow": 9,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 3,851",
-    "+530 in 24h",
+    "★ 3,857",
+    "+521 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 91,
-   "grow": null,
+   "grow": 3,
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "meta": [
-    "★ 4,761",
-    "~682 in 24h",
+    "★ 4,769",
+    "+504 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-11-25T10:35:45Z",
@@ -106,8 +106,8 @@
    "grow": 4,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,728",
-    "+146 in 24h",
+    "★ 1,729",
+    "+142 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -137,7 +137,7 @@
    "cat": "Vision",
    "score": 85,
    "grow": 0,
-   "desc": "Vision on Hugging Face · open source · ♥ 620",
+   "desc": "Vision on Hugging Face · open source · ♥ 621",
    "meta": [
     "4K downloads",
     "Released 8 days ago"
@@ -156,7 +156,7 @@
    "grow": null,
    "desc": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods.",
    "meta": [
-    "▲ 84 upvotes",
+    "▲ 89 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-11-30T19:00:00.000Z",
@@ -183,11 +183,11 @@
  "breakouts": [],
  "hype": [
   {
-   "name": "opengame",
-   "url": "https://github.com/nexu-io/opengame",
+   "name": "f-ck_data_brokers",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
    "from": "GitHub",
-   "use": 682,
-   "useLabel": "~682 stars/day",
+   "use": 521,
+   "useLabel": "+521 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -300,20 +300,9 @@
  ],
  "github": [
   {
-   "repo": "nexu-io/opengame",
-   "stars": 4761,
-   "d24": 682,
-   "est": true,
-   "forks": 717,
-   "contrib": 17,
-   "score": 91,
-   "cat": "Agents",
-   "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
-  },
-  {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 3851,
-   "d24": 530,
+   "stars": 3857,
+   "d24": 521,
    "est": false,
    "forks": 373,
    "contrib": 13,
@@ -322,9 +311,20 @@
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
   },
   {
+   "repo": "nexu-io/opengame",
+   "stars": 4769,
+   "d24": 504,
+   "est": false,
+   "forks": 718,
+   "contrib": 17,
+   "score": 91,
+   "cat": "Agents",
+   "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
+  },
+  {
    "repo": "sol1560/Captae",
-   "stars": 1728,
-   "d24": 146,
+   "stars": 1729,
+   "d24": 142,
    "est": false,
    "forks": 220,
    "contrib": null,
@@ -343,7 +343,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Coding",
-   "likes": 1060
+   "likes": 1090
   },
   {
    "name": "Inkling-2-Mini",
@@ -354,7 +354,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Vision",
-   "likes": 7207
+   "likes": 7208
   },
   {
    "name": "Unlimited-SVG",
@@ -365,7 +365,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Vision",
-   "likes": 1077
+   "likes": 1086
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -377,7 +377,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Agents",
-   "likes": 1168
+   "likes": 1170
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -388,15 +388,15 @@
    "grow": 0,
    "score": 85,
    "cat": "Vision",
-   "likes": 620
+   "likes": 621
   },
   {
    "name": "Sulphur-3",
    "org": "SulphurAI",
    "lic": "Open weights",
    "at": "2026-10-31T20:31:01.000Z",
-   "dl": 1033077,
-   "grow": 0,
+   "dl": 1105896,
+   "grow": 7,
    "score": 83,
    "cat": "Tools",
    "likes": 1650
@@ -764,11 +764,11 @@
    "kind": "Lab blog"
   },
   {
-   "t": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-   "at": "2026-12-01T22:23:50.000Z",
-   "src": "NVIDIA",
-   "kind": "Lab blog"
+   "t": "Lawyer for Phoenix Ikner seeks OpenAI records from state",
+   "url": "https://eu.tallahassee.com/story/news/local/2026/12/01/lawyer-for-phoenix-ikner-seeks-openai-records-from-state/93032261007/",
+   "at": "2026-12-01T22:30:37Z",
+   "src": "Tallahassee Democrat",
+   "kind": "News"
   }
  ],
  "discussions": [
@@ -777,8 +777,8 @@
    "t": "Code-driven AI illustrations are more useful than images from image models",
    "url": "https://news.ycombinator.com/item?id=50724017",
    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "up": 218,
-   "com": 116,
+   "up": 226,
+   "com": 123,
    "at": "2026-12-02T01:56:11.000Z"
   },
   {
@@ -786,8 +786,8 @@
    "t": "TinyGo 0.45.0",
    "url": "https://news.ycombinator.com/item?id=50724771",
    "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-   "up": 155,
-   "com": 14,
+   "up": 170,
+   "com": 15,
    "at": "2026-12-02T03:49:59.000Z"
   },
   {
@@ -804,8 +804,8 @@
    "t": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
    "url": "https://news.ycombinator.com/item?id=50717029",
    "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "up": 403,
-   "com": 174,
+   "up": 405,
+   "com": 175,
    "at": "2026-12-01T16:27:59.000Z"
   },
   {
@@ -813,7 +813,7 @@
    "t": "Repository Is Maintained by the New Official Heretic Community",
    "url": "https://news.ycombinator.com/item?id=50724245",
    "link": "https://github.com/Vinay-Umrethe/heretic",
-   "up": 158,
+   "up": 162,
    "com": 14,
    "at": "2026-12-02T02:30:49.000Z"
   },
@@ -822,7 +822,7 @@
    "t": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "url": "https://news.ycombinator.com/item?id=50717614",
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-   "up": 244,
+   "up": 253,
    "com": 71,
    "at": "2026-12-01T17:06:27.000Z"
   }
