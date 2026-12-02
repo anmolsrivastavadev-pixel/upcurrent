@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-02T06:01:04.475Z"
+  "updated": "2026-12-02T06:30:59.504Z"
  },
  "pulse": {
   "trending": 76,
   "accelerating": 0,
   "newModels": 6,
   "discussions": 38,
-  "stars": 1686
+  "stars": 1676
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 7,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 3,788",
-    "+594 in 24h",
+    "★ 3,798",
+    "+588 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -41,7 +41,7 @@
    "grow": null,
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "meta": [
-    "★ 4,669",
+    "★ 4,682",
     "~686 in 24h",
     "Created 7 days ago"
    ],
@@ -58,8 +58,8 @@
    "grow": 3,
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "meta": [
-    "★ 4,631",
-    "+244 in 24h",
+    "★ 4,633",
+    "+238 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-11-25T07:28:51Z",
@@ -89,7 +89,7 @@
    "cat": "Vision",
    "score": 90,
    "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 968",
+   "desc": "Vision on Hugging Face · open source · ♥ 984",
    "meta": [
     "206 downloads",
     "Released 7 days ago"
@@ -104,11 +104,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 88,
-   "grow": 3,
+   "grow": 4,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,709",
-    "+162 in 24h",
+    "★ 1,713",
+    "+164 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -122,7 +122,7 @@
    "cat": "Coding",
    "score": 88,
    "grow": 0,
-   "desc": "Model on Hugging Face · open weights · ♥ 879",
+   "desc": "Model on Hugging Face · open weights · ♥ 896",
    "meta": [
     "41 downloads",
     "Released 8 days ago"
@@ -148,36 +148,35 @@
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
   },
   {
-   "name": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+   "name": "Kandinsky-ImageSR-2.0",
+   "owner": "kandinskylab",
+   "src": "hf",
+   "cat": "Vision",
+   "score": 85,
+   "grow": 0,
+   "desc": "Vision on Hugging Face · open source · ♥ 618",
+   "meta": [
+    "4K downloads",
+    "Released 8 days ago"
+   ],
+   "at": "2026-11-24T08:51:19.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+  },
+  {
+   "name": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
    "owner": "Paper",
    "src": "paper",
-   "url": "https://huggingface.co/papers/2612.02084",
+   "url": "https://huggingface.co/papers/2612.02428",
    "cat": "Research",
    "score": 85,
    "grow": null,
-   "desc": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can take substantially longer than a conversational response.",
+   "desc": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator.",
    "meta": [
-    "▲ 27 upvotes",
+    "▲ 35 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-11-30T19:00:00.000Z",
-   "breakout": null
-  },
-  {
-   "name": "Fere AI 2.0",
-   "owner": "Product Hunt",
-   "src": "ph",
-   "url": "https://www.producthunt.com/products/fere-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29",
-   "cat": "Agents",
-   "score": 85,
-   "grow": null,
-   "desc": "Pick an AI agent, fund it, and it trades for you 24/7",
-   "meta": [
-    "▲ 348 votes",
-    "46 comments",
-    "Launched 2 days ago"
-   ],
-   "at": "2026-11-30T08:00:00Z",
    "breakout": null
   }
  ],
@@ -302,7 +301,7 @@
  "github": [
   {
    "repo": "nexu-io/opengame",
-   "stars": 4669,
+   "stars": 4682,
    "d24": 686,
    "est": true,
    "forks": 712,
@@ -313,8 +312,8 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 3788,
-   "d24": 594,
+   "stars": 3798,
+   "d24": 588,
    "est": false,
    "forks": 365,
    "contrib": 13,
@@ -324,8 +323,8 @@
   },
   {
    "repo": "alesha-pro/llm.asm",
-   "stars": 4631,
-   "d24": 244,
+   "stars": 4633,
+   "d24": 238,
    "est": false,
    "forks": 720,
    "contrib": 19,
@@ -335,8 +334,8 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1709,
-   "d24": 162,
+   "stars": 1713,
+   "d24": 164,
    "est": false,
    "forks": 219,
    "contrib": null,
@@ -355,7 +354,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 7178
+   "likes": 7180
   },
   {
    "name": "Unlimited-SVG",
@@ -366,7 +365,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 968
+   "likes": 984
   },
   {
    "name": "Ergo",
@@ -377,7 +376,7 @@
    "grow": 0,
    "score": 88,
    "cat": "Coding",
-   "likes": 879
+   "likes": 896
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -389,18 +388,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Agents",
-   "likes": 1163
-  },
-  {
-   "name": "Sulphur-3",
-   "org": "SulphurAI",
-   "lic": "Open weights",
-   "at": "2026-10-31T20:31:01.000Z",
-   "dl": 1033077,
-   "grow": null,
-   "score": 84,
-   "cat": "Tools",
-   "likes": 1647
+   "likes": 1164
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -409,9 +397,20 @@
    "at": "2026-11-24T08:51:19.000Z",
    "dl": 4002,
    "grow": 0,
-   "score": 84,
+   "score": 85,
    "cat": "Vision",
-   "likes": 617
+   "likes": 618
+  },
+  {
+   "name": "Sulphur-3",
+   "org": "SulphurAI",
+   "lic": "Open weights",
+   "at": "2026-10-31T20:31:01.000Z",
+   "dl": 1033077,
+   "grow": null,
+   "score": 83,
+   "cat": "Tools",
+   "likes": 1648
   }
  ],
  "free": [
@@ -671,10 +670,24 @@
  },
  "headlines": [
   {
+   "t": "Sources: Nvidia's supply chain faces worse-than-expected disruption from new US export controls, as checks for China-bound chips and servers stall shipments",
+   "url": "https://www.techmeme.com/261202/p3#a261202p3",
+   "at": "2026-12-02T06:15:03.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
    "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
    "at": "2026-12-02T06:00:25Z",
    "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Sources: Nvidia general counsel and SIA board member Tim Teter, due before Congress Wednesday, helped direct a ~$10.5M lobbying push for US chip sales to China",
+   "url": "https://www.techmeme.com/261202/p2#a261202p2",
+   "at": "2026-12-02T06:00:12.000Z",
+   "src": "Techmeme",
    "kind": "News"
   },
   {
@@ -767,20 +780,6 @@
    "at": "2026-12-01T22:23:50.000Z",
    "src": "NVIDIA",
    "kind": "Lab blog"
-  },
-  {
-   "t": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-   "at": "2026-12-01T22:12:59.000Z",
-   "src": "NVIDIA",
-   "kind": "Lab blog"
-  },
-  {
-   "t": "The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
-   "at": "2026-12-01T18:32:33Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -789,8 +788,8 @@
    "t": "GTA 6 and the weaponization of copyright",
    "url": "https://news.ycombinator.com/item?id=50720975",
    "link": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
-   "up": 276,
-   "com": 207,
+   "up": 279,
+   "com": 209,
    "at": "2026-12-01T21:01:18.000Z"
   },
   {
@@ -798,8 +797,8 @@
    "t": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
    "url": "https://news.ycombinator.com/item?id=50717029",
    "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "up": 366,
-   "com": 165,
+   "up": 371,
+   "com": 167,
    "at": "2026-12-01T16:27:59.000Z"
   },
   {
@@ -807,8 +806,8 @@
    "t": "Repository Is Maintained by the New Official Heretic Community",
    "url": "https://news.ycombinator.com/item?id=50724245",
    "link": "https://github.com/Vinay-Umrethe/heretic",
-   "up": 94,
-   "com": 11,
+   "up": 104,
+   "com": 12,
    "at": "2026-12-02T02:30:49.000Z"
   },
   {
@@ -816,7 +815,7 @@
    "t": "Hetzner Inference API",
    "url": "https://news.ycombinator.com/item?id=50712416",
    "link": "https://www.hetzner.com/ai/inference-api/",
-   "up": 537,
+   "up": 539,
    "com": 178,
    "at": "2026-12-01T08:51:47.000Z"
   },
@@ -825,7 +824,7 @@
    "t": "TinyGo 0.45.0 Released",
    "url": "https://news.ycombinator.com/item?id=50724771",
    "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-   "up": 51,
+   "up": 65,
    "com": 5,
    "at": "2026-12-02T03:49:59.000Z"
   },
@@ -834,8 +833,8 @@
    "t": "Code-driven AI illustrations are more useful than images from image models",
    "url": "https://news.ycombinator.com/item?id=50724017",
    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "up": 80,
-   "com": 48,
+   "up": 100,
+   "com": 61,
    "at": "2026-12-02T01:56:11.000Z"
   }
  ]
