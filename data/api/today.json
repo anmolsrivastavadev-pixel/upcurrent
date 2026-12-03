@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-03T18:31:10.629Z"
+  "updated": "2026-12-03T18:46:45.383Z"
  },
  "pulse": {
   "trending": 74,
   "accelerating": 4,
   "newModels": 10,
-  "discussions": 48,
-  "stars": 4861
+  "discussions": 44,
+  "stars": 4851
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 98,
-   "grow": 458,
+   "grow": 464,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 4,082",
-    "+4,466 in 24h",
+    "★ 4,125",
+    "+4,459 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -37,12 +37,12 @@
    "owner": "paipiange",
    "src": "gh",
    "cat": "Tools",
-   "score": 93,
+   "score": 92,
    "grow": 32,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
     "★ 1,072",
-    "+337 in 24h",
+    "+333 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -114,22 +114,6 @@
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
   },
   {
-   "name": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
-   "owner": "Paper",
-   "src": "paper",
-   "url": "https://huggingface.co/papers/2612.02018",
-   "cat": "Research",
-   "score": 85,
-   "grow": null,
-   "desc": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging.",
-   "meta": [
-    "▲ 34 upvotes",
-    "Hugging Face Papers"
-   ],
-   "at": "2026-11-30T19:00:00.000Z",
-   "breakout": null
-  },
-  {
    "name": "Wellows 2.0",
    "owner": "Product Hunt",
    "src": "ph",
@@ -177,16 +161,54 @@
    "at": "2026-11-26T13:01:01.000Z",
    "breakout": null,
    "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
+  },
+  {
+   "name": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+   "owner": "Paper",
+   "src": "paper",
+   "url": "https://huggingface.co/papers/2612.01618",
+   "cat": "Research",
+   "score": 83,
+   "grow": null,
+   "desc": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context.",
+   "meta": [
+    "▲ 34 upvotes",
+    "Hugging Face Papers"
+   ],
+   "at": "2026-11-30T19:00:00.000Z",
+   "breakout": null
   }
  ],
  "breakouts": [],
  "hype": [
   {
+   "name": "Gemma 4",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "DEV",
+     "t": "Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?",
+     "url": "https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8"
+    },
+    {
+     "src": "Techmeme",
+     "t": "Google releases MedGemma 2, an open model for health AI developers, built on Gemma 4 with native medical tool calling and grounding, in 26B MoE and E4B sizes",
+     "url": "https://www.techmeme.com/261203/p53#a261203p53"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 4466,
-   "useLabel": "+4,466 stars/day",
+   "use": 4459,
+   "useLabel": "+4,459 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -317,10 +339,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 4082,
-   "d24": 4466,
+   "stars": 4125,
+   "d24": 4459,
    "est": false,
-   "forks": 335,
+   "forks": 339,
    "contrib": 8,
    "score": 98,
    "cat": "Agents",
@@ -329,18 +351,18 @@
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
    "stars": 1072,
-   "d24": 337,
+   "d24": 333,
    "est": false,
    "forks": 224,
    "contrib": null,
-   "score": 93,
+   "score": 92,
    "cat": "Tools",
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
   },
   {
    "repo": "sherwinvishesh/clara",
-   "stars": 793,
-   "d24": 58,
+   "stars": 794,
+   "d24": 59,
    "est": false,
    "forks": 152,
    "contrib": null,
@@ -359,7 +381,7 @@
    "grow": 240,
    "score": 90,
    "cat": "Coding",
-   "likes": 1917
+   "likes": 1923
   },
   {
    "name": "Unlimited-SVG",
@@ -370,7 +392,7 @@
    "grow": null,
    "score": 89,
    "cat": "Vision",
-   "likes": 1523
+   "likes": 1524
   },
   {
    "name": "Inkling-2-Mini",
@@ -381,7 +403,7 @@
    "grow": null,
    "score": 87,
    "cat": "Vision",
-   "likes": 3978
+   "likes": 3979
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -705,6 +727,13 @@
  },
  "headlines": [
   {
+   "t": "Google releases MedGemma 2, an open model for health AI developers, built on Gemma 4 with native medical tool calling and grounding, in 26B MoE and E4B sizes",
+   "url": "https://www.techmeme.com/261203/p53#a261203p53",
+   "at": "2026-12-03T18:45:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Jensen Huang blames a \"complicated supply chain\" for Nvidia chips reaching China, says \"leakages\" happen \"down the road from our customers' customer's customer\"",
    "url": "https://www.techmeme.com/261203/p51#a261203p51",
    "at": "2026-12-03T18:25:01.000Z",
@@ -808,13 +837,6 @@
    "at": "2026-12-03T14:00:18Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "at": "2026-12-03T14:00:00.000Z",
-   "src": "OpenAI",
-   "kind": "Lab blog"
   }
  ],
  "discussions": [
@@ -823,8 +845,8 @@
    "t": "Laravel for COBOL",
    "url": "https://news.ycombinator.com/item?id=50748433",
    "link": "https://github.com/pihedy/laravel-cobol",
-   "up": 185,
-   "com": 65,
+   "up": 202,
+   "com": 82,
    "at": "2026-12-03T16:37:44.000Z"
   },
   {
@@ -832,8 +854,8 @@
    "t": "Introducing MiniMax M4",
    "url": "https://news.ycombinator.com/item?id=50747624",
    "link": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "up": 202,
-   "com": 63,
+   "up": 218,
+   "com": 70,
    "at": "2026-12-03T15:52:34.000Z"
   },
   {
@@ -841,8 +863,8 @@
    "t": "Anatomy of an AI Kill Chain",
    "url": "https://news.ycombinator.com/item?id=50742477",
    "link": "https://ai-killchain.airwars.org",
-   "up": 483,
-   "com": 347,
+   "up": 493,
+   "com": 353,
    "at": "2026-12-03T08:18:38.000Z"
   },
   {
@@ -850,8 +872,8 @@
    "t": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "url": "https://news.ycombinator.com/item?id=50736464",
    "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "up": 971,
-   "com": 218,
+   "up": 973,
+   "com": 219,
    "at": "2026-12-02T21:26:00.000Z"
   },
   {
@@ -859,7 +881,7 @@
    "t": "Anthropic and OpenAI should release their secret internal models",
    "url": "https://news.ycombinator.com/item?id=50735572",
    "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "up": 828,
+   "up": 832,
    "com": 543,
    "at": "2026-12-02T20:28:54.000Z"
   },
@@ -868,8 +890,8 @@
    "t": "Joint statement on transition to post-quantum cryptography",
    "url": "https://news.ycombinator.com/item?id=50740554",
    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-   "up": 449,
-   "com": 411,
+   "up": 450,
+   "com": 414,
    "at": "2026-12-03T03:58:00.000Z"
   }
  ]
