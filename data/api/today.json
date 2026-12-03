@@ -5,16 +5,33 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-03T00:01:11.402Z"
+  "updated": "2026-12-03T00:30:54.788Z"
  },
  "pulse": {
-  "trending": 76,
+  "trending": 77,
   "accelerating": 0,
   "newModels": 9,
-  "discussions": 32,
-  "stars": 1083
+  "discussions": 42,
+  "stars": 2538
  },
  "rising": [
+  {
+   "name": "forma",
+   "owner": "wrong-nebula",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 99,
+   "grow": null,
+   "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "meta": [
+    "★ 732",
+    "~1,464 in 24h",
+    "Created 6h ago"
+   ],
+   "at": "2026-12-02T18:09:07Z",
+   "breakout": null,
+   "url": "https://github.com/wrong-nebula/forma"
+  },
   {
    "name": "uncensored-nsfw-ai-zh",
    "owner": "paipiange",
@@ -24,8 +41,8 @@
    "grow": null,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 812",
-    "~537 in 24h",
+    "★ 816",
+    "~533 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -37,12 +54,12 @@
    "owner": "gary23w",
    "src": "gh",
    "cat": "Agents",
-   "score": 92,
+   "score": 91,
    "grow": 3,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 4,088",
-    "+406 in 24h",
+    "★ 4,094",
+    "+399 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -90,8 +107,8 @@
    "grow": 0,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,771",
-    "+16 in 24h",
+    "★ 1,772",
+    "+18 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -162,22 +179,6 @@
    ],
    "at": "2026-12-01T08:01:00Z",
    "breakout": null
-  },
-  {
-   "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
-   "owner": "ISTA-DASLab",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 84,
-   "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 459",
-   "meta": [
-    "230K downloads",
-    "Released 6 days ago"
-   ],
-   "at": "2026-11-26T13:01:01.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
   }
  ],
  "breakouts": [
@@ -220,20 +221,20 @@
      "url": "https://news.ycombinator.com/item?id=50732125"
     },
     {
-     "src": "Techmeme",
-     "t": "Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half",
-     "url": "https://www.techmeme.com/261202/p30#a261202p30"
+     "src": "YouTube",
+     "t": "Gemini 4 Helium, Google RSI CONFIRMED, Claude Opus & Haiku 5.6, Grok 5, Step 5! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=IEnJLQ6KbR8"
     }
    ],
    "buzz": 2,
    "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "uncensored-nsfw-ai-zh",
-   "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+   "name": "forma",
+   "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 537,
-   "useLabel": "~537 stars/day",
+   "use": 1464,
+   "useLabel": "~1,464 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -346,11 +347,22 @@
  ],
  "github": [
   {
-   "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 812,
-   "d24": 537,
+   "repo": "wrong-nebula/forma",
+   "stars": 732,
+   "d24": 1464,
    "est": true,
-   "forks": 178,
+   "forks": 56,
+   "contrib": null,
+   "score": 99,
+   "cat": "Agents",
+   "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+  },
+  {
+   "repo": "paipiange/uncensored-nsfw-ai-zh",
+   "stars": 816,
+   "d24": 533,
+   "est": true,
+   "forks": 181,
    "contrib": null,
    "score": 94,
    "cat": "Tools",
@@ -358,12 +370,12 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 4088,
-   "d24": 406,
+   "stars": 4094,
+   "d24": 399,
    "est": false,
    "forks": 394,
    "contrib": 13,
-   "score": 92,
+   "score": 91,
    "cat": "Agents",
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
   },
@@ -374,14 +386,14 @@
    "est": true,
    "forks": 150,
    "contrib": null,
-   "score": 77,
+   "score": 76,
    "cat": "Agents",
    "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP."
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1771,
-   "d24": 16,
+   "stars": 1772,
+   "d24": 18,
    "est": false,
    "forks": 225,
    "contrib": null,
@@ -400,7 +412,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Coding",
-   "likes": 1593
+   "likes": 1598
   },
   {
    "name": "Unlimited-SVG",
@@ -411,7 +423,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 1327
+   "likes": 1329
   },
   {
    "name": "Inkling-2-Mini",
@@ -422,7 +434,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Vision",
-   "likes": 3890
+   "likes": 3891
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -434,7 +446,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Agents",
-   "likes": 1073
+   "likes": 1076
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -709,6 +721,27 @@
  },
  "headlines": [
   {
+   "t": "Rep. Brian Mast says Nvidia General Counsel Tim Teter's testimony \"absolutely\" contradicted what House committee leaders heard from Jensen Huang a day earlier",
+   "url": "https://www.techmeme.com/261202/p45#a261202p45",
+   "at": "2026-12-03T00:30:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Build, formerly Cursor; OpenAI said in August it planned to stop providing models to Cursor",
+   "url": "https://www.techmeme.com/261202/p44#a261202p44",
+   "at": "2026-12-03T00:25:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "AI labs should be required to publicly deploy models for 90+ days before using them for RSI; a model too dangerous for the public is too dangerous for RSI",
+   "url": "https://www.techmeme.com/261202/p43#a261202p43",
+   "at": "2026-12-03T00:15:02.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Narrative, which builds AI agents to help banks handle compliance reviews, comes out of stealth with $30M in funding, including a $25M Series A led by Threshold",
    "url": "https://www.techmeme.com/261202/p42#a261202p42",
    "at": "2026-12-02T23:40:01.000Z",
@@ -751,6 +784,13 @@
    "kind": "Lab blog"
   },
   {
+   "t": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "at": "2026-12-02T20:00:00.000Z",
+   "src": "OpenAI",
+   "kind": "Lab blog"
+  },
+  {
    "t": "Sources: Meta nears deals, each potentially worth tens of billions, to lease ~375MW of TPUs from Google-Blackstone JV Crux AI and for Google Cloud capacity",
    "url": "https://www.techmeme.com/261202/p35#a261202p35",
    "at": "2026-12-02T19:40:01.000Z",
@@ -768,27 +808,6 @@
    "t": "NSA, CISA, and ONCD say US AI companies disclosed discoveries that impact some cryptography in use, but those do not pose \"an immediate and widespread threat\"",
    "url": "https://www.techmeme.com/261202/p33#a261202p33",
    "at": "2026-12-02T19:00:42.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half",
-   "url": "https://www.techmeme.com/261202/p30#a261202p30",
-   "at": "2026-12-02T17:25:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "The US Senate Banking Committee says Commerce Secretary Howard Lutnick will testify behind closed doors on Nvidia chip exports on December 17",
-   "url": "https://www.techmeme.com/261202/p29#a261202p29",
-   "at": "2026-12-02T17:05:29.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Sources: Chinese companies consider clustering US export-compliant Nvidia desktop GPUs like the RTX Pro 5500 for AI training, as a fallback amid US export rules",
-   "url": "https://www.techmeme.com/261202/p28#a261202p28",
-   "at": "2026-12-02T17:00:15.000Z",
    "src": "Techmeme",
    "kind": "News"
   },
@@ -812,13 +831,6 @@
    "at": "2026-12-02T15:06:47.000Z",
    "src": "Hugging Face",
    "kind": "Lab blog"
-  },
-  {
-   "t": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
-   "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
-   "at": "2026-12-02T15:00:34Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -827,8 +839,8 @@
    "t": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "url": "https://news.ycombinator.com/item?id=50736464",
    "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "up": 327,
-   "com": 70,
+   "up": 370,
+   "com": 87,
    "at": "2026-12-02T21:26:00.000Z"
   },
   {
@@ -836,45 +848,45 @@
    "t": "Anthropic and OpenAI should release their secret internal models",
    "url": "https://news.ycombinator.com/item?id=50735572",
    "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "up": 437,
-   "com": 262,
+   "up": 465,
+   "com": 303,
    "at": "2026-12-02T20:28:54.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Objections to \"AI\"",
-   "url": "https://news.ycombinator.com/item?id=50729515",
-   "link": "https://eugenrochko.com/robots",
-   "up": 464,
-   "com": 678,
-   "at": "2026-12-02T14:34:39.000Z"
   },
   {
    "src": "Hacker News",
    "t": "The end of freelance web development",
    "url": "https://news.ycombinator.com/item?id=50732864",
    "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "up": 292,
-   "com": 262,
+   "up": 312,
+   "com": 274,
    "at": "2026-12-02T18:00:41.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Objections to \"AI\"",
+   "url": "https://news.ycombinator.com/item?id=50729515",
+   "link": "https://eugenrochko.com/robots",
+   "up": 466,
+   "com": 678,
+   "at": "2026-12-02T14:34:39.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Amber Eye: a Slay the Spire engine approaching top-level play",
+   "url": "https://news.ycombinator.com/item?id=50733552",
+   "link": "https://8e9f.github.io/amber_eye/",
+   "up": 166,
+   "com": 81,
+   "at": "2026-12-02T18:38:35.000Z"
   },
   {
    "src": "Hacker News",
    "t": "The bitter lesson ate your AI factory",
    "url": "https://news.ycombinator.com/item?id=50727922",
    "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-   "up": 334,
+   "up": 336,
    "com": 264,
    "at": "2026-12-02T11:52:13.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-   "url": "https://news.ycombinator.com/item?id=50729675",
-   "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-   "up": 192,
-   "com": 198,
-   "at": "2026-12-02T14:48:05.000Z"
   }
  ]
 }
