@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-03T01:01:03.088Z"
+  "updated": "2026-12-03T01:30:52.125Z"
  },
  "pulse": {
   "trending": 77,
   "accelerating": 0,
   "newModels": 9,
   "discussions": 42,
-  "stars": 2744
+  "stars": 2898
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 827",
-    "~1,654 in 24h",
+    "★ 905",
+    "~1,810 in 24h",
     "Created 7h ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 835",
-    "~538 in 24h",
+    "★ 850",
+    "~540 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -58,8 +58,8 @@
    "grow": 4,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 4,104",
-    "+404 in 24h",
+    "★ 4,109",
+    "+395 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -104,11 +104,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 87,
-   "grow": 0,
+   "grow": 1,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,774",
-    "+24 in 24h",
+    "★ 1,776",
+    "+29 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -148,20 +148,20 @@
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
   },
   {
-   "name": "Kandinsky-ImageSR-2.0",
-   "owner": "kandinskylab",
-   "src": "hf",
-   "cat": "Vision",
+   "name": "On Evaluating User Simulators for Interactive Agents",
+   "owner": "Paper",
+   "src": "paper",
+   "url": "https://huggingface.co/papers/2611.24892",
+   "cat": "Research",
    "score": 85,
-   "grow": 0,
-   "desc": "Vision on Hugging Face · open source · ♥ 560",
+   "grow": null,
+   "desc": "User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored.",
    "meta": [
-    "5.5K downloads",
-    "Released 9 days ago"
+    "▲ 12 upvotes",
+    "Hugging Face Papers"
    ],
-   "at": "2026-11-24T08:51:19.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+   "at": "2026-11-17T19:00:00.000Z",
+   "breakout": null
   },
   {
    "name": "Obvious",
@@ -181,38 +181,14 @@
    "breakout": null
   }
  ],
- "breakouts": [
-  {
-   "key": "amazon ergo",
-   "label": "Amazon Ergo",
-   "n": 3,
-   "sources": [
-    {
-     "src": "Product Hunt",
-     "t": "Amazon Ergo",
-     "url": "https://www.producthunt.com/products/amazon-ergo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
-    },
-    {
-     "src": "DEV",
-     "t": "Amazon Ergo: open-weights model, benchmarks, price and license",
-     "url": "https://dev.to/axrisi/amazon-ergo-open-weights-model-benchmarks-price-and-license-dj4"
-    },
-    {
-     "src": "YouTube",
-     "t": "8 NEW Gemini Models Incoming, Amazon Ergo is INSANE, Claude Sonnet 5.6 & OpenAI in Trouble?! AI NEWS",
-     "url": "https://www.youtube.com/watch?v=qDBTP5VFO9o"
-    }
-   ],
-   "since": "2026-12-02T22:30:57.165Z"
-  }
- ],
+ "breakouts": [],
  "hype": [
   {
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 1654,
-   "useLabel": "~1,654 stars/day",
+   "use": 1810,
+   "useLabel": "~1,810 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -242,6 +218,16 @@
   }
  ],
  "receipts": [
+  {
+   "name": "alesha-pro/llm.asm",
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "kind": "stars",
+   "first": "2026-11-26T15:30:57.957Z",
+   "firstV": 1162,
+   "m": 5000,
+   "at": "2026-12-03T01:30:52.125Z",
+   "lead": 153.99838
+  },
   {
    "name": "Ashmotv/H3-Style-Transfer-LoRA",
    "url": "https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA",
@@ -311,25 +297,15 @@
    "m": 10000,
    "at": "2026-11-30T11:01:18.066Z",
    "lead": 113.00310416666666
-  },
-  {
-   "name": "EL4CTEO/fast-anything",
-   "url": "https://github.com/EL4CTEO/fast-anything",
-   "kind": "stars",
-   "first": "2026-11-22T17:03:04.886Z",
-   "firstV": 1414,
-   "m": 5000,
-   "at": "2026-11-30T09:01:12.086Z",
-   "lead": 183.96866666666668
   }
  ],
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 827,
-   "d24": 1654,
+   "stars": 905,
+   "d24": 1810,
    "est": true,
-   "forks": 63,
+   "forks": 65,
    "contrib": null,
    "score": 99,
    "cat": "Agents",
@@ -337,10 +313,10 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 835,
-   "d24": 538,
+   "stars": 850,
+   "d24": 540,
    "est": true,
-   "forks": 186,
+   "forks": 187,
    "contrib": null,
    "score": 94,
    "cat": "Tools",
@@ -348,10 +324,10 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 4104,
-   "d24": 404,
+   "stars": 4109,
+   "d24": 395,
    "est": false,
-   "forks": 396,
+   "forks": 397,
    "contrib": 13,
    "score": 91,
    "cat": "Agents",
@@ -359,7 +335,7 @@
   },
   {
    "repo": "sherwinvishesh/clara",
-   "stars": 752,
+   "stars": 753,
    "d24": 124,
    "est": true,
    "forks": 150,
@@ -370,8 +346,8 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1774,
-   "d24": 24,
+   "stars": 1776,
+   "d24": 29,
    "est": false,
    "forks": 225,
    "contrib": null,
@@ -390,7 +366,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Coding",
-   "likes": 1608
+   "likes": 1622
   },
   {
    "name": "Unlimited-SVG",
@@ -401,7 +377,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 1336
+   "likes": 1342
   },
   {
    "name": "Inkling-2-Mini",
@@ -412,7 +388,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Vision",
-   "likes": 3894
+   "likes": 3895
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -424,7 +400,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Agents",
-   "likes": 1078
+   "likes": 1080
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -433,9 +409,9 @@
    "at": "2026-11-24T08:51:19.000Z",
    "dl": 5452,
    "grow": 0,
-   "score": 85,
+   "score": 84,
    "cat": "Vision",
-   "likes": 560
+   "likes": 561
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -835,8 +811,8 @@
    "t": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "url": "https://news.ycombinator.com/item?id=50736464",
    "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "up": 403,
-   "com": 93,
+   "up": 441,
+   "com": 100,
    "at": "2026-12-02T21:26:00.000Z"
   },
   {
@@ -844,8 +820,8 @@
    "t": "Anthropic and OpenAI should release their secret internal models",
    "url": "https://news.ycombinator.com/item?id=50735572",
    "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "up": 494,
-   "com": 318,
+   "up": 519,
+   "com": 340,
    "at": "2026-12-02T20:28:54.000Z"
   },
   {
@@ -853,8 +829,8 @@
    "t": "The end of freelance web development",
    "url": "https://news.ycombinator.com/item?id=50732864",
    "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "up": 322,
-   "com": 291,
+   "up": 341,
+   "com": 301,
    "at": "2026-12-02T18:00:41.000Z"
   },
   {
@@ -862,8 +838,8 @@
    "t": "Objections to \"AI\"",
    "url": "https://news.ycombinator.com/item?id=50729515",
    "link": "https://eugenrochko.com/robots",
-   "up": 466,
-   "com": 682,
+   "up": 467,
+   "com": 683,
    "at": "2026-12-02T14:34:39.000Z"
   },
   {
@@ -871,8 +847,8 @@
    "t": "Amber Eye: a Slay the Spire engine approaching top-level play",
    "url": "https://news.ycombinator.com/item?id=50733552",
    "link": "https://8e9f.github.io/amber_eye/",
-   "up": 171,
-   "com": 83,
+   "up": 179,
+   "com": 85,
    "at": "2026-12-02T18:38:35.000Z"
   },
   {
@@ -880,8 +856,8 @@
    "t": "The bitter lesson ate your AI factory",
    "url": "https://news.ycombinator.com/item?id=50727922",
    "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-   "up": 336,
-   "com": 264,
+   "up": 341,
+   "com": 269,
    "at": "2026-12-02T11:52:13.000Z"
   }
  ]
