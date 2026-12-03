@@ -5,16 +5,33 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-02T23:30:51.770Z"
+  "updated": "2026-12-03T00:01:11.402Z"
  },
  "pulse": {
-  "trending": 74,
+  "trending": 76,
   "accelerating": 0,
   "newModels": 9,
-  "discussions": 43,
-  "stars": 691
+  "discussions": 32,
+  "stars": 1083
  },
  "rising": [
+  {
+   "name": "uncensored-nsfw-ai-zh",
+   "owner": "paipiange",
+   "src": "gh",
+   "cat": "Tools",
+   "score": 94,
+   "grow": null,
+   "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+   "meta": [
+    "★ 812",
+    "~537 in 24h",
+    "Created 2 days ago"
+   ],
+   "at": "2026-12-01T11:45:03Z",
+   "breakout": null,
+   "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+  },
   {
    "name": "f-ck_data_brokers",
    "owner": "gary23w",
@@ -24,8 +41,8 @@
    "grow": 3,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 4,080",
-    "+408 in 24h",
+    "★ 4,088",
+    "+406 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -70,11 +87,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 87,
-   "grow": null,
+   "grow": 0,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,770",
-    "~283 in 24h",
+    "★ 1,771",
+    "+16 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -120,7 +137,7 @@
    "cat": "Vision",
    "score": 85,
    "grow": 0,
-   "desc": "Vision on Hugging Face · open source · ♥ 559",
+   "desc": "Vision on Hugging Face · open source · ♥ 560",
    "meta": [
     "5.5K downloads",
     "Released 9 days ago"
@@ -153,7 +170,7 @@
    "cat": "Infrastructure",
    "score": 84,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 458",
+   "desc": "Model on Hugging Face · open source · ♥ 459",
    "meta": [
     "230K downloads",
     "Released 6 days ago"
@@ -161,25 +178,33 @@
    "at": "2026-11-26T13:01:01.000Z",
    "breakout": null,
    "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
-  },
-  {
-   "name": "Sulphur-3",
-   "owner": "SulphurAI",
-   "src": "hf",
-   "cat": "Tools",
-   "score": 83,
-   "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 1.3K",
-   "meta": [
-    "1.1M downloads",
-    "Released 32 days ago"
-   ],
-   "at": "2026-10-31T20:31:01.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/SulphurAI/Sulphur-3"
   }
  ],
- "breakouts": [],
+ "breakouts": [
+  {
+   "key": "amazon ergo",
+   "label": "Amazon Ergo",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Product Hunt",
+     "t": "Amazon Ergo",
+     "url": "https://www.producthunt.com/products/amazon-ergo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+    },
+    {
+     "src": "DEV",
+     "t": "Amazon Ergo: open-weights model, benchmarks, price and license",
+     "url": "https://dev.to/axrisi/amazon-ergo-open-weights-model-benchmarks-price-and-license-dj4"
+    },
+    {
+     "src": "YouTube",
+     "t": "8 NEW Gemini Models Incoming, Amazon Ergo is INSANE, Claude Sonnet 5.6 & OpenAI in Trouble?! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=qDBTP5VFO9o"
+    }
+   ],
+   "since": "2026-12-02T22:30:57.165Z"
+  }
+ ],
  "hype": [
   {
    "name": "Gemini 4",
@@ -204,11 +229,11 @@
    "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "f-ck_data_brokers",
-   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "name": "uncensored-nsfw-ai-zh",
+   "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
    "from": "GitHub",
-   "use": 408,
-   "useLabel": "+408 stars/day",
+   "use": 537,
+   "useLabel": "~537 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -321,22 +346,44 @@
  ],
  "github": [
   {
+   "repo": "paipiange/uncensored-nsfw-ai-zh",
+   "stars": 812,
+   "d24": 537,
+   "est": true,
+   "forks": 178,
+   "contrib": null,
+   "score": 94,
+   "cat": "Tools",
+   "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
+  },
+  {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 4080,
-   "d24": 408,
+   "stars": 4088,
+   "d24": 406,
    "est": false,
-   "forks": 393,
+   "forks": 394,
    "contrib": 13,
    "score": 92,
    "cat": "Agents",
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
   },
   {
-   "repo": "sol1560/Captae",
-   "stars": 1770,
-   "d24": 283,
+   "repo": "sherwinvishesh/clara",
+   "stars": 748,
+   "d24": 124,
    "est": true,
-   "forks": 224,
+   "forks": 150,
+   "contrib": null,
+   "score": 77,
+   "cat": "Agents",
+   "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP."
+  },
+  {
+   "repo": "sol1560/Captae",
+   "stars": 1771,
+   "d24": 16,
+   "est": false,
+   "forks": 225,
    "contrib": null,
    "score": 87,
    "cat": "Agents",
@@ -353,7 +400,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Coding",
-   "likes": 1583
+   "likes": 1593
   },
   {
    "name": "Unlimited-SVG",
@@ -364,7 +411,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 1323
+   "likes": 1327
   },
   {
    "name": "Inkling-2-Mini",
@@ -375,7 +422,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Vision",
-   "likes": 3889
+   "likes": 3890
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -398,7 +445,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Vision",
-   "likes": 559
+   "likes": 560
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -409,7 +456,7 @@
    "grow": null,
    "score": 84,
    "cat": "Infrastructure",
-   "likes": 458
+   "likes": 459
   }
  ],
  "free": [
@@ -645,6 +692,13 @@
   "since": "2026-10-01T17:48:04.617Z",
   "events": [
    {
+    "type": "removed",
+    "name": "Flint",
+    "prov": "OpenRouter",
+    "url": "https://openrouter.ai/recursive/flint-v1.0:free",
+    "at": "2026-12-03T00:01:11.402Z"
+   },
+   {
     "type": "added",
     "name": "Flint 1.1",
     "prov": "OpenRouter",
@@ -654,6 +708,13 @@
   ]
  },
  "headlines": [
+  {
+   "t": "Narrative, which builds AI agents to help banks handle compliance reviews, comes out of stealth with $30M in funding, including a $25M Series A led by Threshold",
+   "url": "https://www.techmeme.com/261202/p42#a261202p42",
+   "at": "2026-12-02T23:40:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
   {
    "t": "Ministers announce CCTV camera trial in nurseries in England ",
    "url": "https://www.theguardian.com/education/2026/dec/02/ministers-announce-cctv-camera-trial-surveillance-nurseries-england",
@@ -732,13 +793,6 @@
    "kind": "News"
   },
   {
-   "t": "Meta expands AI labeling requirements to include AI-generated photorealistic images and bans \"unlabeled realistic AI content\" from appearing in recommendations",
-   "url": "https://www.techmeme.com/261202/p27#a261202p27",
-   "at": "2026-12-02T16:25:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
    "url": "https://huggingface.co/blog/allenai/molmoweb2",
    "at": "2026-12-02T15:59:23.000Z",
@@ -773,8 +827,8 @@
    "t": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "url": "https://news.ycombinator.com/item?id=50736464",
    "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "up": 286,
-   "com": 56,
+   "up": 327,
+   "com": 70,
    "at": "2026-12-02T21:26:00.000Z"
   },
   {
@@ -782,8 +836,8 @@
    "t": "Anthropic and OpenAI should release their secret internal models",
    "url": "https://news.ycombinator.com/item?id=50735572",
    "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "up": 396,
-   "com": 220,
+   "up": 437,
+   "com": 262,
    "at": "2026-12-02T20:28:54.000Z"
   },
   {
@@ -792,7 +846,7 @@
    "url": "https://news.ycombinator.com/item?id=50729515",
    "link": "https://eugenrochko.com/robots",
    "up": 464,
-   "com": 675,
+   "com": 678,
    "at": "2026-12-02T14:34:39.000Z"
   },
   {
@@ -800,27 +854,27 @@
    "t": "The end of freelance web development",
    "url": "https://news.ycombinator.com/item?id=50732864",
    "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "up": 275,
-   "com": 243,
+   "up": 292,
+   "com": 262,
    "at": "2026-12-02T18:00:41.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Amber Eye: a Slay the Spire engine approaching top-level play",
-   "url": "https://news.ycombinator.com/item?id=50733552",
-   "link": "https://8e9f.github.io/amber_eye/",
-   "up": 150,
-   "com": 79,
-   "at": "2026-12-02T18:38:35.000Z"
+   "t": "The bitter lesson ate your AI factory",
+   "url": "https://news.ycombinator.com/item?id=50727922",
+   "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+   "up": 334,
+   "com": 264,
+   "at": "2026-12-02T11:52:13.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Zig gets improved float parser/formatter",
-   "url": "https://news.ycombinator.com/item?id=50733624",
-   "link": "https://codeberg.org/ziglang/zig/pulls/37793",
-   "up": 141,
-   "com": 33,
-   "at": "2026-12-02T18:42:21.000Z"
+   "t": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+   "url": "https://news.ycombinator.com/item?id=50729675",
+   "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "up": 192,
+   "com": 198,
+   "at": "2026-12-02T14:48:05.000Z"
   }
  ]
 }
