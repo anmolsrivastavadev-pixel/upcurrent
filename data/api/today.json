@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-03T05:01:04.688Z"
+  "updated": "2026-12-03T05:31:09.940Z"
  },
  "pulse": {
   "trending": 77,
   "accelerating": 0,
   "newModels": 10,
-  "discussions": 42,
-  "stars": 4167
+  "discussions": 43,
+  "stars": 4337
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 1,540",
-    "~3,080 in 24h",
+    "★ 1,627",
+    "~3,254 in 24h",
     "Created 11h ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 926",
-    "~539 in 24h",
+    "★ 939",
+    "~540 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -74,8 +74,8 @@
    "grow": 5,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 4,161",
-    "+384 in 24h",
+    "★ 4,166",
+    "+378 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -123,9 +123,9 @@
    "grow": 1,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,786",
-    "+41 in 24h",
-    "Created 6 days ago"
+    "★ 1,787",
+    "+42 in 24h",
+    "Created 7 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
    "breakout": null,
@@ -173,14 +173,38 @@
    "grow": null,
    "desc": "Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Models (UMMs) remains challenging.",
    "meta": [
-    "▲ 32 upvotes",
+    "▲ 38 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-12-01T19:00:00.000Z",
    "breakout": null
   }
  ],
- "breakouts": [],
+ "breakouts": [
+  {
+   "key": "gemini 4",
+   "label": "Gemini 4",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Hacker News",
+     "t": "Gemini 4 Live and Gemini 4 Live Translate",
+     "url": "https://news.ycombinator.com/item?id=50732125"
+    },
+    {
+     "src": "Techmeme",
+     "t": "Sources: Chinese AI companies rush to distill Google's Gemini 4 Carbon and Neon after Anthropic and OpenAI crackdowns; Google is banning suspicious accounts",
+     "url": "https://www.techmeme.com/261202/p47#a261202p47"
+    },
+    {
+     "src": "YouTube",
+     "t": "Gemini 4 Helium, Google RSI CONFIRMED, Claude Opus & Haiku 5.6, Grok 5, Step 5! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=IEnJLQ6KbR8"
+    }
+   ],
+   "since": "2026-10-01T18:14:41.538Z"
+  }
+ ],
  "hype": [
   {
    "name": "Gemini 4",
@@ -199,17 +223,22 @@
      "src": "Techmeme",
      "t": "Sources: Chinese AI companies rush to distill Google's Gemini 4 Carbon and Neon after Anthropic and OpenAI crackdowns; Google is banning suspicious accounts",
      "url": "https://www.techmeme.com/261202/p47#a261202p47"
+    },
+    {
+     "src": "YouTube",
+     "t": "Gemini 4 Helium, Google RSI CONFIRMED, Claude Opus & Haiku 5.6, Grok 5, Step 5! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=IEnJLQ6KbR8"
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "verdict": "Talk only, no public usage numbers"
   },
   {
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 3080,
-   "useLabel": "~3,080 stars/day",
+   "use": 3254,
+   "useLabel": "~3,254 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -323,10 +352,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 1540,
-   "d24": 3080,
+   "stars": 1627,
+   "d24": 3254,
    "est": true,
-   "forks": 120,
+   "forks": 125,
    "contrib": null,
    "score": 99,
    "cat": "Agents",
@@ -334,10 +363,10 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 926,
-   "d24": 539,
+   "stars": 939,
+   "d24": 540,
    "est": true,
-   "forks": 198,
+   "forks": 200,
    "contrib": null,
    "score": 93,
    "cat": "Tools",
@@ -345,8 +374,8 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 4161,
-   "d24": 384,
+   "stars": 4166,
+   "d24": 378,
    "est": false,
    "forks": 402,
    "contrib": 13,
@@ -356,7 +385,7 @@
   },
   {
    "repo": "sherwinvishesh/clara",
-   "stars": 766,
+   "stars": 767,
    "d24": 123,
    "est": true,
    "forks": 151,
@@ -367,8 +396,8 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1786,
-   "d24": 41,
+   "stars": 1787,
+   "d24": 42,
    "est": false,
    "forks": 225,
    "contrib": null,
@@ -387,7 +416,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Coding",
-   "likes": 1692
+   "likes": 1702
   },
   {
    "name": "Unlimited-SVG",
@@ -398,7 +427,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Vision",
-   "likes": 1385
+   "likes": 1390
   },
   {
    "name": "Inkling-2-Mini",
@@ -409,7 +438,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Vision",
-   "likes": 3916
+   "likes": 3918
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -443,7 +472,7 @@
    "grow": 0,
    "score": 84,
    "cat": "Vision",
-   "likes": 569
+   "likes": 570
   }
  ],
  "free": [
@@ -733,6 +762,27 @@
  },
  "headlines": [
   {
+   "t": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "at": "2026-12-03T05:01:31.000Z",
+   "src": "Hugging Face",
+   "kind": "Lab blog"
+  },
+  {
+   "t": "A profile of Meta President Dina Powell McCormick, who helped Zuckerberg win Trump's favor but now faces congressional scrutiny of Meta's spending and AI plans",
+   "url": "https://www.techmeme.com/261203/p1#a261203p1",
+   "at": "2026-12-03T05:00:55.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "AI boom in Europe could create as much annual pollution as Belgium",
+   "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
+   "at": "2026-12-03T05:00:44Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Meta updates its Facebook Dating platform by adding quizzes and more to help its AI make better matches and allowing users to directly import Instagram photos",
    "url": "https://www.techmeme.com/261202/p53#a261202p53",
    "at": "2026-12-03T04:40:02.000Z",
@@ -822,27 +872,6 @@
    "at": "2026-12-02T21:58:18.000Z",
    "src": "NVIDIA",
    "kind": "Lab blog"
-  },
-  {
-   "t": "Let me be clear: AI is a national emergency | Bernie Sanders",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
-   "at": "2026-12-02T21:29:49Z",
-   "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
-   "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
-   "at": "2026-12-02T20:01:10Z",
-   "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "The demand for frontier intelligence",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "at": "2026-12-02T20:00:00.000Z",
-   "src": "OpenAI",
-   "kind": "Lab blog"
   }
  ],
  "discussions": [
@@ -851,8 +880,8 @@
    "t": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "url": "https://news.ycombinator.com/item?id=50736464",
    "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "up": 581,
-   "com": 139,
+   "up": 602,
+   "com": 143,
    "at": "2026-12-02T21:26:00.000Z"
   },
   {
@@ -860,8 +889,8 @@
    "t": "Anthropic and OpenAI should release their secret internal models",
    "url": "https://news.ycombinator.com/item?id=50735572",
    "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "up": 630,
-   "com": 405,
+   "up": 640,
+   "com": 411,
    "at": "2026-12-02T20:28:54.000Z"
   },
   {
@@ -869,8 +898,8 @@
    "t": "Joint statement on transition to post-quantum cryptography",
    "url": "https://news.ycombinator.com/item?id=50740554",
    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-   "up": 45,
-   "com": 18,
+   "up": 103,
+   "com": 47,
    "at": "2026-12-03T03:58:00.000Z"
   },
   {
@@ -878,8 +907,8 @@
    "t": "The end of freelance web development",
    "url": "https://news.ycombinator.com/item?id=50732864",
    "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "up": 420,
-   "com": 370,
+   "up": 429,
+   "com": 376,
    "at": "2026-12-02T18:00:41.000Z"
   },
   {
@@ -887,18 +916,18 @@
    "t": "Objections to \"AI\"",
    "url": "https://news.ycombinator.com/item?id=50729515",
    "link": "https://eugenrochko.com/robots",
-   "up": 473,
-   "com": 689,
+   "up": 475,
+   "com": 690,
    "at": "2026-12-02T14:34:39.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "The bitter lesson ate your AI factory",
-   "url": "https://news.ycombinator.com/item?id=50727922",
-   "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-   "up": 356,
-   "com": 276,
-   "at": "2026-12-02T11:52:13.000Z"
+   "t": "Agent Harnesses Need Their eBPF",
+   "url": "https://news.ycombinator.com/item?id=50740535",
+   "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+   "up": 35,
+   "com": 7,
+   "at": "2026-12-03T03:55:54.000Z"
   }
  ]
 }
