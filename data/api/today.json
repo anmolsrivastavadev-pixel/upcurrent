@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-03T07:01:07.827Z"
+  "updated": "2026-12-03T07:31:06.931Z"
  },
  "pulse": {
   "trending": 77,
   "accelerating": 1,
   "newModels": 10,
-  "discussions": 41,
-  "stars": 5369
+  "discussions": 45,
+  "stars": 5389
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 98,
-   "grow": 160,
+   "grow": 173,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 1,904",
-    "+4,325 in 24h",
+    "★ 1,998",
+    "+4,338 in 24h",
     "Created 13h ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 93,
-   "grow": 19,
+   "grow": 20,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 968",
-    "+535 in 24h",
+    "★ 977",
+    "+528 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -74,8 +74,8 @@
    "grow": 6,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 4,182",
-    "+366 in 24h",
+    "★ 4,187",
+    "+362 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -120,11 +120,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 86,
-   "grow": 1,
+   "grow": 2,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,791",
-    "+44 in 24h",
+    "★ 1,796",
+    "+52 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -164,16 +164,16 @@
    "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
   },
   {
-   "name": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+   "name": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
    "owner": "Paper",
    "src": "paper",
-   "url": "https://huggingface.co/papers/2612.04169",
+   "url": "https://huggingface.co/papers/2612.04349",
    "cat": "Research",
    "score": 85,
    "grow": null,
-   "desc": "Video generative models promise driving simulators that can render arbitrary traffic scenarios, but this requires both precise control over the scene and consistency across long rollouts.",
+   "desc": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs).",
    "meta": [
-    "▲ 34 upvotes",
+    "▲ 40 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-12-01T19:00:00.000Z",
@@ -237,8 +237,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 4325,
-   "useLabel": "+4,325 stars/day",
+   "use": 4338,
+   "useLabel": "+4,338 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -268,6 +268,16 @@
   }
  ],
  "receipts": [
+  {
+   "name": "chanke17/KuroCat",
+   "url": "https://github.com/chanke17/KuroCat",
+   "kind": "stars",
+   "first": "2026-11-30T07:01:03.958Z",
+   "firstV": 886,
+   "m": 1000,
+   "at": "2026-12-03T07:31:06.931Z",
+   "lead": 72.50082583333334
+  },
   {
    "name": "nexu-io/opengame",
    "url": "https://github.com/nexu-io/opengame",
@@ -337,25 +347,15 @@
    "m": 1000,
    "at": "2026-12-01T16:31:03.548Z",
    "lead": 16.497188055555554
-  },
-  {
-   "name": "SulphurAI/Sulphur-3",
-   "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-   "kind": "downloads",
-   "first": "2026-11-21T21:30:52.449Z",
-   "firstV": 1186,
-   "m": 1000000,
-   "at": "2026-12-01T11:01:08.282Z",
-   "lead": 229.50439805555555
   }
  ],
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 1904,
-   "d24": 4325,
+   "stars": 1998,
+   "d24": 4338,
    "est": false,
-   "forks": 153,
+   "forks": 159,
    "contrib": null,
    "score": 98,
    "cat": "Agents",
@@ -363,10 +363,10 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 968,
-   "d24": 535,
+   "stars": 977,
+   "d24": 528,
    "est": false,
-   "forks": 202,
+   "forks": 209,
    "contrib": null,
    "score": 93,
    "cat": "Tools",
@@ -374,8 +374,8 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 4182,
-   "d24": 366,
+   "stars": 4187,
+   "d24": 362,
    "est": false,
    "forks": 404,
    "contrib": 13,
@@ -385,8 +385,8 @@
   },
   {
    "repo": "sherwinvishesh/clara",
-   "stars": 777,
-   "d24": 99,
+   "stars": 782,
+   "d24": 109,
    "est": false,
    "forks": 151,
    "contrib": null,
@@ -396,8 +396,8 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1791,
-   "d24": 44,
+   "stars": 1796,
+   "d24": 52,
    "est": false,
    "forks": 226,
    "contrib": null,
@@ -416,7 +416,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Coding",
-   "likes": 1737
+   "likes": 1744
   },
   {
    "name": "Unlimited-SVG",
@@ -427,7 +427,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Vision",
-   "likes": 1409
+   "likes": 1413
   },
   {
    "name": "Inkling-2-Mini",
@@ -438,7 +438,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Vision",
-   "likes": 3926
+   "likes": 3933
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -762,6 +762,20 @@
  },
  "headlines": [
   {
+   "t": "Filing: an investment arm of Chinese memory chipmaker CXMT plans to invest ~$135M for a 20% stake in ASR Microelectronics' custom edge AI chip design subsidiary",
+   "url": "https://www.techmeme.com/261203/p6#a261203p6",
+   "at": "2026-12-03T07:25:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Chip sector lobbyists concede they are unlikely to block new US export controls and seek concessions, as the Nvidia saga erodes their influence on Capitol Hill",
+   "url": "https://www.techmeme.com/261203/p5#a261203p5",
+   "at": "2026-12-03T07:00:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Telegram unveils liquid staking, a voice-controlled AI agent called Dictator, a TON-based prediction market Telemarket and forms the Gram Foundation",
    "url": "https://www.techmeme.com/261203/p4#a261203p4",
    "at": "2026-12-03T06:45:02.000Z",
@@ -858,20 +872,6 @@
    "at": "2026-12-03T00:30:01.000Z",
    "src": "Techmeme",
    "kind": "News"
-  },
-  {
-   "t": "OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Build, formerly Cursor; OpenAI said in August it planned to stop providing models to Cursor",
-   "url": "https://www.techmeme.com/261202/p44#a261202p44",
-   "at": "2026-12-03T00:25:00.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "AI labs should be required to publicly deploy models for 90+ days before using them for RSI; a model too dangerous for the public is too dangerous for RSI",
-   "url": "https://www.techmeme.com/261202/p43#a261202p43",
-   "at": "2026-12-03T00:15:02.000Z",
-   "src": "Techmeme",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -880,8 +880,8 @@
    "t": "Joint statement on transition to post-quantum cryptography",
    "url": "https://news.ycombinator.com/item?id=50740554",
    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-   "up": 229,
-   "com": 153,
+   "up": 246,
+   "com": 170,
    "at": "2026-12-03T03:58:00.000Z"
   },
   {
@@ -889,8 +889,8 @@
    "t": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "url": "https://news.ycombinator.com/item?id=50736464",
    "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "up": 663,
-   "com": 145,
+   "up": 690,
+   "com": 153,
    "at": "2026-12-02T21:26:00.000Z"
   },
   {
@@ -898,8 +898,8 @@
    "t": "Anthropic and OpenAI should release their secret internal models",
    "url": "https://news.ycombinator.com/item?id=50735572",
    "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "up": 680,
-   "com": 433,
+   "up": 687,
+   "com": 437,
    "at": "2026-12-02T20:28:54.000Z"
   },
   {
@@ -907,27 +907,27 @@
    "t": "The end of freelance web development",
    "url": "https://news.ycombinator.com/item?id=50732864",
    "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "up": 457,
-   "com": 390,
+   "up": 462,
+   "com": 399,
    "at": "2026-12-02T18:00:41.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Objections to \"AI\"",
-   "url": "https://news.ycombinator.com/item?id=50729515",
-   "link": "https://eugenrochko.com/robots",
-   "up": 477,
-   "com": 694,
-   "at": "2026-12-02T14:34:39.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Agent harnesses need their eBPF",
    "url": "https://news.ycombinator.com/item?id=50740535",
    "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-   "up": 82,
-   "com": 17,
+   "up": 102,
+   "com": 20,
    "at": "2026-12-03T03:55:54.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Objections to \"AI\"",
+   "url": "https://news.ycombinator.com/item?id=50729515",
+   "link": "https://eugenrochko.com/robots",
+   "up": 478,
+   "com": 694,
+   "at": "2026-12-02T14:34:39.000Z"
   }
  ]
 }
