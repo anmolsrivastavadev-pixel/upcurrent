@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-03T17:30:58.780Z"
+  "updated": "2026-12-03T18:01:08.811Z"
  },
  "pulse": {
-  "trending": 76,
+  "trending": 74,
   "accelerating": 4,
   "newModels": 10,
-  "discussions": 47,
-  "stars": 5494
+  "discussions": 49,
+  "stars": 4861
  },
  "rising": [
   {
@@ -21,12 +21,12 @@
    "src": "gh",
    "cat": "Agents",
    "score": 98,
-   "grow": 433,
+   "grow": 444,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 3,900",
-    "+4,472 in 24h",
-    "Created 23h ago"
+    "★ 3,983",
+    "+4,458 in 24h",
+    "Created 24h ago"
    ],
    "at": "2026-12-02T18:09:07Z",
    "breakout": null,
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 93,
-   "grow": 31,
+   "grow": 32,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,065",
-    "+347 in 24h",
+    "★ 1,069",
+    "+343 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -64,23 +64,6 @@
    "at": "2026-11-23T19:59:25.000Z",
    "breakout": null,
    "url": "https://huggingface.co/Amazon-FMR/Ergo"
-  },
-  {
-   "name": "f-ck_data_brokers",
-   "owner": "gary23w",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 89,
-   "grow": null,
-   "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-   "meta": [
-    "★ 4,295",
-    "~615 in 24h",
-    "Created 7 days ago"
-   ],
-   "at": "2026-11-26T17:53:07Z",
-   "breakout": null,
-   "url": "https://github.com/gary23w/f-ck_data_brokers"
   },
   {
    "name": "Unlimited-SVG",
@@ -131,22 +114,6 @@
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
   },
   {
-   "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
-   "owner": "ISTA-DASLab",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 85,
-   "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 472",
-   "meta": [
-    "262K downloads",
-    "Released 7 days ago"
-   ],
-   "at": "2026-11-26T13:01:01.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
-  },
-  {
    "name": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
    "owner": "Paper",
    "src": "paper",
@@ -156,7 +123,7 @@
    "grow": null,
    "desc": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions.",
    "meta": [
-    "▲ 152 upvotes",
+    "▲ 159 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-12-01T19:00:00.000Z",
@@ -178,6 +145,38 @@
    ],
    "at": "2026-12-02T08:01:00Z",
    "breakout": null
+  },
+  {
+   "name": "Kandinsky-ImageSR-2.0",
+   "owner": "kandinskylab",
+   "src": "hf",
+   "cat": "Vision",
+   "score": 84,
+   "grow": 44,
+   "desc": "Vision on Hugging Face · open source · ♥ 598",
+   "meta": [
+    "7.9K downloads",
+    "Released 9 days ago"
+   ],
+   "at": "2026-11-24T08:51:19.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+  },
+  {
+   "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
+   "owner": "ISTA-DASLab",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 84,
+   "grow": null,
+   "desc": "Model on Hugging Face · open source · ♥ 473",
+   "meta": [
+    "262K downloads",
+    "Released 7 days ago"
+   ],
+   "at": "2026-11-26T13:01:01.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
   }
  ],
  "breakouts": [],
@@ -186,8 +185,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 4472,
-   "useLabel": "+4,472 stars/day",
+   "use": 4458,
+   "useLabel": "+4,458 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -216,7 +215,7 @@
    "from": "Hugging Face",
    "use": 2029583,
    "useLabel": "2M downloads",
-   "usePct": 0.967741935483871,
+   "usePct": 0.9666666666666667,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -227,7 +226,7 @@
    "from": "Hugging Face",
    "use": 1189108,
    "useLabel": "1.2M downloads",
-   "usePct": 0.9354838709677419,
+   "usePct": 0.9333333333333333,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -318,30 +317,19 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 3900,
-   "d24": 4472,
+   "stars": 3983,
+   "d24": 4458,
    "est": false,
-   "forks": 318,
+   "forks": 325,
    "contrib": 8,
    "score": 98,
    "cat": "Agents",
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
   },
   {
-   "repo": "gary23w/f-ck_data_brokers",
-   "stars": 4295,
-   "d24": 615,
-   "est": true,
-   "forks": 410,
-   "contrib": 14,
-   "score": 89,
-   "cat": "Agents",
-   "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
-  },
-  {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1065,
-   "d24": 347,
+   "stars": 1069,
+   "d24": 343,
    "est": false,
    "forks": 224,
    "contrib": null,
@@ -351,7 +339,7 @@
   },
   {
    "repo": "sherwinvishesh/clara",
-   "stars": 792,
+   "stars": 793,
    "d24": 60,
    "est": false,
    "forks": 151,
@@ -371,7 +359,7 @@
    "grow": 240,
    "score": 90,
    "cat": "Coding",
-   "likes": 1899
+   "likes": 1905
   },
   {
    "name": "Unlimited-SVG",
@@ -382,7 +370,7 @@
    "grow": null,
    "score": 89,
    "cat": "Vision",
-   "likes": 1516
+   "likes": 1521
   },
   {
    "name": "Inkling-2-Mini",
@@ -393,7 +381,7 @@
    "grow": null,
    "score": 87,
    "cat": "Vision",
-   "likes": 3975
+   "likes": 3978
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -405,18 +393,7 @@
    "grow": 9,
    "score": 86,
    "cat": "Agents",
-   "likes": 1120
-  },
-  {
-   "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
-   "org": "ISTA-DASLab",
-   "lic": "Open source",
-   "at": "2026-11-26T13:01:01.000Z",
-   "dl": 261617,
-   "grow": null,
-   "score": 85,
-   "cat": "Infrastructure",
-   "likes": 472
+   "likes": 1122
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -427,7 +404,18 @@
    "grow": 44,
    "score": 84,
    "cat": "Vision",
-   "likes": 597
+   "likes": 598
+  },
+  {
+   "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
+   "org": "ISTA-DASLab",
+   "lic": "Open source",
+   "at": "2026-11-26T13:01:01.000Z",
+   "dl": 261617,
+   "grow": null,
+   "score": 84,
+   "cat": "Infrastructure",
+   "likes": 473
   }
  ],
  "free": [
@@ -717,6 +705,13 @@
  },
  "headlines": [
   {
+   "t": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "at": "2026-12-03T17:43:50.000Z",
+   "src": "NVIDIA",
+   "kind": "Lab blog"
+  },
+  {
    "t": "An interview with Meta CTO Andrew Bosworth and designer Alan Dye, who joined from Apple, on Meta's \"thawing\" relationship with Apple, AI transition, and more",
    "url": "https://www.techmeme.com/261203/p46#a261203p46",
    "at": "2026-12-03T17:20:01.000Z",
@@ -733,7 +728,7 @@
   {
    "t": "Introducing MedGemma 2: Our most capable open model for health AI developers",
    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-   "at": "2026-12-03T17:11:45.000Z",
+   "at": "2026-12-03T17:11:00.000Z",
    "src": "Google Research",
    "kind": "Lab blog"
   },
@@ -808,25 +803,18 @@
    "kind": "News"
   },
   {
-   "t": "Ford plans to equip its $28,350 Fathom electric truck with its hands-free BlueCruise system, powered by Latitude AI, aiming to democratize Level 2 autonomy",
-   "url": "https://www.techmeme.com/261203/p35#a261203p35",
-   "at": "2026-12-03T14:40:01.000Z",
-   "src": "Techmeme",
+   "t": "Sorry, what? The Alanis Morissette who wrote the emotionally electric Jagged Little Pill now chooses emotionless AI? | Rebecca Shaw",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/04/alanis-morissette-who-wrote-jagged-little-pill-chooses-emotionless-ai",
+   "at": "2026-12-03T14:00:18Z",
+   "src": "The Guardian",
    "kind": "News"
   },
   {
-   "t": "Mistral launches Crashtral, a 1.5B-parameter physics AI model trained on 40K vehicle crash simulations to reduce compute time and crash test modeling costs",
-   "url": "https://www.techmeme.com/261203/p34#a261203p34",
-   "at": "2026-12-03T14:35:03.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Cambridge-based Hiverge, which uses a sandboxed \"society of agents\" to propose, test, and evolve complex algorithms in parallel, raised $40M led by Plural",
-   "url": "https://www.techmeme.com/261203/p33#a261203p33",
-   "at": "2026-12-03T14:30:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
+   "t": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "at": "2026-12-03T14:00:00.000Z",
+   "src": "OpenAI",
+   "kind": "Lab blog"
   }
  ],
  "discussions": [
@@ -835,8 +823,8 @@
    "t": "Laravel for COBOL",
    "url": "https://news.ycombinator.com/item?id=50748433",
    "link": "https://github.com/pihedy/laravel-cobol",
-   "up": 87,
-   "com": 24,
+   "up": 144,
+   "com": 45,
    "at": "2026-12-03T16:37:44.000Z"
   },
   {
@@ -844,8 +832,8 @@
    "t": "Introducing MiniMax M4",
    "url": "https://news.ycombinator.com/item?id=50747624",
    "link": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "up": 111,
-   "com": 28,
+   "up": 165,
+   "com": 47,
    "at": "2026-12-03T15:52:34.000Z"
   },
   {
@@ -853,8 +841,8 @@
    "t": "Anatomy of an AI Kill Chain",
    "url": "https://news.ycombinator.com/item?id=50742477",
    "link": "https://ai-killchain.airwars.org",
-   "up": 460,
-   "com": 327,
+   "up": 473,
+   "com": 339,
    "at": "2026-12-03T08:18:38.000Z"
   },
   {
@@ -862,7 +850,7 @@
    "t": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "url": "https://news.ycombinator.com/item?id=50736464",
    "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "up": 959,
+   "up": 966,
    "com": 216,
    "at": "2026-12-02T21:26:00.000Z"
   },
@@ -871,8 +859,8 @@
    "t": "Anthropic and OpenAI should release their secret internal models",
    "url": "https://news.ycombinator.com/item?id=50735572",
    "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "up": 818,
-   "com": 536,
+   "up": 825,
+   "com": 541,
    "at": "2026-12-02T20:28:54.000Z"
   },
   {
@@ -880,8 +868,8 @@
    "t": "Joint statement on transition to post-quantum cryptography",
    "url": "https://news.ycombinator.com/item?id=50740554",
    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-   "up": 440,
-   "com": 405,
+   "up": 445,
+   "com": 408,
    "at": "2026-12-03T03:58:00.000Z"
   }
  ]
