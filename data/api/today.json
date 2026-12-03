@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-03T18:46:45.383Z"
+  "updated": "2026-12-03T19:01:06.223Z"
  },
  "pulse": {
   "trending": 74,
   "accelerating": 4,
   "newModels": 10,
   "discussions": 44,
-  "stars": 4851
+  "stars": 4857
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 98,
-   "grow": 464,
+   "grow": 471,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 4,125",
-    "+4,459 in 24h",
+    "★ 4,177",
+    "+4,468 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -41,8 +41,8 @@
    "grow": 32,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,072",
-    "+333 in 24h",
+    "★ 1,074",
+    "+331 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -114,6 +114,22 @@
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
   },
   {
+   "name": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+   "owner": "Paper",
+   "src": "paper",
+   "url": "https://huggingface.co/papers/2612.01618",
+   "cat": "Research",
+   "score": 85,
+   "grow": null,
+   "desc": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context.",
+   "meta": [
+    "▲ 35 upvotes",
+    "Hugging Face Papers"
+   ],
+   "at": "2026-11-30T19:00:00.000Z",
+   "breakout": null
+  },
+  {
    "name": "Wellows 2.0",
    "owner": "Product Hunt",
    "src": "ph",
@@ -137,7 +153,7 @@
    "cat": "Vision",
    "score": 84,
    "grow": 44,
-   "desc": "Vision on Hugging Face · open source · ♥ 598",
+   "desc": "Vision on Hugging Face · open source · ♥ 599",
    "meta": [
     "7.9K downloads",
     "Released 9 days ago"
@@ -161,22 +177,6 @@
    "at": "2026-11-26T13:01:01.000Z",
    "breakout": null,
    "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
-  },
-  {
-   "name": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-   "owner": "Paper",
-   "src": "paper",
-   "url": "https://huggingface.co/papers/2612.01618",
-   "cat": "Research",
-   "score": 83,
-   "grow": null,
-   "desc": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context.",
-   "meta": [
-    "▲ 34 upvotes",
-    "Hugging Face Papers"
-   ],
-   "at": "2026-11-30T19:00:00.000Z",
-   "breakout": null
   }
  ],
  "breakouts": [],
@@ -207,8 +207,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 4459,
-   "useLabel": "+4,459 stars/day",
+   "use": 4468,
+   "useLabel": "+4,468 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -339,10 +339,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 4125,
-   "d24": 4459,
+   "stars": 4177,
+   "d24": 4468,
    "est": false,
-   "forks": 339,
+   "forks": 348,
    "contrib": 8,
    "score": 98,
    "cat": "Agents",
@@ -350,8 +350,8 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1072,
-   "d24": 333,
+   "stars": 1074,
+   "d24": 331,
    "est": false,
    "forks": 224,
    "contrib": null,
@@ -362,7 +362,7 @@
   {
    "repo": "sherwinvishesh/clara",
    "stars": 794,
-   "d24": 59,
+   "d24": 58,
    "est": false,
    "forks": 152,
    "contrib": null,
@@ -381,7 +381,7 @@
    "grow": 240,
    "score": 90,
    "cat": "Coding",
-   "likes": 1923
+   "likes": 1925
   },
   {
    "name": "Unlimited-SVG",
@@ -392,7 +392,7 @@
    "grow": null,
    "score": 89,
    "cat": "Vision",
-   "likes": 1524
+   "likes": 1526
   },
   {
    "name": "Inkling-2-Mini",
@@ -415,7 +415,7 @@
    "grow": 9,
    "score": 86,
    "cat": "Agents",
-   "likes": 1122
+   "likes": 1123
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -426,7 +426,7 @@
    "grow": 44,
    "score": 84,
    "cat": "Vision",
-   "likes": 598
+   "likes": 599
   },
   {
    "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -845,8 +845,8 @@
    "t": "Laravel for COBOL",
    "url": "https://news.ycombinator.com/item?id=50748433",
    "link": "https://github.com/pihedy/laravel-cobol",
-   "up": 202,
-   "com": 82,
+   "up": 212,
+   "com": 84,
    "at": "2026-12-03T16:37:44.000Z"
   },
   {
@@ -854,8 +854,8 @@
    "t": "Introducing MiniMax M4",
    "url": "https://news.ycombinator.com/item?id=50747624",
    "link": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "up": 218,
-   "com": 70,
+   "up": 238,
+   "com": 77,
    "at": "2026-12-03T15:52:34.000Z"
   },
   {
@@ -863,8 +863,8 @@
    "t": "Anatomy of an AI Kill Chain",
    "url": "https://news.ycombinator.com/item?id=50742477",
    "link": "https://ai-killchain.airwars.org",
-   "up": 493,
-   "com": 353,
+   "up": 499,
+   "com": 356,
    "at": "2026-12-03T08:18:38.000Z"
   },
   {
@@ -881,18 +881,18 @@
    "t": "Anthropic and OpenAI should release their secret internal models",
    "url": "https://news.ycombinator.com/item?id=50735572",
    "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "up": 832,
+   "up": 833,
    "com": 543,
    "at": "2026-12-02T20:28:54.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Joint statement on transition to post-quantum cryptography",
-   "url": "https://news.ycombinator.com/item?id=50740554",
-   "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-   "up": 450,
-   "com": 414,
-   "at": "2026-12-03T03:58:00.000Z"
+   "t": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+   "url": "https://news.ycombinator.com/item?id=50749819",
+   "link": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+   "up": 34,
+   "com": 14,
+   "at": "2026-12-03T17:59:50.000Z"
   }
  ]
 }
