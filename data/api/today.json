@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-03T01:30:52.125Z"
+  "updated": "2026-12-03T02:01:05.752Z"
  },
  "pulse": {
   "trending": 77,
   "accelerating": 0,
   "newModels": 9,
-  "discussions": 42,
-  "stars": 2898
+  "discussions": 41,
+  "stars": 3083
  },
  "rising": [
   {
@@ -24,9 +24,9 @@
    "grow": null,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 905",
-    "~1,810 in 24h",
-    "Created 7h ago"
+    "★ 995",
+    "~1,990 in 24h",
+    "Created 8h ago"
    ],
    "at": "2026-12-02T18:09:07Z",
    "breakout": null,
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 850",
-    "~540 in 24h",
+    "★ 859",
+    "~539 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -54,12 +54,12 @@
    "owner": "gary23w",
    "src": "gh",
    "cat": "Agents",
-   "score": 91,
+   "score": 90,
    "grow": 4,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 4,109",
-    "+395 in 24h",
+    "★ 4,117",
+    "+394 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -107,8 +107,8 @@
    "grow": 1,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,776",
-    "+29 in 24h",
+    "★ 1,779",
+    "+36 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -148,6 +148,22 @@
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
   },
   {
+   "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
+   "owner": "ISTA-DASLab",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 85,
+   "grow": null,
+   "desc": "Model on Hugging Face · open source · ♥ 459",
+   "meta": [
+    "230K downloads",
+    "Released 7 days ago"
+   ],
+   "at": "2026-11-26T13:01:01.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
+  },
+  {
    "name": "On Evaluating User Simulators for Interactive Agents",
    "owner": "Paper",
    "src": "paper",
@@ -162,33 +178,62 @@
    ],
    "at": "2026-11-17T19:00:00.000Z",
    "breakout": null
-  },
-  {
-   "name": "Obvious",
-   "owner": "Product Hunt",
-   "src": "ph",
-   "url": "https://www.producthunt.com/products/obvious?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29",
-   "cat": "Tools",
-   "score": 85,
-   "grow": null,
-   "desc": "Build your dream software factory",
-   "meta": [
-    "▲ 354 votes",
-    "65 comments",
-    "Launched 2 days ago"
-   ],
-   "at": "2026-12-01T08:01:00Z",
-   "breakout": null
   }
  ],
- "breakouts": [],
+ "breakouts": [
+  {
+   "key": "amazon ergo",
+   "label": "Amazon Ergo",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Product Hunt",
+     "t": "Amazon Ergo",
+     "url": "https://www.producthunt.com/products/amazon-ergo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+    },
+    {
+     "src": "DEV",
+     "t": "Amazon Ergo: open-weights model, benchmarks, price and license",
+     "url": "https://dev.to/axrisi/amazon-ergo-open-weights-model-benchmarks-price-and-license-dj4"
+    },
+    {
+     "src": "YouTube",
+     "t": "8 NEW Gemini Models Incoming, Amazon Ergo is INSANE, Claude Sonnet 5.6 & OpenAI in Trouble?! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=qDBTP5VFO9o"
+    }
+   ],
+   "since": "2026-12-02T22:30:57.165Z"
+  }
+ ],
  "hype": [
+  {
+   "name": "Gemini 4",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "Gemini 4 Live and Gemini 4 Live Translate",
+     "url": "https://news.ycombinator.com/item?id=50732125"
+    },
+    {
+     "src": "Techmeme",
+     "t": "Sources: Chinese AI companies rush to distill Google's Gemini 4 Carbon and Neon after Anthropic and OpenAI crackdowns; Google is banning suspicious accounts",
+     "url": "https://www.techmeme.com/261202/p47#a261202p47"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
   {
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 1810,
-   "useLabel": "~1,810 stars/day",
+   "use": 1990,
+   "useLabel": "~1,990 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -302,10 +347,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 905,
-   "d24": 1810,
+   "stars": 995,
+   "d24": 1990,
    "est": true,
-   "forks": 65,
+   "forks": 73,
    "contrib": null,
    "score": 99,
    "cat": "Agents",
@@ -313,10 +358,10 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 850,
-   "d24": 540,
+   "stars": 859,
+   "d24": 539,
    "est": true,
-   "forks": 187,
+   "forks": 188,
    "contrib": null,
    "score": 94,
    "cat": "Tools",
@@ -324,18 +369,18 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 4109,
-   "d24": 395,
+   "stars": 4117,
+   "d24": 394,
    "est": false,
-   "forks": 397,
+   "forks": 398,
    "contrib": 13,
-   "score": 91,
+   "score": 90,
    "cat": "Agents",
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
   },
   {
    "repo": "sherwinvishesh/clara",
-   "stars": 753,
+   "stars": 754,
    "d24": 124,
    "est": true,
    "forks": 150,
@@ -346,8 +391,8 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1776,
-   "d24": 29,
+   "stars": 1779,
+   "d24": 36,
    "est": false,
    "forks": 225,
    "contrib": null,
@@ -366,7 +411,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Coding",
-   "likes": 1622
+   "likes": 1634
   },
   {
    "name": "Unlimited-SVG",
@@ -377,7 +422,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 1342
+   "likes": 1348
   },
   {
    "name": "Inkling-2-Mini",
@@ -388,7 +433,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Vision",
-   "likes": 3895
+   "likes": 3900
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -400,7 +445,18 @@
    "grow": 0,
    "score": 86,
    "cat": "Agents",
-   "likes": 1080
+   "likes": 1083
+  },
+  {
+   "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
+   "org": "ISTA-DASLab",
+   "lic": "Open source",
+   "at": "2026-11-26T13:01:01.000Z",
+   "dl": 230289,
+   "grow": null,
+   "score": 85,
+   "cat": "Infrastructure",
+   "likes": 459
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -411,18 +467,7 @@
    "grow": 0,
    "score": 84,
    "cat": "Vision",
-   "likes": 561
-  },
-  {
-   "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
-   "org": "ISTA-DASLab",
-   "lic": "Open source",
-   "at": "2026-11-26T13:01:01.000Z",
-   "dl": 230289,
-   "grow": null,
-   "score": 84,
-   "cat": "Infrastructure",
-   "likes": 459
+   "likes": 562
   }
  ],
  "free": [
@@ -693,6 +738,20 @@
  },
  "headlines": [
   {
+   "t": "Sources: Chinese AI companies rush to distill Google's Gemini 4 Carbon and Neon after Anthropic and OpenAI crackdowns; Google is banning suspicious accounts",
+   "url": "https://www.techmeme.com/261202/p47#a261202p47",
+   "at": "2026-12-03T01:55:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Rep. Gregory Meeks says Tim Teter testified Alice Huang asked Jensen Huang for a government relations job at Nvidia, which Huang didn't mention in his interview",
+   "url": "https://www.techmeme.com/261202/p46#a261202p46",
+   "at": "2026-12-03T01:35:31.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Rep. Brian Mast says Nvidia General Counsel Tim Teter's testimony \"absolutely\" contradicted what House committee leaders heard from Jensen Huang a day earlier",
    "url": "https://www.techmeme.com/261202/p45#a261202p45",
    "at": "2026-12-03T00:30:01.000Z",
@@ -789,20 +848,6 @@
    "at": "2026-12-02T15:59:23.000Z",
    "src": "Hugging Face",
    "kind": "Lab blog"
-  },
-  {
-   "t": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
-   "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
-   "at": "2026-12-02T15:27:49Z",
-   "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "at": "2026-12-02T15:06:47.000Z",
-   "src": "Hugging Face",
-   "kind": "Lab blog"
   }
  ],
  "discussions": [
@@ -811,8 +856,8 @@
    "t": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "url": "https://news.ycombinator.com/item?id=50736464",
    "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "up": 441,
-   "com": 100,
+   "up": 471,
+   "com": 104,
    "at": "2026-12-02T21:26:00.000Z"
   },
   {
@@ -820,8 +865,8 @@
    "t": "Anthropic and OpenAI should release their secret internal models",
    "url": "https://news.ycombinator.com/item?id=50735572",
    "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "up": 519,
-   "com": 340,
+   "up": 540,
+   "com": 355,
    "at": "2026-12-02T20:28:54.000Z"
   },
   {
@@ -829,8 +874,8 @@
    "t": "The end of freelance web development",
    "url": "https://news.ycombinator.com/item?id=50732864",
    "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "up": 341,
-   "com": 301,
+   "up": 356,
+   "com": 308,
    "at": "2026-12-02T18:00:41.000Z"
   },
   {
@@ -838,8 +883,8 @@
    "t": "Objections to \"AI\"",
    "url": "https://news.ycombinator.com/item?id=50729515",
    "link": "https://eugenrochko.com/robots",
-   "up": 467,
-   "com": 683,
+   "up": 470,
+   "com": 685,
    "at": "2026-12-02T14:34:39.000Z"
   },
   {
@@ -847,8 +892,8 @@
    "t": "Amber Eye: a Slay the Spire engine approaching top-level play",
    "url": "https://news.ycombinator.com/item?id=50733552",
    "link": "https://8e9f.github.io/amber_eye/",
-   "up": 179,
-   "com": 85,
+   "up": 183,
+   "com": 87,
    "at": "2026-12-02T18:38:35.000Z"
   },
   {
@@ -856,8 +901,8 @@
    "t": "The bitter lesson ate your AI factory",
    "url": "https://news.ycombinator.com/item?id=50727922",
    "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-   "up": 341,
-   "com": 269,
+   "up": 346,
+   "com": 272,
    "at": "2026-12-02T11:52:13.000Z"
   }
  ]
