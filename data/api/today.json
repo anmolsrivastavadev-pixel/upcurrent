@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-03T13:01:11.200Z"
+  "updated": "2026-12-03T13:30:58.672Z"
  },
  "pulse": {
   "trending": 76,
   "accelerating": 4,
   "newModels": 10,
   "discussions": 48,
-  "stars": 5501
+  "stars": 5535
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 98,
-   "grow": 308,
+   "grow": 324,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 2,988",
-    "+4,330 in 24h",
+    "★ 3,103",
+    "+4,377 in 24h",
     "Created 19h ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 93,
-   "grow": 27,
+   "grow": 28,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,034",
-    "+410 in 24h",
+    "★ 1,038",
+    "+402 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -74,8 +74,8 @@
    "grow": null,
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "meta": [
-    "★ 4,241",
-    "~624 in 24h",
+    "★ 4,247",
+    "~623 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-11-26T17:53:07Z",
@@ -120,11 +120,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 86,
-   "grow": 2,
+   "grow": 3,
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "meta": [
-    "★ 1,811",
-    "+56 in 24h",
+    "★ 1,812",
+    "+55 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-11-26T17:28:47Z",
@@ -157,7 +157,7 @@
    "grow": null,
    "desc": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions.",
    "meta": [
-    "▲ 102 upvotes",
+    "▲ 112 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-12-01T19:00:00.000Z",
@@ -173,22 +173,46 @@
    "grow": null,
    "desc": "Get cited in ChatGPT and Google AI, and stay cited",
    "meta": [
-    "▲ 364 votes",
-    "61 comments",
+    "▲ 365 votes",
+    "62 comments",
     "Launched yesterday"
    ],
    "at": "2026-12-02T08:01:00Z",
    "breakout": null
   }
  ],
- "breakouts": [],
+ "breakouts": [
+  {
+   "key": "grok build",
+   "label": "Grok Build",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Product Hunt",
+     "t": "Grok Build",
+     "url": "https://www.producthunt.com/products/grok-build?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+    },
+    {
+     "src": "Devdiscourse",
+     "t": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models",
+     "url": "https://www.devdiscourse.com/article/international/4015588-openai-reverses-plan-to-cut-spacex-owned-grok-build-access-to-its-models"
+    },
+    {
+     "src": "The News International",
+     "t": "OpenAI and SpaceX strike deal to bring GPT-6 models to Grok Build",
+     "url": "https://www.thenews.com.pk/latest/1426154-openai-and-spacex-strike-deal-to-bring-gpt-6-models-to-grok-build"
+    }
+   ],
+   "since": "2026-12-03T13:30:58.672Z"
+  }
+ ],
  "hype": [
   {
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 4330,
-   "useLabel": "+4,330 stars/day",
+   "use": 4377,
+   "useLabel": "+4,377 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -302,10 +326,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 2988,
-   "d24": 4330,
+   "stars": 3103,
+   "d24": 4377,
    "est": false,
-   "forks": 243,
+   "forks": 246,
    "contrib": null,
    "score": 98,
    "cat": "Agents",
@@ -313,8 +337,8 @@
   },
   {
    "repo": "gary23w/f-ck_data_brokers",
-   "stars": 4241,
-   "d24": 624,
+   "stars": 4247,
+   "d24": 623,
    "est": true,
    "forks": 409,
    "contrib": 13,
@@ -324,8 +348,8 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1034,
-   "d24": 410,
+   "stars": 1038,
+   "d24": 402,
    "est": false,
    "forks": 220,
    "contrib": null,
@@ -336,7 +360,7 @@
   {
    "repo": "sherwinvishesh/clara",
    "stars": 792,
-   "d24": 81,
+   "d24": 78,
    "est": false,
    "forks": 151,
    "contrib": null,
@@ -346,8 +370,8 @@
   },
   {
    "repo": "sol1560/Captae",
-   "stars": 1811,
-   "d24": 56,
+   "stars": 1812,
+   "d24": 55,
    "est": false,
    "forks": 227,
    "contrib": null,
@@ -366,7 +390,7 @@
    "grow": null,
    "score": 90,
    "cat": "Coding",
-   "likes": 1825
+   "likes": 1834
   },
   {
    "name": "Unlimited-SVG",
@@ -377,7 +401,7 @@
    "grow": 258,
    "score": 89,
    "cat": "Vision",
-   "likes": 1472
+   "likes": 1478
   },
   {
    "name": "Inkling-2-Mini",
@@ -400,7 +424,7 @@
    "grow": null,
    "score": 86,
    "cat": "Agents",
-   "likes": 1102
+   "likes": 1103
   },
   {
    "name": "Kandinsky-ImageSR-2.0",
@@ -712,17 +736,31 @@
  },
  "headlines": [
   {
-   "t": "Roger Healthcare, whose app for nurses uses AI to record home visits, take notes, and flag issues a clinician might miss, raised a $30M Series A led by M13",
-   "url": "https://www.techmeme.com/261203/p26#a261203p26",
-   "at": "2026-12-03T12:51:08.000Z",
+   "t": "AI hardware startup Majestic Labs says it secured $600M+ in orders for its Prometheus AI servers, set to ship in H2 2027, as it seeks to challenge Nvidia",
+   "url": "https://www.techmeme.com/261203/p28#a261203p28",
+   "at": "2026-12-03T13:25:02.000Z",
    "src": "Techmeme",
    "kind": "News"
   },
   {
    "t": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
    "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
-   "at": "2026-12-03T12:38:23Z",
+   "at": "2026-12-03T13:19:33Z",
    "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "New York put a moratorium on datacenters. A huge project may get built beside an Indigenous community anyway",
+   "url": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
+   "at": "2026-12-03T13:00:52Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Roger Healthcare, whose app for nurses uses AI to record home visits, take notes, and flag issues a clinician might miss, raised a $30M Series A led by M13",
+   "url": "https://www.techmeme.com/261203/p26#a261203p26",
+   "at": "2026-12-03T12:51:08.000Z",
+   "src": "Techmeme",
    "kind": "News"
   },
   {
@@ -775,13 +813,6 @@
    "kind": "News"
   },
   {
-   "t": "Anthropic's breakthroughs and the NSA's warnings spark crypto industry fears that AI could break cryptographic systems; Vitalik Buterin calls for new techniques",
-   "url": "https://www.techmeme.com/261203/p12#a261203p12",
-   "at": "2026-12-03T10:58:25.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Arm CEO ‘negotiates hundreds of millions in pay’ after rejecting Nvidia approach ",
    "url": "https://www.theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang",
    "at": "2026-12-03T10:54:15Z",
@@ -815,13 +846,6 @@
    "at": "2026-12-03T05:00:44Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-   "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-   "at": "2026-12-03T03:00:38Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -830,8 +854,8 @@
    "t": "Anatomy of an AI Kill Chain",
    "url": "https://news.ycombinator.com/item?id=50742477",
    "link": "https://ai-killchain.airwars.org",
-   "up": 285,
-   "com": 201,
+   "up": 318,
+   "com": 219,
    "at": "2026-12-03T08:18:38.000Z"
   },
   {
@@ -839,8 +863,8 @@
    "t": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "url": "https://news.ycombinator.com/item?id=50736464",
    "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "up": 876,
-   "com": 198,
+   "up": 887,
+   "com": 199,
    "at": "2026-12-02T21:26:00.000Z"
   },
   {
@@ -848,8 +872,8 @@
    "t": "Anthropic and OpenAI should release their secret internal models",
    "url": "https://news.ycombinator.com/item?id=50735572",
    "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "up": 783,
-   "com": 507,
+   "up": 796,
+   "com": 510,
    "at": "2026-12-02T20:28:54.000Z"
   },
   {
@@ -857,8 +881,8 @@
    "t": "Joint statement on transition to post-quantum cryptography",
    "url": "https://news.ycombinator.com/item?id=50740554",
    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-   "up": 392,
-   "com": 371,
+   "up": 402,
+   "com": 375,
    "at": "2026-12-03T03:58:00.000Z"
   },
   {
@@ -866,8 +890,8 @@
    "t": "The end of freelance web development",
    "url": "https://news.ycombinator.com/item?id=50732864",
    "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "up": 549,
-   "com": 460,
+   "up": 556,
+   "com": 467,
    "at": "2026-12-02T18:00:41.000Z"
   },
   {
@@ -875,8 +899,8 @@
    "t": "Agent harnesses need their eBPF",
    "url": "https://news.ycombinator.com/item?id=50740535",
    "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-   "up": 202,
-   "com": 49,
+   "up": 208,
+   "com": 51,
    "at": "2026-12-03T03:55:54.000Z"
   }
  ]
