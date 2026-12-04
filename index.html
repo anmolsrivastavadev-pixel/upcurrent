@@ -724,6 +724,16 @@ body.filtering section.block { padding-top: 40px; }
 .qbar button:focus-visible { outline: 3px solid #000; outline-offset: 2px; }
 /* one clear focus ring on the filter box instead of two */
 .search input:focus, .search input:focus-visible { outline: none; border-color: var(--accent); box-shadow: 3px 3px 0 var(--accent); }
+/* Toolkit strip: free tools people can use, not just read */
+#tools { --sec: #ff8fb1; }
+.tk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 215px), 1fr)); gap: 18px; }
+a.tk-card { position: relative; display: grid; gap: 8px; align-content: start; padding: 18px 18px 20px; background: var(--paper); border: var(--edge); border-radius: var(--radius-lg); box-shadow: var(--lift); color: var(--ink); text-decoration: none !important; transition: transform .12s, box-shadow .12s; }
+a.tk-card:hover, a.tk-card:focus-visible { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 #000; color: var(--ink); }
+.tk-card .ic { display: grid; place-items: center; width: 42px; height: 42px; border: 2px solid #000; border-radius: var(--radius-md); box-shadow: var(--lift-sm); background: var(--c); color: #141311; font: 900 22px/1 var(--font-display); }
+.tk-card b { font: 900 20px/1.1 var(--font-display); }
+.tk-card span { color: var(--muted); font-size: 14.5px; }
+.tk-card .go { font: 700 12px var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--c); }
+.tk-more { margin-top: 14px; font-size: 14.5px; }
 </style>
 </head><body>
 
@@ -746,6 +756,7 @@ body.filtering section.block { padding-top: 40px; }
       <a href="#github">Repos</a>
       <a href="#news">Headlines</a>
       <a href="#free">Free models</a>
+      <a href="#tools" style="--c:#ff8fb1">Free tools</a>
     </nav>
     <span id="langPick"></span>
     <div class="search">
@@ -788,6 +799,17 @@ body.filtering section.block { padding-top: 40px; }
 
   <div class="glance" id="pulse" aria-label="Today at a glance"></div>
   <div class="since-bar" id="sinceBar" hidden></div>
+
+  <section class="block" id="tools">
+    <div class="sec-head"><div><div class="eyebrow">Free tools · no sign-up · runs in your browser</div><h2>Use AI, not just read about it</h2></div></div>
+    <div class="tk-grid">
+      <a class="tk-card" href="tools/free-ai-finder/" style="--c:#f5a524"><span class="ic" aria-hidden="true">◎</span><b>Free AI finder</b><span>Pick a task. Get the best free AI for it today, its limits and 3 steps to start.</span><span class="go">Open tool →</span></a>
+      <a class="tk-card" href="tools/token-counter/" style="--c:#6cb8f0"><span class="ic" aria-hidden="true">≡</span><b>Token counter</b><span>Paste an essay or code. See which free models can take it, and the cost on paid APIs.</span><span class="go">Open tool →</span></a>
+      <a class="tk-card" href="tools/prompt-builder/" style="--c:#c38bf0"><span class="ic" aria-hidden="true">✎</span><b>Prompt builder</b><span>Fill in subject, level and task. Copy a clear prompt for any chatbot.</span><span class="go">Open tool →</span></a>
+      <a class="tk-card" href="tools/can-my-laptop-run-it/" style="--c:#6fe0a0"><span class="ic" aria-hidden="true">▣</span><b>Can my laptop run it?</b><span>Pick your computer. See which open models run on it, with the command to try.</span><span class="go">Open tool →</span></a>
+    </div>
+    <p class="tk-more"><a href="tools/">All free AI tools</a>, built for students and new vibe coders on the same live data as this page.</p>
+  </section>
 
   <section class="block" id="rising">
     <div class="sec-head">
