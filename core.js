@@ -512,6 +512,39 @@
 
   // "Today in AI": the 30-second version, used at the top of the homepage and the morning email. Up to five
   // sentences, each built from one real number in the built data (no AI writing it). Returns [{ k, html-free text, url }].
+
+  /* ---------- follow: topics and labs (Your feed, per-topic RSS, new-tab page) ---------- */
+  const FOLLOW_TOPICS = [["agents", "Agents", r => r.cat === "Agents"], ["coding", "Coding", r => r.cat === "Coding"], ["vision", "Vision", r => r.cat === "Vision"],
+    ["research", "Research", r => r.cat === "Research" || r.kind === "paper"], ["tools", "Tools", r => r.cat === "Tools" || r.cat === "Infrastructure"],
+    ["open", "Open models", r => r.kind === "model"], ["free", "Free models", r => r.kind === "free"], ["repos", "GitHub repos", r => r.kind === "repo"]];
+  const FOLLOW_LABS = [["anthropic", "Anthropic", "anthropic|claude"], ["openai", "OpenAI", "openai|gpt-?\\d|chatgpt|sora|codex"], ["google", "Google", "google|gemini|gemma|deepmind"],
+    ["meta", "Meta", "meta|llama|facebook"], ["qwen", "Qwen", "qwen|alibaba"], ["deepseek", "DeepSeek", "deepseek"], ["mistral", "Mistral", "mistral|magistral|devstral|codestral"],
+    ["microsoft", "Microsoft", "microsoft|phi-\\d"], ["nvidia", "NVIDIA", "nvidia|nemotron"], ["xai", "xAI", "xai|grok"], ["moonshot", "Moonshot", "moonshot|kimi"],
+    ["minimax", "MiniMax", "minimax"], ["amazon", "Amazon", "amazon"], ["apple", "Apple", "apple"]].map(([k, n, re]) => [k, n, new RegExp("(^|[^a-z])(" + re + ")", "i")]);
+  // Every repo, model, paper, free model and headline in a day's data, in one shape.
+  function feedItems(D) {
+    const items = [], linkFor = r => r.url || (r.src === "gh" ? `https://github.com/${r.owner}/${r.name}` : r.src === "hf" ? `https://huggingface.co/${r.owner}/${r.name}` : "#");
+    (D.rising || []).forEach(r => items.push({ kind: r.src === "gh" ? "repo" : r.src === "hf" ? "model" : r.src === "paper" ? "paper" : "launch", cat: r.cat, title: r.name, who: r.owner, text: `${r.owner} ${r.name} ${r.desc || ""}`, desc: r.desc || "", url: linkFor(r), score: r.score, at: r.at, hist: (r.src === "gh" || r.src === "hf") ? r.src + ":" + r.owner + "/" + r.name : null, meta: (r.meta || []).slice(0, 2).join(" · "), w: 3 }));
+    (D.models || []).forEach(m => items.push({ kind: "model", cat: m.cat, title: m.name, who: m.org, text: `${m.org} ${m.name}`, desc: "", url: `https://huggingface.co/${m.org}/${m.name}`, score: m.score, at: m.at, hist: "hf:" + m.org + "/" + m.name, meta: `${fmt(m.dl)} downloads${m.size ? " · " + m.size : ""}`, w: 2 }));
+    (D.github || []).forEach(g => items.push({ kind: "repo", cat: g.cat, title: g.repo.split("/")[1], who: g.repo.split("/")[0], text: `${g.repo} ${g.desc || ""}`, desc: g.desc || "", url: "https://github.com/" + g.repo, score: g.score, hist: "gh:" + g.repo, meta: `★ ${fmt(g.stars)}${g.d24 != null ? " · +" + fmt(g.d24) + " in 24h" : ""}`, w: 2 }));
+    (D.free || []).forEach(f => items.push({ kind: "free", cat: "", title: f.name, who: f.prov, text: `${f.name} ${f.url || ""}`, desc: "", url: f.url || "#free", score: f.added ? 80 : 40, meta: `Free on ${f.prov}${f.added ? " · new today" : ""}`, w: 1 }));
+    (D.headlines || []).forEach(h => items.push({ kind: "news", cat: "", title: h.t, who: h.src, text: `${h.src} ${h.t}`, desc: "", url: h.url, score: 60, at: h.at, meta: `${h.src} · ${ago(h.at)}`, w: 1 }));
+    return items;
+  }
+  // Items matching any of the followed keys, each with the reasons ("why"), best first.
+  function matchFollow(items, keys) {
+    const topics = FOLLOW_TOPICS.filter(t => keys.includes(t[0])), labs = FOLLOW_LABS.filter(l => keys.includes(l[0]));
+    const seen = new Set(), hits = [];
+    for (const it of items) {
+      const id = it.kind + "|" + (it.url === "#free" ? it.title + it.who : it.url);
+      if (seen.has(id)) continue;
+      const why = [...topics.filter(t => t[2](it)).map(t => t[1]), ...labs.filter(l => l[2].test(it.text)).map(l => l[1])];
+      if (!why.length) continue;
+      seen.add(id); hits.push({ ...it, why });
+    }
+    return hits.sort((a, b) => b.w - a.w || b.score - a.score);
+  }
+
   function todayInAI(D, now = Date.now()) {
     const out = [], day = iso => iso && now - Date.parse(iso) < DAY;
     const clip = (s, n) => s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : s;
@@ -528,6 +561,6 @@
     return out;
   }
 
-  root.UpcurrentCore = { fetchAll, fetchOne, parseFeed, build, updateHistory, updateSpotted, findBreakouts, receipts, todayInAI, MILESTONES, SOURCE_NAMES, fmt, comma, ago };
+  root.UpcurrentCore = { fetchAll, fetchOne, parseFeed, build, updateHistory, updateSpotted, findBreakouts, receipts, todayInAI, FOLLOW_TOPICS, FOLLOW_LABS, feedItems, matchFollow, MILESTONES, SOURCE_NAMES, fmt, comma, ago };
   if (typeof module !== "undefined" && module.exports) module.exports = root.UpcurrentCore;
 })(typeof globalThis !== "undefined" ? globalThis : this);
