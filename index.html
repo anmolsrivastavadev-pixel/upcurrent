@@ -756,6 +756,9 @@ nav.main a[href="#breakouts"] { --c: #ef6f5e; } nav.main a[href="#hype"] { --c: 
 .model .fit:hover, .model .fit:focus-visible { background: #6fe0a0; color: #141311; }
 .model .fit.big { color: var(--faint); }
 .tk-grid.tk-two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+
+/* History link to /item/ */
+a.wi.hist { white-space: nowrap; }
 </style>
 </head><body>
 
@@ -1297,7 +1300,7 @@ function render() {
     <article class="row${r.rank === 1 && state.cat === "all" && !state.q ? " lead" : ""}">
       <div class="rank">${r.rank}</div>
       <div style="min-width:0">
-        <h3>${NEW("r:" + r.name)}<a href="${esc(linkFor(r))}" target="_blank" rel="noopener">${esc(r.name)}</a>${EXPLAINED[linkFor(r)] ? ` <a class="wi" href="what-is/${esc(EXPLAINED[linkFor(r)])}/">What is it?</a>` : ""}</h3>
+        <h3>${NEW("r:" + r.name)}<a href="${esc(linkFor(r))}" target="_blank" rel="noopener">${esc(r.name)}</a>${EXPLAINED[linkFor(r)] ? ` <a class="wi" href="what-is/${esc(EXPLAINED[linkFor(r)])}/">What is it?</a>` : ""} <a class="wi hist" href="item/?id=${encodeURIComponent(r.src + ":" + r.owner + "/" + r.name)}" title="Full Upcurrent history, rank and stats">History</a></h3>
         <div class="tags">${r.breakout ? `<a class="badge-bo" href="#breakouts" title="Named on ${r.breakout} separate sources">Breakout: ${r.breakout} sources</a>` : ""}<span class="src">${SRC_LABEL[r.src] || "Source"}</span>${r.owner !== "Paper" && r.owner !== "Product Hunt" ? `<span>${esc(r.owner)}</span>` : ""}<span class="cat">${r.cat}</span></div>
         <p class="desc">${esc(r.desc)}</p>
         <div class="meta">${r.meta.map(m => `<span>${esc(m)}</span>`).join("")}</div>
@@ -1354,7 +1357,7 @@ function render() {
   $("modelGrid").innerHTML = ms.length ? ms.map(m => `
     <article class="model">
       <div><div class="org">${esc(m.org)}${m.size ? " · " + m.size : ""}</div><h3>${NEW("m:" + m.org + "/" + m.name)}<a href="https://huggingface.co/${esc(m.org)}/${esc(m.name)}" target="_blank" rel="noopener">${esc(m.name)}</a></h3></div>
-      <div class="tags"><span class="src">${esc(m.lic)}</span><span>released ${ago(m.at)}</span><span class="cat">${m.cat}</span>${fitTag(m)}</div>
+      <div class="tags"><span class="src">${esc(m.lic)}</span><span>released ${ago(m.at)}</span><span class="cat">${m.cat}</span>${fitTag(m)}<a class="wi hist" href="item/?id=${encodeURIComponent("hf:" + m.org + "/" + m.name)}" title="Full Upcurrent history, price and free status">History</a></div>
       <div class="kv"><div>Score<b>${m.score}</b></div><div>Downloads<b>${fmt(m.dl)}</b></div><div>24h<b style="color:var(${m.grow > 0 ? "--up-text" : "--faint"})">${m.grow == null ? "—" : (m.grow > 0 ? "+" : "") + m.grow + "%"}</b></div></div>
       <div class="dlbar" title="Downloads relative to the most-downloaded model here"><i style="width:${Math.max(2, Math.sqrt((m.dl || 0) / maxDl) * 100)}%"></i></div>
     </article>`).join("") : `<div class="empty">No models match.</div>`;
@@ -1362,7 +1365,7 @@ function render() {
   const gh = D.github.filter(g => !state.q || g.repo.toLowerCase().includes(state.q)).slice(0, state.q ? 20 : 8); // 20 are saved for the guide pages; the dashboard shows 8
   const maxD = Math.max(1, ...gh.map(g => g.d24 || 0));
   $("ghBody").innerHTML = gh.map(g => { const [o, n] = g.repo.split("/"); return `<tr>
-    <td class="repo">${NEW("g:" + g.repo)}<a href="https://github.com/${esc(g.repo)}" target="_blank" rel="noopener"><span class="o">${esc(o)}/</span><b>${esc(n)}</b></a></td>
+    <td class="repo">${NEW("g:" + g.repo)}<a href="https://github.com/${esc(g.repo)}" target="_blank" rel="noopener"><span class="o">${esc(o)}/</span><b>${esc(n)}</b></a> <a class="wi hist" href="item/?id=${encodeURIComponent("gh:" + g.repo)}" title="Full Upcurrent history, rank and stats">History</a></td>
     <td class="r num">${fmt(g.stars)}</td>
     <td class="r"><span class="spark"><span class="num">${g.d24 == null ? "—" : (g.est ? "~" : "+") + comma(g.d24)}</span><span class="b"><i style="width:${(g.d24 || 0) / maxD * 100}%"></i></span></span></td>
     <td class="r num">${fmt(g.forks)}</td>
