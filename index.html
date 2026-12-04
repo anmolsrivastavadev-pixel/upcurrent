@@ -658,6 +658,20 @@ section.block .sec-head .eyebrow::before { content: counter(sec, decimal-leading
 @media (min-width: 1100px) { .ticker { margin-left: 0; } }
 @media (max-width: 760px) { .hero > div:first-child::before, .hero > div:first-child::after, .updraft::before, .updraft::after { display: none; } }
 .hero-stat:empty { display: none; }
+
+/* links look like links: underline in the section colour, an arrow on links that open another site,
+   and a colour change on hover. Buttons, chips and the sidebar are left alone. */
+main a:not(.chip):not(.thread):not(.wi), .signup a, footer a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: color-mix(in srgb, var(--sec, var(--accent)) 80%, transparent); transition: color .12s, text-decoration-color .12s; }
+main a:not(.chip):not(.thread):not(.wi):hover, .signup a:hover, footer a:hover { color: var(--sec, var(--accent)); text-decoration-color: currentColor; text-decoration-thickness: 3px; }
+main h3 a[target="_blank"]::after, main .what a[target="_blank"]::after, main li > a.h::after, main .repo a::after, .thread .t::after { content: "\2197"; display: inline-block; margin-left: .3em; font-size: .72em; font-weight: 900; color: var(--sec, var(--accent)); text-decoration: none; }
+.thread .t { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: color-mix(in srgb, var(--sec, var(--accent)) 80%, transparent); }
+.thread { border-radius: var(--radius-md); transition: background .12s; }
+.thread:hover { background: var(--paper); }
+.thread:hover .t { color: var(--sec, var(--accent)); text-decoration-color: currentColor; }
+a.wi { display: inline-block; padding: 2px 8px; border: 1.5px solid var(--line); border-radius: var(--radius-sm); font: 700 11.5px var(--font-mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); vertical-align: middle; }
+a.wi:hover { border-color: var(--sec, var(--accent)); color: var(--sec, var(--accent)); }
+.hero > div:first-child a { text-decoration-color: currentColor !important; }
+.hero > div:first-child a:hover { color: #000 !important; }
 </style>
 </head><body>
 
