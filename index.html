@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Red+Hat+Mono:wght@500;700&display=optional" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Red+Hat+Mono:wght@500;700&display=optional"></noscript>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&text=Upcurrent&display=swap">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&text=Upcurrent&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&text=Upcurrent&display=swap"></noscript>
 <link rel="stylesheet" href="tokens.css">
 <style>
 /* Layout: a thermal camera pointed at AI. One dark "night sky" block (top bar, ticker, headline and
@@ -714,7 +714,7 @@ a.sponsor-card:focus-visible { outline: 3px solid var(--accent); outline-offset:
 
 /* filtering: only the matches show, under a results bar */
 body.filtering .hero, body.filtering #pulse, body.filtering #sinceBar, body.filtering .sponsor, body.filtering #signup, body.filtering #poll,
-body.filtering #how, body.filtering #nudge, body.filtering #qaList, body.filtering details.how, body.filtering #risingNote, body.filtering section.block.no-match { display: none !important; }
+body.filtering #how, body.filtering #nudge, body.filtering #tools, body.filtering #qaList, body.filtering details.how, body.filtering #risingNote, body.filtering section.block.no-match { display: none !important; }
 body.filtering section.block { padding-top: 40px; }
 .qbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 30px; padding: 16px 20px; background: var(--accent); color: var(--accent-ink); border: 2px solid #000; border-radius: var(--radius-lg); box-shadow: var(--lift); font: 700 15px var(--font-body); }
 .qbar[hidden] { display: none; }
@@ -745,6 +745,11 @@ a.coffee:focus-visible { outline: 3px solid var(--cream); outline-offset: 2px; }
 footer a.coffee { margin: 4px 0; }
 .coffee-side { display: none; }
 @media (min-width: 1100px) { .coffee-side { display: inline-flex; justify-content: center; margin-top: 4px; } }
+
+/* sidebar colours follow the section a link goes to, not its position */
+nav.main a[href="#rising"] { --c: #f5a524; } nav.main a[href="#tools"] { --c: #ff8fb1; } nav.main a[href="#news"] { --c: #f0d36c; }
+nav.main a[href="#free"] { --c: #7ad7d0; } nav.main a[href="#models"] { --c: #6cb8f0; } nav.main a[href="#github"] { --c: #e9e4d8; }
+nav.main a[href="#breakouts"] { --c: #ef6f5e; } nav.main a[href="#hype"] { --c: #c38bf0; } nav.main a[href="#receipts"] { --c: #6fe0a0; }
 </style>
 </head><body>
 
@@ -760,14 +765,14 @@ footer a.coffee { margin: 4px 0; }
     </a>
     <nav class="main" aria-label="Sections">
       <a href="#rising">Movers</a>
+      <a href="#tools">Free tools</a>
+      <a href="#news">Headlines</a>
+      <a href="#free">Free models</a>
+      <a href="#models">Models</a>
+      <a href="#github">Repos</a>
       <a href="#breakouts">Breakouts</a>
       <a href="#hype">Hype check</a>
       <a href="#receipts">Called it</a>
-      <a href="#models">Models</a>
-      <a href="#github">Repos</a>
-      <a href="#news">Headlines</a>
-      <a href="#free">Free models</a>
-      <a href="#tools" style="--c:#ff8fb1">Free tools</a>
     </nav>
     <a class="coffee coffee-side" href="https://buymeacoffee.com/upcurrent" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3v2M12 3v2"/></svg>Buy me a coffee</a>
     <span id="langPick"></span>
@@ -810,18 +815,8 @@ footer a.coffee { margin: 4px 0; }
   </div>
 
   <div class="glance" id="pulse" aria-label="Today at a glance"></div>
-  <div class="since-bar" id="sinceBar" hidden></div>
 
-  <section class="block" id="tools">
-    <div class="sec-head"><div><div class="eyebrow">Free tools · no sign-up · runs in your browser</div><h2>Use AI, not just read about it</h2></div></div>
-    <div class="tk-grid">
-      <a class="tk-card" href="tools/free-ai-finder/" style="--c:#f5a524"><span class="ic" aria-hidden="true">◎</span><b>Free AI finder</b><span>Pick a task. Get the best free AI for it today, its limits and 3 steps to start.</span><span class="go">Open tool →</span></a>
-      <a class="tk-card" href="tools/token-counter/" style="--c:#6cb8f0"><span class="ic" aria-hidden="true">≡</span><b>Token counter</b><span>Paste an essay or code. See which free models can take it, and the cost on paid APIs.</span><span class="go">Open tool →</span></a>
-      <a class="tk-card" href="tools/prompt-builder/" style="--c:#c38bf0"><span class="ic" aria-hidden="true">✎</span><b>Prompt builder</b><span>Fill in subject, level and task. Copy a clear prompt for any chatbot.</span><span class="go">Open tool →</span></a>
-      <a class="tk-card" href="tools/can-my-laptop-run-it/" style="--c:#6fe0a0"><span class="ic" aria-hidden="true">▣</span><b>Can my laptop run it?</b><span>Pick your computer. See which open models run on it, with the command to try.</span><span class="go">Open tool →</span></a>
-    </div>
-    <p class="tk-more"><a href="tools/">All free AI tools</a>, built for students and new vibe coders on the same live data as this page.</p>
-  </section>
+  <div class="since-bar" id="sinceBar" hidden></div>
 
   <section class="block" id="rising">
     <div class="sec-head">
@@ -842,6 +837,31 @@ footer a.coffee { margin: 4px 0; }
       <summary>How the momentum score works</summary>
       <p>Each item gets a 0–100 score. It is ranked against other items from the same source by attention per day (GitHub stars, Hugging Face trending score, paper upvotes), then gets a small boost if it is less than nine days old. The colour runs from cool blue to hot red with the score. Growth % appears once the page has seen an item on an earlier visit.</p>
     </details>
+  </section>
+
+  <section class="block" id="tools">
+    <div class="sec-head"><div><div class="eyebrow">Free tools · no sign-up · runs in your browser</div><h2>Use AI, not just read about it</h2></div></div>
+    <div class="tk-grid">
+      <a class="tk-card" href="tools/free-ai-finder/" style="--c:#f5a524"><span class="ic" aria-hidden="true">◎</span><b>Free AI finder</b><span>Pick a task. Get the best free AI for it today, its limits and 3 steps to start.</span><span class="go">Open tool →</span></a>
+      <a class="tk-card" href="tools/token-counter/" style="--c:#6cb8f0"><span class="ic" aria-hidden="true">≡</span><b>Token counter</b><span>Paste an essay or code. See which free models can take it, and the cost on paid APIs.</span><span class="go">Open tool →</span></a>
+      <a class="tk-card" href="tools/prompt-builder/" style="--c:#c38bf0"><span class="ic" aria-hidden="true">✎</span><b>Prompt builder</b><span>Fill in subject, level and task. Copy a clear prompt for any chatbot.</span><span class="go">Open tool →</span></a>
+      <a class="tk-card" href="tools/can-my-laptop-run-it/" style="--c:#6fe0a0"><span class="ic" aria-hidden="true">▣</span><b>Can my laptop run it?</b><span>Pick your computer. See which open models run on it, with the command to try.</span><span class="go">Open tool →</span></a>
+    </div>
+    <p class="tk-more"><a href="tools/">All free AI tools</a>, built for students and new vibe coders on the same live data as this page.</p>
+  </section>
+
+  <section class="block" id="news">
+    <div class="sec-head"><div><div class="eyebrow">Lab blogs · News · Video</div><h2>Headlines</h2></div></div>
+    <div class="qa" id="qaList"></div>
+    <ol class="news" id="newsList"></ol>
+  </section>
+
+  <section class="block" id="free">
+    <div class="sec-head"><div><div class="eyebrow">OpenRouter · OpenCode Zen</div><h2>Free models to call</h2><p id="freeSub"></p></div></div>
+    <div class="free-watch" id="freeWatch" hidden></div>
+    <div class="free" id="freeBody"></div>
+    <div id="freeNote"></div>
+    <p class="more-links">More: <a href="free-ai-models/">full free models list</a> · <a href="free-ai-models/coding/">free models for coding</a> · <a href="free-ai-models/api/">free AI model API</a> · <a href="free-ai-models/history/">how long free models last</a> · <a href="llm-api-pricing/cheapest/">cheapest paid LLM APIs</a></p>
   </section>
 
   <aside class="sponsor" aria-labelledby="sponsorTitle">
@@ -866,16 +886,55 @@ footer a.coffee { margin: 4px 0; }
       <div class="ok" hidden>Almost done: open the email we just sent and click Confirm. Not there in a minute? Check Promotions or Spam.</div>
     </form>
   </section>
-  <section class="poll" id="poll" hidden aria-labelledby="pollQ">
-    <div><div class="eyebrow">One quick question</div><h2 id="pollQ">What do you come to Upcurrent for?</h2><p>One tap, no sign-up. It decides what gets built next.</p></div>
-    <div class="poll-opts" role="group" aria-labelledby="pollQ">
-      <button type="button" class="chip" data-poll="tools">Finding tools and models to use</button>
-      <button type="button" class="chip" data-poll="news">Keeping up with AI news</button>
-      <button type="button" class="chip" data-poll="building">Ideas for what to build</button>
-      <button type="button" class="chip" data-poll="work">Research or work</button>
-      <button type="button" class="chip" data-poll="curious">Just curious</button>
+
+  <section class="block" id="models">
+    <div class="sec-head"><div><div class="eyebrow">Hugging Face</div><h2>Models on the move</h2><p>New and trending.</p></div></div>
+    <div class="models" id="modelGrid"></div>
+  </section>
+
+  <section class="block" id="github">
+    <div class="sec-head"><div><div class="eyebrow">GitHub</div><h2>Repos picking up stars</h2><p>Young AI repositories sorted by stars gained per day.</p></div></div>
+    <div class="tbl"><table>
+      <thead><tr><th>Repository</th><th class="r">Stars</th><th class="r">Gained per day</th><th class="r">Forks</th><th class="r">Contributors</th><th class="r">Score</th></tr></thead>
+      <tbody id="ghBody"></tbody>
+    </table></div>
+  </section>
+
+  <section class="nudge" id="nudge" aria-label="Get the morning email">
+    <div class="nudge-text"><b>Want the next ones early? Get them at 7am, free.</b> <a href="email.html">See today's email</a></div>
+    <form class="nl-form nudge-form" method="post" target="_blank">
+      <input type="email" name="email" required placeholder="you@example.com" aria-label="Email address" autocomplete="email">
+      <button type="submit">Get it free</button>
+      <div class="ok" hidden>Almost done: open the email we just sent and click Confirm. Not there in a minute? Check Promotions or Spam.</div>
+    </form>
+  </section>
+
+  <section class="block" id="threads">
+    <div class="split">
+      <div>
+        <div class="sec-head"><div><div class="eyebrow">Hacker News · Reddit · Lobsters · DEV · Mastodon · Bluesky · X</div><h2>Threads people are discussing</h2><p>Fastest-growing discussions.</p></div></div>
+        <div class="threads" id="disc"></div>
+      </div>
+      <div>
+        <div class="sec-head"><div><div class="eyebrow">Last 24 hours</div><h2>Just in</h2></div></div>
+        <ol class="timeline" id="newToday"></ol>
+      </div>
     </div>
-    <p class="poll-done" hidden role="status">Thanks, that helps decide what comes next.</p>
+  </section>
+
+  <section class="block" id="breakouts">
+    <div class="sec-head"><div><div class="eyebrow">Named on 3 or more sources · last 3 days</div><h2>Breaking out</h2><p>Showing up everywhere at once.</p></div></div>
+    <div class="bo-list" id="boList"></div>
+  </section>
+
+  <section class="block" id="hype">
+    <div class="sec-head"><div><div class="eyebrow">Talk vs. real use</div><h2>Hype check</h2><p>Buzz next to how much it's really used.</p></div></div>
+    <div class="hype" id="hypeList"></div>
+  </section>
+
+  <section class="block" id="receipts">
+    <div class="sec-head"><div><div class="eyebrow">Receipts</div><h2>Called it</h2><p id="rcSub">Spotted here before they got big.</p></div></div>
+    <ol class="receipts" id="rcList"></ol>
   </section>
 
   <section class="block" id="how">
@@ -896,67 +955,16 @@ footer a.coffee { margin: 4px 0; }
     </div>
   </section>
 
-  <section class="block" id="breakouts">
-    <div class="sec-head"><div><div class="eyebrow">Named on 3 or more sources · last 3 days</div><h2>Breaking out</h2><p>Showing up everywhere at once.</p></div></div>
-    <div class="bo-list" id="boList"></div>
-  </section>
-
-  <section class="block" id="hype">
-    <div class="sec-head"><div><div class="eyebrow">Talk vs. real use</div><h2>Hype check</h2><p>Buzz next to how much it's really used.</p></div></div>
-    <div class="hype" id="hypeList"></div>
-  </section>
-
-  <section class="block" id="receipts">
-    <div class="sec-head"><div><div class="eyebrow">Receipts</div><h2>Called it</h2><p id="rcSub">Spotted here before they got big.</p></div></div>
-    <ol class="receipts" id="rcList"></ol>
-  </section>
-
-  <section class="nudge" id="nudge" aria-label="Get the morning email">
-    <div class="nudge-text"><b>Want the next ones early? Get them at 7am, free.</b> <a href="email.html">See today's email</a></div>
-    <form class="nl-form nudge-form" method="post" target="_blank">
-      <input type="email" name="email" required placeholder="you@example.com" aria-label="Email address" autocomplete="email">
-      <button type="submit">Get it free</button>
-      <div class="ok" hidden>Almost done: open the email we just sent and click Confirm. Not there in a minute? Check Promotions or Spam.</div>
-    </form>
-  </section>
-  <section class="block" id="models">
-    <div class="sec-head"><div><div class="eyebrow">Hugging Face</div><h2>Models on the move</h2><p>New and trending.</p></div></div>
-    <div class="models" id="modelGrid"></div>
-  </section>
-
-  <section class="block" id="github">
-    <div class="sec-head"><div><div class="eyebrow">GitHub</div><h2>Repos picking up stars</h2><p>Young AI repositories sorted by stars gained per day.</p></div></div>
-    <div class="tbl"><table>
-      <thead><tr><th>Repository</th><th class="r">Stars</th><th class="r">Gained per day</th><th class="r">Forks</th><th class="r">Contributors</th><th class="r">Score</th></tr></thead>
-      <tbody id="ghBody"></tbody>
-    </table></div>
-  </section>
-
-  <section class="block" id="threads">
-    <div class="split">
-      <div>
-        <div class="sec-head"><div><div class="eyebrow">Hacker News · Reddit · Lobsters · DEV · Mastodon · Bluesky · X</div><h2>Threads people are discussing</h2><p>Fastest-growing discussions.</p></div></div>
-        <div class="threads" id="disc"></div>
-      </div>
-      <div>
-        <div class="sec-head"><div><div class="eyebrow">Last 24 hours</div><h2>Just in</h2></div></div>
-        <ol class="timeline" id="newToday"></ol>
-      </div>
+  <section class="poll" id="poll" hidden aria-labelledby="pollQ">
+    <div><div class="eyebrow">One quick question</div><h2 id="pollQ">What do you come to Upcurrent for?</h2><p>One tap, no sign-up. It decides what gets built next.</p></div>
+    <div class="poll-opts" role="group" aria-labelledby="pollQ">
+      <button type="button" class="chip" data-poll="tools">Finding tools and models to use</button>
+      <button type="button" class="chip" data-poll="news">Keeping up with AI news</button>
+      <button type="button" class="chip" data-poll="building">Ideas for what to build</button>
+      <button type="button" class="chip" data-poll="work">Research or work</button>
+      <button type="button" class="chip" data-poll="curious">Just curious</button>
     </div>
-  </section>
-
-  <section class="block" id="news">
-    <div class="sec-head"><div><div class="eyebrow">Lab blogs · News · Video</div><h2>Headlines</h2></div></div>
-    <div class="qa" id="qaList"></div>
-    <ol class="news" id="newsList"></ol>
-  </section>
-
-  <section class="block" id="free">
-    <div class="sec-head"><div><div class="eyebrow">OpenRouter · OpenCode Zen</div><h2>Free models to call</h2><p id="freeSub"></p></div></div>
-    <div class="free-watch" id="freeWatch" hidden></div>
-    <div class="free" id="freeBody"></div>
-    <div id="freeNote"></div>
-    <p class="more-links">More: <a href="free-ai-models/">full free models list</a> · <a href="free-ai-models/coding/">free models for coding</a> · <a href="free-ai-models/api/">free AI model API</a> · <a href="free-ai-models/history/">how long free models last</a> · <a href="llm-api-pricing/cheapest/">cheapest paid LLM APIs</a></p>
+    <p class="poll-done" hidden role="status">Thanks, that helps decide what comes next.</p>
   </section>
 </main>
 
