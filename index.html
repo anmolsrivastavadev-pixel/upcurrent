@@ -688,6 +688,23 @@ a.sponsor-card:focus-visible { outline: 3px solid var(--accent); outline-offset:
 .sponsor-link { font: 700 17px var(--font-mono); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .sponsor-note { font-size: 15px; color: #3a372f; }
 @media (max-width: 600px) { a.sponsor-card { flex-direction: column; align-items: flex-start; gap: 18px; padding: 22px; } .sponsor-mark { width: 72px; height: 72px; } .sponsor-mark svg { width: 40px; height: 40px; } .sponsor-link { font-size: 15px; } }
+
+/* type with more character: heavy caps headlines packed tight, a marker box on the key word,
+   bold mono for labels and figures (Upcurrent's own take, Archivo 900 + Red Hat Mono 700) */
+.hero h1, .sec-head h2, .updraft h2, .poll h2, .signup h2, .sponsor-title, .tagline b, .logo { text-transform: uppercase; }
+.hero h1 { font: 900 clamp(42px, 5.6vw, 80px)/.86 var(--font-display); letter-spacing: -.055em; word-spacing: .02em; max-width: 16ch; }
+.hero h1 .mover { display: inline-block; background: var(--accent-ink); color: var(--accent); padding: .04em .14em .02em; margin: 0 .04em .06em -.02em; transform: rotate(-1.2deg); box-shadow: 4px 4px 0 rgba(0,0,0,.35); }
+.tagline b { font: 900 clamp(20px, 2.2vw, 27px)/1 var(--font-display); letter-spacing: -.035em; }
+.tagline span { font-weight: 600; }
+.sec-head h2, .updraft h2, .poll h2, .signup h2 { font: 900 clamp(28px, 3vw, 38px)/.92 var(--font-display); letter-spacing: -.05em; }
+.row h3, .hy h3, .bo h3, .model h3, .steps h3, .qa h3 { font-weight: 900; letter-spacing: -.03em; }
+.row.lead h3 { font-size: 30px; letter-spacing: -.04em; }
+.brief li { font-weight: 600; } .brief li:first-child { font-weight: 800; }
+.logo { letter-spacing: -.02em; font-weight: 900; }
+/* figures in bold mono, like a readout */
+.glance b, .hero-stat b, .heat .score, .rank, .vel b, .model .kv b, .receipts .lead, .nl-proof b { font-family: var(--font-mono) !important; font-weight: 700 !important; letter-spacing: -.04em !important; }
+.hero-stat b { font-size: clamp(84px, 8.4vw, 128px) !important; }
+.sponsor-title { letter-spacing: -.05em; }
 </style>
 </head><body>
 

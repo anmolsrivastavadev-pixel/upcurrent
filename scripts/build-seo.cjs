@@ -74,11 +74,12 @@ h1{font:900 clamp(34px,5.4vw,56px)/1 var(--font-display);letter-spacing:-.03em}h
 .cta{background:var(--accent);color:var(--accent-ink);border:2px solid #000;box-shadow:var(--lift);border-radius:var(--radius-lg)}.cta p{opacity:1}.cta a{color:var(--accent-ink)}.cta :focus-visible{outline-color:#000}
 .nl input[type=email],.nla input[type=email]{border:2px solid #000;box-shadow:var(--lift-sm);border-radius:var(--radius-md)}.cta .nl input[type=email]{background:#fff6e0;color:var(--accent-ink)}.cta .nl input::placeholder{color:#6b5a33}
 .nl button,.nla button{background:var(--accent-ink);color:var(--accent);border:2px solid #000;box-shadow:var(--lift-sm);border-radius:var(--radius-md);font-weight:900}.cta .ok,.cta .typo{color:var(--accent-ink)}
-.nla button{background:var(--accent);color:var(--accent-ink)}.alertbox{background:var(--paper);border:var(--edge);box-shadow:var(--lift);border-radius:var(--radius-lg)}
+.nla button{background:var(--accent);color:var(--accent-ink)}.alertbox{padding-top:20px;background:var(--paper);border:var(--edge);box-shadow:var(--lift);border-radius:var(--radius-lg)}
 .nl-proof>div{border:2px solid #000;border-radius:var(--radius-md);background:var(--accent-ink);box-shadow:var(--lift-sm)}.nl-proof b{font:900 30px/1 var(--font-display);color:var(--accent)}.nl-proof span{color:var(--ink)}
 .guides a,.guides b{border:var(--edge);border-radius:var(--radius-md);box-shadow:2px 2px 0 #000}.guides b{background:var(--cream);color:var(--accent-ink);border-color:var(--cream)}
 .finder label{border:var(--edge);border-radius:var(--radius-md)}.finder input{accent-color:var(--accent)}.lang-pick select{background:var(--rail);border:var(--edge);box-shadow:var(--lift-sm)}
-pre{border:var(--edge);box-shadow:var(--lift);border-radius:var(--radius-lg)}.chart img{border:var(--edge);border-radius:var(--radius-lg)}footer{border-top:var(--edge)}`;
+pre{border:var(--edge);box-shadow:var(--lift);border-radius:var(--radius-lg)}
+h1,h2{text-transform:uppercase;letter-spacing:-.05em;line-height:.92}.logo{text-transform:uppercase;letter-spacing:-.02em}.chart img{border:var(--edge);border-radius:var(--radius-lg)}footer{border-top:var(--edge)}`;
 
 // Contextual internal links for pages whose body copy had few: each links to its cluster's hub,
 // a sibling page and the email signup (the money page).
