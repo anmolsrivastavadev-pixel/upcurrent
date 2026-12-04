@@ -672,6 +672,22 @@ a.wi { display: inline-block; padding: 2px 8px; border: 1.5px solid var(--line);
 a.wi:hover { border-color: var(--sec, var(--accent)); color: var(--sec, var(--accent)); }
 .hero > div:first-child a { text-decoration-color: currentColor !important; }
 .hero > div:first-child a:hover { color: #000 !important; }
+
+/* sponsor slot: a cream card with a hard shadow, after the movers */
+.sponsor { margin: 56px 0 0; }
+.sponsor-label { font: 700 12px var(--font-mono); text-transform: uppercase; letter-spacing: .12em; color: var(--muted); margin-bottom: 12px; }
+a.sponsor-card { display: flex; align-items: center; gap: 28px; padding: 26px 34px; background: var(--cream); color: var(--accent-ink); border: 2px solid #000; border-radius: var(--radius-lg); box-shadow: var(--lift); text-decoration: none !important; transition: transform .12s, box-shadow .12s; }
+a.sponsor-card:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 #000; color: var(--accent-ink) !important; }
+a.sponsor-card:active { transform: translate(3px, 3px); box-shadow: 2px 2px 0 #000; }
+a.sponsor-card:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.sponsor-mark { flex: none; width: 104px; height: 104px; border-radius: 50%; background: var(--rail); border: 3px solid #000; display: grid; place-items: center; box-shadow: 3px 3px 0 #000; }
+.sponsor-mark svg { width: 58px; height: 58px; }
+.sponsor-body { display: grid; gap: 6px; min-width: 0; }
+.sponsor-kicker { font: 700 12.5px var(--font-mono); text-transform: uppercase; letter-spacing: .12em; color: #6b6556; }
+.sponsor-title { font: 900 clamp(30px, 4vw, 48px)/.95 var(--font-display); letter-spacing: -.03em; text-transform: uppercase; }
+.sponsor-link { font: 700 17px var(--font-mono); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.sponsor-note { font-size: 15px; color: #3a372f; }
+@media (max-width: 600px) { a.sponsor-card { flex-direction: column; align-items: flex-start; gap: 18px; padding: 22px; } .sponsor-mark { width: 72px; height: 72px; } .sponsor-mark svg { width: 40px; height: 40px; } .sponsor-link { font-size: 15px; } }
 </style>
 </head><body>
 
@@ -757,6 +773,19 @@ a.wi:hover { border-color: var(--sec, var(--accent)); color: var(--sec, var(--ac
       <p>Each item gets a 0–100 score. It is ranked against other items from the same source by attention per day (GitHub stars, Hugging Face trending score, paper upvotes), then gets a small boost if it is less than nine days old. The colour runs from cool blue to hot red with the score. Growth % appears once the page has seen an item on an earlier visit.</p>
     </details>
   </section>
+
+  <aside class="sponsor" aria-labelledby="sponsorTitle">
+    <div class="sponsor-label">Sponsor slot</div>
+    <a class="sponsor-card" href="/advertise/">
+      <span class="sponsor-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 25c4-1 6-5 6-10" stroke="#4a4741" stroke-width="3.2" stroke-linecap="round"/><path d="M13 26c4.5-1.5 7-7 6.5-15" stroke="#b07a1c" stroke-width="3.2" stroke-linecap="round"/><path d="M21 27c5-2 7.5-10 6-21" stroke="#f5a524" stroke-width="3.2" stroke-linecap="round"/></svg></span>
+      <span class="sponsor-body">
+        <span class="sponsor-kicker">Want this slot?</span>
+        <span class="sponsor-title" id="sponsorTitle">Your product here</span>
+        <span class="sponsor-link">upcurrent.dev/advertise <span aria-hidden="true">&rarr;</span></span>
+        <span class="sponsor-note">Get in front of AI builders who check what's rising every day. Or email hello@upcurrent.dev.</span>
+      </span>
+    </a>
+  </aside>
 
   <section class="signup" id="signup" hidden>
     <div><h2>Get this every morning</h2><p>The 5 biggest AI moves of the day in one short email at 7am your time: new repos, models and free AI before they blow up. Free, and you can unsubscribe in one click. <a href="email.html">See today's email</a>.</p><div class="nl-proof" hidden></div></div>
