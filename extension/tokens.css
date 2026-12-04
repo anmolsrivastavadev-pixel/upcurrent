@@ -1,0 +1,31 @@
+/* Upcurrent design tokens. Every page links this file, so a colour or size changes in one place.
+   "Toolbox" look: a dark page, cream 2px edges, hard black offset shadows, and one amber for the
+   headline block, scores and selection. Green/red only for up/down. The site is dark for everyone.
+   Text colours pass WCAG AA (4.5:1) on --bg and --paper; on amber, text is always near-black. */
+:root {
+  --bg: #1b1a18; --paper: #242320; --chip: #2e2c29; --line: #4a4741; --cream: #e9e4d8; --rail: #141311;
+  --ink: #f1ede3; --muted: #bdb7a8; --faint: #a8a294; --link: #f1ede3;
+  --band: #141311; --band-ink: #f1ede3; --code: #0f0e0d; --code-ink: #ece7dc;
+  --sky: #1b1a18; --sky-2: #242320; --sky-ink: #f1ede3; --sky-muted: #bdb7a8; --sky-line: #4a4741;
+  --accent: #f5a524; --accent-ink: #141311; --accent-soft: #3a2e15;
+  --cool: #4a4741; --warm: #b07a1c; --hot: #f5a524; --up: #5ad08f;
+  --hot-text: #f5b84a; --up-text: #6fe0a0; --down-text: #ff8a80; --cool-text: #bdb7a8;
+  --badge-hot: #5a3d08; --badge-up: #1c6b41;
+
+  --font-display: "Archivo", "Helvetica Neue", system-ui, sans-serif;
+  --font-body: "Archivo", "Helvetica Neue", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, "SF Mono", Menlo, monospace;  /* dates, labels */
+  --font-code: "Red Hat Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --text-xs: 12px; --text-sm: 13.5px; --text-md: 15px; --text-base: 16px; --text-lg: 20px;
+  --text-xl: clamp(26px, 3vw, 34px);
+
+  --radius-sm: 4px; --radius-md: 6px; --radius-lg: 8px; --radius-pill: 6px;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 48px;
+  --target: 36px;
+  --edge: 2px solid var(--cream);   /* the cream outline on cards and controls */
+  --lift: 5px 5px 0 #000;          /* the hard shadow under cards */
+  --lift-sm: 3px 3px 0 #000;
+  color-scheme: dark;
+}
+@media (pointer: coarse) { :root { --target: 44px; } }
+body { font-variant-numeric: tabular-nums; }
