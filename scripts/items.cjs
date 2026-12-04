@@ -65,6 +65,24 @@ module.exports = function buildItems(days, data, ROOT) {
   const labMatch = (lab, org) => { const l = norm(lab).replace(/^~/, ""), o = norm(org); return !!l && !!o && (o.startsWith(l) || l.startsWith(o) || o.includes(l)); };
   const priceSeries = id => priceDays.map(f => { const d = readJSON("data/api/llm-pricing-daily/" + f); const row = Array.isArray(d) ? d.find(r => r[0] === id) : null; return row ? { d: f.slice(0, 10), in: row[1], out: row[2] } : null; }).filter(Boolean);
 
+  // "Should I switch?": for a model sold on OpenRouter, its two most useful comparisons, chosen by rule (no opinion):
+  //   family: the same lab's earlier model with the closest output price (what you'd be switching from)
+  //   rival:  the closest-priced model from another big lab, released in the last 180 days
+  // Variants (batch, omni, vision, audio, image, free, ~latest aliases) are left out on both sides.
+  const BIG = /^(openai|anthropic|google|deepseek|qwen|mistralai|x-ai|meta-llama|meta|moonshotai|z-ai|minimax|amazon|nvidia|tencent|xiaomi|cohere)$/;
+  const plain = m => !/[:~]|batch|omni|-vl|vision|audio|image|tts|embed|guard|search|realtime|preview|-exp|contributor|-mt\d|ultraspeed|-code|coder|instruct-\d|\d{8}/i.test(m.id) && m.out > 0;
+  const lr = (a, b) => Math.abs(Math.log(a / b));
+  const pick = list => list.sort((a, b) => a.d - b.d || Date.parse(b.m.created) - Date.parse(a.m.created))[0]?.m || null;
+  const freeIds = new Set(freeNow.filter(f => f.url && /openrouter/.test(f.url)).map(f => f.url.split("/").slice(-2).join("/").replace(/:free$/, "")));
+  const card = (m, extra = {}) => m && { id: m.id, name: m.name.replace(/^[^:]+:\s*/, ""), lab: m.lab, in: m.in, out: m.out, ctx: m.ctx, created: (m.created || "").slice(0, 10), free: freeIds.has(m.id), ...extra };
+  const switchFor = pr => {
+    if (!pr || !plain(pr)) return null;
+    const t = Date.parse(pr.created || 0);
+    const fam = pick(pricing.filter(m => m.lab === pr.lab && m.id !== pr.id && plain(m) && Date.parse(m.created) < t && t - Date.parse(m.created) < 270 * 864e5).map(m => ({ m, d: lr(m.out, pr.out) })));
+    const riv = pick(pricing.filter(m => m.lab !== pr.lab && BIG.test(m.lab) && plain(m) && t - Date.parse(m.created) < 180 * 864e5 && Date.parse(m.created) <= t + 864e5).map(m => ({ m, d: lr(m.out, pr.out) })));
+    return { family: card(fam), rival: card(riv) };
+  };
+
   // Rank vs everything tracked: peak 24h stars for repos, peak momentum score for everything else.
   const peakOf = x => x.kind === "gh" ? Math.max(0, ...x.days.map(d => d.d24 || 0)) : Math.max(0, ...x.days.map(d => d.score || 0));
   const all = [...items.values()];
@@ -97,7 +115,7 @@ module.exports = function buildItems(days, data, ROOT) {
       rec.lic = x.lic || null; rec.released = x.released || null;
       const nN = norm(nm);
       const pr = nN.length >= 4 ? pricing.find(m => labMatch(m.lab || m.id.split("/")[0], org) && nameMatch(norm(m.id.split("/").pop()), nN)) : null;
-      if (pr) { const s = priceSeries(pr.id); rec.price = { id: pr.id, name: pr.name, in: pr.in, out: pr.out, ctx: pr.ctx, since: s[0] || null }; }
+      if (pr) { const s = priceSeries(pr.id); rec.price = { id: pr.id, name: pr.name, in: pr.in, out: pr.out, ctx: pr.ctx, since: s[0] || null }; const sw = switchFor(pr); if (sw && (sw.family || sw.rival)) rec.switch = { me: card(pr), ...sw }; }
       const fNow = freeNow.find(f => { const slug = f.url ? f.url.split("/").pop().replace(/:free$/, "") : f.name.replace(/\s*free$/i, ""); return nameMatch(norm(slug), nN) && (!f.url || labMatch(f.url.split("/").slice(-2)[0], org)); });
       const fFirst = [...freeEver.entries()].find(([k]) => nameMatch(k, nN));
       rec.free = fNow ? { now: true, prov: fNow.prov, url: fNow.url || null, since: fFirst ? fFirst[1] : null } : fFirst && nN.length >= 4 ? { now: false, since: fFirst[1] } : null;
