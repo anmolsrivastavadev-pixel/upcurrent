@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-04T05:01:08.519Z"
+  "updated": "2026-12-04T05:30:55.912Z"
  },
  "pulse": {
   "trending": 73,
   "accelerating": 1,
   "newModels": 14,
-  "discussions": 37,
-  "stars": 3691
+  "discussions": 42,
+  "stars": 3658
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 98,
-   "grow": 29,
+   "grow": 30,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 5,693",
-    "+3,576 in 24h",
+    "★ 5,756",
+    "+3,547 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -37,9 +37,9 @@
    "owner": "Qwen",
    "src": "hf",
    "cat": "Vision",
-   "score": 95,
+   "score": 96,
    "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 1.3K",
+   "desc": "Vision on Hugging Face · open source · ♥ 1.5K",
    "meta": [
     "12 downloads",
     "Released yesterday"
@@ -57,8 +57,8 @@
    "grow": 4,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,119",
-    "+115 in 24h",
+    "★ 1,120",
+    "+111 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -82,11 +82,27 @@
    "url": "https://huggingface.co/Amazon-FMR/Ergo"
   },
   {
+   "name": "Qwen4-35B-A3B-GGUF",
+   "owner": "unsloth",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 89,
+   "grow": null,
+   "desc": "Model on Hugging Face · open source · ♥ 424",
+   "meta": [
+    "0 downloads",
+    "Released yesterday"
+   ],
+   "at": "2026-12-03T04:11:31.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
    "name": "Unlimited-SVG",
    "owner": "baidu",
    "src": "hf",
    "cat": "Vision",
-   "score": 89,
+   "score": 87,
    "grow": 0,
    "desc": "Vision on Hugging Face · open source · ♥ 1.6K",
    "meta": [
@@ -96,22 +112,6 @@
    "at": "2026-11-25T03:40:42.000Z",
    "breakout": null,
    "url": "https://huggingface.co/baidu/Unlimited-SVG"
-  },
-  {
-   "name": "Qwen4-35B-A3B-GGUF",
-   "owner": "unsloth",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 89,
-   "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 372",
-   "meta": [
-    "0 downloads",
-    "Released yesterday"
-   ],
-   "at": "2026-12-03T04:11:31.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
   },
   {
    "name": "Inkling-2-Mini",
@@ -130,19 +130,19 @@
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
   },
   {
-   "name": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+   "name": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
    "owner": "Paper",
    "src": "paper",
-   "url": "https://huggingface.co/papers/2611.41659",
+   "url": "https://huggingface.co/papers/2612.03411",
    "cat": "Research",
    "score": 85,
    "grow": null,
-   "desc": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time.",
+   "desc": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts.",
    "meta": [
-    "▲ 44 upvotes",
+    "▲ 32 upvotes",
     "Hugging Face Papers"
    ],
-   "at": "2026-11-29T19:00:00.000Z",
+   "at": "2026-12-01T19:00:00.000Z",
    "breakout": null
   },
   {
@@ -155,8 +155,8 @@
    "grow": null,
    "desc": "Turn a product link into a signed influencer campaign",
    "meta": [
-    "▲ 458 votes",
-    "360 comments",
+    "▲ 463 votes",
+    "364 comments",
     "Launched 21h ago"
    ],
    "at": "2026-12-03T08:01:00Z",
@@ -182,11 +182,33 @@
  "breakouts": [],
  "hype": [
   {
+   "name": "Qwen 4",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "Qwen4-35B-A3B",
+     "url": "https://news.ycombinator.com/item?id=50755448"
+    },
+    {
+     "src": "Hugging Face blog",
+     "t": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+     "url": "https://huggingface.co/blog/qwen4"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 3576,
-   "useLabel": "+3,576 stars/day",
+   "use": 3547,
+   "useLabel": "+3,547 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -197,6 +219,23 @@
    ],
    "buzz": 1,
    "verdict": "The hype matches real use"
+  },
+  {
+   "name": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "from": "Hugging Face",
+   "use": 12,
+   "useLabel": "12 downloads",
+   "usePct": 0.23333333333333334,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "Qwen4-35B-A3B",
+     "url": "https://news.ycombinator.com/item?id=50755448"
+    }
+   ],
+   "buzz": 1,
+   "verdict": "More talk than use"
   },
   {
    "name": "Inkling-2-Mini-GGUF",
@@ -317,10 +356,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 5693,
-   "d24": 3576,
+   "stars": 5756,
+   "d24": 3547,
    "est": false,
-   "forks": 459,
+   "forks": 462,
    "contrib": 8,
    "score": 98,
    "cat": "Agents",
@@ -328,8 +367,8 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1119,
-   "d24": 115,
+   "stars": 1120,
+   "d24": 111,
    "est": false,
    "forks": 234,
    "contrib": null,
@@ -347,9 +386,9 @@
    "at": "2026-12-03T02:45:46.000Z",
    "dl": 12,
    "grow": null,
-   "score": 95,
+   "score": 96,
    "cat": "Vision",
-   "likes": 1349
+   "likes": 1505
   },
   {
    "name": "Ergo",
@@ -360,18 +399,7 @@
    "grow": 240,
    "score": 90,
    "cat": "Coding",
-   "likes": 2061
-  },
-  {
-   "name": "Unlimited-SVG",
-   "org": "baidu",
-   "lic": "Open source",
-   "at": "2026-11-25T03:40:42.000Z",
-   "dl": 20060,
-   "grow": 0,
-   "score": 89,
-   "cat": "Vision",
-   "likes": 1626
+   "likes": 2069
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -383,7 +411,18 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 372
+   "likes": 424
+  },
+  {
+   "name": "Unlimited-SVG",
+   "org": "baidu",
+   "lic": "Open source",
+   "at": "2026-11-25T03:40:42.000Z",
+   "dl": 20060,
+   "grow": 0,
+   "score": 87,
+   "cat": "Vision",
+   "likes": 1630
   },
   {
    "name": "Inkling-2-Mini",
@@ -394,7 +433,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Vision",
-   "likes": 4056
+   "likes": 4057
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -406,7 +445,7 @@
    "grow": 9,
    "score": 84,
    "cat": "Agents",
-   "likes": 1179
+   "likes": 1180
   }
  ],
  "free": [
@@ -667,6 +706,13 @@
  },
  "headlines": [
   {
+   "t": "A profile of Oregon-based Panthalassa, which is building a wave-powered, floating power plant and AI data center and recently raised $250M at a $1.95B valuation",
+   "url": "https://www.techmeme.com/261204/p1#a261204p1",
+   "at": "2026-12-04T05:02:06.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter",
    "url": "https://www.techmeme.com/261203/p70#a261203p70",
    "at": "2026-12-04T03:25:05.000Z",
@@ -744,13 +790,6 @@
    "kind": "News"
   },
   {
-   "t": "Sources: OpenAI and Anthropic breakthroughs, not Anthropic's published papers, prompted the NSA's encryption alert; the findings did not compromise RSA-2048",
-   "url": "https://www.techmeme.com/261203/p58#a261203p58",
-   "at": "2026-12-03T20:35:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
    "at": "2026-12-03T17:43:50.000Z",
@@ -758,35 +797,44 @@
    "kind": "Lab blog"
   },
   {
+   "t": "Report: Nearly Half of Britons Use AI Chatbots for Mental Health Support",
+   "url": "https://www.naturalnews.com/2026-12-03-nearly-half-britons-use-chatbots-mental-health-support.html",
+   "at": "2026-12-03T17:29:59Z",
+   "src": "Natural News",
+   "kind": "News"
+  },
+  {
+   "t": "Prosecutors want to stop AI chatbots from encouraging gun violence",
+   "url": "https://www.bostonherald.com/2026/12/03/ai-gun-violence-safeguards/",
+   "at": "2026-12-03T17:25:08Z",
+   "src": "The Boston Herald",
+   "kind": "News"
+  },
+  {
    "t": "Introducing MedGemma 2: Our most capable open model for health AI developers",
    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
    "at": "2026-12-03T17:11:00.000Z",
    "src": "Google Research",
    "kind": "Lab blog"
-  },
-  {
-   "t": "Why the digital locks protecting modern life may not hold forever",
-   "url": "https://www.clickondetroit.com/tech/2026/12/03/why-the-digital-locks-protecting-modern-life-may-not-hold-forever/",
-   "at": "2026-12-03T16:58:55Z",
-   "src": "WDIV ClickOnDetroit",
-   "kind": "News"
-  },
-  {
-   "t": "AI health insurer Antidote Health raises $200M at $1.2B valuation to tackle rising healthcare costs",
-   "url": "https://techstartups.com/2026/12/03/ai-health-insurer-antidote-health-raises-200m-at-1-2b-valuation-to-tackle-rising-healthcare-costs/",
-   "at": "2026-12-03T16:44:29Z",
-   "src": "TechStartups.com",
-   "kind": "News"
   }
  ],
  "discussions": [
   {
    "src": "Hacker News",
+   "t": "Qwen4-35B-A3B",
+   "url": "https://news.ycombinator.com/item?id=50755448",
+   "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "up": 383,
+   "com": 76,
+   "at": "2026-12-04T02:12:12.000Z"
+  },
+  {
+   "src": "Hacker News",
    "t": "I quit big tech to build with AI",
    "url": "https://news.ycombinator.com/item?id=50754860",
    "link": "https://drawsolve.com/blog/building-with-ai",
-   "up": 295,
-   "com": 175,
+   "up": 323,
+   "com": 188,
    "at": "2026-12-04T00:55:48.000Z"
   },
   {
@@ -794,7 +842,7 @@
    "t": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
    "url": "https://news.ycombinator.com/item?id=50747624",
    "link": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "up": 448,
+   "up": 454,
    "com": 150,
    "at": "2026-12-03T15:52:34.000Z"
   },
@@ -803,36 +851,27 @@
    "t": "Laravel for COBOL",
    "url": "https://news.ycombinator.com/item?id=50748433",
    "link": "https://github.com/pihedy/laravel-cobol",
-   "up": 407,
-   "com": 126,
+   "up": 411,
+   "com": 128,
    "at": "2026-12-03T16:37:44.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+   "url": "https://news.ycombinator.com/item?id=50756380",
+   "link": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+   "up": 38,
+   "com": 0,
+   "at": "2026-12-04T04:17:06.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Redmond WA Police secretly implemented AI mass surveillance",
    "url": "https://news.ycombinator.com/item?id=50752383",
    "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-   "up": 238,
+   "up": 239,
    "com": 226,
    "at": "2026-12-03T20:58:47.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "A fictional, and simplified, account of an AI-enabled attack",
-   "url": "https://news.ycombinator.com/item?id=50742477",
-   "link": "https://ai-killchain.airwars.org",
-   "up": 537,
-   "com": 419,
-   "at": "2026-12-03T08:18:38.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Personal Finance in Claude",
-   "url": "https://news.ycombinator.com/item?id=50754549",
-   "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-   "up": 108,
-   "com": 128,
-   "at": "2026-12-04T00:23:05.000Z"
   }
  ]
 }
