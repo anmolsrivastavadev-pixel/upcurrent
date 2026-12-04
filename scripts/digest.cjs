@@ -3,7 +3,7 @@
 require("./fetch-timeout.cjs");
 const fs = require("fs");
 const path = require("path");
-const { build, comma, fmt } = require("../core.js");
+const { build, comma, fmt, todayInAI } = require("../core.js");
 
 // The email has one job: be the 30-second version of the AI feed. Five short items, strongest first,
 // each led by a real number, then "you're done". The subject line is the best item of the day.
@@ -143,8 +143,11 @@ function share() {
   return `Got this from a friend? ${link("Get your own free 7am email", SITE + "email.html")}.\n\n**Invite one friend who builds with AI.** Forward them this email, or send them today's list on ${link("X", "https://x.com/intent/post?text=" + msg)}, ${link("Bluesky", "https://bsky.app/intent/compose?text=" + msg)}, ${link("LinkedIn", "https://www.linkedin.com/sharing/share-offsite/?url=" + encodeURIComponent(page))} or ${link("WhatsApp", "https://wa.me/?text=" + msg)}.`;
 }
 
+// The 30-second version first: the same "Today in AI" lines as the top of the homepage.
+const tia = todayInAI(D, now);
 const parts = [
   md(preview),
+  tia.length && `**Today in AI, in 30 seconds**\n\n${tia.map(t => `- **${t.k}:** ${t.url ? link(t.text, t.url) : t.anchor ? link(t.text, SITE + t.anchor) : md(t.text)}`).join("\n")}`,
   sponsor && `**Sponsor: ${link(sponsor.name, sponsor.url)}**. ${md(sponsor.text || "")}`.trim(),
   `## ${top.length} things in AI, ${date}`,
   ...top.map((it, i) => `**${i + 1}. ${md(it.title)}** ${it.textIsMd ? it.text : md(it.text)} ${link(it.more[0] + " →", it.more[1])}`.replace(/\s+$/, "")),
