@@ -4,6 +4,8 @@
 // It compares yesterday's end-of-day free list with the day before's, so each new free model is announced
 // once. It runs in the morning email workflow; the email's slug includes the date, and Buttondown refuses a
 // second email with the same slug, so a later run the same day can't send it twice.
+// A second email goes to people who asked for all model alerts (metadata price_alerts = "yes", from /alerts/):
+// the same free changes plus yesterday's OpenRouter price drops and new models from big labs (scripts/model-alerts.cjs).
 // Without BUTTONDOWN_API_KEY, or with DRY_RUN=1, it only prints what it would send.
 require("./fetch-timeout.cjs");
 const fs = require("fs");
@@ -28,6 +30,7 @@ const paid = f => {
   const m = PRICES.find(p => p.id === f.url.replace("https://openrouter.ai/", "").replace(/:free$/, ""));
   return m ? `$${m.in} in / $${m.out} out per million tokens` : null;
 };
+const { modelAlerts, alertLine } = require("./model-alerts.cjs");
 const ctx = n => !n ? "" : n >= 1e6 ? `${+(n / 1e6).toFixed(1)}M tokens` : `${Math.round(n / 1000)}K tokens`;
 
 async function main() {
@@ -39,6 +42,8 @@ async function main() {
   const before = new Set((a.free || []).filter(isChat).map(k)), after = new Set((b.free || []).filter(isChat).map(k));
   const added = (b.free || []).filter(isChat).filter(f => !before.has(k(f)));
   const ended = (a.free || []).filter(isChat).filter(f => !after.has(k(f)));
+  const day0 = new Date(dayStr(y) + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "UTC" });
+  await priceAlert(dayStr(y), day0, added, ended);
   if (!added.length && !ended.length) return console.log(`Free alerts: no free model changes on ${dayStr(y)}`);
 
   const day = new Date(dayStr(y) + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "UTC" });
@@ -66,4 +71,32 @@ async function main() {
   if (/slug|email_duplicate/i.test(t)) return console.log(`Free alerts: already sent for ${dayStr(y)}`);
   throw new Error(`Buttondown ${r.status}: ${t.slice(0, 300)}`);
 }
+// All model alerts: free changes + price drops + new models from big labs, for price_alerts subscribers.
+async function priceAlert(ymd, day, added, ended) {
+  const ev = modelAlerts(ROOT).events.filter(e => e.day === ymd);
+  const drops = ev.filter(e => e.type === "drop"), fresh = ev.filter(e => e.type === "new");
+  if (!drops.length && !fresh.length && !added.length && !ended.length) return console.log(`Model alerts: nothing on ${ymd}`);
+  const subject = [fresh.length && (fresh.length === 1 ? `New: ${fresh[0].name}` : `${fresh.length} new models`), drops.length && `${drops.length} price drop${drops.length === 1 ? "" : "s"}`, added.length && `${added.length} went free`, ended.length && `${ended.length} stopped being free`].filter(Boolean).join(", ") + ` (${day})`;
+  const link = e => `[${e.name}](https://openrouter.ai/${e.id})`;
+  const body = [
+    fresh.length && `**New on OpenRouter from big labs**\n\n${fresh.map(e => `- ${alertLine(e).replace(/^New from [^:]+: [^,]+/, m => m.replace(e.name, link(e)))}`).join("\n")}`,
+    drops.length && `**Price drops** (from one day's saved price to the next)\n\n${drops.map(e => `- ${alertLine(e).replace("Price drop: " + e.name, link(e))}`).join("\n")}`,
+    added.length && `**Went free**\n\n${added.map(f => `- ${f.url ? `[${f.name}](${f.url})` : f.name} on ${f.prov}`).join("\n")}`,
+    ended.length && `**Stopped being free**\n\n${ended.map(f => { const p = paid(f); return `- ${f.name} on ${f.prov}${p ? `: now ${p}` : ""}`; }).join("\n")}`,
+    `[Every alert from the last 30 days](${SITE}alerts/) · [Compare prices](${SITE}llm-api-pricing/)`,
+    "You're getting this because you signed up for Upcurrent's model alerts."].filter(Boolean).join("\n\n");
+  console.log(`::notice::Model alert for ${ymd}: ${subject}`);
+  console.log(body);
+  if (!key || process.env.DRY_RUN === "1") return console.log("Model alerts: dry run, not sending");
+  const headers = { Authorization: `Token ${key}`, "Content-Type": "application/json", "X-Buttondown-Live-Dangerously": "true" };
+  const r = await fetch(API + "/emails", { method: "POST", headers, body: JSON.stringify({
+    subject, body, status: "about_to_send", slug: `model-alert-${ymd}`, archival_mode: "disabled",
+    filters: { filters: [{ field: "subscriber.metadata.price_alerts", operator: "equals", value: "yes" }], groups: [], predicate: "and" },
+    metadata: { kind: "model-alert", day: ymd } }) });
+  const t = await r.text();
+  if (r.ok) return console.log(`::notice::Model alert sent for ${ymd}`);
+  if (/slug|email_duplicate/i.test(t)) return console.log(`Model alerts: already sent for ${ymd}`);
+  console.log(`::warning::Model alert failed: Buttondown ${r.status}: ${t.slice(0, 300)}`);
+}
+
 main().catch(e => { console.log(`::warning::Free alerts failed: ${e.message}`); });

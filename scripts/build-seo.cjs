@@ -1957,6 +1957,7 @@ ${qa.slice(1).map(([q, a]) => `<section><h2>${esc(q)}</h2><p>${esc(a)}</p></sect
   fs.mkdirSync(path.join(ROOT, "item"), { recursive: true });
   fs.writeFileSync(path.join(ROOT, "item", "index.html"), require("./item-page.cjs")({ page, SITE }));
   console.log(`Wrote item history for ${ITEMS.count} items`);
+  { const A = require("./alerts-page.cjs")({ page, esc, SITE, ROOT }); console.log(`Wrote /alerts/ with ${A.events.length} events`); }
   {
     const lastDay = days[days.length - 1];
     const sw = Object.values(ITEMS.items).filter(x => x.switch && x.days.some(d => d.d === lastDay)).sort((a, b) => (b.days[b.days.length - 1].score || 0) - (a.days[a.days.length - 1].score || 0)).slice(0, 3)
@@ -1990,6 +1991,7 @@ ${qa.slice(1).map(([q, a]) => `<section><h2>${esc(q)}</h2><p>${esc(a)}</p></sect
     ...explained.filter(it => (!repoFacts(it)?.gone || GONE_GUIDE[`${it.owner}/${it.name}`]) && !MERGE_INTO[it.slug] && !NOINDEX_SLUGS.has(it.slug)).map(it => ({ loc: `${SITE}what-is/${it.slug}/`, lastmod: data[it.hist[it.hist.length - 1].day].about?.updated || latest, changefreq: "daily", priority: "0.7" })),
     { loc: SITE + "email.html", lastmod: latest, changefreq: "daily", priority: "0.6" },
     { loc: SITE + "data.html", lastmod: latest, changefreq: "weekly", priority: "0.6" },
+    { loc: SITE + "alerts/", lastmod: latest, changefreq: "daily", priority: "0.6" },
     ...days.map(day => ({ loc: `${SITE}daily/${day}.html`, lastmod: data[day].about?.updated || day, changefreq: day === days[days.length - 1] ? "hourly" : "monthly", priority: "0.7" }))
   ];
   // Google only trusts <lastmod> if it's accurate, so a page keeps its old date until its content changes.

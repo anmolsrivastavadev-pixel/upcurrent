@@ -1678,7 +1678,7 @@ const swTable=(a,b,label)=>"<div class='sw-card'><div class='sw-k'>"+label+"</di
 const swE=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 fetch("data/api/switch.json").then(r => r.ok ? r.json() : null).then(S => {
   const c = S && S.cards || []; if (!c.length) return;
-  $("swBox").innerHTML = "<h3 class='sw-h'>Should I switch?</h3><div class='sw-grid'>" + c.map(x => { const b = x.rival || x.family; return swTable(x.me, b, x.rival ? "Trending · vs the closest-priced rival" : "Trending · vs its lab's earlier model").slice(0, -6) + "<p class='sw-note'><a href='item/?id=" + encodeURIComponent(x.id) + "'>Both comparisons and full history →</a></p></div>"; }).join("") + "</div>";
+  $("swBox").innerHTML = "<h3 class='sw-h'>Should I switch?</h3><div class='sw-grid'>" + c.map(x => { const b = x.rival || x.family; return swTable(x.me, b, x.rival ? "Trending · vs the closest-priced rival" : "Trending · vs its lab's earlier model").slice(0, -6) + "<p class='sw-note'><a href='item/?id=" + encodeURIComponent(x.id) + "'>Both comparisons and full history →</a></p></div>"; }).join("") + "</div><p class='sw-note'><a href='alerts/'>Price drops and new models from big labs, last 30 days →</a></p>";
 }).catch(() => {});
 var EXPLAINED = {};
 fetch("what-is/map.json").then(r => r.ok ? r.json() : {}).then(m => { EXPLAINED = m || {}; if (Object.keys(EXPLAINED).length && (!DATA.isSnapshot || !document.documentElement.hasAttribute("data-prerendered"))) render(); }).catch(() => {});
