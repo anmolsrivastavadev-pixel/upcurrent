@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-04T19:01:12.997Z"
+  "updated": "2026-12-04T19:30:56.847Z"
  },
  "pulse": {
-  "trending": 75,
+  "trending": 76,
   "accelerating": 0,
-  "newModels": 17,
+  "newModels": 15,
   "discussions": 39,
-  "stars": 4064
+  "stars": 4040
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 7,361",
-    "~3,615 in 24h",
+    "★ 7,396",
+    "~3,596 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -45,7 +45,7 @@
     "Released 2 days ago"
    ],
    "at": "2026-12-03T02:45:46.000Z",
-   "breakout": null,
+   "breakout": 3,
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
@@ -55,7 +55,7 @@
    "cat": "Infrastructure",
    "score": 93,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 1.2K",
+   "desc": "Model on Hugging Face · open source · ♥ 1.3K",
    "meta": [
     "0 downloads",
     "Released 2 days ago"
@@ -73,8 +73,8 @@
    "grow": null,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,208",
-    "~366 in 24h",
+    "★ 1,209",
+    "~364 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -104,7 +104,7 @@
    "cat": "Vision",
    "score": 87,
    "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 1.7K",
+   "desc": "Vision on Hugging Face · open source · ♥ 1.8K",
    "meta": [
     "20K downloads",
     "Released 10 days ago"
@@ -114,19 +114,35 @@
    "url": "https://huggingface.co/baidu/Unlimited-SVG"
   },
   {
-   "name": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+   "name": "Qwen4-35B-A3B-FP8",
+   "owner": "Qwen",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 85,
+   "grow": 0,
+   "desc": "Model on Hugging Face · open source · ♥ 342",
+   "meta": [
+    "10 downloads",
+    "Released 2 days ago"
+   ],
+   "at": "2026-12-03T02:46:44.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
+  },
+  {
+   "name": "Probabilistic Transformers for Generative Models",
    "owner": "Paper",
    "src": "paper",
-   "url": "https://huggingface.co/papers/2611.41408",
+   "url": "https://huggingface.co/papers/2612.05810",
    "cat": "Research",
    "score": 85,
    "grow": null,
-   "desc": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once.",
+   "desc": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit.",
    "meta": [
-    "▲ 10 upvotes",
+    "▲ 8 upvotes",
     "Hugging Face Papers"
    ],
-   "at": "2026-11-29T19:00:00.000Z",
+   "at": "2026-12-02T19:00:00.000Z",
    "breakout": null
   },
   {
@@ -139,7 +155,7 @@
    "grow": null,
    "desc": "Turn a product link into a signed influencer campaign",
    "meta": [
-    "▲ 509 votes",
+    "▲ 510 votes",
     "376 comments",
     "Launched yesterday"
    ],
@@ -161,25 +177,56 @@
    "at": "2026-11-17T00:26:57.000Z",
    "breakout": null,
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-  },
-  {
-   "name": "Ternary-Bonsai-2.5-27B-GGUF",
-   "owner": "prism-ml",
-   "src": "hf",
-   "cat": "Agents",
-   "score": 83,
-   "grow": 0,
-   "desc": "Model on Hugging Face · open source · ♥ 1.2K",
-   "meta": [
-    "963K downloads",
-    "Released 10 days ago"
-   ],
-   "at": "2026-11-24T16:32:20.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
   }
  ],
- "breakouts": [],
+ "breakouts": [
+  {
+   "key": "qwen 4",
+   "label": "Qwen 4",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Hacker News",
+     "t": "Qwen4-35B-A3B",
+     "url": "https://news.ycombinator.com/item?id=50755448"
+    },
+    {
+     "src": "DEV",
+     "t": "Qwen4-35B-A3B vs Prelude 9B: what open includes in each release",
+     "url": "https://dev.to/axrisi/qwen4-35b-a3b-vs-prelude-9b-what-open-includes-in-each-release-jj"
+    },
+    {
+     "src": "Hugging Face blog",
+     "t": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+     "url": "https://huggingface.co/blog/qwen4"
+    }
+   ],
+   "since": "2026-12-04T19:30:56.847Z"
+  },
+  {
+   "key": "qwen4-35b-a3b",
+   "label": "Qwen4-35B-A3B",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Hugging Face",
+     "t": "Qwen/Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+     "src": "Hacker News",
+     "t": "Qwen4-35B-A3B",
+     "url": "https://news.ycombinator.com/item?id=50755448"
+    },
+    {
+     "src": "DEV",
+     "t": "Qwen4-35B-A3B vs Prelude 9B: what open includes in each release",
+     "url": "https://dev.to/axrisi/qwen4-35b-a3b-vs-prelude-9b-what-open-includes-in-each-release-jj"
+    }
+   ],
+   "since": "2026-12-04T19:30:56.847Z"
+  }
+ ],
  "hype": [
   {
    "name": "Qwen 4",
@@ -195,20 +242,47 @@
      "url": "https://news.ycombinator.com/item?id=50755448"
     },
     {
+     "src": "DEV",
+     "t": "Qwen4-35B-A3B vs Prelude 9B: what open includes in each release",
+     "url": "https://dev.to/axrisi/qwen4-35b-a3b-vs-prelude-9b-what-open-includes-in-each-release-jj"
+    },
+    {
      "src": "Hugging Face blog",
      "t": "Welcome Qwen 4: Cutting-edge intelligence on-device",
      "url": "https://huggingface.co/blog/qwen4"
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "verdict": "Talk only, no public usage numbers"
+  },
+  {
+   "name": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "from": "Hugging Face",
+   "use": 12,
+   "useLabel": "12 downloads",
+   "usePct": 0.3125,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "Qwen4-35B-A3B",
+     "url": "https://news.ycombinator.com/item?id=50755448"
+    },
+    {
+     "src": "DEV",
+     "t": "Qwen4-35B-A3B vs Prelude 9B: what open includes in each release",
+     "url": "https://dev.to/axrisi/qwen4-35b-a3b-vs-prelude-9b-what-open-includes-in-each-release-jj"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "More talk than use"
   },
   {
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 3615,
-   "useLabel": "~3,615 stars/day",
+   "use": 3596,
+   "useLabel": "~3,596 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -219,23 +293,6 @@
    ],
    "buzz": 1,
    "verdict": "The hype matches real use"
-  },
-  {
-   "name": "Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "from": "Hugging Face",
-   "use": 12,
-   "useLabel": "12 downloads",
-   "usePct": 0.3225806451612903,
-   "talk": [
-    {
-     "src": "Hacker News",
-     "t": "Qwen4-35B-A3B",
-     "url": "https://news.ycombinator.com/item?id=50755448"
-    }
-   ],
-   "buzz": 1,
-   "verdict": "More talk than use"
   },
   {
    "name": "Inkling-2-Mini-GGUF",
@@ -249,23 +306,23 @@
    "verdict": "Used a lot, hardly talked about"
   },
   {
-   "name": "Sulphur-3",
-   "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+   "name": "Inkling-2-Mini-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
    "from": "Hugging Face",
-   "use": 1189108,
-   "useLabel": "1.2M downloads",
-   "usePct": 0.967741935483871,
+   "use": 2029583,
+   "useLabel": "2M downloads",
+   "usePct": 0.96875,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
   },
   {
-   "name": "Ternary-Bonsai-2.5-27B-GGUF",
-   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "name": "Sulphur-3",
+   "url": "https://huggingface.co/SulphurAI/Sulphur-3",
    "from": "Hugging Face",
-   "use": 962541,
-   "useLabel": "963K downloads",
-   "usePct": 0.9354838709677419,
+   "use": 1189108,
+   "useLabel": "1.2M downloads",
+   "usePct": 0.9375,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -356,10 +413,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 7361,
-   "d24": 3615,
+   "stars": 7396,
+   "d24": 3596,
    "est": true,
-   "forks": 601,
+   "forks": 603,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
@@ -367,8 +424,8 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1208,
-   "d24": 366,
+   "stars": 1209,
+   "d24": 364,
    "est": true,
    "forks": 248,
    "contrib": null,
@@ -379,7 +436,7 @@
   {
    "repo": "finiteloop/truss",
    "stars": 817,
-   "d24": 83,
+   "d24": 80,
    "est": false,
    "forks": 52,
    "contrib": null,
@@ -399,7 +456,7 @@
    "grow": 0,
    "score": 97,
    "cat": "Vision",
-   "likes": 3853
+   "likes": 3914
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -411,7 +468,7 @@
    "grow": null,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 1238
+   "likes": 1280
   },
   {
    "name": "Ergo",
@@ -422,7 +479,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Coding",
-   "likes": 2182
+   "likes": 2207
   },
   {
    "name": "Unlimited-SVG",
@@ -433,7 +490,19 @@
    "grow": null,
    "score": 87,
    "cat": "Vision",
-   "likes": 1742
+   "likes": 1766
+  },
+  {
+   "name": "Qwen4-35B-A3B-FP8",
+   "org": "Qwen",
+   "size": "35B",
+   "lic": "Open source",
+   "at": "2026-12-03T02:46:44.000Z",
+   "dl": 10,
+   "grow": 0,
+   "score": 85,
+   "cat": "Infrastructure",
+   "likes": 342
   },
   {
    "name": "Inkling-2-Mini",
@@ -444,19 +513,7 @@
    "grow": 0,
    "score": 84,
    "cat": "Vision",
-   "likes": 4110
-  },
-  {
-   "name": "Ternary-Bonsai-2.5-27B-GGUF",
-   "org": "prism-ml",
-   "size": "27B",
-   "lic": "Open source",
-   "at": "2026-11-24T16:32:20.000Z",
-   "dl": 962541,
-   "grow": 0,
-   "score": 83,
-   "cat": "Agents",
-   "likes": 1200
+   "likes": 4123
   }
  ],
  "free": [
@@ -717,6 +774,13 @@
  },
  "headlines": [
   {
+   "t": "An Anthropic co-founder says people overestimate Claude's training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold",
+   "url": "https://www.techmeme.com/261204/p28#a261204p28",
+   "at": "2026-12-04T19:05:40.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Bitcoin drops below $50K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its \"largest capitulation day ever\", with $4B in losses",
    "url": "https://www.techmeme.com/261204/p27#a261204p27",
    "at": "2026-12-04T18:40:01.000Z",
@@ -820,13 +884,6 @@
    "at": "2026-12-04T14:00:56Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "Sources: new US chip export rules prompt tighter bank scrutiny of AI data center financing in Asia, as lenders worry clients may not get the required licenses",
-   "url": "https://www.techmeme.com/261204/p13#a261204p13",
-   "at": "2026-12-04T13:30:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -835,8 +892,8 @@
    "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "url": "https://news.ycombinator.com/item?id=50762585",
    "link": "https://an.dywa.ng/ecc.html",
-   "up": 384,
-   "com": 253,
+   "up": 429,
+   "com": 281,
    "at": "2026-12-04T16:00:11.000Z"
   },
   {
@@ -844,17 +901,17 @@
    "t": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "url": "https://news.ycombinator.com/item?id=50760520",
    "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "up": 450,
-   "com": 244,
+   "up": 464,
+   "com": 273,
    "at": "2026-12-04T13:35:38.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+   "t": "Claude still falls for old jailbreak exploits",
    "url": "https://news.ycombinator.com/item?id=50764475",
    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "up": 69,
-   "com": 24,
+   "up": 107,
+   "com": 42,
    "at": "2026-12-04T18:03:19.000Z"
   },
   {
@@ -862,7 +919,7 @@
    "t": "Qwen4-35B-A3B",
    "url": "https://news.ycombinator.com/item?id=50755448",
    "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "up": 935,
+   "up": 939,
    "com": 223,
    "at": "2026-12-04T02:12:12.000Z"
   },
@@ -871,8 +928,8 @@
    "t": "I quit big tech to build with AI",
    "url": "https://news.ycombinator.com/item?id=50754860",
    "link": "https://drawsolve.com/blog/building-with-ai",
-   "up": 807,
-   "com": 426,
+   "up": 812,
+   "com": 427,
    "at": "2026-12-04T00:55:48.000Z"
   },
   {
@@ -880,8 +937,8 @@
    "t": "Fears over OpenAI missing revenue targets prompt tech sell-off",
    "url": "https://news.ycombinator.com/item?id=50760716",
    "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-   "up": 186,
-   "com": 112,
+   "up": 202,
+   "com": 114,
    "at": "2026-12-04T13:52:04.000Z"
   }
  ]
