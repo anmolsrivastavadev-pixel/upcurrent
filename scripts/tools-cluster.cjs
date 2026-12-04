@@ -29,6 +29,10 @@ module.exports = function toolsCluster(last, h) {
   });
   const orFree = free.filter(f => f.prov === "OpenRouter"), ocFree = free.filter(f => f.prov === "OpenCode Zen");
   const byCtx = (a, b) => b.ctx - a.ctx;
+  // Upcurrent's own "Models on the move" list (today's daily file), with sizes for the ones we can read
+  const upSize = m => { const z = String(m.size || "").match(/^(\d+(?:\.\d+)?)([BM])$/i) || String(m.name).match(/(?:^|[-_.])(\d+(?:\.\d+)?)([BM])(?=$|[-_.])/i); return z ? +z[1] / (/m/i.test(z[2]) ? 1000 : 1) : null; };
+  const upModels = (last.models || []).filter(m => !/lora|adapter|embed|rerank/i.test(m.name)).map(m => ({ ...m, p: upSize(m) })).filter(m => m.p && m.p <= 1200);
+  const tierOf = p => [8, 16, 24, 32, 48, 64, 96, 128, 192, 256, 512].find(t => p * 0.6 + 1.5 <= t * 0.7) || null;
   const pages = n => Math.floor(n / 650); // about 500 words, or 650 tokens, of plain English on a page
 
   // The tool list, used by the hub, the "more tools" strip on each tool page and the homepage.
@@ -54,7 +58,7 @@ a.tk-card:hover,a.tk-card:focus-visible{transform:translate(-2px,-2px);box-shado
 .tk-star{position:absolute;top:12px;right:12px;width:36px;height:36px;border:2px solid var(--line);border-radius:var(--radius-md);background:var(--rail);color:var(--muted);font-size:18px;cursor:pointer}
 .tk-star[aria-pressed=true]{color:#141311;background:var(--accent);border-color:#000}
 .tool{padding:20px clamp(16px,3vw,26px) 24px;background:var(--paper);border:var(--edge);border-radius:var(--radius-lg);box-shadow:var(--lift);display:grid;gap:14px}
-.tool label.f{display:grid;gap:6px;font-weight:700;font-size:15px}
+.tool label.f{display:grid;gap:6px;font-weight:700;font-size:15px}.tool [hidden]{display:none!important}
 .tool select,.tool input[type=text],.tool input[type=number],.tool textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--rail);border:var(--edge);border-radius:var(--radius-md);padding:10px 12px;width:100%;max-width:100%;box-shadow:var(--lift-sm)}
 .tool textarea{min-height:170px;resize:vertical;font-family:var(--font-body)}
 .tool .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
@@ -169,7 +173,8 @@ const h=location.hash.slice(1).replace(/^t-/,"");if(P.some(p=>p.dataset.panel===
       models.push({ n: base.split("/").pop(), id: base, p: sz.total, a: sz.active, g: g ? g.id : null, likes: r.likes || 0, img: /image/.test(r.task || "") });
       if (models.length >= 12) break;
     }
-    const D = { models, when: asOf(readJSON("data/latest.json")?.fetchedAt || updated) };
+    const up = upModels.slice(0, 8).map(m => { const id = m.org + "/" + m.name, g = /gguf/i.test(m.name) ? id : ggufFor(id)?.id || null; return { n: m.name, id, p: m.p, a: (m.name.match(/[-_.]A(\d+(?:\.\d+)?)B(?=$|[-_.])/i) || [])[1] ? +m.name.match(/[-_.]A(\d+(?:\.\d+)?)B(?=$|[-_.])/i)[1] : null, g, score: m.score }; });
+    const D = { models, up, when: asOf(readJSON("data/latest.json")?.fetchedAt || updated) };
     const memOpts = [8, 16, 18, 24, 32, 36, 48, 64, 96, 128];
     const body = `<section class="tool" id="laptop">
 <div class="chips" role="radiogroup" aria-label="Your computer">${[["mac", "Mac with an Apple chip (M1 to M5)"], ["gpu", "Windows or Linux with an NVIDIA graphics card"], ["cpu", "Laptop without a graphics card"]].map(([v, n], i) => `<label><input type="radio" name="dev" value="${v}"${i ? "" : " checked"}>${esc(n)}</label>`).join("")}</div>
@@ -198,8 +203,8 @@ if(n<=ram*0.6)return fast?["ok","Runs","Fits in memory"+(m.a?", and only "+m.a+"
 function group(list,dev,ram,vram){const rows=list.map(m=>({m,v:verdict(m,dev,ram,vram)})),order={ok:0,maybe:1,no:2};rows.sort((a,b)=>order[a.v[0]]-order[b.v[0]]||b.m.p-a.m.p);
 return{ok:rows.filter(r=>r.v[0]!=="no").length,n:rows.length,html:"<ol class='rows'>"+rows.map(({m,v})=>"<li><span class='t'><span class='v "+v[0]+"'>"+v[1]+"</span><a href='https://huggingface.co/"+e(m.g||m.id)+"' rel='nofollow noopener'>"+e(m.n)+"</a></span><span class='m'>"+m.p+"B parameters"+(m.a?" ("+m.a+"B active)":"")+" · needs about "+Math.ceil(need(m))+" GB · "+e(v[2])+"</span>"+(v[0]!=="no"?(m.g?"<span class='m'>Try it: <code>ollama run hf.co/"+e(m.g)+"</code></span>":"<span class='m'>Search <b>"+e(m.n)+"</b> in LM Studio.</span>"):"")+"</li>").join("")+"</ol>"}}
 function run(){const dev=document.querySelector("input[name=dev]:checked").value,ram=+$("ram").value,vram=+$("vram").value;$("vramW").hidden=dev!=="gpu";$("ramL").textContent=dev==="mac"?"Memory (unified memory)":"Memory (RAM)";
-const a=group(G.trend,dev,ram,vram),b=G.top.length?group(G.top,dev,ram,vram):null;
-O.innerHTML="<div class='big'><div><b>"+(a.ok+(b?b.ok:0))+"/"+(a.n+(b?b.n:0))+"</b><span>open models can run on this machine</span></div></div><h3>Trending on Hugging Face this week</h3>"+a.html+(b?"<h3>Most downloaded, ready to run</h3>"+b.html:"")+"<p class='note'>"+(src==="live"?"Live from Hugging Face, with real parameter counts.":"From Upcurrent's last check of Hugging Face trending ("+e(D.when)+"); sizes read from model names.")+"</p>"}
+const u=D.up.length?group(D.up,dev,ram,vram):null,a=group(G.trend,dev,ram,vram),b=G.top.length?group(G.top,dev,ram,vram):null;
+O.innerHTML="<div class='big'><div><b>"+(a.ok+(b?b.ok:0)+(u?u.ok:0))+"/"+(a.n+(b?b.n:0)+(u?u.n:0))+"</b><span>open models can run on this machine</span></div>"+(u?"<div><b>"+u.ok+"/"+u.n+"</b><span>of today's rising models on Upcurrent</span></div>":"")+"</div>"+(u?"<h3>Rising on Upcurrent today</h3>"+u.html:"")+"<h3>Trending on Hugging Face this week</h3>"+a.html+(b?"<h3>Most downloaded, ready to run</h3>"+b.html:"")+"<p class='note'>"+(src==="live"?"Live from Hugging Face, with real parameter counts.":"From Upcurrent's last check of Hugging Face trending ("+e(D.when)+"); sizes read from model names.")+"</p>"}
 document.querySelectorAll("#laptop input,#laptop select").forEach(x=>x.addEventListener("input",run));run();
 const q=s=>fetch("https://huggingface.co/api/models?filter=gguf&limit=80&expand[]=gguf&expand[]=pipeline_tag&expand[]=tags&sort="+s,{signal:AbortSignal.timeout?AbortSignal.timeout(9000):undefined}).then(r=>r.ok?r.json():Promise.reject());
 Promise.all([q("trendingScore"),q("downloads")]).then(([t,d])=>{const T=pick(t),seen=new Set(T.map(m=>m.id));const B=pick(d).filter(m=>!seen.has(m.id)).slice(0,10);if(T.length>=4){G={trend:T,top:B};src="live";run()}}).catch(()=>{});})();</script>
@@ -219,7 +224,7 @@ Promise.all([q("trendingScore"),q("downloads")]).then(([t,d])=>{const T=pick(t),
     const body = `${TCSS}<section><div class="eyebrow">Free · no sign-up · live data</div><h1>Try what's trending in AI</h1><p class="lede">Saw a model trending on Upcurrent? See if it runs on your machine, or find the best free model for a job today. Both use the same live data as the dashboard, refreshed every 30 minutes.</p>${nav("")}</section>
 <section id="pinned" hidden><h2>Your pinned tools</h2><div class="tk-grid" id="pinGrid"></div></section>
 <section><h2>Tools</h2><div class="tk-grid" id="allGrid">${LIST.map(t => `<div style="position:relative">${card(t, "")}<button type="button" class="tk-star" data-pin="${t.slug}" aria-pressed="false" aria-label="Pin ${esc(t.name)}">☆</button></div>`).join("")}</div><p class="note">Tap ☆ to pin a tool to the top. Pins are kept in this browser only.</p></section>
-<section><h2>Right now</h2><ul class="stats"><li><b class="num">${fmt(free.length)}</b> AI models free to use</li><li><b class="num">${fmt(orFree.length)}</b> on OpenRouter</li><li><b class="num">${fmt(ocFree.length)}</b> inside OpenCode</li><li>Updated ${esc(when)}</li></ul></section>
+<section><h2>Rising on Upcurrent right now</h2><p>Today's fastest-moving open models from the <a href="../#models">dashboard</a>, with the smallest machine each one fits on. Updated ${esc(when)}.</p><ul class="rows">${upModels.slice(0, 6).map(m => { const t = tierOf(m.p); return `<li><span class="t">${link("https://huggingface.co/" + m.org + "/" + m.name, m.name)} <span class="v ${t && t <= 32 ? "ok" : t ? "maybe" : "no"}">${t ? "Runs on " + t + " GB" : "Server only"}</span></span><span class="m">${esc(m.org)} · ${m.p < 1 ? Math.round(m.p * 1000) + "M" : m.p + "B"} parameters · momentum score ${m.score}</span></li>`; }).join("") || `<li><span class="m">No sized models on the move today.</span></li>`}</ul><ul class="stats"><li><b class="num">${fmt(free.length)}</b> AI models free to use today</li><li><b class="num">${fmt(orFree.length)}</b> on OpenRouter</li><li><b class="num">${fmt(ocFree.length)}</b> inside OpenCode</li></ul></section>
 <section><h2>More free calculators and guides</h2><ul class="rows">${MORE.map(([u, n, m]) => `<li><span class="t"><a href="${u}">${esc(n)}</a></span><span class="m">${esc(m)}</span></li>`).join("")}<li><span class="t"><a href="../">Live AI dashboard</a></span><span class="m">What's rising in AI right now: repos, models, papers and news</span></li></ul></section>
 <script>(()=>{const K="uc-pins";let p=[];try{p=JSON.parse(localStorage.getItem(K)||"[]")}catch(e){}
 function draw(){document.querySelectorAll("[data-pin]").forEach(b=>{const on=p.includes(b.dataset.pin);b.setAttribute("aria-pressed",on);b.textContent=on?"★":"☆"});
