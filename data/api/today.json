@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-04T01:30:53.809Z"
+  "updated": "2026-12-04T02:01:06.962Z"
  },
  "pulse": {
   "trending": 73,
   "accelerating": 2,
   "newModels": 12,
-  "discussions": 42,
-  "stars": 4403
+  "discussions": 41,
+  "stars": 4397
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 5,194",
-    "~3,975 in 24h",
+    "★ 5,273",
+    "~3,971 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,101",
-    "~428 in 24h",
+    "★ 1,106",
+    "~426 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -123,7 +123,7 @@
    "grow": null,
    "desc": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context.",
    "meta": [
-    "▲ 70 upvotes",
+    "▲ 76 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-11-30T19:00:00.000Z",
@@ -139,9 +139,9 @@
    "grow": null,
    "desc": "Turn a product link into a signed influencer campaign",
    "meta": [
-    "▲ 420 votes",
-    "298 comments",
-    "Launched 17h ago"
+    "▲ 422 votes",
+    "308 comments",
+    "Launched 18h ago"
    ],
    "at": "2026-12-03T08:01:00Z",
    "breakout": null
@@ -153,7 +153,7 @@
    "cat": "Vision",
    "score": 84,
    "grow": 44,
-   "desc": "Vision on Hugging Face · open source · ♥ 655",
+   "desc": "Vision on Hugging Face · open source · ♥ 657",
    "meta": [
     "7.9K downloads",
     "Released 10 days ago"
@@ -163,20 +163,20 @@
    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
   },
   {
-   "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
-   "owner": "ISTA-DASLab",
+   "name": "granite-docling-v2-2b",
+   "owner": "ibm-granite",
    "src": "hf",
    "cat": "Infrastructure",
-   "score": 84,
-   "grow": 0,
-   "desc": "Model on Hugging Face · open source · ♥ 508",
+   "score": 83,
+   "grow": 96,
+   "desc": "Model on Hugging Face · open source · ♥ 418",
    "meta": [
-    "262K downloads",
-    "Released 8 days ago"
+    "6.1K downloads",
+    "Released 10 days ago"
    ],
-   "at": "2026-11-26T13:01:01.000Z",
+   "at": "2026-11-23T14:03:57.000Z",
    "breakout": null,
-   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
+   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
   }
  ],
  "breakouts": [],
@@ -207,8 +207,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 3975,
-   "useLabel": "~3,975 stars/day",
+   "use": 3971,
+   "useLabel": "~3,971 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -339,10 +339,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 5194,
-   "d24": 3975,
+   "stars": 5273,
+   "d24": 3971,
    "est": true,
-   "forks": 416,
+   "forks": 424,
    "contrib": 8,
    "score": 98,
    "cat": "Agents",
@@ -350,10 +350,10 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1101,
-   "d24": 428,
+   "stars": 1106,
+   "d24": 426,
    "est": true,
-   "forks": 228,
+   "forks": 231,
    "contrib": null,
    "score": 91,
    "cat": "Tools",
@@ -370,7 +370,7 @@
    "grow": 240,
    "score": 90,
    "cat": "Coding",
-   "likes": 2025
+   "likes": 2027
   },
   {
    "name": "Unlimited-SVG",
@@ -381,7 +381,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Vision",
-   "likes": 1594
+   "likes": 1596
   },
   {
    "name": "Inkling-2-Mini",
@@ -392,7 +392,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Vision",
-   "likes": 4037
+   "likes": 4038
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -415,18 +415,19 @@
    "grow": 44,
    "score": 84,
    "cat": "Vision",
-   "likes": 655
+   "likes": 657
   },
   {
-   "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
-   "org": "ISTA-DASLab",
+   "name": "granite-docling-v2-2b",
+   "org": "ibm-granite",
+   "size": "2b",
    "lic": "Open source",
-   "at": "2026-11-26T13:01:01.000Z",
-   "dl": 261617,
-   "grow": 0,
-   "score": 84,
+   "at": "2026-11-23T14:03:57.000Z",
+   "dl": 6054,
+   "grow": 96,
+   "score": 83,
    "cat": "Infrastructure",
-   "likes": 508
+   "likes": 418
   }
  ],
  "free": [
@@ -695,6 +696,13 @@
  },
  "headlines": [
   {
+   "t": "Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't ask him to leave",
+   "url": "https://www.techmeme.com/261203/p66#a261203p66",
+   "at": "2026-12-04T01:45:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors",
    "url": "https://www.techmeme.com/261203/p65#a261203p65",
    "at": "2026-12-04T01:20:05.000Z",
@@ -747,13 +755,6 @@
    "t": "Google releases MedGemma 2, an open model for health AI developers, built on Gemma 4 with native medical tool calling and grounding, in 26B MoE and E4B sizes",
    "url": "https://www.techmeme.com/261203/p53#a261203p53",
    "at": "2026-12-03T18:45:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Jensen Huang blames a \"complicated supply chain\" for Nvidia chips reaching China, says \"leakages\" happen \"down the road from our customers' customer's customer\"",
-   "url": "https://www.techmeme.com/261203/p51#a261203p51",
-   "at": "2026-12-03T18:25:01.000Z",
    "src": "Techmeme",
    "kind": "News"
   },
@@ -813,8 +814,8 @@
    "t": "Redmond WA Police secretly implemented AI mass surveillance",
    "url": "https://news.ycombinator.com/item?id=50752383",
    "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-   "up": 221,
-   "com": 208,
+   "up": 226,
+   "com": 215,
    "at": "2026-12-03T20:58:47.000Z"
   },
   {
@@ -822,8 +823,8 @@
    "t": "Laravel for COBOL",
    "url": "https://news.ycombinator.com/item?id=50748433",
    "link": "https://github.com/pihedy/laravel-cobol",
-   "up": 374,
-   "com": 118,
+   "up": 382,
+   "com": 120,
    "at": "2026-12-03T16:37:44.000Z"
   },
   {
@@ -831,8 +832,8 @@
    "t": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
    "url": "https://news.ycombinator.com/item?id=50747624",
    "link": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "up": 403,
-   "com": 144,
+   "up": 411,
+   "com": 145,
    "at": "2026-12-03T15:52:34.000Z"
   },
   {
@@ -840,9 +841,18 @@
    "t": "Personal Finance in Claude",
    "url": "https://news.ycombinator.com/item?id=50754549",
    "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-   "up": 43,
-   "com": 62,
+   "up": 57,
+   "com": 78,
    "at": "2026-12-04T00:23:05.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+   "url": "https://news.ycombinator.com/item?id=50754860",
+   "link": "https://drawsolve.com/blog/building-with-ai",
+   "up": 37,
+   "com": 29,
+   "at": "2026-12-04T00:55:48.000Z"
   },
   {
    "src": "Hacker News",
@@ -852,15 +862,6 @@
    "up": 533,
    "com": 412,
    "at": "2026-12-03T08:18:38.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-   "url": "https://news.ycombinator.com/item?id=50754860",
-   "link": "https://drawsolve.com/blog/building-with-ai",
-   "up": 23,
-   "com": 9,
-   "at": "2026-12-04T00:55:48.000Z"
   }
  ]
 }
