@@ -564,7 +564,7 @@ ${sections.map(([h, ps]) => `<section><h2>${esc(h)}</h2>${ps.map(x => `<p>${x}</
     out["promote"] = out["promote"].replace('<section><h2>Get in touch</h2>', PC.moneyLinks + '\n<section><h2>Get in touch</h2>');
   }
 
-  // The Toolkit: free in-browser tools for students and new vibe coders, built on the same live data.
+  // Tools (laptop checker, free model finder), built on the same live data.
   {
     const TC = require("./tools-cluster.cjs")(last, { page, esc, link, faq, faqHtml, breadcrumb, clip, asOf, SITE, ROOT, capsOf, isChat, modelId, ctxLabel });
     Object.assign(out, TC.pages);

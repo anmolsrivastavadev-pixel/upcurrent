@@ -1,8 +1,7 @@
-// The Toolkit: small free tools for students and new vibe coders, built on the data Upcurrent already collects.
+// Tools for people who track AI news and repos, built on the data Upcurrent already collects.
 //   /tools/                       hub, with favourites kept in the visitor's own browser
 //   /tools/free-ai-finder/        pick a task -> the best free option today, its limits, 3 steps
-//   /tools/token-counter/         paste text -> tokens, which free models fit it, what it costs on paid APIs
-//   /tools/prompt-builder/        fill in a few boxes -> a clear prompt to copy (no AI call, nothing sent)
+//   /tools/token-counter/ and /tools/prompt-builder/ were removed on 4 Dec 2026; they redirect to /tools/.
 //   /tools/can-my-laptop-run-it/  pick your machine -> which trending open models run, and the command to try
 // Live numbers come from data/api/today.json (free models), data/api/llm-pricing.json (OpenRouter prices) and
 // data/latest.json (Hugging Face trending), all refreshed every 30 minutes. Provider facts (limits, plans) were
@@ -34,10 +33,8 @@ module.exports = function toolsCluster(last, h) {
 
   // The tool list, used by the hub, the "more tools" strip on each tool page and the homepage.
   const LIST = [
-    { slug: "free-ai-finder", name: "Free AI finder", icon: "◎", c: "#f5a524", line: "Pick a task. Get the best free AI for it today, its limits and 3 steps to start." },
-    { slug: "token-counter", name: "Token counter", icon: "≡", c: "#6cb8f0", line: "Paste an essay or code. See its tokens, which free models can take it, and the cost on paid APIs." },
-    { slug: "prompt-builder", name: "Prompt builder", icon: "✎", c: "#c38bf0", line: "Fill in subject, level and task. Copy a clear prompt that works in any chatbot." },
-    { slug: "can-my-laptop-run-it", name: "Can my laptop run it?", icon: "▣", c: "#6fe0a0", line: "Pick your computer. See which trending open models will run on it, with the command to try." }
+    { slug: "can-my-laptop-run-it", name: "Can my laptop run it?", icon: "▣", c: "#6fe0a0", line: "Pick your machine. See which trending open models fit in its memory, with the one command to run each." },
+    { slug: "free-ai-finder", name: "Free model finder", icon: "◎", c: "#f5a524", line: "Pick a job: coding, long documents, images. Get today's best free model for it, its limits and how to start." }
   ];
   const MORE = [
     ["../llm-api-pricing/calculator/", "LLM API cost calculator", "Monthly cost for any model, from live prices"],
@@ -111,7 +108,7 @@ ${faqHtml(qa)}`;
       { k: "pdf", name: "Summarise a long PDF or notes", body: () => {
         const m = [...free].sort(byCtx).slice(0, 4);
         return `<h3>Best free pick today: the longest memory</h3><p>To summarise a long document, the model must take it all in at once. These free models have the biggest context windows today:</p>${list(m, up, f => `about ${fmt(pages(f.ctx))} pages of text`)}
-<ol class="steps3"><li><span>Copy the text out of your PDF, then check it fits with the <a href="../token-counter/">text fit checker</a>.</span></li><li><span>Sign in at <a href="https://openrouter.ai/" rel="nofollow noopener">openrouter.ai</a> (free, no card) and open the first model above.</span></li><li><span>Paste the text and ask: "Summarise this in 10 bullet points, then list the 5 key terms with definitions."</span></li></ol>
+<ol class="steps3"><li><span>Copy the text out of your PDF, then pick a model whose context window above is big enough.</span></li><li><span>Sign in at <a href="https://openrouter.ai/" rel="nofollow noopener">openrouter.ai</a> (free, no card) and open the first model above.</span></li><li><span>Paste the text and ask: "Summarise this in 10 bullet points, then list the 5 key terms with definitions."</span></li></ol>
 <p class="note">Pages are an estimate: about 650 tokens for a page of plain English. ${esc(orLimits)}</p>`; } },
       { k: "image", name: "Explain an image or screenshot", body: () => {
         const m = free.filter(f => f.img && f.prov === "OpenRouter").sort(byCtx).slice(0, 3);
@@ -145,83 +142,6 @@ const h=location.hash.slice(1).replace(/^t-/,"");if(P.some(p=>p.dataset.panel===
         ["Is there a free AI that can read a long PDF?", `Yes. The free model with the biggest context window today takes about ${fmt(pages(Math.max(0, ...free.map(f => f.ctx))))} pages of text at once. Copy the text in, then ask for a summary.`],
         ["Can I transcribe lectures with AI for free?", "Yes. Groq's free plan includes Whisper speech-to-text: 2,000 requests a day and up to 2 hours of audio an hour, with no card."],
         ["Do these free AI tools need a credit card?", "No. OpenRouter, OpenCode, Groq and Google's Gemini API free tier all start without a card."]] });
-  }
-
-  // ---- 2. Text cost and fit checker ----
-  {
-    const P = readJSON("data/api/llm-pricing.json");
-    const LABS = [["anthropic", "Claude"], ["openai", "OpenAI"], ["google", "Gemini"], ["deepseek", "DeepSeek"], ["x-ai", "Grok"], ["mistralai", "Mistral"], ["qwen", "Qwen"], ["moonshotai", "Kimi"]];
-    const paid = [];
-    if (P && P.models) {
-      const ok = m => m.in > 0 && m.out > 0 && !/\(batch\)|guard|image|audio|search|embed|tts|realtime|preview/i.test(m.name) && (m.input || []).includes("text");
-      LABS.forEach(([lab, brand]) => {
-        const ms = P.models.filter(m => m.lab === lab && ok(m)).sort((a, b) => String(b.created).localeCompare(String(a.created)));
-        if (ms[0]) paid.push({ n: ms[0].name.replace(/^[^:]+:\s*/, ""), b: brand, i: ms[0].in, o: ms[0].out, c: ms[0].ctx || 0, u: "https://openrouter.ai/" + ms[0].id });
-      });
-    }
-    const D = { free: free.map(f => ({ n: f.name, p: f.prov === "OpenRouter" ? "OpenRouter" : "OpenCode", c: f.ctx, u: f.url })), paid, when, pwhen: P ? asOf(P.updated) : null };
-    const body = `<section class="tool" id="checker"><label class="f" for="tx">Paste your text: an essay, notes, code or a chapter</label><textarea id="tx" placeholder="Paste here. Nothing leaves your browser."></textarea>
-<div class="two"><label class="f" for="rl">How long a reply do you want?<select id="rl"><option value="300">Short (about 200 words)</option><option value="1000" selected>Medium (about 750 words)</option><option value="3000">Long (about 2,000 words)</option></select></label>
-<label class="f" for="tm">How many times a month?<input id="tm" type="number" min="1" max="1000000" value="30" inputmode="numeric"></label></div>
-${privacy}
-<div class="res" id="res" aria-live="polite"></div></section>
-<script type="application/json" id="tkd">${json(D)}</script>
-<script>(()=>{const D=JSON.parse(document.getElementById("tkd").textContent),T=document.getElementById("tx"),RL=document.getElementById("rl"),TM=document.getElementById("tm"),O=document.getElementById("res");
-const f=n=>Math.round(n).toLocaleString("en-GB"),e=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const money=n=>n===0?"$0":n<0.01?"under $0.01":n<100?"$"+n.toFixed(2):"$"+f(n);
-const ctx=n=>n>=1e6?(+(n/1e6).toFixed(1))+"M":Math.round(n/1e3)+"K";
-function run(){const s=T.value,ch=s.length,w=(s.match(/\\S+/g)||[]).length;
-if(!ch){O.innerHTML="<p class='note'>Paste some text to see the numbers. A typical 2,000-word essay is about 2,700 tokens.</p>";return}
-const tok=Math.ceil(ch/4),r=+RL.value,need=tok+r,t=Math.max(1,+TM.value||1);
-const fit=D.free.filter(m=>m.c>=need).sort((a,b)=>b.c-a.c),nofit=D.free.length-fit.length;
-const rows=D.paid.map(m=>({...m,one:(tok*m.i+r*m.o)/1e6,fits:m.c>=need})).sort((a,b)=>a.one-b.one);
-O.innerHTML="<div class='big'><div><b>"+f(w)+"</b><span>words</span></div><div><b>~"+f(tok)+"</b><span>tokens (estimate)</span></div><div><b>"+fit.length+"/"+D.free.length+"</b><span>free models can take it</span></div></div>"+
-"<h3>Free models that can take it, with room for the reply</h3>"+(fit.length?"<ol class='rows'>"+fit.slice(0,6).map(m=>"<li><span class='t'>"+(m.u?"<a href='"+e(m.u)+"' rel='nofollow noopener'>"+e(m.n)+"</a>":e(m.n))+"</span><span class='m'>"+e(m.p)+" · "+ctx(m.c)+" context</span></li>").join("")+"</ol>"+(fit.length>6?"<p class='note'>And "+(fit.length-6)+" more on the <a href='../../free-ai-models/'>free models list</a>.</p>":""):"<p><span class='v no'>Too long</span>No free model can take this much at once today. Split it into parts, or summarise each part first.</p>")+
-(nofit&&fit.length?"<p class='note'>"+nofit+" free model"+(nofit>1?"s are":" is")+" too small for it.</p>":"")+
-(rows.length?"<h3>Cost on paid APIs, cheapest first</h3><div class='tablewrap'><table><thead><tr><th>Model</th><th>Once</th><th>"+f(t)+" times a month</th></tr></thead><tbody>"+rows.map(m=>"<tr><th><a href='"+e(m.u)+"' rel='nofollow noopener'>"+e(m.n)+"</a>"+(m.fits?"":" <span class='v no'>too long</span>")+"</th><td class='num'>"+money(m.one)+"</td><td class='num'>"+money(m.one*t)+"</td></tr>").join("")+"</tbody></table></div><p class='note'>The newest model from each big lab, at OpenRouter's prices"+(D.pwhen?" checked "+e(D.pwhen):"")+". Compare more in the <a href='../../llm-api-pricing/calculator/'>LLM API cost calculator</a>.</p>":"")}
-[T,RL,TM].forEach(x=>x.addEventListener("input",run));run();})();</script>
-<section><h2>How it counts</h2><p>AI models read text in tokens, small chunks of words. In English one token is about four characters, so this tool divides your character count by four. It's an estimate: each model's tokenizer differs a little, and code or other languages usually use more tokens. A model's context window has to hold your text and its reply, so the fit check adds the reply length you picked. Free model sizes come from Upcurrent's free list (updated ${esc(when)}), and prices from OpenRouter's live price list. Learn more in <a href="../../llm-api/tokens/">what are tokens in AI</a>.</p></section>`;
-    tool("token-counter", { title: "Token Counter: Will My Text Fit, and What Will It Cost?", h1: "Token counter: will my text fit?", crumb: "Token counter",
-      lede: "Paste an essay, notes or code to count its tokens, see which free AI models can take it all at once, and what it would cost on paid APIs. Nothing leaves your browser.",
-      body, qa: [
-        ["How many tokens is 1,000 words?", "About 1,300 tokens in English. A token is roughly four characters, or three quarters of a word."],
-        ["Which free AI model can read the most text?", `Today, the free model with the biggest context window takes about ${fmt(Math.max(0, ...free.map(f => f.ctx)))} tokens, roughly ${fmt(pages(Math.max(0, ...free.map(f => f.ctx))))} pages.`],
-        ["Is my text sent anywhere?", "No. The counting happens in your browser. Nothing you paste is sent or saved."]] });
-  }
-
-  // ---- 3. Prompt builder ----
-  {
-    const body = `<section class="tool" id="builder">
-<div class="chips" role="radiogroup" aria-label="What do you need?">${[["explain", "Explain a topic"], ["feedback", "Feedback on my writing"], ["quiz", "Practice questions"], ["notes", "Summarise my notes"], ["plan", "Plan an app or project"], ["fix", "Fix my code"]].map(([v, n], i) => `<label><input type="radio" name="kind" value="${v}"${i ? "" : " checked"}>${esc(n)}</label>`).join("")}</div>
-<div class="two"><label class="f" for="topic"><span id="topicL">Topic</span><input id="topic" type="text" placeholder="e.g. photosynthesis, the causes of WW1, recursion"></label>
-<label class="f" for="lvl">Your level<select id="lvl"><option value="a beginner who is new to this">Complete beginner</option><option value="a secondary school student (around age 14 to 16)">School, age 14 to 16 (GCSE level)</option><option value="a student in the last two years of school (A level or similar)" selected>Last years of school (A level or similar)</option><option value="a university student">University</option><option value="someone with some experience who wants depth">I know the basics, go deeper</option></select></label></div>
-<div class="two"><label class="f" for="fmt">Answer format<select id="fmt"><option value="short sections with headings and simple examples">Sections with examples</option><option value="numbered steps">Step by step</option><option value="bullet points I can revise from">Bullet points</option><option value="a table">A table</option></select></label>
-<label class="f" for="extra">Anything else? (optional)<input id="extra" type="text" placeholder="e.g. exam board AQA, use Python, 500 words max"></label></div>
-<label class="f" for="paste"><span id="pasteL">Paste your text (optional)</span><textarea id="paste" style="min-height:110px" placeholder="Your essay, notes, code or error message"></textarea></label>
-<label style="display:flex;gap:10px;align-items:center;font-weight:600"><input type="checkbox" id="learn" checked style="width:20px;height:20px;accent-color:var(--accent)"> Help me learn: don't just give me the answer</label>
-${privacy}
-<div class="res"><h3 style="margin:0">Your prompt</h3><pre class="out" id="out" aria-live="polite"></pre><div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="btn2" id="copy">Copy prompt</button><a class="btn2 alt" href="../free-ai-finder/#study" style="text-decoration:none">Find a free AI to paste it into</a></div></div></section>
-<script>(()=>{const $=id=>document.getElementById(id),O=$("out");
-const K={explain:{t:"Topic",p:"Paste your text (optional)",go:(x)=>"Explain "+(x.topic||"[your topic]")+" to me."+"\\n\\nI am "+x.lvl+". Use "+x.fmt+". Start with a one-sentence summary, then build up the idea. Point out the most common mistakes or misunderstandings, and end with 3 quick questions so I can check I understood."},
-feedback:{t:"What is it? (e.g. history essay on WW1)",p:"Paste your writing",go:x=>"Give me feedback on my "+(x.topic||"writing")+".\\n\\nI am "+x.lvl+". Do not rewrite it for me. Instead: 1) say what works well, 2) list the 3 biggest improvements in order of impact, with a short quote from my text for each, 3) point out any unclear arguments or missing evidence, 4) suggest how a top-grade version would differ. Use "+x.fmt+"."},
-quiz:{t:"Topic",p:"Paste your notes (optional)",go:x=>"Make 10 practice questions on "+(x.topic||"[your topic]")+" for "+x.lvl+".\\n\\nMix easy, medium and hard, and include at least 2 that need a longer written answer. Ask me one question at a time and wait for my answer. After each answer, tell me if I was right, explain why, and keep score."},
-notes:{t:"Topic of the notes",p:"Paste your notes",go:x=>"Summarise my notes on "+(x.topic||"this topic")+" for revision.\\n\\nI am "+x.lvl+". Use "+x.fmt+". Keep every key fact, definition and formula, cut repetition, and flag anything in my notes that looks wrong or unclear. End with the 5 things I'm most likely to be asked about."},
-plan:{t:"What do you want to build?",p:"Any details you have (optional)",go:x=>"I want to build "+(x.topic||"[describe your app]")+".\\n\\nI am "+x.lvl+". Before writing any code, ask me up to 5 questions about what I need. Then give me: 1) the simplest version I could build first, 2) the tools and language you recommend and why, 3) the files and folders, 4) a step-by-step plan where each step can be tested on its own. Keep it simple and explain any new terms."},
-fix:{t:"What should the code do?",p:"Paste your code and the full error message",go:x=>"My code isn't working. It should "+(x.topic||"[what it should do]")+".\\n\\nI am "+x.lvl+". First explain in plain words what is causing the problem, then show the smallest change that fixes it, then explain how I could have found it myself. Don't rewrite parts that already work."}};
-function build(){const k=document.querySelector("input[name=kind]:checked").value,c=K[k];$("topicL").textContent=c.t;$("pasteL").textContent=c.p;
-const x={topic:$("topic").value.trim(),lvl:$("lvl").value,fmt:$("fmt").selectedOptions[0].value};let s=c.go(x);
-if($("extra").value.trim())s+="\\n\\nAlso: "+$("extra").value.trim()+".";
-if($("learn").checked)s+="\\n\\nI want to learn, not just get an answer, so guide me with hints and questions where you can.";
-if($("paste").value.trim())s+="\\n\\nHere it is:\\n\\"\\"\\"\\n"+$("paste").value.trim()+"\\n\\"\\"\\"";O.textContent=s}
-document.querySelectorAll("#builder input,#builder select,#builder textarea").forEach(e=>e.addEventListener("input",build));
-$("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(O.textContent);$("copy").textContent="Copied ✓"}catch(e){const r=document.createRange();r.selectNodeContents(O);const s=getSelection();s.removeAllRanges();s.addRange(r);$("copy").textContent="Press Ctrl+C to copy"}setTimeout(()=>$("copy").textContent="Copy prompt",2000)});build();})();</script>
-<section><h2>Why these prompts work</h2><p>Chatbots give better answers when they know who you are, what you want back and in what shape. Each template says your level, asks for a format, and asks the AI to check your understanding or ask questions first, instead of guessing. The "help me learn" option asks for hints rather than finished answers, which keeps you within most schools' rules on AI.</p></section>`;
-    tool("prompt-builder", { title: "Prompt Builder for Students and Beginner Coders", h1: "Prompt builder for students", crumb: "Prompt builder",
-      lede: "Pick what you need, add your topic and level, and copy a clear prompt for ChatGPT, Claude, Gemini or any free model. Templates for revision, essay feedback, practice questions, app plans and code fixes.",
-      body, qa: [
-        ["What makes a good AI prompt?", "Say who you are, what you want and the shape of the answer. For example: your level, the topic, and 'use bullet points and end with 3 questions to check I understood'."],
-        ["Can I use AI for homework without cheating?", "Ask it to explain, quiz you and give feedback rather than write the work. Check your school's rules. This builder's 'help me learn' option asks for hints instead of answers."],
-        ["Does this prompt builder use AI?", "No. It fills in tested templates in your browser. Nothing you type is sent anywhere."]] });
   }
 
   // ---- 4. Can my laptop run it? ----
@@ -296,18 +216,24 @@ Promise.all([q("trendingScore"),q("downloads")]).then(([t,d])=>{const T=pick(t),
   // ---- hub ----
   {
     const url = TOOLS;
-    const body = `${TCSS}<section><div class="eyebrow">Free tools · no sign-up</div><h1>Free AI tools for students and beginners</h1><p class="lede">Small tools that help you actually use AI: find the right free model for a task, check your text fits, write better prompts, and see what runs on your own laptop. They run in your browser and use Upcurrent's live data, updated every 30 minutes.</p>${nav("")}</section>
+    const body = `${TCSS}<section><div class="eyebrow">Free · no sign-up · live data</div><h1>Try what's trending in AI</h1><p class="lede">Saw a model trending on Upcurrent? See if it runs on your machine, or find the best free model for a job today. Both use the same live data as the dashboard, refreshed every 30 minutes.</p>${nav("")}</section>
 <section id="pinned" hidden><h2>Your pinned tools</h2><div class="tk-grid" id="pinGrid"></div></section>
-<section><h2>Use AI today</h2><div class="tk-grid" id="allGrid">${LIST.map(t => `<div style="position:relative">${card(t, "")}<button type="button" class="tk-star" data-pin="${t.slug}" aria-pressed="false" aria-label="Pin ${esc(t.name)}">☆</button></div>`).join("")}</div><p class="note">Tap ☆ to pin a tool to the top. Pins are kept in this browser only.</p></section>
+<section><h2>Tools</h2><div class="tk-grid" id="allGrid">${LIST.map(t => `<div style="position:relative">${card(t, "")}<button type="button" class="tk-star" data-pin="${t.slug}" aria-pressed="false" aria-label="Pin ${esc(t.name)}">☆</button></div>`).join("")}</div><p class="note">Tap ☆ to pin a tool to the top. Pins are kept in this browser only.</p></section>
 <section><h2>Right now</h2><ul class="stats"><li><b class="num">${fmt(free.length)}</b> AI models free to use</li><li><b class="num">${fmt(orFree.length)}</b> on OpenRouter</li><li><b class="num">${fmt(ocFree.length)}</b> inside OpenCode</li><li>Updated ${esc(when)}</li></ul></section>
 <section><h2>More free calculators and guides</h2><ul class="rows">${MORE.map(([u, n, m]) => `<li><span class="t"><a href="${u}">${esc(n)}</a></span><span class="m">${esc(m)}</span></li>`).join("")}<li><span class="t"><a href="../">Live AI dashboard</a></span><span class="m">What's rising in AI right now: repos, models, papers and news</span></li></ul></section>
 <script>(()=>{const K="uc-pins";let p=[];try{p=JSON.parse(localStorage.getItem(K)||"[]")}catch(e){}
 function draw(){document.querySelectorAll("[data-pin]").forEach(b=>{const on=p.includes(b.dataset.pin);b.setAttribute("aria-pressed",on);b.textContent=on?"★":"☆"});
 const g=document.getElementById("pinGrid");g.innerHTML="";p.forEach(s=>{const c=document.querySelector('#allGrid .tk-card[data-slug="'+s+'"]');if(c)g.appendChild(c.cloneNode(true))});document.getElementById("pinned").hidden=!p.length}
 document.querySelectorAll("[data-pin]").forEach(b=>b.addEventListener("click",()=>{const s=b.dataset.pin;p=p.includes(s)?p.filter(x=>x!==s):[...p,s];try{localStorage.setItem(K,JSON.stringify(p))}catch(e){}draw()}));draw();})();</script>`;
-    const qa = [["Are these AI tools free?", "Yes. Every tool is free, needs no account and runs in your browser."], ["Do the tools send my text anywhere?", "No. The token counter, prompt builder and laptop checker work entirely in your browser."], ["Where does the data come from?", "Free model lists from OpenRouter and OpenCode, prices from OpenRouter, and trending models from Hugging Face, all checked every 30 minutes."]];
-    out["tools"] = page({ title: "Free AI Tools for Students and Beginner Coders", description: clip("Free AI tools that need no sign-up: find the best free AI for a task, count tokens, build better prompts and check which AI models run on your laptop.", 160), canonical: url, up: "../",
+    const qa = [["Are these AI tools free?", "Yes. Every tool is free, needs no account and runs in your browser."], ["Do the tools send anything I enter?", "No. Both tools work entirely in your browser."], ["Where does the data come from?", "Free model lists from OpenRouter and OpenCode, prices from OpenRouter, and trending models from Hugging Face, all checked every 30 minutes."]];
+    out["tools"] = page({ title: "Free AI Tools: Can My Laptop Run It? and Free Model Finder", h1: "Try what's trending in AI", description: clip("Check which trending open AI models run on your machine, and find today's best free model for a job. Free, no sign-up, live data every 30 minutes.", 160), canonical: url, up: "../",
       body: body + faqHtml(qa), ld: [faq(qa), breadcrumb([["Upcurrent", SITE], ["Tools", url]])] });
+  }
+  // Removed tools: keep old links working with a noindexed redirect to the hub (written directly, so they stay out of the sitemap).
+  for (const slug of ["token-counter", "prompt-builder"]) {
+    const dir = path.join(ROOT, "tools", slug);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, "index.html"), `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved to Upcurrent tools</title><meta name="robots" content="noindex, follow"><link rel="canonical" href="${TOOLS}"><meta http-equiv="refresh" content="0; url=../"></head><body><p>This tool has moved. <a href="../">See Upcurrent's tools</a>.</p></body></html>`);
   }
   return { pages: out, list: LIST };
 };
