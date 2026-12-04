@@ -28,6 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Red+Hat+Mono:wght@500;700&display=optional" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Red+Hat+Mono:wght@500;700&display=optional"></noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&text=Upcurrent&display=swap">
 <link rel="stylesheet" href="tokens.css">
 <style>
 /* Layout: a thermal camera pointed at AI. One dark "night sky" block (top bar, ticker, headline and
@@ -705,6 +706,11 @@ a.sponsor-card:focus-visible { outline: 3px solid var(--accent); outline-offset:
 .glance b, .hero-stat b, .heat .score, .rank, .vel b, .model .kv b, .receipts .lead, .nl-proof b { font-family: var(--font-mono) !important; font-weight: 700 !important; letter-spacing: -.04em !important; }
 .hero-stat b { font-size: clamp(84px, 8.4vw, 128px) !important; }
 .sponsor-title { letter-spacing: -.05em; }
+
+/* the original Upcurrent logo: blue, amber, red strokes and a Bricolage wordmark */
+.logo, a.logo { display: inline-flex; align-items: center; gap: 10px; font-family: "Bricolage Grotesque", var(--font-display) !important; font-weight: 800 !important; text-transform: none !important; letter-spacing: -.035em !important; color: #fff; text-decoration: none; }
+.logo svg { width: 28px; height: 28px; flex: none; }
+.logo { font-size: 24px !important; }
 </style>
 </head><body>
 
@@ -712,9 +718,9 @@ a.sponsor-card:focus-visible { outline: 3px solid var(--accent); outline-offset:
   <div class="wrap">
     <a class="logo notranslate" translate="no" href="#top" aria-label="Upcurrent home">
       <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <path d="M5 25c4-1 6-5 6-10" stroke="var(--cool)" stroke-width="3.2" stroke-linecap="round"/>
-        <path d="M13 26c4.5-1.5 7-7 6.5-15" stroke="var(--warm)" stroke-width="3.2" stroke-linecap="round"/>
-        <path d="M21 27c5-2 7.5-10 6-21" stroke="var(--hot)" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M5 25c4-1 6-5 6-10" stroke="#46b9d1" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M13 26c4.5-1.5 7-7 6.5-15" stroke="#f5ad45" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M21 27c5-2 7.5-10 6-21" stroke="#ff5c48" stroke-width="3.2" stroke-linecap="round"/>
       </svg>
       Upcurrent
     </a>
@@ -794,7 +800,7 @@ a.sponsor-card:focus-visible { outline: 3px solid var(--accent); outline-offset:
   <aside class="sponsor" aria-labelledby="sponsorTitle">
     <div class="sponsor-label">Sponsor slot</div>
     <a class="sponsor-card" href="/advertise/">
-      <span class="sponsor-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 25c4-1 6-5 6-10" stroke="#4a4741" stroke-width="3.2" stroke-linecap="round"/><path d="M13 26c4.5-1.5 7-7 6.5-15" stroke="#b07a1c" stroke-width="3.2" stroke-linecap="round"/><path d="M21 27c5-2 7.5-10 6-21" stroke="#f5a524" stroke-width="3.2" stroke-linecap="round"/></svg></span>
+      <span class="sponsor-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 25c4-1 6-5 6-10" stroke="#46b9d1" stroke-width="3.2" stroke-linecap="round"/><path d="M13 26c4.5-1.5 7-7 6.5-15" stroke="#f5ad45" stroke-width="3.2" stroke-linecap="round"/><path d="M21 27c5-2 7.5-10 6-21" stroke="#ff5c48" stroke-width="3.2" stroke-linecap="round"/></svg></span>
       <span class="sponsor-body">
         <span class="sponsor-kicker">Want this slot?</span>
         <span class="sponsor-title" id="sponsorTitle">Your product here</span>
