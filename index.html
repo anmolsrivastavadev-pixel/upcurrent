@@ -714,7 +714,7 @@ a.sponsor-card:focus-visible { outline: 3px solid var(--accent); outline-offset:
 
 /* filtering: only the matches show, under a results bar */
 body.filtering .hero, body.filtering #pulse, body.filtering #sinceBar, body.filtering .sponsor, body.filtering #signup, body.filtering #poll,
-body.filtering #how, body.filtering #nudge, body.filtering #tools, body.filtering #foryou, body.filtering #qaList, body.filtering details.how, body.filtering #risingNote, body.filtering section.block.no-match { display: none !important; }
+body.filtering #how, body.filtering #nudge, body.filtering #tools, body.filtering #foryou, body.filtering #beyond, body.filtering #qaList, body.filtering details.how, body.filtering #risingNote, body.filtering section.block.no-match { display: none !important; }
 body.filtering section.block { padding-top: 40px; }
 .qbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 30px; padding: 16px 20px; background: var(--accent); color: var(--accent-ink); border: 2px solid #000; border-radius: var(--radius-lg); box-shadow: var(--lift); font: 700 15px var(--font-body); }
 .qbar[hidden] { display: none; }
@@ -800,6 +800,23 @@ nav.main a[href="#foryou"] { --c: #b9a3ff; }
 .sw-f{margin:0 0 10px;color:var(--ink);font-size:14.5px}
 .sw-t{width:100%;border-collapse:collapse;font-size:13.5px;table-layout:fixed}.sw-t th,.sw-t td{padding:6px 6px;border-top:1px solid var(--line);text-align:left;overflow-wrap:anywhere;vertical-align:top}.sw-t thead th{font-weight:700;color:var(--ink)}.sw-t tbody th{font-weight:400;color:var(--muted)}.sw-t td{font-variant-numeric:tabular-nums}
 .sw-note{font-size:13px;color:var(--muted);margin-top:10px}
+
+/* Leaderboard, launches and money */
+#beyond { --sec: #ffb86b; }
+nav.main a[href="#beyond"] { --c: #ffb86b; }
+.bey { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 22px; }
+.bey-col { min-width: 0; }
+.bey-col h3 { font: 800 19px var(--font-display); margin: 0 0 8px; }
+.bey-tabs { display: flex; gap: 6px; margin-bottom: 8px; }
+.bey-tabs button { font: 700 11.5px var(--font-mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); background: transparent; border: 1.5px solid var(--line); border-radius: var(--radius-sm); padding: 4px 9px; cursor: pointer; }
+.bey-tabs button[aria-selected="true"] { color: #141311; background: var(--sec); border-color: #000; }
+.bey-list { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+.bey-list li { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.bey-n { font: 800 15px var(--font-mono); color: var(--sec); }
+.bey-list b, .bey-list a { font-weight: 600; overflow-wrap: anywhere; }
+.bey-list small { display: block; color: var(--muted); font-size: 12.5px; margin-top: 2px; }
+.bey-src { font-size: 12.5px; color: var(--muted); margin-top: 8px; }
+#beyGrid:empty::before { content: "Loading leaderboard, launches and funding…"; color: var(--muted); }
 </style>
 </head><body>
 
@@ -820,6 +837,7 @@ nav.main a[href="#foryou"] { --c: #b9a3ff; }
       <a href="#free">Free models</a>
       <a href="#models">Models</a>
       <a href="#tools">Tools</a>
+      <a href="#beyond">Leaderboard</a>
       <a href="#github">Repos</a>
       <a href="#breakouts">Breakouts</a>
       <a href="#hype">Hype check</a>
@@ -947,6 +965,11 @@ nav.main a[href="#foryou"] { --c: #b9a3ff; }
       <a class="tk-card" href="tools/free-ai-finder/" style="--c:#f5a524"><span class="ic" aria-hidden="true">◎</span><b>Free model finder</b><span>Pick a job: coding, long documents, images. Get today's best free model for it, its limits and how to start.</span><span class="go">Find a free model →</span></a>
     </div>
     <p class="tk-more"><a href="tools/">All Upcurrent tools</a>, refreshed every 30 minutes with the rest of the page.</p>
+  </section>
+
+  <section class="block" id="beyond">
+    <div class="sec-head"><div><div class="eyebrow">LMArena leaderboard · Show HN launches · funding rounds</div><h2>Leaderboard, launches and money</h2></div></div>
+    <div class="bey" id="beyGrid"></div>
   </section>
 
   <section class="block" id="github">
@@ -1679,6 +1702,21 @@ const swE=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 fetch("data/api/switch.json").then(r => r.ok ? r.json() : null).then(S => {
   const c = S && S.cards || []; if (!c.length) return;
   $("swBox").innerHTML = "<h3 class='sw-h'>Should I switch?</h3><div class='sw-grid'>" + c.map(x => { const b = x.rival || x.family; return swTable(x.me, b, x.rival ? "Trending · vs the closest-priced rival" : "Trending · vs its lab's earlier model").slice(0, -6) + "<p class='sw-note'><a href='item/?id=" + encodeURIComponent(x.id) + "'>Both comparisons and full history →</a></p></div>"; }).join("") + "</div><p class='sw-note'><a href='alerts/'>Price drops and new models from big labs, last 30 days →</a></p>";
+}).catch(() => {});
+
+// Leaderboard, launches and funding (data/api/coverage.json, from official APIs and RSS)
+fetch("data/api/coverage.json").then(r => r.ok ? r.json() : null).then(C => {
+  if (!C) return;
+  const box = $("beyGrid"), cols = [];
+  const A = C.arena || {}, tabs = [["text", "Text"], ["webdev", "Web dev"], ["vision", "Vision"]].filter(([k]) => A[k]);
+  if (tabs.length) {
+    const rowsFor = k => A[k].rows.slice(0, 8).map(r => `<li><span class="bey-n">${r.rank}</span><span><b>${esc(r.model)}</b><small>${esc(r.org)} · ${r.rating} ±${r.ci} · ${fmt(r.votes)} votes</small></span></li>`).join("");
+    cols.push(`<div class="bey-col"><h3>LMArena leaderboard</h3><div class="bey-tabs" role="tablist">${tabs.map(([k, n], i) => `<button type="button" role="tab" data-bey="${k}" aria-selected="${i === 0}">${n}</button>`).join("")}</div><ol class="bey-list" id="beyArena">${rowsFor(tabs[0][0])}</ol><p class="bey-src">Human-vote ratings from <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset" target="_blank" rel="noopener">LMArena's dataset</a>, published ${esc(A[tabs[0][0]].published || "")}.</p></div>`);
+    box.addEventListener("click", e => { const b = e.target.closest("[data-bey]"); if (!b) return; box.querySelectorAll("[data-bey]").forEach(x => x.setAttribute("aria-selected", x === b)); $("beyArena").innerHTML = rowsFor(b.dataset.bey); });
+  }
+  if ((C.launches || []).length) cols.push(`<div class="bey-col"><h3>AI launches on Show HN</h3><ol class="bey-list">${C.launches.slice(0, 8).map(l => `<li><span class="bey-n">${l.points}</span><span><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a><small><a href="${esc(l.hn)}" target="_blank" rel="noopener">${l.comments} comments</a> · ${ago(l.at)}</small></span></li>`).join("")}</ol><p class="bey-src">Points on Hacker News, last 48 hours, from its official search API.</p></div>`);
+  if ((C.funding || []).length) cols.push(`<div class="bey-col"><h3>AI funding news</h3><ol class="bey-list">${C.funding.slice(0, 8).map(f => `<li><span class="bey-n">${f.amount ? esc(f.amount.replace(/\s/g, "")) : "·"}</span><span><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.title)}</a><small>${esc(f.src)} · ${ago(f.at)}</small></span></li>`).join("")}</ol><p class="bey-src">Headlines that name a raise or valuation, from TechCrunch's RSS feeds.</p></div>`);
+  box.innerHTML = cols.join("");
 }).catch(() => {});
 var EXPLAINED = {};
 fetch("what-is/map.json").then(r => r.ok ? r.json() : {}).then(m => { EXPLAINED = m || {}; if (Object.keys(EXPLAINED).length && (!DATA.isSnapshot || !document.documentElement.hasAttribute("data-prerendered"))) render(); }).catch(() => {});

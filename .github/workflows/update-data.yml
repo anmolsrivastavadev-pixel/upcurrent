@@ -51,6 +51,10 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           PRODUCTHUNT_TOKEN: ${{ secrets.PRODUCTHUNT_TOKEN }}
 
+      - name: Fetch leaderboard, launches and funding
+        # Official APIs and RSS only (LMArena's dataset on Hugging Face, Hacker News Algolia, TechCrunch RSS).
+        run: node scripts/coverage.cjs
+
       - name: Build the email preview page
         # Writes data/digest.md for email.html. With no Buttondown key it never sends anything.
         run: node scripts/digest.cjs
