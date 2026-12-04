@@ -1640,7 +1640,7 @@ ${GUIDES.filter(g => guides[g.slug]).map(g => `- [${g.title}](${SITE}${g.slug}/)
 
 // Copies the dashboard's rendered sections into index.html so the first byte already holds today's content.
 // The page's script re-renders the same places from data/latest.json as soon as it loads.
-const PRERENDER_IDS = ["ticker", "heroStat", "qaList", "demoTabs", "demoWin", "dateline", "headline", "brief", "pulse", "pills", "boList", "hypeList", "risingList", "rcList", "modelGrid", "ghBody", "disc", "newToday", "newsList", "freeSub", "freeBody"];
+const PRERENDER_IDS = ["ticker", "heroStat", "fyPick", "fyList", "qaList", "demoTabs", "demoWin", "dateline", "headline", "brief", "pulse", "pills", "boList", "hypeList", "risingList", "rcList", "modelGrid", "ghBody", "disc", "newToday", "newsList", "freeSub", "freeBody"];
 function innerById(html, id) {
   const open = new RegExp(`<([a-zA-Z][\\w-]*)\\b[^>]*\\bid="${id}"[^>]*>`).exec(html);
   if (!open) return null;
@@ -1663,7 +1663,7 @@ function prerender(src, dumped) {
     filled[id] = inner;
   }
   // The dashboard was rendered before the explainer pages existed, so add their links for crawlers here.
-  filled.risingList = filled.risingList.replace(/(<a href="([^"]+)" target="_blank" rel="noopener">[^<]*<\/a>)(<\/h3>)/g, (m, a, href, end) => {
+  filled.risingList = filled.risingList.replace(/(<a href="([^"]+)" target="_blank" rel="noopener">[^<]*<\/a>)((?: <a class="wi hist"[^>]*>History<\/a>)?<\/h3>)/g, (m, a, href, end) => {
     const slug = EXPLAIN.get(href.replace(/&amp;/g, "&"));
     return slug && !m.includes('class="wi"') ? `${a} <a class="wi" href="what-is/${slug}/">What is it?</a>${end}` : m;
   });

@@ -714,7 +714,7 @@ a.sponsor-card:focus-visible { outline: 3px solid var(--accent); outline-offset:
 
 /* filtering: only the matches show, under a results bar */
 body.filtering .hero, body.filtering #pulse, body.filtering #sinceBar, body.filtering .sponsor, body.filtering #signup, body.filtering #poll,
-body.filtering #how, body.filtering #nudge, body.filtering #tools, body.filtering #qaList, body.filtering details.how, body.filtering #risingNote, body.filtering section.block.no-match { display: none !important; }
+body.filtering #how, body.filtering #nudge, body.filtering #tools, body.filtering #foryou, body.filtering #qaList, body.filtering details.how, body.filtering #risingNote, body.filtering section.block.no-match { display: none !important; }
 body.filtering section.block { padding-top: 40px; }
 .qbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 30px; padding: 16px 20px; background: var(--accent); color: var(--accent-ink); border: 2px solid #000; border-radius: var(--radius-lg); box-shadow: var(--lift); font: 700 15px var(--font-body); }
 .qbar[hidden] { display: none; }
@@ -759,6 +759,27 @@ nav.main a[href="#breakouts"] { --c: #ef6f5e; } nav.main a[href="#hype"] { --c: 
 
 /* History link to /item/ */
 a.wi.hist { white-space: nowrap; }
+
+/* Your feed */
+#foryou { --sec: #b9a3ff; }
+nav.main a[href="#foryou"] { --c: #b9a3ff; }
+.fy-pick { display: grid; gap: 10px; margin-bottom: 14px; }
+.fy-pick[hidden] { display: none; }
+.fy-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.fy-lab { font: 700 11.5px var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); min-width: 56px; }
+.fy-chip { font: 600 14px var(--font-body); color: var(--ink); background: var(--rail); border: 1.5px solid var(--line); border-radius: var(--radius-md); padding: 7px 12px; min-height: 40px; cursor: pointer; }
+.fy-chip:hover { border-color: var(--sec); }
+.fy-chip[aria-pressed="true"] { background: var(--sec); color: #141311; border-color: #000; box-shadow: var(--lift-sm); }
+.fy-edit, .fy-more { font: 700 12px var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--ink); background: transparent; border: 1.5px solid var(--line); border-radius: var(--radius-md); padding: 6px 12px; cursor: pointer; }
+.fy-more { margin-top: 12px; }
+.fy-list { list-style: none; padding: 0; margin: 0; border-top: 2px solid var(--ink); }
+.fy-list li { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); align-items: start; }
+.fy-list a:first-child { font-weight: 700; overflow-wrap: anywhere; }
+.fy-k { font: 700 11px var(--font-mono); text-transform: uppercase; letter-spacing: .06em; color: var(--sec); padding-top: 3px; }
+.fy-m { font-size: 13.5px; color: var(--muted); margin-top: 3px; }
+.fy-why { color: var(--sec); }
+.fy-hint { color: var(--muted); max-width: 62ch; }
+@media (max-width: 560px) { .fy-list li { grid-template-columns: 1fr; gap: 2px; } }
 </style>
 </head><body>
 
@@ -773,6 +794,7 @@ a.wi.hist { white-space: nowrap; }
       Upcurrent
     </a>
     <nav class="main" aria-label="Sections">
+      <a href="#foryou">Your feed</a>
       <a href="#rising">Movers</a>
       <a href="#news">Headlines</a>
       <a href="#free">Free models</a>
@@ -826,6 +848,12 @@ a.wi.hist { white-space: nowrap; }
   <div class="glance" id="pulse" aria-label="Today at a glance"></div>
 
   <div class="since-bar" id="sinceBar" hidden></div>
+
+  <section class="block" id="foryou">
+    <div class="sec-head"><div><div class="eyebrow">Follow topics and labs · saved in this browser · no sign-up</div><h2>Your feed</h2></div><button type="button" class="fy-edit" id="fyEdit" hidden>Edit</button></div>
+    <div class="fy-pick" id="fyPick"></div>
+    <div id="fyList"></div>
+  </section>
 
   <section class="block" id="rising">
     <div class="sec-head">
@@ -1256,8 +1284,55 @@ function qaItems(D) {
   return out;
 }
 function renderQA(D) { $("qaList").innerHTML = qaItems(D).map(([q, a]) => `<div><h3>${esc(q)}</h3>${a}</div>`).join(""); }
+// Your feed: topics and labs the visitor follows, kept in localStorage ("uc-follow"). Nothing is sent anywhere.
+const FY_TOPICS = [["agents", "Agents", r => r.cat === "Agents"], ["coding", "Coding", r => r.cat === "Coding"], ["vision", "Vision", r => r.cat === "Vision"],
+  ["research", "Research", r => r.cat === "Research" || r.kind === "paper"], ["tools", "Tools", r => r.cat === "Tools" || r.cat === "Infrastructure"],
+  ["open", "Open models", r => r.kind === "model"], ["free", "Free models", r => r.kind === "free"], ["repos", "GitHub repos", r => r.kind === "repo"]];
+const FY_LABS = [["anthropic", "Anthropic", "anthropic|claude"], ["openai", "OpenAI", "openai|gpt-?\\d|chatgpt|sora|codex"], ["google", "Google", "google|gemini|gemma|deepmind"],
+  ["meta", "Meta", "meta|llama|facebook"], ["qwen", "Qwen", "qwen|alibaba"], ["deepseek", "DeepSeek", "deepseek"], ["mistral", "Mistral", "mistral|magistral|devstral|codestral"],
+  ["microsoft", "Microsoft", "microsoft|phi-\\d"], ["nvidia", "NVIDIA", "nvidia|nemotron"], ["xai", "xAI", "xai|grok"], ["moonshot", "Moonshot", "moonshot|kimi"],
+  ["minimax", "MiniMax", "minimax"], ["amazon", "Amazon", "amazon"], ["apple", "Apple", "apple"]].map(([k, n, re]) => [k, n, new RegExp("(^|[^a-z])(" + re + ")", "i")]);
+const fyGet = () => { try { return JSON.parse(localStorage.getItem("uc-follow") || "[]"); } catch (e) { return []; } };
+const fySet = a => { try { localStorage.setItem("uc-follow", JSON.stringify(a)); } catch (e) {} };
+let fyEditing = false;
+function renderFeed(D) {
+  const on = fyGet(), pick = $("fyPick"), list = $("fyList");
+  const chip = (k, n) => `<button type="button" class="fy-chip" data-fy="${k}" aria-pressed="${on.includes(k)}">${on.includes(k) ? "✓ " : "+ "}${esc(n)}</button>`;
+  const showPick = !on.length || fyEditing;
+  $("fyEdit").hidden = !on.length; $("fyEdit").textContent = fyEditing ? "Done" : "Edit";
+  pick.hidden = !showPick;
+  pick.innerHTML = showPick ? `<div class="fy-row"><span class="fy-lab">Topics</span>${FY_TOPICS.map(([k, n]) => chip(k, n)).join("")}</div><div class="fy-row"><span class="fy-lab">Labs</span>${FY_LABS.map(([k, n]) => chip(k, n)).join("")}</div>` : "";
+  if (!on.length) { list.innerHTML = `<p class="fy-hint">Pick a few topics or labs and this becomes your own feed of today's repos, models, free models and headlines, pulled from the same live data as the rest of the page.</p>`; return; }
+  // Every item on the page, in one shape
+  const items = [];
+  (D.rising || []).forEach(r => items.push({ kind: r.src === "gh" ? "repo" : r.src === "hf" ? "model" : r.src === "paper" ? "paper" : "launch", cat: r.cat, title: r.name, who: r.owner, text: `${r.owner} ${r.name} ${r.desc || ""}`, url: linkFor(r), score: r.score, hist: (r.src === "gh" || r.src === "hf") ? r.src + ":" + r.owner + "/" + r.name : null, meta: (r.meta || []).slice(0, 2).join(" · "), w: 3 }));
+  (D.models || []).forEach(m => items.push({ kind: "model", cat: m.cat, title: m.name, who: m.org, text: `${m.org} ${m.name}`, url: `https://huggingface.co/${m.org}/${m.name}`, score: m.score, hist: "hf:" + m.org + "/" + m.name, meta: `${fmt(m.dl)} downloads${m.size ? " · " + m.size : ""}`, w: 2 }));
+  (D.github || []).forEach(g => items.push({ kind: "repo", cat: g.cat, title: g.repo.split("/")[1], who: g.repo.split("/")[0], text: `${g.repo} ${g.desc || ""}`, url: "https://github.com/" + g.repo, score: g.score, hist: "gh:" + g.repo, meta: `★ ${fmt(g.stars)}${g.d24 != null ? " · +" + fmt(g.d24) + " in 24h" : ""}`, w: 2 }));
+  (D.free || []).forEach(f => items.push({ kind: "free", cat: "", title: f.name, who: f.prov, text: `${f.name} ${f.url || ""}`, url: f.url || "#free", score: f.added ? 80 : 40, meta: `Free on ${f.prov}${f.added ? " · new today" : ""}`, w: 1 }));
+  (D.headlines || []).forEach(h => items.push({ kind: "news", cat: "", title: h.t, who: h.src, text: `${h.src} ${h.t}`, url: h.url, score: 60, at: h.at, meta: `${h.src} · ${ago(h.at)}`, w: 1 }));
+  const topics = FY_TOPICS.filter(t => on.includes(t[0])), labs = FY_LABS.filter(l => on.includes(l[0]));
+  const seen = new Set(), hits = [];
+  for (const it of items) {
+    if (seen.has(it.url)) continue;
+    const why = [...topics.filter(t => t[2](it)).map(t => t[1]), ...labs.filter(l => l[2].test(it.text)).map(l => l[1])];
+    if (!why.length) continue;
+    seen.add(it.url); hits.push({ ...it, why });
+  }
+  hits.sort((a, b) => b.w - a.w || b.score - a.score);
+  const KL = { repo: "Repo", model: "Model", paper: "Paper", launch: "Launch", free: "Free model", news: "Headline" };
+  const all = list.dataset.all === "1", shown = all ? hits : hits.slice(0, 8);
+  list.innerHTML = hits.length ? `<ol class="fy-list">${shown.map(h => `<li><span class="fy-k">${KL[h.kind]}</span><div><a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(h.title)}</a>${h.hist ? ` <a class="wi hist" href="item/?id=${encodeURIComponent(h.hist)}">History</a>` : ""}<div class="fy-m">${esc(h.meta)} · <span class="fy-why">${esc(h.why.join(", "))}</span></div></div></li>`).join("")}</ol>${hits.length > 8 ? `<button type="button" class="fy-more" id="fyMore">${all ? "Show fewer" : `Show all ${hits.length}`}</button>` : ""}`
+    : `<p class="fy-hint">Nothing from ${esc([...topics, ...labs].map(x => x[1]).join(", "))} on the page right now. It refreshes every 30 minutes.</p>`;
+}
+document.addEventListener("click", e => {
+  const c = e.target.closest("[data-fy]");
+  if (c) { const k = c.dataset.fy, a = fyGet(); fySet(a.includes(k) ? a.filter(x => x !== k) : [...a, k]); if (!a.length) fyEditing = true; renderFeed(DATA); return; }
+  if (e.target.id === "fyEdit") { fyEditing = !fyEditing; renderFeed(DATA); }
+  if (e.target.id === "fyMore") { $("fyList").dataset.all = $("fyList").dataset.all === "1" ? "" : "1"; renderFeed(DATA); }
+});
 function render() {
   const D = DATA;
+  try { renderFeed(D); } catch (e) { console.warn("feed", e); }
   try { renderQA(D); } catch (e) { console.warn("qa", e); }
   try { renderDemo(D); } catch (e) { console.warn("demo", e); }
   sinceBaseline(D);
