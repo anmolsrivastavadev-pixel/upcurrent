@@ -1686,6 +1686,7 @@ function prerender(src, dumped) {
 // "What is X?" pages: one per project that reached the top 5 movers on any day. Built from the saved daily
 // files only, so every number is one Upcurrent recorded. New pages appear on their own as new things rise.
 const EXPLAIN_TOP = 5;
+let ITEMS = { items: {} }; // filled from scripts/items.cjs before the explainer pages are built
 const EXPLAIN = new Map(); // item url -> slug, filled before the daily pages are built so they can link here
 const KIND = { gh: ["an open-source AI project on GitHub", "GitHub project", "Code on GitHub"], hf: ["an AI model on Hugging Face", "Hugging Face model", "Model page on Hugging Face"], paper: ["an AI research paper", "Research paper", "Read the paper"] };
 const slugify = s => String(s).toLowerCase().normalize("NFKD").replace(/[^\w\s-]/g, "").replace(/[\s_]+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "").slice(0, 70).replace(/-$/, "");
@@ -1792,6 +1793,20 @@ function badgeSvg(it) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="20" role="img" aria-label="${esc(L)}: ${esc(right)}"><title>${esc(L)}: ${esc(right)}</title><linearGradient id="s" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient><clipPath id="r"><rect width="${W}" height="20" rx="3" fill="#fff"/></clipPath><g clip-path="url(#r)"><rect width="${lw}" height="20" fill="#0f172a"/><rect x="${lw}" width="${rw}" height="20" fill="#e8590c"/><rect width="${W}" height="20" fill="url(#s)"/></g><g fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M5 14c2-1 3-3 3-5" stroke="#2aa3bf"/><path d="M8.5 14.5c2.2-1.4 3.4-3.8 3.4-6.5" stroke="#f0a030"/><path d="M12 15c2.4-1.8 3.8-4.6 3.8-8" stroke="#e8453c"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11"><text x="${(lw + 14) / 2}" y="14">${esc(L)}</text><text x="${lw + rw / 2}" y="14">${esc(right)}</text></g></svg>`;
 }
 
+// Extra rows from the item record (scripts/items.cjs): rank vs everything tracked, Hacker News timing, local size, price, free.
+function itemFacts(x) {
+  if (!x) return [];
+  const K = { gh: "repos", hf: "models", paper: "papers", ph: "launches" }[x.kind];
+  const out = [];
+  if (x.beat != null) out.push(["Rank vs everything tracked", `Faster than ${x.beat}% of the ${fmt(x.pool)} ${K} Upcurrent has ranked`]);
+  if (x.hn) out.push(["Hacker News", `${x.hn.leadDays > 0.05 ? `Upcurrent tracked it ${x.hn.leadDays} days before` : x.hn.leadDays < -0.05 ? `Reached Hacker News ${Math.abs(x.hn.leadDays)} days before Upcurrent tracked it, in` : "Reached Hacker News the same day Upcurrent tracked it, in"} <a href="${esc(x.hn.url)}" rel="nofollow noopener">its first thread</a> (${fmt(x.hn.up)} points)`, true]);
+  if (x.local) out.push(["Run it locally", `About ${x.local.needGB} GB of memory at 4-bit${x.local.tier ? `, so a ${x.local.tier} GB machine` : ""}. <a href="../../tools/can-my-laptop-run-it/">Check yours</a>`, true]);
+  if (x.price) out.push(["API price", `$${x.price.in} in / $${x.price.out} out per million tokens on <a href="https://openrouter.ai/${esc(x.price.id)}" rel="nofollow noopener">OpenRouter</a>`, true]);
+  if (x.free) out.push(["Free to use", x.free.now ? `Yes, on ${x.free.prov}${x.free.since ? ` (free list since ${shortDate(x.free.since)})` : ""}` : `Not today (was free from ${shortDate(x.free.since)})`]);
+  out.push(["Full history", `<a href="../../item/?id=${encodeURIComponent(x.id)}">Every day on Upcurrent, milestones and chart</a>`, true]);
+  return out;
+}
+
 function explainerPage(it, all) {
   const F = repoFacts(it) || {};
   const url = `${SITE}what-is/${it.slug}/`;
@@ -1857,7 +1872,8 @@ function explainerPage(it, all) {
     ["First spotted", `<a href="../../daily/${first.day}.html">${esc(shortDate(first.day))}</a>`, true],
     F.lang && ["Language", F.lang], F.license && ["Licence", F.license], F.forks != null && ["Forks", fmt(F.forks)], F.contributors && ["Contributors", fmt(F.contributors)],
     F.pushed && ["Last updated", shortDate(F.pushed.slice(0, 10))], nowStars != null && it.src === "gh" && ["Stars now", `★ ${fmt(nowStars)} (checked ${shortDate(starsDate)})`],
-    ["Best position", `#${best} of the day's top movers`], latestNums && ["Latest numbers", `${latestNums} (${shortDate(last.day)})`]
+    ["Best position", `#${best} of the day's top movers`], latestNums && ["Latest numbers", `${latestNums} (${shortDate(last.day)})`],
+    ...itemFacts(ITEMS.items[`${it.src}:${it.owner}/${it.name}`])
   ].filter(Boolean);
   const body = `<section>
   <div class="eyebrow">${esc(kindShort)}${it.cat ? " · " + esc(it.cat) : ""}</div>
@@ -1935,6 +1951,12 @@ ${qa.slice(1).map(([q, a]) => `<section><h2>${esc(q)}</h2><p>${esc(a)}</p></sect
   const days = fs.readdirSync(DAILY_JSON).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).map(f => f.slice(0, 10)).sort();
   const data = Object.fromEntries(days.map(d => [d, JSON.parse(fs.readFileSync(path.join(DAILY_JSON, d + ".json"), "utf8"))]));
   const explained = collectExplainers(days, data);
+  // Item history for /item/ and the explainer pages
+  ITEMS = require("./items.cjs")(days, data, ROOT);
+  fs.writeFileSync(path.join(ROOT, "data", "api", "items.json"), JSON.stringify(ITEMS));
+  fs.mkdirSync(path.join(ROOT, "item"), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, "item", "index.html"), require("./item-page.cjs")({ page, SITE }));
+  console.log(`Wrote item history for ${ITEMS.count} items`);
   fs.mkdirSync(DAILY_OUT, { recursive: true });
   days.forEach((day, i) => fs.writeFileSync(path.join(DAILY_OUT, day + ".html"), dailyPage(day, data[day], days[i - 1], days[i + 1])));
   fs.writeFileSync(path.join(DAILY_OUT, "index.html"), archivePage(days, data));
