@@ -734,6 +734,17 @@ a.tk-card:hover, a.tk-card:focus-visible { transform: translate(-2px, -2px); box
 .tk-card span { color: var(--muted); font-size: 14.5px; }
 .tk-card .go { font: 700 12px var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--c); }
 .tk-more { margin-top: 14px; font-size: 14.5px; }
+
+/* Buy me a coffee: an amber button with the hard shadow */
+a.coffee { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; min-height: 40px; background: var(--accent); color: var(--accent-ink) !important; border: 2px solid #000; border-radius: var(--radius-md); box-shadow: var(--lift-sm); font: 800 14.5px var(--font-body); text-decoration: none !important; white-space: nowrap; transition: transform .1s, box-shadow .1s; }
+a.coffee svg { width: 18px; height: 18px; flex: none; }
+a.coffee:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 #000; color: var(--accent-ink) !important; }
+a.coffee:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #000; }
+a.coffee:focus-visible { outline: 3px solid var(--cream); outline-offset: 2px; }
+.coffee-line { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 22px 0 0; color: var(--muted); font-size: 15px; }
+footer a.coffee { margin: 4px 0; }
+.coffee-side { display: none; }
+@media (min-width: 1100px) { .coffee-side { display: inline-flex; justify-content: center; margin-top: 4px; } }
 </style>
 </head><body>
 
@@ -758,6 +769,7 @@ a.tk-card:hover, a.tk-card:focus-visible { transform: translate(-2px, -2px); box
       <a href="#free">Free models</a>
       <a href="#tools" style="--c:#ff8fb1">Free tools</a>
     </nav>
+    <a class="coffee coffee-side" href="https://buymeacoffee.com/upcurrent" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3v2M12 3v2"/></svg>Buy me a coffee</a>
     <span id="langPick"></span>
     <div class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -843,6 +855,7 @@ a.tk-card:hover, a.tk-card:focus-visible { transform: translate(-2px, -2px); box
         <span class="sponsor-note">Get in front of AI builders who check what's rising every day. Or email hello@upcurrent.dev.</span>
       </span>
     </a>
+    <p class="coffee-line">Upcurrent is free and run by one person. If it saves you time, <a class="coffee" href="https://buymeacoffee.com/upcurrent" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3v2M12 3v2"/></svg>Buy me a coffee</a></p>
   </aside>
 
   <section class="signup" id="signup" hidden>
@@ -951,6 +964,7 @@ a.tk-card:hover, a.tk-card:focus-visible { transform: translate(-2px, -2px); box
 <footer>
   <div class="wrap">
     <span class="logo" style="font-size:16px">Upcurrent</span>
+    <a class="coffee" href="https://buymeacoffee.com/upcurrent" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3v2M12 3v2"/></svg>Buy me a coffee</a>
     <span>Data from GitHub, Hugging Face, arXiv, Hacker News, Reddit, Lobsters, DEV, Mastodon, Bluesky, AI lab blogs, Techmeme, OpenRouter, OpenCode Zen and more.</span>
     <a href="data.html" style="text-decoration:underline">Use this data free (open data)</a>
     <a href="daily/" style="text-decoration:underline">Daily AI trends archive</a>
