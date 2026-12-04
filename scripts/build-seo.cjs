@@ -79,7 +79,7 @@ h1{font:900 clamp(34px,5.4vw,56px)/1 var(--font-display);letter-spacing:-.03em}h
 .guides a,.guides b{border:var(--edge);border-radius:var(--radius-md);box-shadow:2px 2px 0 #000}.guides b{background:var(--cream);color:var(--accent-ink);border-color:var(--cream)}
 .finder label{border:var(--edge);border-radius:var(--radius-md)}.finder input{accent-color:var(--accent)}.lang-pick select{background:var(--rail);border:var(--edge);box-shadow:var(--lift-sm)}
 pre{border:var(--edge);box-shadow:var(--lift);border-radius:var(--radius-lg)}
-h1,h2{text-transform:uppercase;letter-spacing:-.05em;line-height:.92}.logo{text-transform:uppercase;letter-spacing:-.02em}.chart img{border:var(--edge);border-radius:var(--radius-lg)}footer{border-top:var(--edge)}`;
+h1,h2{text-transform:uppercase;letter-spacing:-.05em;line-height:.92}.logo, a.logo { display: inline-flex; align-items: center; gap: 10px; font-family: "Bricolage Grotesque", var(--font-display) !important; font-weight: 800 !important; text-transform: none !important; letter-spacing: -.035em !important; color: #fff; text-decoration: none; }.logo svg { width: 28px; height: 28px; flex: none; }.chart img{border:var(--edge);border-radius:var(--radius-lg)}footer{border-top:var(--edge)}`;
 
 // Contextual internal links for pages whose body copy had few: each links to its cluster's hub,
 // a sibling page and the email signup (the money page).
@@ -147,11 +147,12 @@ function page({ title, description, canonical, body, ld, ogType = "article", up 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Red+Hat+Mono:wght@500;700&display=optional" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Red+Hat+Mono:wght@500;700&display=optional"></noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&text=Upcurrent&display=swap">
 <link rel="stylesheet" href="${up}tokens.css">
 <style>${CSS}</style>
 ${ld.map(ldJson).join("\n")}
 </head><body>
-<header><div class="wrap"><a class="logo notranslate" translate="no" href="${up}">Upcurrent</a><span style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><span id="langPick"></span><a href="${up}free-ai-models/">Free models</a><a href="${up}what-is/">Explained</a><a href="${up}daily/">Daily archive</a><a href="${up}">Live dashboard</a></span></div></header>
+<header><div class="wrap"><a class="logo notranslate" translate="no" href="${up}"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M5 25c4-1 6-5 6-10" stroke="#46b9d1" stroke-width="3.2" stroke-linecap="round"/><path d="M13 26c4.5-1.5 7-7 6.5-15" stroke="#f5ad45" stroke-width="3.2" stroke-linecap="round"/><path d="M21 27c5-2 7.5-10 6-21" stroke="#ff5c48" stroke-width="3.2" stroke-linecap="round"/></svg>Upcurrent</a><span style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><span id="langPick"></span><a href="${up}free-ai-models/">Free models</a><a href="${up}what-is/">Explained</a><a href="${up}daily/">Daily archive</a><a href="${up}">Live dashboard</a></span></div></header>
 <main class="wrap">
 ${body}
 <section class="cta" id="signup"><h2>Get this in your inbox at 7am</h2>${nlProof()}<p>One free email each morning with the AI repos, models and stories that are picking up speed, including new free models. Your own time zone, no spam.</p>

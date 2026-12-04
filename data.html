@@ -26,6 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Red+Hat+Mono:wght@500;700&display=optional" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Red+Hat+Mono:wght@500;700&display=optional"></noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&text=Upcurrent&display=swap">
 <link rel="stylesheet" href="tokens.css">
 <style>
 * { box-sizing: border-box; }
@@ -85,8 +86,10 @@ footer { border-top: var(--edge); }
 /* heavy caps headings, matching the homepage */
 h1, h2 { text-transform: uppercase; letter-spacing: -.05em; line-height: .92; }
 .logo { text-transform: uppercase; letter-spacing: -.02em; }
+.logo, a.logo { display: inline-flex; align-items: center; gap: 10px; font-family: "Bricolage Grotesque", var(--font-display) !important; font-weight: 800 !important; text-transform: none !important; letter-spacing: -.035em !important; color: #fff; text-decoration: none; }
+.logo svg { width: 28px; height: 28px; flex: none; }
 </style></head><body>
-<header><div class="wrap"><a class="logo notranslate" translate="no" href="./">Upcurrent</a><span style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><span id="langPick"></span><a href="daily/">Daily archive</a><a href="./">Back to the dashboard</a></span></div></header>
+<header><div class="wrap"><a class="logo notranslate" translate="no" href="./"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M5 25c4-1 6-5 6-10" stroke="#46b9d1" stroke-width="3.2" stroke-linecap="round"/><path d="M13 26c4.5-1.5 7-7 6.5-15" stroke="#f5ad45" stroke-width="3.2" stroke-linecap="round"/><path d="M21 27c5-2 7.5-10 6-21" stroke="#ff5c48" stroke-width="3.2" stroke-linecap="round"/></svg>Upcurrent</a><span style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><span id="langPick"></span><a href="daily/">Daily archive</a><a href="./">Back to the dashboard</a></span></div></header>
 <main class="wrap">
 <section>
   <div class="eyebrow">Open data · free · CC BY 4.0</div>
