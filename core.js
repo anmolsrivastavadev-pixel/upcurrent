@@ -510,6 +510,24 @@
     try { const v = await makeSources(opts)[name](); return v?.length ? v : null; } catch { return null; }
   }
 
-  root.UpcurrentCore = { fetchAll, fetchOne, parseFeed, build, updateHistory, updateSpotted, findBreakouts, receipts, MILESTONES, SOURCE_NAMES, fmt, comma, ago };
+  // "Today in AI": the 30-second version, used at the top of the homepage and the morning email. Up to five
+  // sentences, each built from one real number in the built data (no AI writing it). Returns [{ k, html-free text, url }].
+  function todayInAI(D, now = Date.now()) {
+    const out = [], day = iso => iso && now - Date.parse(iso) < DAY;
+    const clip = (s, n) => s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : s;
+    const gh = [...(D.github || [])].filter(g => g.d24 > 0).sort((a, b) => b.d24 - a.d24)[0];
+    if (gh) out.push({ k: "Repos", text: `${gh.repo} gained ${gh.est ? "about " : ""}${comma(gh.d24)} stars in a day, more than any other AI repo on Upcurrent (${comma(gh.stars)} total).`, url: "https://github.com/" + gh.repo, id: "gh:" + gh.repo });
+    const newM = (D.models || []).filter(m => now - Date.parse(m.at) <= 7 * DAY).sort((a, b) => b.score - a.score);
+    if (newM[0]) { const m = newM[0]; out.push({ k: "Models", text: `${m.org}/${m.name} leads the ${Math.max(newM.length, D.pulse?.newModels || 0)} new model${Math.max(newM.length, D.pulse?.newModels || 0) === 1 ? "" : "s"} trending on Hugging Face this week${m.size ? ` (${m.size} parameters)` : ""}.`, url: `https://huggingface.co/${m.org}/${m.name}`, id: `hf:${m.org}/${m.name}` }); }
+    const lab = (D.headlines || []).filter(h => h.kind === "Lab blog" && day(h.at)).sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
+    if (lab[0]) out.push({ k: "Labs", text: `${lab[0].src}: ${clip(lab[0].t, 110)}${lab.length > 1 ? ` (${lab.length} lab posts in the last 24 hours)` : ""}.`.replace(/([.!?])\.$/, "$1"), url: lab[0].url });
+    const free = D.free || [], added = free.filter(f => f.added);
+    if (free.length) out.push({ k: "Free", text: `${free.length} AI models are free to use today${added.length ? `; newly free: ${added.slice(0, 2).map(f => f.name).join(" and ")}${added.length > 2 ? ` and ${added.length - 2} more` : ""}` : ""}.`, url: null, anchor: "#free" });
+    const talk = (D.discussions || []).filter(d => day(d.at) && d.com >= 20).sort((a, b) => b.com - a.com)[0];
+    if (talk) out.push({ k: "Talk", text: `Most discussed: "${clip(talk.t, 90)}", ${comma(talk.com)} comments on ${talk.src}.`, url: talk.url });
+    return out;
+  }
+
+  root.UpcurrentCore = { fetchAll, fetchOne, parseFeed, build, updateHistory, updateSpotted, findBreakouts, receipts, todayInAI, MILESTONES, SOURCE_NAMES, fmt, comma, ago };
   if (typeof module !== "undefined" && module.exports) module.exports = root.UpcurrentCore;
 })(typeof globalThis !== "undefined" ? globalThis : this);

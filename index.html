@@ -780,6 +780,16 @@ nav.main a[href="#foryou"] { --c: #b9a3ff; }
 .fy-why { color: var(--sec); }
 .fy-hint { color: var(--muted); max-width: 62ch; }
 @media (max-width: 560px) { .fy-list li { grid-template-columns: 1fr; gap: 2px; } }
+
+/* Today in AI */
+.tia-h { font: 800 12.5px var(--font-mono); text-transform: uppercase; letter-spacing: .1em; color: #141311; margin: 18px 0 10px; }
+.tia-h span { opacity: .65; }
+.brief .tia-k { font: 800 11px var(--font-mono); text-transform: uppercase; letter-spacing: .08em; margin-right: 6px; color: #141311; opacity: .7; }
+.brief a.wi.hist { color: #141311; border-color: rgba(20,19,17,.45); text-decoration: none; }
+.brief a.wi.hist:hover { background: #141311; color: var(--accent); }
+.brief li::before { content: none; }
+.brief li { grid-template-columns: 1fr; }
+.brief li:first-child { font-weight: 400; }
 </style>
 </head><body>
 
@@ -823,6 +833,7 @@ nav.main a[href="#foryou"] { --c: #b9a3ff; }
       <p class="tagline"><b>Everything in AI news, in one place.</b> <span>Repos, models, papers, threads and headlines from across the web, ranked by what's rising. Updated every 30 minutes.</span></p>
       <div class="dateline"><span class="eyebrow" id="dateline"></span><span class="live" id="statusText"></span></div>
       <h1 id="headline"></h1>
+      <div class="tia-h">Today in AI <span>· 30-second read</span></div>
       <ul class="brief" id="brief"></ul>
       <form class="mini-signup nl-form" id="miniSignup" method="post" target="_blank" hidden>
         <div class="nl-proof" hidden></div>
@@ -1356,7 +1367,9 @@ function render() {
   $("headline").innerHTML = top ? `<span class="mover">${esc(top.name.length > 40 ? top.name.slice(0, 38) + "…" : top.name)}</span> is climbing fastest today.` : "Quiet morning in AI.";
   const hs = $("heroStat");
   if (top) { hs.innerHTML = `<span class="k">Top score</span><b class="num">${top.score}</b><span class="u">/100</span>`; hs.hidden = false; } else hs.hidden = true;
-  $("brief").innerHTML = D.brief.map(b => `<li>${esc(b)}</li>`).join("");
+  const tia = (window.UpcurrentCore && UpcurrentCore.todayInAI) ? UpcurrentCore.todayInAI(D) : [];
+  $("brief").innerHTML = tia.length ? tia.map(t => `<li><span><b class="tia-k">${esc(t.k)}</b> ${t.url ? `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.text)}</a>` : t.anchor ? `<a href="${t.anchor}">${esc(t.text)}</a>` : esc(t.text)}${t.id ? ` <a class="wi hist" href="item/?id=${encodeURIComponent(t.id)}">History</a>` : ""}</span></li>`).join("")
+    : D.brief.map(b => `<li>${esc(b)}</li>`).join("");
 
   const tick = [...D.rising.map(r => `<span><b>${esc(r.name.length > 34 ? r.name.slice(0, 32) + "…" : r.name)}</b> ${r.grow > 0 ? `<i>▲ ${r.grow}%</i>` : ""}<span style="padding:0;border:0;opacity:.7">score ${r.score}</span></span>`),
     ...D.discussions.slice(0, 3).map(d => `<span>${esc(d.src)} <b>${esc(d.t.length > 50 ? d.t.slice(0, 48) + "…" : d.t)}</b> <i>↑ ${Math.round(d.vel)}/hr</i></span>`)].join("");
