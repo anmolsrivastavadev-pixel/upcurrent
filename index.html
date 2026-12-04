@@ -750,6 +750,12 @@ footer a.coffee { margin: 4px 0; }
 nav.main a[href="#rising"] { --c: #f5a524; } nav.main a[href="#tools"] { --c: #ff8fb1; } nav.main a[href="#news"] { --c: #f0d36c; }
 nav.main a[href="#free"] { --c: #7ad7d0; } nav.main a[href="#models"] { --c: #6cb8f0; } nav.main a[href="#github"] { --c: #e9e4d8; }
 nav.main a[href="#breakouts"] { --c: #ef6f5e; } nav.main a[href="#hype"] { --c: #c38bf0; } nav.main a[href="#receipts"] { --c: #6fe0a0; }
+
+/* Model fit label + two-tool strip */
+.model .fit { font: 700 11.5px var(--font-mono); text-transform: uppercase; letter-spacing: .06em; color: #6fe0a0; border: 1.5px solid currentColor; border-radius: 4px; padding: 1px 6px; text-decoration: none; }
+.model .fit:hover, .model .fit:focus-visible { background: #6fe0a0; color: #141311; }
+.model .fit.big { color: var(--faint); }
+.tk-grid.tk-two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
 </style>
 </head><body>
 
@@ -765,10 +771,10 @@ nav.main a[href="#breakouts"] { --c: #ef6f5e; } nav.main a[href="#hype"] { --c: 
     </a>
     <nav class="main" aria-label="Sections">
       <a href="#rising">Movers</a>
-      <a href="#tools">Free tools</a>
       <a href="#news">Headlines</a>
       <a href="#free">Free models</a>
       <a href="#models">Models</a>
+      <a href="#tools">Tools</a>
       <a href="#github">Repos</a>
       <a href="#breakouts">Breakouts</a>
       <a href="#hype">Hype check</a>
@@ -839,17 +845,6 @@ nav.main a[href="#breakouts"] { --c: #ef6f5e; } nav.main a[href="#hype"] { --c: 
     </details>
   </section>
 
-  <section class="block" id="tools">
-    <div class="sec-head"><div><div class="eyebrow">Free tools · no sign-up · runs in your browser</div><h2>Use AI, not just read about it</h2></div></div>
-    <div class="tk-grid">
-      <a class="tk-card" href="tools/free-ai-finder/" style="--c:#f5a524"><span class="ic" aria-hidden="true">◎</span><b>Free AI finder</b><span>Pick a task. Get the best free AI for it today, its limits and 3 steps to start.</span><span class="go">Open tool →</span></a>
-      <a class="tk-card" href="tools/token-counter/" style="--c:#6cb8f0"><span class="ic" aria-hidden="true">≡</span><b>Token counter</b><span>Paste an essay or code. See which free models can take it, and the cost on paid APIs.</span><span class="go">Open tool →</span></a>
-      <a class="tk-card" href="tools/prompt-builder/" style="--c:#c38bf0"><span class="ic" aria-hidden="true">✎</span><b>Prompt builder</b><span>Fill in subject, level and task. Copy a clear prompt for any chatbot.</span><span class="go">Open tool →</span></a>
-      <a class="tk-card" href="tools/can-my-laptop-run-it/" style="--c:#6fe0a0"><span class="ic" aria-hidden="true">▣</span><b>Can my laptop run it?</b><span>Pick your computer. See which open models run on it, with the command to try.</span><span class="go">Open tool →</span></a>
-    </div>
-    <p class="tk-more"><a href="tools/">All free AI tools</a>, built for students and new vibe coders on the same live data as this page.</p>
-  </section>
-
   <section class="block" id="news">
     <div class="sec-head"><div><div class="eyebrow">Lab blogs · News · Video</div><h2>Headlines</h2></div></div>
     <div class="qa" id="qaList"></div>
@@ -890,6 +885,15 @@ nav.main a[href="#breakouts"] { --c: #ef6f5e; } nav.main a[href="#hype"] { --c: 
   <section class="block" id="models">
     <div class="sec-head"><div><div class="eyebrow">Hugging Face</div><h2>Models on the move</h2><p>New and trending.</p></div></div>
     <div class="models" id="modelGrid"></div>
+  </section>
+
+  <section class="block" id="tools">
+    <div class="sec-head"><div><div class="eyebrow">Free · no sign-up · built on the live data above</div><h2>Try what's trending</h2></div></div>
+    <div class="tk-grid tk-two">
+      <a class="tk-card" href="tools/can-my-laptop-run-it/" style="--c:#6fe0a0"><span class="ic" aria-hidden="true">▣</span><b>Can my laptop run it?</b><span>Pick your machine. See which trending open models fit in its memory, with the one command to run each.</span><span class="go">Check your machine →</span></a>
+      <a class="tk-card" href="tools/free-ai-finder/" style="--c:#f5a524"><span class="ic" aria-hidden="true">◎</span><b>Free model finder</b><span>Pick a job: coding, long documents, images. Get today's best free model for it, its limits and how to start.</span><span class="go">Find a free model →</span></a>
+    </div>
+    <p class="tk-more"><a href="tools/">All Upcurrent tools</a>, refreshed every 30 minutes with the rest of the page.</p>
   </section>
 
   <section class="block" id="github">
@@ -1335,12 +1339,22 @@ function render() {
     <div class="lead">${leadTxt(r.lead)}<small>before the milestone</small></div></li>`).join("")
     : `<li><span class="empty">No receipts yet${D.trackingSince ? `. Records started on ${day(D.trackingSince)}` : ""}. They appear when a project Upcurrent was already tracking passes 1K, 2.5K, 5K or 10K stars, or 10K, 100K or 1M downloads.</span></li>`;
 
+  // "Runs on 16 GB": smallest common machine whose memory fits the model at 4 bits (~0.6 GB per billion parameters + 1.5 GB for the chat; AI gets ~70% of a Mac's memory). Same rule as tools/can-my-laptop-run-it/.
+  const fitTag = m => {
+    if (/lora|adapter|embed|rerank|tts|asr|whisper/i.test(m.name)) return "";
+    const z = String(m.size || "").match(/^(\d+(?:\.\d+)?)([BM])$/i) || m.name.match(/(?:^|[-_.])(\d+(?:\.\d+)?)([BM])(?=$|[-_.])/i);
+    if (!z) return "";
+    const p = +z[1] / (/m/i.test(z[2]) ? 1000 : 1); if (!p || p > 1200) return "";
+    const need = p * 0.6 + 1.5, tier = [8, 16, 24, 32, 48, 64, 96, 128, 192, 256, 512].find(t => need <= t * 0.7);
+    const lab = !tier ? "Server only" : "Runs on " + tier + " GB";
+    return `<a class="fit${tier ? "" : " big"}" href="tools/can-my-laptop-run-it/" title="Needs about ${Math.ceil(need)} GB at 4-bit. Check your own machine">${lab}</a>`;
+  };
   const ms = D.models.filter(m => matches(m.name + m.org, m.cat));
   const maxDl = Math.max(1, ...ms.map(m => m.dl || 0));
   $("modelGrid").innerHTML = ms.length ? ms.map(m => `
     <article class="model">
       <div><div class="org">${esc(m.org)}${m.size ? " · " + m.size : ""}</div><h3>${NEW("m:" + m.org + "/" + m.name)}<a href="https://huggingface.co/${esc(m.org)}/${esc(m.name)}" target="_blank" rel="noopener">${esc(m.name)}</a></h3></div>
-      <div class="tags"><span class="src">${esc(m.lic)}</span><span>released ${ago(m.at)}</span><span class="cat">${m.cat}</span></div>
+      <div class="tags"><span class="src">${esc(m.lic)}</span><span>released ${ago(m.at)}</span><span class="cat">${m.cat}</span>${fitTag(m)}</div>
       <div class="kv"><div>Score<b>${m.score}</b></div><div>Downloads<b>${fmt(m.dl)}</b></div><div>24h<b style="color:var(${m.grow > 0 ? "--up-text" : "--faint"})">${m.grow == null ? "—" : (m.grow > 0 ? "+" : "") + m.grow + "%"}</b></div></div>
       <div class="dlbar" title="Downloads relative to the most-downloaded model here"><i style="width:${Math.max(2, Math.sqrt((m.dl || 0) / maxDl) * 100)}%"></i></div>
     </article>`).join("") : `<div class="empty">No models match.</div>`;
