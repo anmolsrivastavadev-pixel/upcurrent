@@ -790,6 +790,16 @@ nav.main a[href="#foryou"] { --c: #b9a3ff; }
 .brief li::before { content: none; }
 .brief li { grid-template-columns: 1fr; }
 .brief li:first-child { font-weight: 400; }
+
+/* Should I switch? */
+#swBox:empty{display:none}.sw-box{margin-top:26px}.sw-h{font:800 22px var(--font-display);margin:0}
+.sw-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px;margin-top:12px}
+.sw-card{padding:16px 18px;border:var(--edge);border-radius:var(--radius-md);background:var(--paper);box-shadow:var(--lift-sm);min-width:0}
+.sw-k{font:700 11.5px var(--font-mono);text-transform:uppercase;letter-spacing:.08em;color:var(--sec,var(--accent))}
+.sw-card h3{margin:6px 0 4px;font-size:19px;line-height:1.2;overflow-wrap:anywhere}.sw-card h3 span{color:var(--muted);font-weight:400}
+.sw-f{margin:0 0 10px;color:var(--ink);font-size:14.5px}
+.sw-t{width:100%;border-collapse:collapse;font-size:13.5px;table-layout:fixed}.sw-t th,.sw-t td{padding:6px 6px;border-top:1px solid var(--line);text-align:left;overflow-wrap:anywhere;vertical-align:top}.sw-t thead th{font-weight:700;color:var(--ink)}.sw-t tbody th{font-weight:400;color:var(--muted)}.sw-t td{font-variant-numeric:tabular-nums}
+.sw-note{font-size:13px;color:var(--muted);margin-top:10px}
 </style>
 </head><body>
 
@@ -927,6 +937,7 @@ nav.main a[href="#foryou"] { --c: #b9a3ff; }
   <section class="block" id="models">
     <div class="sec-head"><div><div class="eyebrow">Hugging Face</div><h2>Models on the move</h2><p>New and trending.</p></div></div>
     <div class="models" id="modelGrid"></div>
+    <div id="swBox" class="sw-box"></div>
   </section>
 
   <section class="block" id="tools">
@@ -1658,6 +1669,17 @@ async function goLive() {
 
 DATA = { ...SNAPSHOT, isSnapshot: true };
 // Which movers have a "What is it?" page (written at publish time; missing locally, which is fine).
+
+// "Should I switch?" cards for today's trending models that are sold on OpenRouter (data/api/switch.json, built from real prices)
+const swFacts=(a,b)=>{const d=(x,y)=>{const p=Math.round((1-x/y)*100);return x/y>=2?(x/y).toFixed(1).replace(/\.0$/,"")+"× the price":Math.abs(p)<5?"about the same":Math.abs(p)+"% "+(p>0?"cheaper":"dearer")};const i=d(a.in,b.in),o=d(a.out,b.out);let t=a.name+" is "+(i===o?i+" on input and output":i+" on input and "+o+" on output");const r=a.ctx/b.ctx;if(r>=1.5)t+=", and reads "+(r>=10?Math.round(r):r.toFixed(1).replace(/\.0$/,""))+"× more context";else if(r<=0.67)t+=", and reads "+(1/r>=10?Math.round(1/r):(1/r).toFixed(1).replace(/\.0$/,""))+"× less context";if(a.free&&!b.free)t+=". It's free on OpenRouter today";else if(b.free&&!a.free)t+=". "+b.name+" is free on OpenRouter today";return t+"."};
+const swD=d=>d?new Date(d+"T12:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}):"—";
+const swCtx=n=>n>=1e6?(n/1e6).toFixed(n%1e6?1:0)+"M":Math.round(n/1e3)+"K";
+const swTable=(a,b,label)=>"<div class='sw-card'><div class='sw-k'>"+label+"</div><h3>"+swE(a.name)+" <span>vs</span> "+swE(b.name)+"</h3><p class='sw-f'>"+swE(swFacts(a,b))+"</p><table class='sw-t'><thead><tr><th></th><th>"+swE(a.name)+"</th><th>"+swE(b.name)+"</th></tr></thead><tbody>"+[["Input, per 1M tokens","$"+a.in,"$"+b.in],["Output, per 1M tokens","$"+a.out,"$"+b.out],["Context",swCtx(a.ctx),swCtx(b.ctx)],["Free on OpenRouter today",a.free?"Yes":"No",b.free?"Yes":"No"],["On OpenRouter since",swD(a.created),swD(b.created)]].map(r=>"<tr><th>"+r[0]+"</th><td>"+r[1]+"</td><td>"+r[2]+"</td></tr>").join("")+"</tbody></table></div>";
+const swE=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+fetch("data/api/switch.json").then(r => r.ok ? r.json() : null).then(S => {
+  const c = S && S.cards || []; if (!c.length) return;
+  $("swBox").innerHTML = "<h3 class='sw-h'>Should I switch?</h3><div class='sw-grid'>" + c.map(x => { const b = x.rival || x.family; return swTable(x.me, b, x.rival ? "Trending · vs the closest-priced rival" : "Trending · vs its lab's earlier model").slice(0, -6) + "<p class='sw-note'><a href='item/?id=" + encodeURIComponent(x.id) + "'>Both comparisons and full history →</a></p></div>"; }).join("") + "</div>";
+}).catch(() => {});
 var EXPLAINED = {};
 fetch("what-is/map.json").then(r => r.ok ? r.json() : {}).then(m => { EXPLAINED = m || {}; if (Object.keys(EXPLAINED).length && (!DATA.isSnapshot || !document.documentElement.hasAttribute("data-prerendered"))) render(); }).catch(() => {});
 state.win = "24h";

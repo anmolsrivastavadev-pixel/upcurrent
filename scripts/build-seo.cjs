@@ -1957,6 +1957,12 @@ ${qa.slice(1).map(([q, a]) => `<section><h2>${esc(q)}</h2><p>${esc(a)}</p></sect
   fs.mkdirSync(path.join(ROOT, "item"), { recursive: true });
   fs.writeFileSync(path.join(ROOT, "item", "index.html"), require("./item-page.cjs")({ page, SITE }));
   console.log(`Wrote item history for ${ITEMS.count} items`);
+  {
+    const lastDay = days[days.length - 1];
+    const sw = Object.values(ITEMS.items).filter(x => x.switch && x.days.some(d => d.d === lastDay)).sort((a, b) => (b.days[b.days.length - 1].score || 0) - (a.days[a.days.length - 1].score || 0)).slice(0, 3)
+      .map(x => ({ id: x.id, name: x.name, ...x.switch }));
+    fs.writeFileSync(path.join(ROOT, "data", "api", "switch.json"), JSON.stringify({ updated: ITEMS.updated, cards: sw }));
+  }
   fs.mkdirSync(DAILY_OUT, { recursive: true });
   days.forEach((day, i) => fs.writeFileSync(path.join(DAILY_OUT, day + ".html"), dailyPage(day, data[day], days[i - 1], days[i + 1])));
   fs.writeFileSync(path.join(DAILY_OUT, "index.html"), archivePage(days, data));
