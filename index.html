@@ -711,6 +711,19 @@ a.sponsor-card:focus-visible { outline: 3px solid var(--accent); outline-offset:
 .logo, a.logo { display: inline-flex; align-items: center; gap: 10px; font-family: "Bricolage Grotesque", var(--font-display) !important; font-weight: 800 !important; text-transform: none !important; letter-spacing: -.035em !important; color: #fff; text-decoration: none; }
 .logo svg { width: 28px; height: 28px; flex: none; }
 .logo { font-size: 24px !important; }
+
+/* filtering: only the matches show, under a results bar */
+body.filtering .hero, body.filtering #pulse, body.filtering #sinceBar, body.filtering .sponsor, body.filtering #signup, body.filtering #poll,
+body.filtering #how, body.filtering #nudge, body.filtering #qaList, body.filtering details.how, body.filtering #risingNote, body.filtering section.block.no-match { display: none !important; }
+body.filtering section.block { padding-top: 40px; }
+.qbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 30px; padding: 16px 20px; background: var(--accent); color: var(--accent-ink); border: 2px solid #000; border-radius: var(--radius-lg); box-shadow: var(--lift); font: 700 15px var(--font-body); }
+.qbar[hidden] { display: none; }
+.qbar b { font: 700 22px var(--font-mono); margin-right: 4px; }
+.qbar q { font-weight: 900; }
+.qbar button { font: 900 14px var(--font-body); padding: 9px 14px; min-height: 40px; background: var(--accent-ink); color: var(--accent); border: 2px solid #000; border-radius: var(--radius-md); box-shadow: var(--lift-sm); cursor: pointer; }
+.qbar button:focus-visible { outline: 3px solid #000; outline-offset: 2px; }
+/* one clear focus ring on the filter box instead of two */
+.search input:focus, .search input:focus-visible { outline: none; border-color: var(--accent); box-shadow: 3px 3px 0 var(--accent); }
 </style>
 </head><body>
 
@@ -1416,7 +1429,26 @@ document.addEventListener("click", e => {
   if (e.target.id === "risingToggle") { $("risingList").dataset.all = $("risingList").dataset.all === "1" ? "" : "1"; render(); }
   if (e.target.id === "freeToggle") { $("freeBody").dataset.all = $("freeBody").dataset.all === "1" ? "" : "1"; render(); }
 });
-$("q").addEventListener("input", e => { state.q = e.target.value.trim().toLowerCase(); render(); });
+// Filtering: hide the first screen and every section with no match, show a results bar, and bring the results into view.
+const ITEM_SEL = { rising: "#risingList .row", breakouts: "#boList .bo", hype: "#hypeList .hy", receipts: "#rcList > li", models: "#modelGrid .model", github: "#ghBody tr", threads: "#disc .thread, #newToday li", news: "#newsList li", free: "#freeBody .fm" };
+function applyFilter() {
+  const q = state.q, on = !!q;
+  document.body.classList.toggle("filtering", on);
+  let total = 0, firstHit = null;
+  for (const [id, sel] of Object.entries(ITEM_SEL)) {
+    const sec = $(id); if (!sec) continue;
+    const n = on ? [...sec.querySelectorAll(sel)].filter(e => e.matches("a") || e.querySelector("a, h3")).length : 0; // empty-state rows have no link
+    sec.classList.toggle("no-match", on && n === 0);
+    total += n; if (on && n && !firstHit) firstHit = sec;
+  }
+  let bar = $("qBar");
+  if (!bar) { bar = document.createElement("div"); bar.id = "qBar"; bar.className = "qbar"; bar.setAttribute("role", "status"); $("top").prepend(bar); }
+  bar.hidden = !on;
+  if (on) bar.innerHTML = `<span>${total ? `<b>${total}</b> ${total === 1 ? "match" : "matches"} for` : "Nothing on this page matches"} <q>${esc($("q").value.trim())}</q></span><button type="button" id="qClear">Clear filter</button>`;
+  if (on) window.scrollTo({ top: 0 });
+}
+$("q").addEventListener("input", e => { state.q = e.target.value.trim().toLowerCase(); render(); applyFilter(); });
+document.addEventListener("click", e => { if (e.target.id === "qClear") { $("q").value = ""; state.q = ""; render(); applyFilter(); $("q").focus(); } });
 $("tickerPause").addEventListener("click", e => { const on = e.currentTarget.getAttribute("aria-pressed") !== "true"; e.currentTarget.setAttribute("aria-pressed", String(on)); e.currentTarget.setAttribute("aria-label", on ? "Play the scrolling ticker" : "Pause the scrolling ticker"); e.currentTarget.textContent = on ? "▶" : "❚❚"; $("tickerBox").classList.toggle("paused", on); });
 
 
