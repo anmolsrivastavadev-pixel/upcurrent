@@ -5,41 +5,24 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-04T07:01:03.682Z"
+  "updated": "2026-12-04T07:30:57.332Z"
  },
  "pulse": {
   "trending": 74,
   "accelerating": 0,
   "newModels": 14,
   "discussions": 42,
-  "stars": 3779
+  "stars": 3775
  },
  "rising": [
-  {
-   "name": "forma",
-   "owner": "wrong-nebula",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 97,
-   "grow": 34,
-   "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-   "meta": [
-    "★ 5,936",
-    "+3,451 in 24h",
-    "Created 2 days ago"
-   ],
-   "at": "2026-12-02T18:09:07Z",
-   "breakout": null,
-   "url": "https://github.com/wrong-nebula/forma"
-  },
   {
    "name": "Qwen4-35B-A3B",
    "owner": "Qwen",
    "src": "hf",
    "cat": "Vision",
-   "score": 96,
+   "score": 98,
    "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 1.9K",
+   "desc": "Vision on Hugging Face · open source · ♥ 2K",
    "meta": [
     "12 downloads",
     "Released yesterday"
@@ -49,16 +32,49 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
+   "name": "forma",
+   "owner": "wrong-nebula",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 97,
+   "grow": 36,
+   "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "meta": [
+    "★ 6,002",
+    "+3,439 in 24h",
+    "Created 2 days ago"
+   ],
+   "at": "2026-12-02T18:09:07Z",
+   "breakout": null,
+   "url": "https://github.com/wrong-nebula/forma"
+  },
+  {
+   "name": "Qwen4-35B-A3B-GGUF",
+   "owner": "unsloth",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 92,
+   "grow": null,
+   "desc": "Model on Hugging Face · open source · ♥ 570",
+   "meta": [
+    "0 downloads",
+    "Released yesterday"
+   ],
+   "at": "2026-12-03T04:11:31.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
    "name": "uncensored-nsfw-ai-zh",
    "owner": "paipiange",
    "src": "gh",
    "cat": "Tools",
    "score": 91,
-   "grow": 6,
+   "grow": 7,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,139",
-    "+138 in 24h",
+    "★ 1,146",
+    "+146 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -70,7 +86,7 @@
    "owner": "Amazon-FMR",
    "src": "hf",
    "cat": "Coding",
-   "score": 90,
+   "score": 89,
    "grow": null,
    "desc": "Model on Hugging Face · open weights · ♥ 2.1K",
    "meta": [
@@ -82,29 +98,13 @@
    "url": "https://huggingface.co/Amazon-FMR/Ergo"
   },
   {
-   "name": "Qwen4-35B-A3B-GGUF",
-   "owner": "unsloth",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 90,
-   "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 534",
-   "meta": [
-    "0 downloads",
-    "Released yesterday"
-   ],
-   "at": "2026-12-03T04:11:31.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
-  },
-  {
    "name": "Unlimited-SVG",
    "owner": "baidu",
    "src": "hf",
    "cat": "Vision",
    "score": 87,
    "grow": 0,
-   "desc": "Vision on Hugging Face · open source · ♥ 1.6K",
+   "desc": "Vision on Hugging Face · open source · ♥ 1.7K",
    "meta": [
     "20K downloads",
     "Released 9 days ago"
@@ -130,16 +130,16 @@
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
   },
   {
-   "name": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+   "name": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
    "owner": "Paper",
    "src": "paper",
-   "url": "https://huggingface.co/papers/2612.05086",
+   "url": "https://huggingface.co/papers/2612.05163",
    "cat": "Research",
    "score": 85,
    "grow": null,
-   "desc": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it.",
+   "desc": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments.",
    "meta": [
-    "▲ 54 upvotes",
+    "▲ 30 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-12-02T19:00:00.000Z",
@@ -155,28 +155,29 @@
    "grow": null,
    "desc": "Turn a product link into a signed influencer campaign",
    "meta": [
-    "▲ 470 votes",
-    "368 comments",
+    "▲ 474 votes",
+    "373 comments",
     "Launched 23h ago"
    ],
    "at": "2026-12-03T08:01:00Z",
    "breakout": null
   },
   {
-   "name": "Ternary-Bonsai-2.5-27B-GGUF",
-   "owner": "prism-ml",
-   "src": "hf",
+   "name": "truss",
+   "owner": "finiteloop",
+   "src": "gh",
    "cat": "Agents",
-   "score": 84,
+   "score": 83,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 1.2K",
+   "desc": "Truss is a programming language designed for agent-written software",
    "meta": [
-    "963K downloads",
-    "Released 10 days ago"
+    "★ 779",
+    "~190 in 24h",
+    "Created 4 days ago"
    ],
-   "at": "2026-11-24T16:32:20.000Z",
+   "at": "2026-11-30T05:06:40Z",
    "breakout": null,
-   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+   "url": "https://github.com/finiteloop/truss"
   }
  ],
  "breakouts": [],
@@ -207,8 +208,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 3451,
-   "useLabel": "+3,451 stars/day",
+   "use": 3439,
+   "useLabel": "+3,439 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -356,10 +357,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 5936,
-   "d24": 3451,
+   "stars": 6002,
+   "d24": 3439,
    "est": false,
-   "forks": 474,
+   "forks": 480,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
@@ -367,7 +368,7 @@
   },
   {
    "repo": "finiteloop/truss",
-   "stars": 777,
+   "stars": 779,
    "d24": 190,
    "est": true,
    "forks": 48,
@@ -378,10 +379,10 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1139,
-   "d24": 138,
+   "stars": 1146,
+   "d24": 146,
    "est": false,
-   "forks": 237,
+   "forks": 239,
    "contrib": null,
    "score": 91,
    "cat": "Tools",
@@ -397,20 +398,9 @@
    "at": "2026-12-03T02:45:46.000Z",
    "dl": 12,
    "grow": null,
-   "score": 96,
+   "score": 98,
    "cat": "Vision",
-   "likes": 1866
-  },
-  {
-   "name": "Ergo",
-   "org": "Amazon-FMR",
-   "lic": "Open weights",
-   "at": "2026-11-23T19:59:25.000Z",
-   "dl": 10312,
-   "grow": null,
-   "score": 90,
-   "cat": "Coding",
-   "likes": 2082
+   "likes": 2009
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -420,9 +410,20 @@
    "at": "2026-12-03T04:11:31.000Z",
    "dl": 0,
    "grow": null,
-   "score": 90,
+   "score": 92,
    "cat": "Infrastructure",
-   "likes": 534
+   "likes": 570
+  },
+  {
+   "name": "Ergo",
+   "org": "Amazon-FMR",
+   "lic": "Open weights",
+   "at": "2026-11-23T19:59:25.000Z",
+   "dl": 10312,
+   "grow": null,
+   "score": 89,
+   "cat": "Coding",
+   "likes": 2087
   },
   {
    "name": "Unlimited-SVG",
@@ -433,7 +434,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Vision",
-   "likes": 1644
+   "likes": 1651
   },
   {
    "name": "Inkling-2-Mini",
@@ -444,7 +445,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Vision",
-   "likes": 4062
+   "likes": 4063
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -454,9 +455,9 @@
    "at": "2026-11-24T16:32:20.000Z",
    "dl": 962541,
    "grow": null,
-   "score": 84,
+   "score": 83,
    "cat": "Agents",
-   "likes": 1182
+   "likes": 1183
   }
  ],
  "free": [
@@ -717,6 +718,20 @@
  },
  "headlines": [
   {
+   "t": "Thirst for power: rush to build 140 UK datacentres could blow up net zero goals",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
+   "at": "2026-12-04T07:00:38Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Trump seems more than willing to hand control to the Huang gang",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
+   "at": "2026-12-04T07:00:37Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years",
    "url": "https://www.techmeme.com/261204/p4#a261204p4",
    "at": "2026-12-04T06:30:03.000Z",
@@ -808,24 +823,10 @@
    "kind": "News"
   },
   {
-   "t": "Takeaways from Nvidia CEO Jensen Huang’s grilling by US senators",
-   "url": "https://www.straitstimes.com/world/united-states/takeaways-on-nvidia-ceo-jensen-huangs-grilling-by-us-senators",
-   "at": "2026-12-03T18:54:49Z",
-   "src": "The Straits Times",
-   "kind": "News"
-  },
-  {
-   "t": "Why Artificial Intelligence Is Becoming the New Competitive Advantage in Banking",
-   "url": "https://techbullion.com/why-artificial-intelligence-is-becoming-the-new-competitive-advantage-in-banking/",
-   "at": "2026-12-03T18:47:33Z",
-   "src": "TechBullion",
-   "kind": "News"
-  },
-  {
-   "t": "Why the digital locks protecting modern life may not hold forever",
-   "url": "https://www.breitbart.com/news/why-the-digital-locks-protecting-modern-life-may-not-hold-forever/",
-   "at": "2026-12-03T18:46:16Z",
-   "src": "Breitbart News Network",
+   "t": "Tesla and SpaceX Reportedly Aim to Announce Historic Merger Before Christmas. The Stocks Are Behaving Differently.",
+   "url": "https://www.ibtimes.com/tesla-spacex-historic-merger-negotiations-3810493",
+   "at": "2026-12-03T19:25:15Z",
+   "src": "International Business Times",
    "kind": "News"
   }
  ],
@@ -835,8 +836,8 @@
    "t": "Qwen4-35B-A3B",
    "url": "https://news.ycombinator.com/item?id=50755448",
    "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "up": 512,
-   "com": 102,
+   "up": 546,
+   "com": 124,
    "at": "2026-12-04T02:12:12.000Z"
   },
   {
@@ -844,8 +845,8 @@
    "t": "I quit big tech to build with AI",
    "url": "https://news.ycombinator.com/item?id=50754860",
    "link": "https://drawsolve.com/blog/building-with-ai",
-   "up": 419,
-   "com": 233,
+   "up": 450,
+   "com": 244,
    "at": "2026-12-04T00:55:48.000Z"
   },
   {
@@ -853,8 +854,8 @@
    "t": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
    "url": "https://news.ycombinator.com/item?id=50756365",
    "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-   "up": 114,
-   "com": 89,
+   "up": 134,
+   "com": 108,
    "at": "2026-12-04T04:14:12.000Z"
   },
   {
@@ -862,7 +863,7 @@
    "t": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
    "url": "https://news.ycombinator.com/item?id=50747624",
    "link": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "up": 469,
+   "up": 476,
    "com": 157,
    "at": "2026-12-03T15:52:34.000Z"
   },
@@ -871,7 +872,7 @@
    "t": "Laravel for COBOL",
    "url": "https://news.ycombinator.com/item?id=50748433",
    "link": "https://github.com/pihedy/laravel-cobol",
-   "up": 420,
+   "up": 422,
    "com": 130,
    "at": "2026-12-03T16:37:44.000Z"
   },
@@ -880,7 +881,7 @@
    "t": "Redmond WA Police secretly implemented AI mass surveillance",
    "url": "https://news.ycombinator.com/item?id=50752383",
    "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-   "up": 244,
+   "up": 245,
    "com": 227,
    "at": "2026-12-03T20:58:47.000Z"
   }
