@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-05T03:00:59.819Z"
+  "updated": "2026-12-05T03:30:51.628Z"
  },
  "pulse": {
   "trending": 78,
   "accelerating": 3,
   "newModels": 16,
-  "discussions": 42,
-  "stars": 2594
+  "discussions": 43,
+  "stars": 2583
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 11,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 7,891",
-    "+1,735 in 24h",
+    "★ 7,926",
+    "+1,732 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -58,7 +58,7 @@
    "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
    "meta": [
     "★ 751",
-    "~457 in 24h",
+    "~451 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-03T11:33:09Z",
@@ -91,7 +91,7 @@
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
     "★ 1,221",
-    "+45 in 24h",
+    "+43 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -104,8 +104,8 @@
    "src": "hf",
    "cat": "Coding",
    "score": 89,
-   "grow": 72,
-   "desc": "Model on Hugging Face · open weights · ♥ 2.2K",
+   "grow": null,
+   "desc": "Model on Hugging Face · open weights · ♥ 2.3K",
    "meta": [
     "18K downloads",
     "Released 11 days ago"
@@ -255,8 +255,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 1735,
-   "useLabel": "+1,735 stars/day",
+   "use": 1732,
+   "useLabel": "+1,732 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -404,10 +404,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 7891,
-   "d24": 1735,
+   "stars": 7926,
+   "d24": 1732,
    "est": false,
-   "forks": 646,
+   "forks": 647,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
@@ -416,7 +416,7 @@
   {
    "repo": "sarvarbekabdupattoyev/dictator-win",
    "stars": 751,
-   "d24": 457,
+   "d24": 451,
    "est": true,
    "forks": 4,
    "contrib": null,
@@ -426,7 +426,7 @@
   },
   {
    "repo": "NebuSec/ArtexPot",
-   "stars": 785,
+   "stars": 786,
    "d24": 189,
    "est": true,
    "forks": 241,
@@ -437,7 +437,7 @@
   },
   {
    "repo": "finiteloop/truss",
-   "stars": 826,
+   "stars": 827,
    "d24": 168,
    "est": true,
    "forks": 53,
@@ -449,7 +449,7 @@
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
    "stars": 1221,
-   "d24": 45,
+   "d24": 43,
    "est": false,
    "forks": 251,
    "contrib": null,
@@ -469,7 +469,7 @@
    "grow": null,
    "score": 97,
    "cat": "Vision",
-   "likes": 4360
+   "likes": 4384
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -481,7 +481,7 @@
    "grow": null,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 1459
+   "likes": 1468
   },
   {
    "name": "Ergo",
@@ -489,10 +489,10 @@
    "lic": "Open weights",
    "at": "2026-11-23T19:59:25.000Z",
    "dl": 17772,
-   "grow": 72,
+   "grow": null,
    "score": 89,
    "cat": "Coding",
-   "likes": 2249
+   "likes": 2253
   },
   {
    "name": "Unlimited-SVG",
@@ -503,7 +503,7 @@
    "grow": 15,
    "score": 87,
    "cat": "Vision",
-   "likes": 1821
+   "likes": 1823
   },
   {
    "name": "Inkling-2-Mini",
@@ -514,7 +514,7 @@
    "grow": 9,
    "score": 84,
    "cat": "Vision",
-   "likes": 3972
+   "likes": 3974
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -932,6 +932,13 @@
    "kind": "Video"
   },
   {
+   "t": "I tried to run my local LLM inside every browser that supports it, but only one makes it feel native",
+   "url": "https://www.xda-developers.com/run-local-llm-inside-every-browser-that-supports-it-only-one-feels-native/",
+   "at": "2026-12-04T15:30:23Z",
+   "src": "XDA Developers",
+   "kind": "News"
+  },
+  {
    "t": "Ash: a leading Physical AI model built for the edge",
    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
    "at": "2026-12-04T15:30:06.000Z",
@@ -939,17 +946,10 @@
    "kind": "Lab blog"
   },
   {
-   "t": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms",
-   "url": "https://wtop.com/national/2026/12/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/",
-   "at": "2026-12-04T15:00:41Z",
-   "src": "WTOP",
-   "kind": "News"
-  },
-  {
-   "t": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
-   "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
-   "at": "2026-12-04T14:47:55Z",
-   "src": "The Guardian",
+   "t": "Startup Funding News Today, December 4, 2026: Cognition, Baseten, Gestala, Pangram, Panthalassa & More",
+   "url": "https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/",
+   "at": "2026-12-04T15:26:28Z",
+   "src": "TechStartups.com",
    "kind": "News"
   }
  ],
@@ -959,8 +959,8 @@
    "t": "My OpenAI Dot made a discovery without me asking",
    "url": "https://news.ycombinator.com/item?id=50768834",
    "link": "https://echo.ls/dots-cwc/",
-   "up": 217,
-   "com": 84,
+   "up": 258,
+   "com": 106,
    "at": "2026-12-05T00:32:42.000Z"
   },
   {
@@ -968,8 +968,8 @@
    "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "url": "https://news.ycombinator.com/item?id=50762585",
    "link": "https://an.dywa.ng/ecc.html",
-   "up": 792,
-   "com": 558,
+   "up": 802,
+   "com": 565,
    "at": "2026-12-04T16:00:11.000Z"
   },
   {
@@ -977,8 +977,8 @@
    "t": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
    "url": "https://news.ycombinator.com/item?id=50769342",
    "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-   "up": 62,
-   "com": 9,
+   "up": 86,
+   "com": 18,
    "at": "2026-12-05T01:56:13.000Z"
   },
   {
@@ -986,7 +986,7 @@
    "t": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "url": "https://news.ycombinator.com/item?id=50760520",
    "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "up": 573,
+   "up": 581,
    "com": 321,
    "at": "2026-12-04T13:35:38.000Z"
   },
@@ -995,18 +995,18 @@
    "t": "Claude still falls for old jailbreak exploits",
    "url": "https://news.ycombinator.com/item?id=50764475",
    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "up": 318,
-   "com": 180,
+   "up": 321,
+   "com": 181,
    "at": "2026-12-04T18:03:19.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-   "url": "https://news.ycombinator.com/item?id=50767789",
-   "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-   "up": 138,
-   "com": 53,
-   "at": "2026-12-04T22:28:51.000Z"
+   "t": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+   "url": "https://news.ycombinator.com/item?id=50769076",
+   "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+   "up": 76,
+   "com": 15,
+   "at": "2026-12-05T01:08:51.000Z"
   }
  ]
 }
