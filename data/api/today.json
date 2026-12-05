@@ -5,33 +5,16 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-05T06:01:00.470Z"
+  "updated": "2026-12-05T06:30:52.412Z"
  },
  "pulse": {
   "trending": 79,
-  "accelerating": 4,
+  "accelerating": 5,
   "newModels": 16,
-  "discussions": 46,
-  "stars": 2733
+  "discussions": 45,
+  "stars": 2187
  },
  "rising": [
-  {
-   "name": "forma",
-   "owner": "wrong-nebula",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 97,
-   "grow": 13,
-   "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-   "meta": [
-    "★ 8,082",
-    "+1,688 in 24h",
-    "Created 2 days ago"
-   ],
-   "at": "2026-12-02T18:09:07Z",
-   "breakout": null,
-   "url": "https://github.com/wrong-nebula/forma"
-  },
   {
    "name": "Qwen4-35B-A3B",
    "owner": "Qwen",
@@ -47,6 +30,23 @@
    "at": "2026-12-03T02:45:46.000Z",
    "breakout": 3,
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "name": "forma",
+   "owner": "wrong-nebula",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 96,
+   "grow": 14,
+   "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "meta": [
+    "★ 8,113",
+    "+1,681 in 24h",
+    "Created 3 days ago"
+   ],
+   "at": "2026-12-02T18:09:07Z",
+   "breakout": null,
+   "url": "https://github.com/wrong-nebula/forma"
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -70,11 +70,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": null,
+   "grow": 0,
    "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
    "meta": [
     "★ 753",
-    "~426 in 24h",
+    "+8 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-03T11:33:09Z",
@@ -90,8 +90,8 @@
    "grow": 2,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,225",
-    "+42 in 24h",
+    "★ 1,228",
+    "+45 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -139,7 +139,7 @@
    "grow": null,
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "meta": [
-    "★ 780",
+    "★ 785",
     "~227 in 24h",
     "Created 3 days ago"
    ],
@@ -153,7 +153,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 86,
-   "grow": null,
+   "grow": 183690,
    "desc": "Model on Hugging Face · open source · ♥ 451",
    "meta": [
     "18K downloads",
@@ -255,8 +255,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 1688,
-   "useLabel": "+1,688 stars/day",
+   "use": 1681,
+   "useLabel": "+1,681 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -404,29 +404,18 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 8082,
-   "d24": 1688,
+   "stars": 8113,
+   "d24": 1681,
    "est": false,
-   "forks": 658,
+   "forks": 660,
    "contrib": 12,
-   "score": 97,
+   "score": 96,
    "cat": "Agents",
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
   },
   {
-   "repo": "sarvarbekabdupattoyev/dictator-win",
-   "stars": 753,
-   "d24": 426,
-   "est": true,
-   "forks": 5,
-   "contrib": null,
-   "score": 92,
-   "cat": "Agents",
-   "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules."
-  },
-  {
    "repo": "seeARMS/keystone",
-   "stars": 780,
+   "stars": 785,
    "d24": 227,
    "est": true,
    "forks": 96,
@@ -436,20 +425,9 @@
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
   },
   {
-   "repo": "NebuSec/ArtexPot",
-   "stars": 795,
-   "d24": 186,
-   "est": true,
-   "forks": 242,
-   "contrib": null,
-   "score": 81,
-   "cat": "Agents",
-   "desc": "Honeypots that hack the hacking agent back"
-  },
-  {
    "repo": "finiteloop/truss",
    "stars": 827,
-   "d24": 164,
+   "d24": 163,
    "est": true,
    "forks": 53,
    "contrib": null,
@@ -458,15 +436,37 @@
    "desc": "Truss is a programming language designed for agent-written software"
   },
   {
+   "repo": "NebuSec/ArtexPot",
+   "stars": 797,
+   "d24": 63,
+   "est": false,
+   "forks": 242,
+   "contrib": null,
+   "score": 81,
+   "cat": "Agents",
+   "desc": "Honeypots that hack the hacking agent back"
+  },
+  {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1225,
-   "d24": 42,
+   "stars": 1228,
+   "d24": 45,
    "est": false,
    "forks": 251,
    "contrib": null,
    "score": 89,
    "cat": "Tools",
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
+  },
+  {
+   "repo": "sarvarbekabdupattoyev/dictator-win",
+   "stars": 753,
+   "d24": 8,
+   "est": false,
+   "forks": 5,
+   "contrib": null,
+   "score": 92,
+   "cat": "Agents",
+   "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules."
   }
  ],
  "models": [
@@ -480,7 +480,7 @@
    "grow": 279358,
    "score": 97,
    "cat": "Vision",
-   "likes": 4477
+   "likes": 4495
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -492,7 +492,7 @@
    "grow": null,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 1500
+   "likes": 1507
   },
   {
    "name": "Ergo",
@@ -503,7 +503,7 @@
    "grow": null,
    "score": 89,
    "cat": "Coding",
-   "likes": 2266
+   "likes": 2269
   },
   {
    "name": "Unlimited-SVG",
@@ -523,7 +523,7 @@
    "lic": "Open source",
    "at": "2026-12-03T02:46:44.000Z",
    "dl": 18379,
-   "grow": null,
+   "grow": 183690,
    "score": 86,
    "cat": "Infrastructure",
    "likes": 451
@@ -537,7 +537,7 @@
    "grow": null,
    "score": 84,
    "cat": "Vision",
-   "likes": 3976
+   "likes": 3977
   }
  ],
  "free": [
@@ -852,6 +852,20 @@
  },
  "headlines": [
   {
+   "t": "Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024",
+   "url": "https://www.techmeme.com/261205/p2#a261205p2",
+   "at": "2026-12-05T06:20:02.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and both sides settled on 25%",
+   "url": "https://www.techmeme.com/261205/p1#a261205p1",
+   "at": "2026-12-05T06:10:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "The House Foreign Affairs Committee says Jensen Huang \"claims to lack basic knowledge of Megaspeed\" and refuses to repeat previous denials of AI chip smuggling",
    "url": "https://www.techmeme.com/261204/p46#a261204p46",
    "at": "2026-12-05T01:51:17.000Z",
@@ -880,17 +894,38 @@
    "kind": "News"
   },
   {
-   "t": "Nvidia says it can't meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang's relationships with staffers; NVDA closed down 7.8%",
-   "url": "https://www.techmeme.com/261204/p36#a261204p36",
-   "at": "2026-12-04T22:06:59.000Z",
-   "src": "Techmeme",
+   "t": "OpenAI Growth Slows & What it Means to the Market | The Weekly Wrap",
+   "url": "https://www.youtube.com/watch?v=Bh0huqOUkNI",
+   "at": "2026-12-04T21:15:00Z",
+   "src": "Steve Eisman",
+   "kind": "Video"
+  },
+  {
+   "t": "Oracle's borrowing costs hit record highs as OpenAI exposure raises investor concerns",
+   "url": "https://www.cnbctv18.com/market/oracle-borrowing-costs-record-high-openai-exposure-concerns-20048737.htm",
+   "at": "2026-12-04T18:25:16Z",
+   "src": "CNBC TV18",
    "kind": "News"
   },
   {
-   "t": "YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of \"low-effort music\" that is pulling \"money away from human artists\"",
-   "url": "https://www.techmeme.com/261204/p35#a261204p35",
-   "at": "2026-12-04T21:45:02.000Z",
-   "src": "Techmeme",
+   "t": "Anthropic, OpenAI face formal EU probes over AI agent escapes, Bloomberg reports",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-bloomberg-reports/articleshow/136463335.cms",
+   "at": "2026-12-04T18:23:11Z",
+   "src": "The Economic Times",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI growth stalls, reigniting fears about the AI boom",
+   "url": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom",
+   "at": "2026-12-04T18:22:37Z",
+   "src": "Los Angeles Times",
+   "kind": "News"
+  },
+  {
+   "t": "Nvidia, AMD, Broadcom, Intel shares tumble up to 14%: Why are AI chip stocks sinking again?",
+   "url": "https://www.livemint.com/market/stock-market-news/nvidia-amd-broadcom-intel-shares-tumble-up-to-14-why-are-ai-chip-stocks-sinking-again-11796407449682.html",
+   "at": "2026-12-04T18:17:40Z",
+   "src": "Livemint",
    "kind": "News"
   },
   {
@@ -898,6 +933,13 @@
    "url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
    "at": "2026-12-04T18:12:21Z",
    "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "'YOU SHOULD BE PROSECUTED TO THE FULL EXTENT OF THE LAW', Senator Warren Grills Nvidia CEO | N18G",
+   "url": "https://www.moneycontrol.com/world/you-should-be-prosecuted-to-the-full-extent-of-the-law-senator-warren-grills-nvidia-ceo-n18g-article-14096497.html",
+   "at": "2026-12-04T18:09:08Z",
+   "src": "Moneycontrol",
    "kind": "News"
   },
   {
@@ -920,48 +962,6 @@
    "at": "2026-12-04T18:00:00Z",
    "src": "Bangkok Post",
    "kind": "News"
-  },
-  {
-   "t": "Nvidia joins third phase of Thai AI initiative",
-   "url": "https://www.bangkokpost.com/business/general/3366750/nvidia-joins-third-phase-of-thai-ai-initiative",
-   "at": "2026-12-04T18:00:00Z",
-   "src": "Bangkok Post",
-   "kind": "News"
-  },
-  {
-   "t": "ANT and GOOG Smash OpenAI",
-   "url": "https://dailyreckoning.com/post/ant-and-goog-smash-openai",
-   "at": "2026-12-04T18:00:00Z",
-   "src": "The Daily Reckoning",
-   "kind": "News"
-  },
-  {
-   "t": "Data Center Leader Bucks AI Trade Unwind; Amps Up Near Highs",
-   "url": "https://www.investors.com/stock-lists/sector-leaders/amphenol-aph-stock-data-center-ai/",
-   "at": "2026-12-04T17:55:06Z",
-   "src": "Investor's Business Daily",
-   "kind": "News"
-  },
-  {
-   "t": "Quantum Encryption Against Advanced Security Risks – NaturalNews.com",
-   "url": "https://www.naturalnews.com/2026-12-04-tech-giants-post-quantum-encryption-against-risks.html",
-   "at": "2026-12-04T17:47:06Z",
-   "src": "Natural News",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI follows Anthropic with a discounted ChatGPT deal for California",
-   "url": "https://thenextweb.com/news/openai-california-chatgpt-enterprise-statewide-agreement",
-   "at": "2026-12-04T17:37:43Z",
-   "src": "TNW",
-   "kind": "News"
-  },
-  {
-   "t": "AI and the power to transform society",
-   "url": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
-   "at": "2026-12-04T17:30:44Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -970,8 +970,8 @@
    "t": "My OpenAI Dot made a discovery without me asking",
    "url": "https://news.ycombinator.com/item?id=50768834",
    "link": "https://echo.ls/dots-cwc/",
-   "up": 407,
-   "com": 166,
+   "up": 429,
+   "com": 177,
    "at": "2026-12-05T00:32:42.000Z"
   },
   {
@@ -979,8 +979,8 @@
    "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "url": "https://news.ycombinator.com/item?id=50762585",
    "link": "https://an.dywa.ng/ecc.html",
-   "up": 841,
-   "com": 584,
+   "up": 849,
+   "com": 587,
    "at": "2026-12-04T16:00:11.000Z"
   },
   {
@@ -988,7 +988,7 @@
    "t": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "url": "https://news.ycombinator.com/item?id=50760520",
    "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "up": 583,
+   "up": 586,
    "com": 325,
    "at": "2026-12-04T13:35:38.000Z"
   },
@@ -997,8 +997,8 @@
    "t": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
    "url": "https://news.ycombinator.com/item?id=50769342",
    "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-   "up": 144,
-   "com": 79,
+   "up": 152,
+   "com": 83,
    "at": "2026-12-05T01:56:13.000Z"
   },
   {
@@ -1006,8 +1006,8 @@
    "t": "Claude still falls for old jailbreak exploits",
    "url": "https://news.ycombinator.com/item?id=50764475",
    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "up": 337,
-   "com": 190,
+   "up": 340,
+   "com": 192,
    "at": "2026-12-04T18:03:19.000Z"
   },
   {
@@ -1015,7 +1015,7 @@
    "t": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
    "url": "https://news.ycombinator.com/item?id=50767789",
    "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-   "up": 202,
+   "up": 210,
    "com": 82,
    "at": "2026-12-04T22:28:51.000Z"
   }
