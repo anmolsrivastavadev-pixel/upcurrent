@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-05T21:01:00.723Z"
+  "updated": "2026-12-05T21:30:56.441Z"
  },
  "pulse": {
   "trending": 81,
   "accelerating": 3,
   "newModels": 18,
-  "discussions": 51,
-  "stars": 4207
+  "discussions": 49,
+  "stars": 6083
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 10,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 9,519",
-    "+2,484 in 24h",
+    "★ 9,549",
+    "+2,423 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
    "meta": [
-    "★ 854",
-    "~684 in 24h",
+    "★ 873",
+    "~687 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-04T15:01:52Z",
@@ -87,11 +87,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 89,
-   "grow": null,
+   "grow": 79,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 1,377",
-    "~351 in 24h",
+    "★ 1,410",
+    "+2,297 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -124,7 +124,7 @@
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
     "★ 1,253",
-    "+40 in 24h",
+    "+37 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -140,8 +140,8 @@
    "grow": 44,
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "meta": [
-    "★ 1,056",
-    "+456 in 24h",
+    "★ 1,059",
+    "+447 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T19:40:17Z",
@@ -187,8 +187,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 2484,
-   "useLabel": "+2,484 stars/day",
+   "use": 2423,
+   "useLabel": "+2,423 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -204,9 +204,9 @@
    "name": "mcpfs",
    "url": "https://github.com/openai/mcpfs",
    "from": "GitHub",
-   "use": 351,
-   "useLabel": "~351 stars/day",
-   "usePct": 0.5,
+   "use": 2297,
+   "useLabel": "+2,297 stars/day",
+   "usePct": 0.8333333333333334,
    "talk": [
     {
      "src": "Hacker News",
@@ -336,21 +336,32 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 9519,
-   "d24": 2484,
+   "stars": 9549,
+   "d24": 2423,
    "est": false,
-   "forks": 765,
+   "forks": 769,
    "contrib": 15,
    "score": 96,
    "cat": "Agents",
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
   },
   {
+   "repo": "openai/mcpfs",
+   "stars": 1410,
+   "d24": 2297,
+   "est": false,
+   "forks": 68,
+   "contrib": null,
+   "score": 89,
+   "cat": "Agents",
+   "desc": "MCP Filesystem Tools"
+  },
+  {
    "repo": "rinbayconra1977/mit-institute-free-ai-api",
-   "stars": 854,
-   "d24": 684,
+   "stars": 873,
+   "d24": 687,
    "est": true,
-   "forks": 18,
+   "forks": 21,
    "contrib": null,
    "score": 96,
    "cat": "LLMs",
@@ -358,8 +369,8 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 1056,
-   "d24": 456,
+   "stars": 1059,
+   "d24": 447,
    "est": false,
    "forks": 115,
    "contrib": null,
@@ -368,22 +379,11 @@
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
   },
   {
-   "repo": "openai/mcpfs",
-   "stars": 1377,
-   "d24": 351,
-   "est": true,
-   "forks": 67,
-   "contrib": null,
-   "score": 89,
-   "cat": "Agents",
-   "desc": "MCP Filesystem Tools"
-  },
-  {
    "repo": "NebuSec/ArtexPot",
-   "stars": 879,
-   "d24": 180,
+   "stars": 881,
+   "d24": 179,
    "est": true,
-   "forks": 254,
+   "forks": 255,
    "contrib": null,
    "score": 79,
    "cat": "Agents",
@@ -392,7 +392,7 @@
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
    "stars": 1253,
-   "d24": 40,
+   "d24": 37,
    "est": false,
    "forks": 260,
    "contrib": null,
@@ -402,8 +402,8 @@
   },
   {
    "repo": "finiteloop/truss",
-   "stars": 835,
-   "d24": 12,
+   "stars": 836,
+   "d24": 13,
    "est": false,
    "forks": 54,
    "contrib": null,
@@ -423,7 +423,7 @@
    "grow": null,
    "score": 96,
    "cat": "Vision",
-   "likes": 5100
+   "likes": 5120
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -435,7 +435,7 @@
    "grow": null,
    "score": 94,
    "cat": "Infrastructure",
-   "likes": 1769
+   "likes": 1780
   },
   {
    "name": "Ergo",
@@ -446,7 +446,7 @@
    "grow": 14,
    "score": 89,
    "cat": "Coding",
-   "likes": 2343
+   "likes": 2345
   },
   {
    "name": "Unlimited-SVG",
@@ -457,7 +457,7 @@
    "grow": 4,
    "score": 86,
    "cat": "Vision",
-   "likes": 1907
+   "likes": 1909
   },
   {
    "name": "Inkling-2-Mini",
@@ -468,7 +468,7 @@
    "grow": 3,
    "score": 85,
    "cat": "Vision",
-   "likes": 3990
+   "likes": 3992
   },
   {
    "name": "Qwen4-35B-A3B-FP8",
@@ -480,7 +480,7 @@
    "grow": null,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 492
+   "likes": 495
   }
  ],
  "free": [
@@ -788,6 +788,13 @@
  },
  "headlines": [
   {
+   "t": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew",
+   "url": "https://www.techmeme.com/261205/p14#a261205p14",
+   "at": "2026-12-05T21:30:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors",
    "url": "https://www.techmeme.com/261205/p13#a261205p13",
    "at": "2026-12-05T19:55:01.000Z",
@@ -865,6 +872,20 @@
    "kind": "Video"
   },
   {
+   "t": "UK spy chief warns of growing AI peril",
+   "url": "https://www.bangkokpost.com/world/3367006/uk-spy-chief-warns-of-growing-ai-peril",
+   "at": "2026-12-05T09:22:00Z",
+   "src": "Bangkok Post",
+   "kind": "News"
+  },
+  {
+   "t": "From Lithium to Water Leaks: Korea-LAC Forum Links Technology to Local Priorities",
+   "url": "https://www.devdiscourse.com/article/business/4016994-from-lithium-to-water-leaks-korea-lac-forum-links-technology-to-local-priorities",
+   "at": "2026-12-05T09:19:30Z",
+   "src": "Devdiscourse",
+   "kind": "News"
+  },
+  {
    "t": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
    "at": "2026-12-05T09:00:00.000Z",
@@ -877,27 +898,6 @@
    "at": "2026-12-05T09:00:00Z",
    "src": "Livescience.com",
    "kind": "News"
-  },
-  {
-   "t": "Italy urges firms to map encryption systems as AI, quantum threats grow",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/05/italy-urges-firms-to-map-encryption-systems-as-ai-quantum-threats-grow",
-   "at": "2026-12-05T09:00:00Z",
-   "src": "The Star",
-   "kind": "News"
-  },
-  {
-   "t": "Old plot lines in high tech controversy",
-   "url": "https://www.arkansasonline.com/news/2026/dec/05/old-plot-lines-in-high-tech-controversy/",
-   "at": "2026-12-05T08:58:00Z",
-   "src": "Arkansas Online",
-   "kind": "News"
-  },
-  {
-   "t": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
-   "url": "https://www.al-monitor.com/originals/2026/12/uk-mi6-spy-chief-warns-ai-peril-says-conflict-russia-not-inexorable",
-   "at": "2026-12-05T08:51:46Z",
-   "src": "Al-Monitor",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -906,8 +906,8 @@
    "t": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://news.ycombinator.com/item?id=50775641",
    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "up": 558,
-   "com": 462,
+   "up": 610,
+   "com": 486,
    "at": "2026-12-05T17:22:31.000Z"
   },
   {
@@ -915,8 +915,8 @@
    "t": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
    "url": "https://news.ycombinator.com/item?id=50772977",
    "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-   "up": 461,
-   "com": 232,
+   "up": 472,
+   "com": 243,
    "at": "2026-12-05T12:51:07.000Z"
   },
   {
@@ -924,8 +924,8 @@
    "t": "Mistral Vibe: The coding agent for chonky codebases",
    "url": "https://news.ycombinator.com/item?id=50774578",
    "link": "https://mistral.ai/products/vibe/",
-   "up": 219,
-   "com": 75,
+   "up": 233,
+   "com": 88,
    "at": "2026-12-05T15:38:36.000Z"
   },
   {
@@ -934,26 +934,26 @@
    "url": "https://news.ycombinator.com/item?id=50768834",
    "link": "https://echo.ls/dots-cwc/",
    "up": 788,
-   "com": 404,
+   "com": 406,
    "at": "2026-12-05T00:32:42.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "url": "https://news.ycombinator.com/item?id=50775658",
-   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-   "up": 87,
-   "com": 3,
-   "at": "2026-12-05T17:24:50.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Why not rewrite ESLint in Rust?",
    "url": "https://news.ycombinator.com/item?id=50773224",
    "link": "https://github.com/eslint/eslint/discussions/21626",
-   "up": 179,
-   "com": 179,
+   "up": 186,
+   "com": 186,
    "at": "2026-12-05T13:19:55.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://news.ycombinator.com/item?id=50775658",
+   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "up": 89,
+   "com": 3,
+   "at": "2026-12-05T17:24:50.000Z"
   }
  ]
 }
