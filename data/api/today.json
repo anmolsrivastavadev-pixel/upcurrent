@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-05T11:01:10.725Z"
+  "updated": "2026-12-05T11:30:53.476Z"
  },
  "pulse": {
   "trending": 79,
-  "accelerating": 4,
+  "accelerating": 6,
   "newModels": 18,
   "discussions": 45,
-  "stars": 2396
+  "stars": 2414
  },
  "rising": [
   {
@@ -21,14 +21,14 @@
    "src": "hf",
    "cat": "Vision",
    "score": 97,
-   "grow": 279358,
+   "grow": 530042,
    "desc": "Vision on Hugging Face · open source · ♥ 4.7K",
    "meta": [
-    "34K downloads",
+    "64K downloads",
     "Released 2 days ago"
    ],
    "at": "2026-12-03T02:45:46.000Z",
-   "breakout": 3,
+   "breakout": null,
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
@@ -40,8 +40,8 @@
    "grow": 19,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 8,462",
-    "+1,725 in 24h",
+    "★ 8,517",
+    "+1,750 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -74,7 +74,7 @@
    "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 1.6K",
    "meta": [
-    "3.6M downloads",
+    "7.4M downloads",
     "Released 2 days ago"
    ],
    "at": "2026-12-03T04:11:31.000Z",
@@ -90,7 +90,7 @@
    "grow": 3,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,237",
+    "★ 1,238",
     "+46 in 24h",
     "Created 4 days ago"
    ],
@@ -104,10 +104,10 @@
    "src": "hf",
    "cat": "Coding",
    "score": 89,
-   "grow": 0,
+   "grow": 14,
    "desc": "Model on Hugging Face · open weights · ♥ 2.3K",
    "meta": [
-    "18K downloads",
+    "20K downloads",
     "Released 12 days ago"
    ],
    "at": "2026-11-23T19:59:25.000Z",
@@ -119,12 +119,12 @@
    "owner": "seeARMS",
    "src": "gh",
    "cat": "Vision",
-   "score": 87,
-   "grow": 20,
+   "score": 88,
+   "grow": 21,
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "meta": [
-    "★ 882",
-    "+511 in 24h",
+    "★ 889",
+    "+500 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T19:40:17Z",
@@ -140,7 +140,7 @@
    "grow": null,
    "desc": "Vision on Hugging Face · open source · ♥ 1.9K",
    "meta": [
-    "23K downloads",
+    "24K downloads",
     "Released 10 days ago"
    ],
    "at": "2026-11-25T03:40:42.000Z",
@@ -153,10 +153,10 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 85,
-   "grow": 183690,
-   "desc": "Model on Hugging Face · open source · ♥ 460",
+   "grow": 360050,
+   "desc": "Model on Hugging Face · open source · ♥ 462",
    "meta": [
-    "18K downloads",
+    "36K downloads",
     "Released 2 days ago"
    ],
    "at": "2026-12-03T02:46:44.000Z",
@@ -181,83 +181,14 @@
    "breakout": null
   }
  ],
- "breakouts": [
-  {
-   "key": "qwen 4",
-   "label": "Qwen 4",
-   "n": 3,
-   "sources": [
-    {
-     "src": "DEV",
-     "t": "Qwen4-35B-A3B vs Prelude 9B: what open includes in each release",
-     "url": "https://dev.to/axrisi/qwen4-35b-a3b-vs-prelude-9b-what-open-includes-in-each-release-jj"
-    },
-    {
-     "src": "Hugging Face blog",
-     "t": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-     "url": "https://huggingface.co/blog/qwen4"
-    },
-    {
-     "src": "GitHub",
-     "t": "alesha-pro/llm.asm",
-     "url": "https://github.com/alesha-pro/llm.asm"
-    }
-   ],
-   "since": "2026-12-04T19:30:56.847Z"
-  },
-  {
-   "key": "qwen4-35b-a3b",
-   "label": "Qwen4-35B-A3B",
-   "n": 3,
-   "sources": [
-    {
-     "src": "Hugging Face",
-     "t": "Qwen/Qwen4-35B-A3B",
-     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-    },
-    {
-     "src": "DEV",
-     "t": "Qwen4-35B-A3B vs Prelude 9B: what open includes in each release",
-     "url": "https://dev.to/axrisi/qwen4-35b-a3b-vs-prelude-9b-what-open-includes-in-each-release-jj"
-    },
-    {
-     "src": "GitHub",
-     "t": "alesha-pro/llm.asm",
-     "url": "https://github.com/alesha-pro/llm.asm"
-    }
-   ],
-   "since": "2026-12-04T19:30:56.847Z"
-  }
- ],
+ "breakouts": [],
  "hype": [
-  {
-   "name": "Qwen 4",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "DEV",
-     "t": "Qwen4-35B-A3B vs Prelude 9B: what open includes in each release",
-     "url": "https://dev.to/axrisi/qwen4-35b-a3b-vs-prelude-9b-what-open-includes-in-each-release-jj"
-    },
-    {
-     "src": "Hugging Face blog",
-     "t": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-     "url": "https://huggingface.co/blog/qwen4"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
-  },
   {
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 1725,
-   "useLabel": "+1,725 stars/day",
+   "use": 1750,
+   "useLabel": "+1,750 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -270,39 +201,22 @@
    "verdict": "The hype matches real use"
   },
   {
-   "name": "Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "name": "Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "from": "Hugging Face",
-   "use": 33535,
-   "useLabel": "34K downloads",
-   "usePct": 0.71875,
-   "talk": [
-    {
-     "src": "DEV",
-     "t": "Qwen4-35B-A3B vs Prelude 9B: what open includes in each release",
-     "url": "https://dev.to/axrisi/qwen4-35b-a3b-vs-prelude-9b-what-open-includes-in-each-release-jj"
-    }
-   ],
-   "buzz": 1,
-   "verdict": "The hype matches real use"
-  },
-  {
-   "name": "Inkling-2-Mini-GGUF",
-   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-   "from": "Hugging Face",
-   "use": 5554777,
-   "useLabel": "5.6M downloads",
+   "use": 7423061,
+   "useLabel": "7.4M downloads",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
   },
   {
-   "name": "Qwen4-35B-A3B-GGUF",
-   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "name": "Inkling-2-Mini-GGUF",
+   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
    "from": "Hugging Face",
-   "use": 3578373,
-   "useLabel": "3.6M downloads",
+   "use": 5779462,
+   "useLabel": "5.8M downloads",
    "usePct": 0.96875,
    "talk": [],
    "buzz": 0,
@@ -312,8 +226,8 @@
    "name": "Sulphur-3",
    "url": "https://huggingface.co/SulphurAI/Sulphur-3",
    "from": "Hugging Face",
-   "use": 1239801,
-   "useLabel": "1.2M downloads",
+   "use": 1258350,
+   "useLabel": "1.3M downloads",
    "usePct": 0.9375,
    "talk": [],
    "buzz": 0,
@@ -321,6 +235,36 @@
   }
  ],
  "receipts": [
+  {
+   "name": "ibm-granite/granite-docling-v2-2b",
+   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+   "kind": "downloads",
+   "first": "2026-11-30T20:30:58.659Z",
+   "firstV": 4,
+   "m": 10000,
+   "at": "2026-12-05T11:30:53.476Z",
+   "lead": 110.99856027777778
+  },
+  {
+   "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+   "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+   "kind": "downloads",
+   "first": "2026-12-04T13:01:10.967Z",
+   "firstV": 0,
+   "m": 100000,
+   "at": "2026-12-05T11:30:53.476Z",
+   "lead": 22.49514138888889
+  },
+  {
+   "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "kind": "downloads",
+   "first": "2026-12-04T18:59:15.849Z",
+   "firstV": 0,
+   "m": 100000,
+   "at": "2026-12-05T11:30:53.476Z",
+   "lead": 16.52711861111111
+  },
   {
    "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
@@ -362,26 +306,6 @@
    "lead": 20.9973825
   },
   {
-   "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-   "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-   "kind": "downloads",
-   "first": "2026-12-04T13:01:10.967Z",
-   "firstV": 0,
-   "m": 10000,
-   "at": "2026-12-05T01:00:57.729Z",
-   "lead": 11.996322777777777
-  },
-  {
-   "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "kind": "downloads",
-   "first": "2026-12-04T18:59:15.849Z",
-   "firstV": 0,
-   "m": 10000,
-   "at": "2026-12-05T01:00:57.729Z",
-   "lead": 6.0283
-  },
-  {
    "name": "google/cellgemma-e4b",
    "url": "https://huggingface.co/google/cellgemma-e4b",
    "kind": "downloads",
@@ -390,25 +314,15 @@
    "m": 10000,
    "at": "2026-12-05T00:01:11.176Z",
    "lead": 72.50486472222222
-  },
-  {
-   "name": "PaddlePaddle/PaddleOCR-VL-1.8",
-   "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
-   "kind": "downloads",
-   "first": "2026-12-03T20:01:19.324Z",
-   "firstV": 51,
-   "m": 10000,
-   "at": "2026-12-05T00:01:11.176Z",
-   "lead": 27.99773666666667
   }
  ],
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 8462,
-   "d24": 1725,
+   "stars": 8517,
+   "d24": 1750,
    "est": false,
-   "forks": 683,
+   "forks": 686,
    "contrib": 12,
    "score": 96,
    "cat": "Agents",
@@ -416,19 +330,19 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 882,
-   "d24": 511,
+   "stars": 889,
+   "d24": 500,
    "est": false,
-   "forks": 101,
+   "forks": 102,
    "contrib": null,
-   "score": 87,
+   "score": 88,
    "cat": "Vision",
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
   },
   {
    "repo": "NebuSec/ArtexPot",
-   "stars": 824,
-   "d24": 96,
+   "stars": 828,
+   "d24": 100,
    "est": false,
    "forks": 249,
    "contrib": null,
@@ -438,10 +352,10 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1237,
+   "stars": 1238,
    "d24": 46,
    "est": false,
-   "forks": 255,
+   "forks": 256,
    "contrib": null,
    "score": 89,
    "cat": "Tools",
@@ -454,7 +368,7 @@
    "est": false,
    "forks": 53,
    "contrib": null,
-   "score": 78,
+   "score": 77,
    "cat": "Agents",
    "desc": "Truss is a programming language designed for agent-written software"
   },
@@ -477,11 +391,11 @@
    "size": "35B",
    "lic": "Open source",
    "at": "2026-12-03T02:45:46.000Z",
-   "dl": 33535,
-   "grow": 279358,
+   "dl": 63617,
+   "grow": 530042,
    "score": 97,
    "cat": "Vision",
-   "likes": 4678
+   "likes": 4706
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -489,33 +403,33 @@
    "size": "35B",
    "lic": "Open source",
    "at": "2026-12-03T04:11:31.000Z",
-   "dl": 3578373,
+   "dl": 7423061,
    "grow": null,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 1569
+   "likes": 1577
   },
   {
    "name": "Ergo",
    "org": "Amazon-FMR",
    "lic": "Open weights",
    "at": "2026-11-23T19:59:25.000Z",
-   "dl": 17772,
-   "grow": 0,
+   "dl": 20274,
+   "grow": 14,
    "score": 89,
    "cat": "Coding",
-   "likes": 2287
+   "likes": 2292
   },
   {
    "name": "Unlimited-SVG",
    "org": "baidu",
    "lic": "Open source",
    "at": "2026-11-25T03:40:42.000Z",
-   "dl": 23118,
+   "dl": 24016,
    "grow": null,
    "score": 87,
    "cat": "Vision",
-   "likes": 1853
+   "likes": 1856
   },
   {
    "name": "Qwen4-35B-A3B-FP8",
@@ -523,22 +437,22 @@
    "size": "35B",
    "lic": "Open source",
    "at": "2026-12-03T02:46:44.000Z",
-   "dl": 18379,
-   "grow": 183690,
+   "dl": 36015,
+   "grow": 360050,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 460
+   "likes": 462
   },
   {
    "name": "Inkling-2-Mini",
    "org": "thinkingmachines",
    "lic": "Open source",
    "at": "2026-11-17T00:26:57.000Z",
-   "dl": 326255,
+   "dl": 335645,
    "grow": null,
    "score": 84,
    "cat": "Vision",
-   "likes": 3956
+   "likes": 3958
   }
  ],
  "free": [
@@ -853,6 +767,13 @@
  },
  "headlines": [
   {
+   "t": "Use of AI in warfare is bringing ‘frontline closer to home’, warns MI6 chief",
+   "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+   "at": "2026-12-05T11:28:06Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China",
    "url": "https://www.techmeme.com/261205/p7#a261205p7",
    "at": "2026-12-05T08:05:01.000Z",
@@ -895,6 +816,41 @@
    "kind": "News"
   },
   {
+   "t": "Checks find OpenAI and Anthropic vulnerable to Chinese state-backed hackers",
+   "url": "https://www.newsbytesapp.com/news/science/checks-find-openai-and-anthropic-vulnerable-to-chinese-state-backed-hackers/tldr",
+   "at": "2026-12-04T23:19:59Z",
+   "src": "NewsBytes",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI and Anthropic systems vulnerable to Chinese and other government hackers: Report",
+   "url": "https://www.hindustantimes.com/world-news/us-news/openai-and-anthropic-systems-vulnerable-to-chinese-and-other-government-hackers-report-101796422828655.html",
+   "at": "2026-12-04T23:08:21Z",
+   "src": "Hindustan Times",
+   "kind": "News"
+  },
+  {
+   "t": "Security Reviews Find Anthropic and OpenAI Vulnerable to Chinese State Hackers",
+   "url": "https://www.timesnownews.com/world/anthropic-and-openai-open-to-attack-by-chinese-state-hackers-security-reviews-warn-article-156614838",
+   "at": "2026-12-04T23:03:47Z",
+   "src": "Times Now",
+   "kind": "News"
+  },
+  {
+   "t": "Could normal computers crack Bitcoin?",
+   "url": "https://interestingengineering.com/ai-robotics/openai-p-bqp-unverified-claim-bitcoin-quantum-security",
+   "at": "2026-12-04T23:02:44Z",
+   "src": "Interesting Engineering",
+   "kind": "News"
+  },
+  {
+   "t": "Anthropic and OpenAI's AI models are highly vulnerable to Chinese hackers: report",
+   "url": "https://nypost.com/2026/12/04/business/anthropic-and-openais-ai-models-are-highly-vulnerable-to-chinese-hackers-report/",
+   "at": "2026-12-04T23:01:32Z",
+   "src": "New York Post",
+   "kind": "News"
+  },
+  {
    "t": "An AI listener for struggling students? UMK bets on technology and early intervention",
    "url": "https://www.malaymail.com/news/life/2026/12/05/an-ai-listener-for-struggling-students-umk-bets-on-technology-and-early-intervention/245913",
    "at": "2026-12-04T23:00:00Z",
@@ -921,48 +877,6 @@
    "at": "2026-12-04T22:26:51Z",
    "src": "ABC (Australian Broadcasting Corporation)",
    "kind": "News"
-  },
-  {
-   "t": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
-   "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-   "at": "2026-12-04T22:13:48Z",
-   "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "California expands AI access statewide through new agreement with OpenAI",
-   "url": "https://www.europesays.com/3421581/",
-   "at": "2026-12-04T22:12:06Z",
-   "src": "EUROPE SAYS",
-   "kind": "News"
-  },
-  {
-   "t": "Stocks Close Lower as Nvidia’s Problems Mount and OpenAI’s Growth Stalls",
-   "url": "https://markets.businessinsider.com/news/stocks/stocks-close-lower-as-nvidia-s-problems-mount-and-openai-s-growth-stalls-1036826747",
-   "at": "2026-12-04T22:04:55Z",
-   "src": "Markets Insider",
-   "kind": "News"
-  },
-  {
-   "t": "Amid Intense Hearing, Trump Says Nvidia Could Collapse Without Jensen Huang",
-   "url": "https://www.ndtv.com/world-news/amid-intense-hearing-trump-says-nvidia-could-collapse-without-jensen-huang-12419828",
-   "at": "2026-12-04T21:59:41Z",
-   "src": "NDTV.com",
-   "kind": "News"
-  },
-  {
-   "t": "Trump touts AI-driven jobs in Arizona after week of damaging Nvidia headlines",
-   "url": "https://www.manilatimes.net/2026/12/05/world/%20/trump-touts-ai-driven-jobs-in-arizona-after-week-of-damaging-nvidia-headlines/2484084",
-   "at": "2026-12-04T21:44:00Z",
-   "src": "The Manila Times",
-   "kind": "News"
-  },
-  {
-   "t": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing; Fed Rate Hike, 23-Hour Trading Ahead",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/",
-   "at": "2026-12-04T21:36:41Z",
-   "src": "Investor's Business Daily",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -971,8 +885,8 @@
    "t": "My OpenAI Dot made a discovery without me asking",
    "url": "https://news.ycombinator.com/item?id=50768834",
    "link": "https://echo.ls/dots-cwc/",
-   "up": 617,
-   "com": 295,
+   "up": 636,
+   "com": 305,
    "at": "2026-12-05T00:32:42.000Z"
   },
   {
@@ -980,8 +894,8 @@
    "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "url": "https://news.ycombinator.com/item?id=50762585",
    "link": "https://an.dywa.ng/ecc.html",
-   "up": 906,
-   "com": 620,
+   "up": 909,
+   "com": 624,
    "at": "2026-12-04T16:00:11.000Z"
   },
   {
@@ -990,7 +904,7 @@
    "url": "https://news.ycombinator.com/item?id=50760520",
    "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
    "up": 602,
-   "com": 337,
+   "com": 338,
    "at": "2026-12-04T13:35:38.000Z"
   },
   {
@@ -998,8 +912,8 @@
    "t": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
    "url": "https://news.ycombinator.com/item?id=50769342",
    "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-   "up": 203,
-   "com": 125,
+   "up": 205,
+   "com": 130,
    "at": "2026-12-05T01:56:13.000Z"
   },
   {
@@ -1008,7 +922,7 @@
    "url": "https://news.ycombinator.com/item?id=50764475",
    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
    "up": 370,
-   "com": 217,
+   "com": 218,
    "at": "2026-12-04T18:03:19.000Z"
   },
   {
@@ -1016,7 +930,7 @@
    "t": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
    "url": "https://news.ycombinator.com/item?id=50767789",
    "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-   "up": 272,
+   "up": 275,
    "com": 108,
    "at": "2026-12-04T22:28:51.000Z"
   }
