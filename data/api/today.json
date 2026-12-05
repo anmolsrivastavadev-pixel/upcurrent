@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-05T16:30:52.641Z"
+  "updated": "2026-12-05T17:01:03.101Z"
  },
  "pulse": {
   "trending": 80,
-  "accelerating": 6,
+  "accelerating": 7,
   "newModels": 19,
   "discussions": 49,
-  "stars": 4238
+  "stars": 4243
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 9,121",
-    "~3,111 in 24h",
+    "★ 9,171",
+    "~3,106 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -73,13 +73,30 @@
    "grow": null,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,249",
-    "~297 in 24h",
+    "★ 1,251",
+    "~296 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
    "breakout": null,
    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+  },
+  {
+   "name": "mcpfs",
+   "owner": "openai",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 89,
+   "grow": null,
+   "desc": "MCP Filesystem Tools",
+   "meta": [
+    "★ 982",
+    "~261 in 24h",
+    "Created 4 days ago"
+   ],
+   "at": "2026-12-01T22:52:12Z",
+   "breakout": null,
+   "url": "https://github.com/openai/mcpfs"
   },
   {
    "name": "Ergo",
@@ -102,34 +119,17 @@
    "owner": "seeARMS",
    "src": "gh",
    "cat": "Vision",
-   "score": 88,
-   "grow": 32,
+   "score": 87,
+   "grow": 33,
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "meta": [
-    "★ 969",
-    "+453 in 24h",
+    "★ 977",
+    "+451 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T19:40:17Z",
    "breakout": null,
    "url": "https://github.com/seeARMS/keystone"
-  },
-  {
-   "name": "mcpfs",
-   "owner": "openai",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 88,
-   "grow": null,
-   "desc": "MCP Filesystem Tools",
-   "meta": [
-    "★ 928",
-    "~248 in 24h",
-    "Created 4 days ago"
-   ],
-   "at": "2026-12-01T22:52:12Z",
-   "breakout": null,
-   "url": "https://github.com/openai/mcpfs"
   },
   {
    "name": "Unlimited-SVG",
@@ -148,22 +148,6 @@
    "url": "https://huggingface.co/baidu/Unlimited-SVG"
   },
   {
-   "name": "Qwen4-35B-A3B-FP8",
-   "owner": "Qwen",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 86,
-   "grow": 360050,
-   "desc": "Model on Hugging Face · open source · ♥ 478",
-   "meta": [
-    "36K downloads",
-    "Released 3 days ago"
-   ],
-   "at": "2026-12-03T02:46:44.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
-  },
-  {
    "name": "Inkling-2-Mini",
    "owner": "thinkingmachines",
    "src": "hf",
@@ -178,6 +162,22 @@
    "at": "2026-11-17T00:26:57.000Z",
    "breakout": null,
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+  },
+  {
+   "name": "Qwen4-35B-A3B-FP8",
+   "owner": "Qwen",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 85,
+   "grow": 360050,
+   "desc": "Model on Hugging Face · open source · ♥ 479",
+   "meta": [
+    "36K downloads",
+    "Released 3 days ago"
+   ],
+   "at": "2026-12-03T02:46:44.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
   }
  ],
  "breakouts": [
@@ -255,8 +255,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 3111,
-   "useLabel": "~3,111 stars/day",
+   "use": 3106,
+   "useLabel": "~3,106 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -272,8 +272,8 @@
    "name": "mcpfs",
    "url": "https://github.com/openai/mcpfs",
    "from": "GitHub",
-   "use": 248,
-   "useLabel": "~248 stars/day",
+   "use": 261,
+   "useLabel": "~261 stars/day",
    "usePct": 0.4,
    "talk": [
     {
@@ -421,10 +421,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 9121,
-   "d24": 3111,
+   "stars": 9171,
+   "d24": 3106,
    "est": true,
-   "forks": 727,
+   "forks": 729,
    "contrib": 15,
    "score": 96,
    "cat": "Agents",
@@ -432,19 +432,19 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 969,
-   "d24": 453,
+   "stars": 977,
+   "d24": 451,
    "est": false,
    "forks": 109,
    "contrib": null,
-   "score": 88,
+   "score": 87,
    "cat": "Vision",
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1249,
-   "d24": 297,
+   "stars": 1251,
+   "d24": 296,
    "est": true,
    "forks": 259,
    "contrib": null,
@@ -454,18 +454,18 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 928,
-   "d24": 248,
+   "stars": 982,
+   "d24": 261,
    "est": true,
    "forks": 43,
    "contrib": null,
-   "score": 88,
+   "score": 89,
    "cat": "Agents",
    "desc": "MCP Filesystem Tools"
   },
   {
    "repo": "NebuSec/ArtexPot",
-   "stars": 862,
+   "stars": 864,
    "d24": 119,
    "est": false,
    "forks": 252,
@@ -497,7 +497,7 @@
    "grow": 530042,
    "score": 96,
    "cat": "Vision",
-   "likes": 4924
+   "likes": 4944
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -509,7 +509,7 @@
    "grow": null,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 1690
+   "likes": 1699
   },
   {
    "name": "Ergo",
@@ -520,7 +520,7 @@
    "grow": 14,
    "score": 89,
    "cat": "Coding",
-   "likes": 2320
+   "likes": 2321
   },
   {
    "name": "Unlimited-SVG",
@@ -531,19 +531,7 @@
    "grow": 4,
    "score": 87,
    "cat": "Vision",
-   "likes": 1885
-  },
-  {
-   "name": "Qwen4-35B-A3B-FP8",
-   "org": "Qwen",
-   "size": "35B",
-   "lic": "Open source",
-   "at": "2026-12-03T02:46:44.000Z",
-   "dl": 36015,
-   "grow": 360050,
-   "score": 86,
-   "cat": "Infrastructure",
-   "likes": 478
+   "likes": 1887
   },
   {
    "name": "Inkling-2-Mini",
@@ -554,7 +542,19 @@
    "grow": 3,
    "score": 85,
    "cat": "Vision",
-   "likes": 3973
+   "likes": 3976
+  },
+  {
+   "name": "Qwen4-35B-A3B-FP8",
+   "org": "Qwen",
+   "size": "35B",
+   "lic": "Open source",
+   "at": "2026-12-03T02:46:44.000Z",
+   "dl": 36015,
+   "grow": 360050,
+   "score": 85,
+   "cat": "Infrastructure",
+   "likes": 479
   }
  ],
  "free": [
@@ -869,6 +869,13 @@
  },
  "headlines": [
   {
+   "t": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady",
+   "url": "https://www.techmeme.com/261205/p11#a261205p11",
+   "at": "2026-12-05T16:45:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\"",
    "url": "https://www.techmeme.com/261205/p10#a261205p10",
    "at": "2026-12-05T16:01:44.000Z",
@@ -953,31 +960,24 @@
    "kind": "News"
   },
   {
-   "t": "ever fully AI film Gods Don't Give Gifts hits theatres",
-   "url": "https://www.lokmattimes.com/entertainment/ai-filmmaking-takes-centre-stage-as-first-ever-fully-ai-film-gods-dont-give-gifts-hits-theatres-a001-w01/",
-   "at": "2026-12-05T04:30:13Z",
-   "src": "Lokmat Times",
+   "t": "OpenAI’s annualised revenue stalls at $50 billion despite GPT-6.2 launch: Report",
+   "url": "https://www.hindustantimes.com/world-news/openais-annualised-revenue-stalls-at-50-billion-despite-gpt-6-2-launch-report-101796443073573.html",
+   "at": "2026-12-05T04:43:08Z",
+   "src": "Hindustan Times",
    "kind": "News"
   },
   {
-   "t": "The Magic That Is Alibaba’s Qwen4-35B-A3B LLM, A 57B Sparse Engine & 1M Context Window, With The Ability To Run Comfortably On Everyday Laptops",
-   "url": "https://wccftech.com/alibaba-qwen4-35b-a3b-llm-1m-context-run-everyday-laptops/",
-   "at": "2026-12-05T03:34:53Z",
-   "src": "Wccftech",
+   "t": "OpenAI finances under pressure ahead of planned IPO: reports",
+   "url": "https://www.thehindu.com/sci-tech/technology/openai-finances-under-pressure-ahead-of-planned-ipo-reports/article71779905.ece",
+   "at": "2026-12-05T04:42:51Z",
+   "src": "The Hindu",
    "kind": "News"
   },
   {
-   "t": "Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports/articleshow/136469909.cms",
-   "at": "2026-12-05T03:27:50Z",
-   "src": "The Economic Times",
-   "kind": "News"
-  },
-  {
-   "t": "US stocks slide as AI sell-off deepens on OpenAI revenue concerns",
-   "url": "https://www.malaymail.com/news/money/2026/12/05/us-stocks-slide-as-ai-sell-off-deepens-on-openai-revenue-concerns/246021",
-   "at": "2026-12-05T03:02:00Z",
-   "src": "Malay Mail",
+   "t": "Microsoft rules out Windows 12 until Windows 11 is more stable",
+   "url": "https://www.bangkokpost.com/life/tech/3366965/microsoft-rules-out-windows-12-until-windows-11-is-more-stable",
+   "at": "2026-12-05T04:42:00Z",
+   "src": "Bangkok Post",
    "kind": "News"
   }
  ],
@@ -987,8 +987,8 @@
    "t": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
    "url": "https://news.ycombinator.com/item?id=50772977",
    "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-   "up": 201,
-   "com": 87,
+   "up": 241,
+   "com": 113,
    "at": "2026-12-05T12:51:07.000Z"
   },
   {
@@ -996,8 +996,8 @@
    "t": "My OpenAI Dot made a discovery without me asking",
    "url": "https://news.ycombinator.com/item?id=50768834",
    "link": "https://echo.ls/dots-cwc/",
-   "up": 751,
-   "com": 376,
+   "up": 753,
+   "com": 382,
    "at": "2026-12-05T00:32:42.000Z"
   },
   {
@@ -1005,8 +1005,8 @@
    "t": "Claude refuses to share information on Dario Amodei's wife",
    "url": "https://news.ycombinator.com/item?id=50773686",
    "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-   "up": 100,
-   "com": 49,
+   "up": 131,
+   "com": 64,
    "at": "2026-12-05T14:04:26.000Z"
   },
   {
@@ -1014,27 +1014,27 @@
    "t": "Why not rewrite ESLint in Rust?",
    "url": "https://news.ycombinator.com/item?id=50773224",
    "link": "https://github.com/eslint/eslint/discussions/21626",
-   "up": 105,
-   "com": 98,
+   "up": 117,
+   "com": 108,
    "at": "2026-12-05T13:19:55.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+   "url": "https://news.ycombinator.com/item?id=50774533",
+   "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+   "up": 31,
+   "com": 5,
+   "at": "2026-12-05T15:34:07.000Z"
   },
   {
    "src": "Hacker News",
    "t": "FreeHand",
    "url": "https://news.ycombinator.com/item?id=50770612",
    "link": "https://microsoft.github.io/FreeHand/",
-   "up": 208,
-   "com": 99,
+   "up": 234,
+   "com": 107,
    "at": "2026-12-05T05:29:40.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-   "url": "https://news.ycombinator.com/item?id=50767789",
-   "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-   "up": 329,
-   "com": 116,
-   "at": "2026-12-04T22:28:51.000Z"
   }
  ]
 }
