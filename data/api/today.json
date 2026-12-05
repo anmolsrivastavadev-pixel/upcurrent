@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-05T01:00:57.729Z"
+  "updated": "2026-12-05T01:30:52.474Z"
  },
  "pulse": {
   "trending": 78,
   "accelerating": 2,
   "newModels": 16,
-  "discussions": 37,
-  "stars": 2538
+  "discussions": 39,
+  "stars": 2477
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 9,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 7,755",
-    "+1,759 in 24h",
+    "★ 7,770",
+    "+1,701 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -58,7 +58,7 @@
    "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
    "meta": [
     "★ 751",
-    "~481 in 24h",
+    "~475 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-03T11:33:09Z",
@@ -90,8 +90,8 @@
    "grow": 1,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,215",
-    "+38 in 24h",
+    "★ 1,218",
+    "+44 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -156,7 +156,7 @@
    "grow": null,
    "desc": "Turn a product link into a signed influencer campaign",
    "meta": [
-    "▲ 511 votes",
+    "▲ 512 votes",
     "376 comments",
     "Launched 2 days ago"
    ],
@@ -292,8 +292,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 1759,
-   "useLabel": "+1,759 stars/day",
+   "use": 1701,
+   "useLabel": "+1,701 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -424,10 +424,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 7755,
-   "d24": 1759,
+   "stars": 7770,
+   "d24": 1701,
    "est": false,
-   "forks": 634,
+   "forks": 639,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
@@ -436,7 +436,7 @@
   {
    "repo": "sarvarbekabdupattoyev/dictator-win",
    "stars": 751,
-   "d24": 481,
+   "d24": 475,
    "est": true,
    "forks": 4,
    "contrib": null,
@@ -446,10 +446,10 @@
   },
   {
    "repo": "NebuSec/ArtexPot",
-   "stars": 782,
-   "d24": 193,
+   "stars": 783,
+   "d24": 192,
    "est": true,
-   "forks": 239,
+   "forks": 241,
    "contrib": null,
    "score": 82,
    "cat": "Agents",
@@ -458,7 +458,7 @@
   {
    "repo": "finiteloop/truss",
    "stars": 825,
-   "d24": 67,
+   "d24": 65,
    "est": false,
    "forks": 53,
    "contrib": null,
@@ -468,10 +468,10 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1215,
-   "d24": 38,
+   "stars": 1218,
+   "d24": 44,
    "est": false,
-   "forks": 249,
+   "forks": 250,
    "contrib": null,
    "score": 89,
    "cat": "Tools",
@@ -489,7 +489,7 @@
    "grow": null,
    "score": 97,
    "cat": "Vision",
-   "likes": 4268
+   "likes": 4287
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -501,7 +501,7 @@
    "grow": null,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 1424
+   "likes": 1429
   },
   {
    "name": "Ergo",
@@ -512,7 +512,7 @@
    "grow": 72,
    "score": 89,
    "cat": "Coding",
-   "likes": 2239
+   "likes": 2241
   },
   {
    "name": "Unlimited-SVG",
@@ -523,7 +523,7 @@
    "grow": 15,
    "score": 87,
    "cat": "Vision",
-   "likes": 1811
+   "likes": 1812
   },
   {
    "name": "Inkling-2-Mini",
@@ -639,6 +639,28 @@
    "url": null,
    "caps": [
     "image/png/image/jpeg/image/webp/application/pdf"
+   ],
+   "added": true
+  },
+  {
+   "name": "Tinsel Alpha Free",
+   "prov": "OpenCode Zen",
+   "ctx": 1048576,
+   "url": null,
+   "caps": [
+    "image/video/audio/application/pdf"
+   ],
+   "added": true
+  },
+  {
+   "name": "Tinsel Alpha",
+   "prov": "OpenRouter",
+   "ctx": 1048576,
+   "url": "https://openrouter.ai/stealth/tinsel-alpha",
+   "caps": [
+    "image/video/file/audio",
+    "reasoning",
+    "tools"
    ],
    "added": true
   },
@@ -816,6 +838,20 @@
   "events": [
    {
     "type": "added",
+    "name": "Tinsel Alpha Free",
+    "prov": "OpenCode Zen",
+    "url": null,
+    "at": "2026-12-05T01:30:52.474Z"
+   },
+   {
+    "type": "added",
+    "name": "Tinsel Alpha",
+    "prov": "OpenRouter",
+    "url": "https://openrouter.ai/stealth/tinsel-alpha",
+    "at": "2026-12-05T01:30:52.474Z"
+   },
+   {
+    "type": "added",
     "name": "SubQ Savant 1.4 Free",
     "prov": "OpenCode Zen",
     "url": null,
@@ -943,8 +979,8 @@
    "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "url": "https://news.ycombinator.com/item?id=50762585",
    "link": "https://an.dywa.ng/ecc.html",
-   "up": 742,
-   "com": 525,
+   "up": 759,
+   "com": 540,
    "at": "2026-12-04T16:00:11.000Z"
   },
   {
@@ -952,7 +988,7 @@
    "t": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "url": "https://news.ycombinator.com/item?id=50760520",
    "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "up": 565,
+   "up": 567,
    "com": 319,
    "at": "2026-12-04T13:35:38.000Z"
   },
@@ -961,7 +997,7 @@
    "t": "Qwen4-35B-A3B",
    "url": "https://news.ycombinator.com/item?id=50755448",
    "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "up": 966,
+   "up": 968,
    "com": 238,
    "at": "2026-12-04T02:12:12.000Z"
   },
@@ -970,27 +1006,27 @@
    "t": "Claude still falls for old jailbreak exploits",
    "url": "https://news.ycombinator.com/item?id=50764475",
    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "up": 287,
-   "com": 166,
+   "up": 300,
+   "com": 171,
    "at": "2026-12-04T18:03:19.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://news.ycombinator.com/item?id=50768834",
+   "link": "https://echo.ls/dots-cwc/",
+   "up": 34,
+   "com": 4,
+   "at": "2026-12-05T00:32:42.000Z"
   },
   {
    "src": "Hacker News",
    "t": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
    "url": "https://news.ycombinator.com/item?id=50767789",
    "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-   "up": 80,
-   "com": 35,
+   "up": 96,
+   "com": 42,
    "at": "2026-12-04T22:28:51.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Intellectual Debt After Generative AI",
-   "url": "https://news.ycombinator.com/item?id=50757517",
-   "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "up": 465,
-   "com": 342,
-   "at": "2026-12-04T07:24:44.000Z"
   }
  ]
 }
