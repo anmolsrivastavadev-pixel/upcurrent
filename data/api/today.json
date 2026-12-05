@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-05T00:01:11.176Z"
+  "updated": "2026-12-05T00:30:50.447Z"
  },
  "pulse": {
-  "trending": 77,
+  "trending": 78,
   "accelerating": 0,
-  "newModels": 15,
+  "newModels": 16,
   "discussions": 37,
-  "stars": 2122
+  "stars": 2574
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 8,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 7,701",
-    "+1,821 in 24h",
+    "★ 7,727",
+    "+1,786 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -49,6 +49,23 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
+   "name": "dictator-win",
+   "owner": "sarvarbekabdupattoyev",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 94,
+   "grow": null,
+   "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+   "meta": [
+    "★ 751",
+    "~488 in 24h",
+    "Created 2 days ago"
+   ],
+   "at": "2026-12-03T11:33:09Z",
+   "breakout": null,
+   "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
+  },
+  {
    "name": "Qwen4-35B-A3B-GGUF",
    "owner": "unsloth",
    "src": "hf",
@@ -69,12 +86,12 @@
    "owner": "paipiange",
    "src": "gh",
    "cat": "Tools",
-   "score": 90,
+   "score": 89,
    "grow": 1,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,214",
-    "+40 in 24h",
+    "★ 1,215",
+    "+41 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -152,31 +169,15 @@
    "src": "hf",
    "cat": "Vision",
    "score": 84,
-   "grow": 0,
+   "grow": 9,
    "desc": "Vision on Hugging Face · open source · ♥ 4K",
    "meta": [
-    "301K downloads",
+    "326K downloads",
     "Released 18 days ago"
    ],
    "at": "2026-11-17T00:26:57.000Z",
    "breakout": null,
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-  },
-  {
-   "name": "Inkling-2-Mini-tweet-v5",
-   "owner": "poseljacob",
-   "src": "hf",
-   "cat": "Vision",
-   "score": 84,
-   "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 375",
-   "meta": [
-    "0 downloads",
-    "Released 4 days ago"
-   ],
-   "at": "2026-11-30T18:02:07.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5"
   }
  ],
  "breakouts": [
@@ -254,8 +255,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 1821,
-   "useLabel": "+1,821 stars/day",
+   "use": 1786,
+   "useLabel": "+1,786 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -273,7 +274,7 @@
    "from": "Hugging Face",
    "use": 12,
    "useLabel": "12 downloads",
-   "usePct": 0.3125,
+   "usePct": 0.34375,
    "talk": [
     {
      "src": "Hacker News",
@@ -296,22 +297,22 @@
    "verdict": "Used a lot, hardly talked about"
   },
   {
-   "name": "Inkling-2-Mini-Uncensored-GGUF",
-   "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+   "name": "Sulphur-3",
+   "url": "https://huggingface.co/SulphurAI/Sulphur-3",
    "from": "Hugging Face",
-   "use": 2029583,
-   "useLabel": "2M downloads",
+   "use": 1239801,
+   "useLabel": "1.2M downloads",
    "usePct": 0.96875,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
   },
   {
-   "name": "Sulphur-3",
-   "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+   "name": "Ternary-Bonsai-2.5-27B-GGUF",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "from": "Hugging Face",
-   "use": 1189108,
-   "useLabel": "1.2M downloads",
+   "use": 962541,
+   "useLabel": "963K downloads",
    "usePct": 0.9375,
    "talk": [],
    "buzz": 0,
@@ -403,19 +404,30 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 7701,
-   "d24": 1821,
+   "stars": 7727,
+   "d24": 1786,
    "est": false,
-   "forks": 626,
+   "forks": 630,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
   },
   {
+   "repo": "sarvarbekabdupattoyev/dictator-win",
+   "stars": 751,
+   "d24": 488,
+   "est": true,
+   "forks": 4,
+   "contrib": null,
+   "score": 94,
+   "cat": "Agents",
+   "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules."
+  },
+  {
    "repo": "NebuSec/ArtexPot",
    "stars": 780,
-   "d24": 194,
+   "d24": 193,
    "est": true,
    "forks": 239,
    "contrib": null,
@@ -425,8 +437,8 @@
   },
   {
    "repo": "finiteloop/truss",
-   "stars": 822,
-   "d24": 67,
+   "stars": 823,
+   "d24": 66,
    "est": false,
    "forks": 53,
    "contrib": null,
@@ -436,12 +448,12 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1214,
-   "d24": 40,
+   "stars": 1215,
+   "d24": 41,
    "est": false,
    "forks": 249,
    "contrib": null,
-   "score": 90,
+   "score": 89,
    "cat": "Tools",
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
   }
@@ -457,7 +469,7 @@
    "grow": null,
    "score": 97,
    "cat": "Vision",
-   "likes": 4233
+   "likes": 4246
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -469,7 +481,7 @@
    "grow": null,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 1410
+   "likes": 1415
   },
   {
    "name": "Ergo",
@@ -491,29 +503,30 @@
    "grow": 0,
    "score": 87,
    "cat": "Vision",
-   "likes": 1806
+   "likes": 1808
   },
   {
    "name": "Inkling-2-Mini",
    "org": "thinkingmachines",
    "lic": "Open source",
    "at": "2026-11-17T00:26:57.000Z",
-   "dl": 300528,
-   "grow": 0,
+   "dl": 326255,
+   "grow": 9,
    "score": 84,
    "cat": "Vision",
    "likes": 3968
   },
   {
-   "name": "Inkling-2-Mini-tweet-v5",
-   "org": "poseljacob",
+   "name": "Ternary-Bonsai-2.5-27B-GGUF",
+   "org": "prism-ml",
+   "size": "27B",
    "lic": "Open source",
-   "at": "2026-11-30T18:02:07.000Z",
-   "dl": 0,
-   "grow": null,
-   "score": 84,
-   "cat": "Vision",
-   "likes": 375
+   "at": "2026-11-24T16:32:20.000Z",
+   "dl": 962541,
+   "grow": 0,
+   "score": 83,
+   "cat": "Agents",
+   "likes": 1242
   }
  ],
  "free": [
@@ -855,20 +868,6 @@
    "kind": "News"
   },
   {
-   "t": "An Anthropic co-founder says people overestimate Claude's training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold",
-   "url": "https://www.techmeme.com/261204/p28#a261204p28",
-   "at": "2026-12-04T19:05:40.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Bitcoin drops below $50K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its \"largest capitulation day ever\", with $4B in losses",
-   "url": "https://www.techmeme.com/261204/p27#a261204p27",
-   "at": "2026-12-04T18:40:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
    "url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
    "at": "2026-12-04T18:12:21Z",
@@ -902,6 +901,20 @@
    "at": "2026-12-04T16:05:12.000Z",
    "src": "Google Research",
    "kind": "Lab blog"
+  },
+  {
+   "t": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "at": "2026-12-04T16:00:00.000Z",
+   "src": "OpenAI",
+   "kind": "Lab blog"
+  },
+  {
+   "t": "Ash: a leading Physical AI model built for the edge",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "at": "2026-12-04T15:30:06.000Z",
+   "src": "Hugging Face",
+   "kind": "Lab blog"
   }
  ],
  "discussions": [
@@ -910,8 +923,8 @@
    "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "url": "https://news.ycombinator.com/item?id=50762585",
    "link": "https://an.dywa.ng/ecc.html",
-   "up": 705,
-   "com": 505,
+   "up": 723,
+   "com": 516,
    "at": "2026-12-04T16:00:11.000Z"
   },
   {
@@ -919,8 +932,8 @@
    "t": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "url": "https://news.ycombinator.com/item?id=50760520",
    "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "up": 552,
-   "com": 318,
+   "up": 561,
+   "com": 319,
    "at": "2026-12-04T13:35:38.000Z"
   },
   {
@@ -928,7 +941,7 @@
    "t": "Qwen4-35B-A3B",
    "url": "https://news.ycombinator.com/item?id=50755448",
    "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "up": 964,
+   "up": 966,
    "com": 238,
    "at": "2026-12-04T02:12:12.000Z"
   },
@@ -937,8 +950,8 @@
    "t": "Claude still falls for old jailbreak exploits",
    "url": "https://news.ycombinator.com/item?id=50764475",
    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "up": 263,
-   "com": 143,
+   "up": 275,
+   "com": 156,
    "at": "2026-12-04T18:03:19.000Z"
   },
   {
@@ -946,18 +959,18 @@
    "t": "I quit big tech to build with AI",
    "url": "https://news.ycombinator.com/item?id=50754860",
    "link": "https://drawsolve.com/blog/building-with-ai",
-   "up": 832,
-   "com": 441,
+   "up": 834,
+   "com": 451,
    "at": "2026-12-04T00:55:48.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Intellectual Debt After Generative AI",
-   "url": "https://news.ycombinator.com/item?id=50757517",
-   "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "up": 452,
-   "com": 332,
-   "at": "2026-12-04T07:24:44.000Z"
+   "t": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "url": "https://news.ycombinator.com/item?id=50767789",
+   "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "up": 58,
+   "com": 30,
+   "at": "2026-12-04T22:28:51.000Z"
   }
  ]
 }
