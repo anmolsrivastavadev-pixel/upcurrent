@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-05T19:00:59.777Z"
+  "updated": "2026-12-05T19:30:57.133Z"
  },
  "pulse": {
-  "trending": 81,
-  "accelerating": 7,
+  "trending": 82,
+  "accelerating": 6,
   "newModels": 20,
-  "discussions": 58,
-  "stars": 4721
+  "discussions": 56,
+  "stars": 4346
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": null,
+   "grow": 8,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 9,365",
-    "~3,085 in 24h",
+    "★ 9,422",
+    "+2,700 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
    "meta": [
-    "★ 798",
-    "~684 in 24h",
+    "★ 810",
+    "~682 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-04T15:01:52Z",
@@ -55,7 +55,7 @@
    "src": "hf",
    "cat": "Vision",
    "score": 96,
-   "grow": 530042,
+   "grow": null,
    "desc": "Vision on Hugging Face · open source · ♥ 5K",
    "meta": [
     "64K downloads",
@@ -90,8 +90,8 @@
    "grow": null,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 1,175",
-    "~306 in 24h",
+    "★ 1,238",
+    "~321 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -124,7 +124,7 @@
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
     "★ 1,252",
-    "+48 in 24h",
+    "+45 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -137,11 +137,11 @@
    "src": "gh",
    "cat": "Vision",
    "score": 87,
-   "grow": 40,
+   "grow": 41,
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "meta": [
-    "★ 1,025",
-    "+467 in 24h",
+    "★ 1,036",
+    "+469 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T19:40:17Z",
@@ -165,23 +165,46 @@
    "url": "https://huggingface.co/baidu/Unlimited-SVG"
   },
   {
-   "name": "Inkling-2-Mini",
-   "owner": "thinkingmachines",
+   "name": "Qwen4-35B-A3B-FP8",
+   "owner": "Qwen",
    "src": "hf",
-   "cat": "Vision",
-   "score": 85,
-   "grow": 3,
-   "desc": "Vision on Hugging Face · open source · ♥ 4K",
+   "cat": "Infrastructure",
+   "score": 86,
+   "grow": 360050,
+   "desc": "Model on Hugging Face · open source · ♥ 483",
    "meta": [
-    "336K downloads",
-    "Released 19 days ago"
+    "36K downloads",
+    "Released 3 days ago"
    ],
-   "at": "2026-11-17T00:26:57.000Z",
+   "at": "2026-12-03T02:46:44.000Z",
    "breakout": null,
-   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
   }
  ],
  "breakouts": [
+  {
+   "key": "qwen 4",
+   "label": "Qwen 4",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Hugging Face blog",
+     "t": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+     "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+     "src": "Github.com",
+     "t": "Show HN: Sinterl 4 persistent LLM engine in Rust (3.1x mlx-lm on Qwen4)",
+     "url": "https://github.com/srbryers/sinter"
+    },
+    {
+     "src": "GitHub",
+     "t": "alesha-pro/llm.asm",
+     "url": "https://github.com/alesha-pro/llm.asm"
+    }
+   ],
+   "since": "2026-12-04T19:30:56.847Z"
+  },
   {
    "key": "minimax m4",
    "label": "MiniMax M4",
@@ -208,6 +231,28 @@
  ],
  "hype": [
   {
+   "name": "Qwen 4",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Hugging Face blog",
+     "t": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+     "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+     "src": "Github.com",
+     "t": "Show HN: Sinterl 4 persistent LLM engine in Rust (3.1x mlx-lm on Qwen4)",
+     "url": "https://github.com/srbryers/sinter"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
    "name": "MiniMax M4",
    "url": null,
    "from": null,
@@ -233,8 +278,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 3085,
-   "useLabel": "~3,085 stars/day",
+   "use": 2700,
+   "useLabel": "+2,700 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -250,8 +295,8 @@
    "name": "mcpfs",
    "url": "https://github.com/openai/mcpfs",
    "from": "GitHub",
-   "use": 306,
-   "useLabel": "~306 stars/day",
+   "use": 321,
+   "useLabel": "~321 stars/day",
    "usePct": 0.5,
    "talk": [
     {
@@ -280,7 +325,7 @@
    "from": "Hugging Face",
    "use": 5779462,
    "useLabel": "5.8M downloads",
-   "usePct": 0.9696969696969697,
+   "usePct": 0.9705882352941176,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -291,7 +336,7 @@
    "from": "Hugging Face",
    "use": 1258350,
    "useLabel": "1.3M downloads",
-   "usePct": 0.9393939393939394,
+   "usePct": 0.9411764705882353,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -382,10 +427,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 9365,
-   "d24": 3085,
-   "est": true,
-   "forks": 750,
+   "stars": 9422,
+   "d24": 2700,
+   "est": false,
+   "forks": 757,
    "contrib": 15,
    "score": 96,
    "cat": "Agents",
@@ -393,8 +438,8 @@
   },
   {
    "repo": "rinbayconra1977/mit-institute-free-ai-api",
-   "stars": 798,
-   "d24": 684,
+   "stars": 810,
+   "d24": 682,
    "est": true,
    "forks": 17,
    "contrib": null,
@@ -404,10 +449,10 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 1025,
-   "d24": 467,
+   "stars": 1036,
+   "d24": 469,
    "est": false,
-   "forks": 112,
+   "forks": 114,
    "contrib": null,
    "score": 87,
    "cat": "Vision",
@@ -415,10 +460,10 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 1175,
-   "d24": 306,
+   "stars": 1238,
+   "d24": 321,
    "est": true,
-   "forks": 55,
+   "forks": 58,
    "contrib": null,
    "score": 89,
    "cat": "Agents",
@@ -426,19 +471,19 @@
   },
   {
    "repo": "NebuSec/ArtexPot",
-   "stars": 874,
-   "d24": 119,
+   "stars": 876,
+   "d24": 118,
    "est": false,
    "forks": 254,
    "contrib": null,
-   "score": 80,
+   "score": 79,
    "cat": "Agents",
    "desc": "Honeypots that hack the hacking agent back"
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
    "stars": 1252,
-   "d24": 48,
+   "d24": 45,
    "est": false,
    "forks": 260,
    "contrib": null,
@@ -449,7 +494,7 @@
   {
    "repo": "finiteloop/truss",
    "stars": 834,
-   "d24": 12,
+   "d24": 11,
    "est": false,
    "forks": 54,
    "contrib": null,
@@ -466,10 +511,10 @@
    "lic": "Open source",
    "at": "2026-12-03T02:45:46.000Z",
    "dl": 63617,
-   "grow": 530042,
+   "grow": null,
    "score": 96,
    "cat": "Vision",
-   "likes": 5012
+   "likes": 5030
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -481,7 +526,7 @@
    "grow": null,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 1731
+   "likes": 1737
   },
   {
    "name": "Ergo",
@@ -492,7 +537,7 @@
    "grow": 14,
    "score": 89,
    "cat": "Coding",
-   "likes": 2331
+   "likes": 2335
   },
   {
    "name": "Unlimited-SVG",
@@ -506,17 +551,6 @@
    "likes": 1898
   },
   {
-   "name": "Inkling-2-Mini",
-   "org": "thinkingmachines",
-   "lic": "Open source",
-   "at": "2026-11-17T00:26:57.000Z",
-   "dl": 335645,
-   "grow": 3,
-   "score": 85,
-   "cat": "Vision",
-   "likes": 3979
-  },
-  {
    "name": "Qwen4-35B-A3B-FP8",
    "org": "Qwen",
    "size": "35B",
@@ -524,9 +558,21 @@
    "at": "2026-12-03T02:46:44.000Z",
    "dl": 36015,
    "grow": 360050,
-   "score": 85,
+   "score": 86,
    "cat": "Infrastructure",
-   "likes": 482
+   "likes": 483
+  },
+  {
+   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+   "org": "AtomicChat",
+   "size": "35B",
+   "lic": "Open source",
+   "at": "2026-12-04T06:23:33.000Z",
+   "dl": 472538,
+   "grow": null,
+   "score": 86,
+   "cat": "Infrastructure",
+   "likes": 617
   }
  ],
  "free": [
@@ -918,6 +964,20 @@
    "kind": "News"
   },
   {
+   "t": "OpenAI tells staff to think like public company before IPO",
+   "url": "https://www.newsbytesapp.com/news/business/openai-tells-staff-to-think-like-public-company-before-ipo/tldr",
+   "at": "2026-12-05T07:07:04Z",
+   "src": "NewsBytes",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI tells staff to target revenue as ‘North Star’ before IPO",
+   "url": "https://www.thehindubusinessline.com/info-tech/openai-tells-staff-to-target-revenue-as-north-star-before-ipo/article71780012.ece",
+   "at": "2026-12-05T07:01:24Z",
+   "src": "The Hindu Business Line",
+   "kind": "News"
+  },
+  {
    "t": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
    "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster",
    "at": "2026-12-05T07:00:19Z",
@@ -937,20 +997,6 @@
    "at": "2026-12-05T06:48:43Z",
    "src": "GB News",
    "kind": "News"
-  },
-  {
-   "t": "YouTube Updates AI Music Monetisation Rules to Protect Human Artists",
-   "url": "https://www.lokmattimes.com/technology/youtube-updates-ai-music-monetisation-rules-to-protect-human-artists-a001-w01/",
-   "at": "2026-12-05T06:46:59Z",
-   "src": "Lokmat Times",
-   "kind": "News"
-  },
-  {
-   "t": "YouTube changes AI Music monetisation rules, fully AI-generated tracks to lose subscription royalties",
-   "url": "https://www.aninews.in/news/tech/others/youtube-changes-ai-music-monetisation-rules-fully-ai-generated-tracks-to-lose-subscription-royalties20261205121659/",
-   "at": "2026-12-05T06:46:59Z",
-   "src": "ANI (Asian News International)",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -959,8 +1005,8 @@
    "t": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://news.ycombinator.com/item?id=50775641",
    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "up": 278,
-   "com": 229,
+   "up": 357,
+   "com": 330,
    "at": "2026-12-05T17:22:31.000Z"
   },
   {
@@ -968,8 +1014,8 @@
    "t": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
    "url": "https://news.ycombinator.com/item?id=50772977",
    "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-   "up": 383,
-   "com": 181,
+   "up": 409,
+   "com": 201,
    "at": "2026-12-05T12:51:07.000Z"
   },
   {
@@ -986,8 +1032,8 @@
    "t": "My OpenAI Dot made a discovery without me asking",
    "url": "https://news.ycombinator.com/item?id=50768834",
    "link": "https://echo.ls/dots-cwc/",
-   "up": 782,
-   "com": 399,
+   "up": 785,
+   "com": 401,
    "at": "2026-12-05T00:32:42.000Z"
   },
   {
@@ -995,8 +1041,8 @@
    "t": "Mistral Vibe: The coding agent for chonky codebases",
    "url": "https://news.ycombinator.com/item?id=50774578",
    "link": "https://mistral.ai/products/vibe/",
-   "up": 133,
-   "com": 48,
+   "up": 159,
+   "com": 57,
    "at": "2026-12-05T15:38:36.000Z"
   },
   {
@@ -1004,8 +1050,8 @@
    "t": "Claude refuses to share information on Dario Amodei's wife",
    "url": "https://news.ycombinator.com/item?id=50773686",
    "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-   "up": 146,
-   "com": 73,
+   "up": 147,
+   "com": 75,
    "at": "2026-12-05T14:04:26.000Z"
   }
  ]
