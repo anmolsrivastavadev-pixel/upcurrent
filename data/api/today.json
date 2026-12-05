@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-05T18:01:02.267Z"
+  "updated": "2026-12-05T18:30:51.459Z"
  },
  "pulse": {
   "trending": 81,
   "accelerating": 7,
   "newModels": 20,
   "discussions": 56,
-  "stars": 4948
+  "stars": 4965
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 9,262",
-    "~3,093 in 24h",
+    "★ 9,313",
+    "~3,089 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
    "meta": [
-    "★ 770",
-    "~685 in 24h",
+    "★ 785",
+    "~686 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-04T15:01:52Z",
@@ -82,21 +82,21 @@
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
   },
   {
-   "name": "uncensored-nsfw-ai-zh",
-   "owner": "paipiange",
+   "name": "mcpfs",
+   "owner": "openai",
    "src": "gh",
-   "cat": "Tools",
+   "cat": "Agents",
    "score": 89,
    "grow": null,
-   "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+   "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 1,252",
-    "~294 in 24h",
+    "★ 1,126",
+    "~295 in 24h",
     "Created 4 days ago"
    ],
-   "at": "2026-12-01T11:45:03Z",
+   "at": "2026-12-01T22:52:12Z",
    "breakout": null,
-   "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+   "url": "https://github.com/openai/mcpfs"
   },
   {
    "name": "Ergo",
@@ -115,21 +115,21 @@
    "url": "https://huggingface.co/Amazon-FMR/Ergo"
   },
   {
-   "name": "mcpfs",
-   "owner": "openai",
+   "name": "uncensored-nsfw-ai-zh",
+   "owner": "paipiange",
    "src": "gh",
-   "cat": "Agents",
+   "cat": "Tools",
    "score": 88,
    "grow": null,
-   "desc": "MCP Filesystem Tools",
+   "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,085",
-    "~286 in 24h",
+    "★ 1,252",
+    "~292 in 24h",
     "Created 4 days ago"
    ],
-   "at": "2026-12-01T22:52:12Z",
+   "at": "2026-12-01T11:45:03Z",
    "breakout": null,
-   "url": "https://github.com/openai/mcpfs"
+   "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
   },
   {
    "name": "keystone",
@@ -137,11 +137,11 @@
    "src": "gh",
    "cat": "Vision",
    "score": 87,
-   "grow": 36,
+   "grow": 39,
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "meta": [
-    "★ 1,000",
-    "+458 in 24h",
+    "★ 1,017",
+    "+470 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T19:40:17Z",
@@ -187,8 +187,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 3093,
-   "useLabel": "~3,093 stars/day",
+   "use": 3089,
+   "useLabel": "~3,089 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -204,9 +204,9 @@
    "name": "mcpfs",
    "url": "https://github.com/openai/mcpfs",
    "from": "GitHub",
-   "use": 286,
-   "useLabel": "~286 stars/day",
-   "usePct": 0.3333333333333333,
+   "use": 295,
+   "useLabel": "~295 stars/day",
+   "usePct": 0.5,
    "talk": [
     {
      "src": "Hacker News",
@@ -215,7 +215,7 @@
     }
    ],
    "buzz": 1,
-   "verdict": "More talk than use"
+   "verdict": "The hype matches real use"
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -336,10 +336,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 9262,
-   "d24": 3093,
+   "stars": 9313,
+   "d24": 3089,
    "est": true,
-   "forks": 736,
+   "forks": 741,
    "contrib": 15,
    "score": 96,
    "cat": "Agents",
@@ -347,8 +347,8 @@
   },
   {
    "repo": "rinbayconra1977/mit-institute-free-ai-api",
-   "stars": 770,
-   "d24": 685,
+   "stars": 785,
+   "d24": 686,
    "est": true,
    "forks": 17,
    "contrib": null,
@@ -358,43 +358,43 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 1000,
-   "d24": 458,
+   "stars": 1017,
+   "d24": 470,
    "est": false,
-   "forks": 110,
+   "forks": 111,
    "contrib": null,
    "score": 87,
    "cat": "Vision",
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
   },
   {
-   "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1252,
-   "d24": 294,
+   "repo": "openai/mcpfs",
+   "stars": 1126,
+   "d24": 295,
    "est": true,
-   "forks": 260,
+   "forks": 54,
    "contrib": null,
    "score": 89,
-   "cat": "Tools",
-   "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
-  },
-  {
-   "repo": "openai/mcpfs",
-   "stars": 1085,
-   "d24": 286,
-   "est": true,
-   "forks": 49,
-   "contrib": null,
-   "score": 88,
    "cat": "Agents",
    "desc": "MCP Filesystem Tools"
   },
   {
+   "repo": "paipiange/uncensored-nsfw-ai-zh",
+   "stars": 1252,
+   "d24": 292,
+   "est": true,
+   "forks": 260,
+   "contrib": null,
+   "score": 88,
+   "cat": "Tools",
+   "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
+  },
+  {
    "repo": "NebuSec/ArtexPot",
-   "stars": 870,
-   "d24": 120,
+   "stars": 873,
+   "d24": 121,
    "est": false,
-   "forks": 252,
+   "forks": 253,
    "contrib": null,
    "score": 80,
    "cat": "Agents",
@@ -423,7 +423,7 @@
    "grow": 530042,
    "score": 96,
    "cat": "Vision",
-   "likes": 4981
+   "likes": 4996
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -435,7 +435,7 @@
    "grow": null,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 1714
+   "likes": 1728
   },
   {
    "name": "Ergo",
@@ -446,7 +446,7 @@
    "grow": 14,
    "score": 89,
    "cat": "Coding",
-   "likes": 2327
+   "likes": 2329
   },
   {
    "name": "Unlimited-SVG",
@@ -457,7 +457,7 @@
    "grow": 4,
    "score": 87,
    "cat": "Vision",
-   "likes": 1891
+   "likes": 1895
   },
   {
    "name": "Inkling-2-Mini",
@@ -468,7 +468,7 @@
    "grow": 3,
    "score": 85,
    "cat": "Vision",
-   "likes": 3978
+   "likes": 3979
   },
   {
    "name": "Qwen4-35B-A3B-FP8",
@@ -893,17 +893,17 @@
    "kind": "News"
   },
   {
+   "t": "Reputation Management for AI: How to Remove Negative AI References & Fix LLM Answers",
+   "url": "https://techbullion.com/reputation-management-for-ai-how-to-remove-negative-ai-references-fix-llm-answers/",
+   "at": "2026-12-05T06:11:22Z",
+   "src": "TechBullion",
+   "kind": "News"
+  },
+  {
    "t": "Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and both sides settled on 25%",
    "url": "https://www.techmeme.com/261205/p1#a261205p1",
    "at": "2026-12-05T06:10:01.000Z",
    "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Bill Gates calls AI “replacement for human cognition”, warns US, China firms crossing “dangerous” thresholds",
-   "url": "https://www.devdiscourse.com/article/business/4016975-bill-gates-calls-ai-replacement-for-human-cognition-warns-us-china-firms-crossing-dangerous-thresholds",
-   "at": "2026-12-05T05:55:30Z",
-   "src": "Devdiscourse",
    "kind": "News"
   }
  ],
@@ -913,8 +913,8 @@
    "t": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://news.ycombinator.com/item?id=50775641",
    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "up": 78,
-   "com": 17,
+   "up": 184,
+   "com": 149,
    "at": "2026-12-05T17:22:31.000Z"
   },
   {
@@ -922,8 +922,8 @@
    "t": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
    "url": "https://news.ycombinator.com/item?id=50775658",
    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-   "up": 75,
-   "com": 49,
+   "up": 86,
+   "com": 2,
    "at": "2026-12-05T17:24:50.000Z"
   },
   {
@@ -931,8 +931,8 @@
    "t": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
    "url": "https://news.ycombinator.com/item?id=50772977",
    "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-   "up": 319,
-   "com": 142,
+   "up": 349,
+   "com": 155,
    "at": "2026-12-05T12:51:07.000Z"
   },
   {
@@ -940,27 +940,27 @@
    "t": "My OpenAI Dot made a discovery without me asking",
    "url": "https://news.ycombinator.com/item?id=50768834",
    "link": "https://echo.ls/dots-cwc/",
-   "up": 771,
-   "com": 389,
+   "up": 780,
+   "com": 394,
    "at": "2026-12-05T00:32:42.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Claude refuses to share information on Dario Amodei's wife",
-   "url": "https://news.ycombinator.com/item?id=50773686",
-   "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-   "up": 142,
-   "com": 67,
-   "at": "2026-12-05T14:04:26.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Mistral Vibe: The coding agent for chonky codebases",
    "url": "https://news.ycombinator.com/item?id=50774578",
    "link": "https://mistral.ai/products/vibe/",
-   "up": 85,
-   "com": 27,
+   "up": 113,
+   "com": 38,
    "at": "2026-12-05T15:38:36.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Claude refuses to share information on Dario Amodei's wife",
+   "url": "https://news.ycombinator.com/item?id=50773686",
+   "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+   "up": 146,
+   "com": 69,
+   "at": "2026-12-05T14:04:26.000Z"
   }
  ]
 }
