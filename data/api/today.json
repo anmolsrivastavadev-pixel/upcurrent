@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-05T02:01:09.391Z"
+  "updated": "2026-12-05T02:30:49.127Z"
  },
  "pulse": {
-  "trending": 77,
+  "trending": 78,
   "accelerating": 3,
-  "newModels": 15,
-  "discussions": 40,
-  "stars": 2461
+  "newModels": 16,
+  "discussions": 43,
+  "stars": 2570
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 97,
-   "grow": 9,
+   "grow": 10,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 7,803",
-    "+1,694 in 24h",
+    "★ 7,843",
+    "+1,706 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -45,7 +45,7 @@
     "Released 2 days ago"
    ],
    "at": "2026-12-03T02:45:46.000Z",
-   "breakout": 4,
+   "breakout": 5,
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
@@ -58,7 +58,7 @@
    "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
    "meta": [
     "★ 751",
-    "~469 in 24h",
+    "~463 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-03T11:33:09Z",
@@ -72,7 +72,7 @@
    "cat": "Infrastructure",
    "score": 93,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 1.4K",
+   "desc": "Model on Hugging Face · open source · ♥ 1.5K",
    "meta": [
     "3.6M downloads",
     "Released 2 days ago"
@@ -90,7 +90,7 @@
    "grow": 1,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,218",
+    "★ 1,219",
     "+42 in 24h",
     "Created 4 days ago"
    ],
@@ -184,12 +184,12 @@
   {
    "key": "qwen 4",
    "label": "Qwen 4",
-   "n": 4,
+   "n": 5,
    "sources": [
     {
      "src": "Hacker News",
-     "t": "Qwen4-35B-A3B",
-     "url": "https://news.ycombinator.com/item?id=50755448"
+     "t": "Qwen4 35B A3B – Artificial Analysis",
+     "url": "https://news.ycombinator.com/item?id=50755775"
     },
     {
      "src": "DEV",
@@ -202,6 +202,11 @@
      "url": "https://huggingface.co/blog/qwen4"
     },
     {
+     "src": "Huggingface.co",
+     "t": "Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
      "src": "GitHub",
      "t": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm"
@@ -212,7 +217,7 @@
   {
    "key": "qwen4-35b-a3b",
    "label": "Qwen4-35B-A3B",
-   "n": 4,
+   "n": 5,
    "sources": [
     {
      "src": "Hugging Face",
@@ -221,13 +226,18 @@
     },
     {
      "src": "Hacker News",
-     "t": "Qwen4-35B-A3B",
-     "url": "https://news.ycombinator.com/item?id=50755448"
+     "t": "Qwen4 35B A3B – Artificial Analysis",
+     "url": "https://news.ycombinator.com/item?id=50755775"
     },
     {
      "src": "DEV",
      "t": "Qwen4-35B-A3B vs Prelude 9B: what open includes in each release",
      "url": "https://dev.to/axrisi/qwen4-35b-a3b-vs-prelude-9b-what-open-includes-in-each-release-jj"
+    },
+    {
+     "src": "Huggingface.co",
+     "t": "Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "src": "GitHub",
@@ -249,8 +259,8 @@
    "talk": [
     {
      "src": "Hacker News",
-     "t": "Qwen4-35B-A3B",
-     "url": "https://news.ycombinator.com/item?id=50755448"
+     "t": "Qwen4 35B A3B – Artificial Analysis",
+     "url": "https://news.ycombinator.com/item?id=50755775"
     },
     {
      "src": "DEV",
@@ -261,9 +271,14 @@
      "src": "Hugging Face blog",
      "t": "Welcome Qwen 4: Cutting-edge intelligence on-device",
      "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+     "src": "Huggingface.co",
+     "t": "Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     }
    ],
-   "buzz": 3,
+   "buzz": 4,
    "verdict": "Talk only, no public usage numbers"
   },
   {
@@ -272,28 +287,33 @@
    "from": "Hugging Face",
    "use": 33535,
    "useLabel": "34K downloads",
-   "usePct": 0.6774193548387096,
+   "usePct": 0.6875,
    "talk": [
     {
      "src": "Hacker News",
-     "t": "Qwen4-35B-A3B",
-     "url": "https://news.ycombinator.com/item?id=50755448"
+     "t": "Qwen4 35B A3B – Artificial Analysis",
+     "url": "https://news.ycombinator.com/item?id=50755775"
     },
     {
      "src": "DEV",
      "t": "Qwen4-35B-A3B vs Prelude 9B: what open includes in each release",
      "url": "https://dev.to/axrisi/qwen4-35b-a3b-vs-prelude-9b-what-open-includes-in-each-release-jj"
+    },
+    {
+     "src": "Huggingface.co",
+     "t": "Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "verdict": "The hype matches real use"
   },
   {
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 1694,
-   "useLabel": "+1,694 stars/day",
+   "use": 1706,
+   "useLabel": "+1,706 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -322,7 +342,7 @@
    "from": "Hugging Face",
    "use": 3578373,
    "useLabel": "3.6M downloads",
-   "usePct": 0.967741935483871,
+   "usePct": 0.96875,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -333,7 +353,7 @@
    "from": "Hugging Face",
    "use": 1239801,
    "useLabel": "1.2M downloads",
-   "usePct": 0.9354838709677419,
+   "usePct": 0.9375,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -424,10 +444,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 7803,
-   "d24": 1694,
+   "stars": 7843,
+   "d24": 1706,
    "est": false,
-   "forks": 642,
+   "forks": 646,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
@@ -436,7 +456,7 @@
   {
    "repo": "sarvarbekabdupattoyev/dictator-win",
    "stars": 751,
-   "d24": 469,
+   "d24": 463,
    "est": true,
    "forks": 4,
    "contrib": null,
@@ -447,7 +467,7 @@
   {
    "repo": "NebuSec/ArtexPot",
    "stars": 783,
-   "d24": 191,
+   "d24": 190,
    "est": true,
    "forks": 241,
    "contrib": null,
@@ -458,8 +478,8 @@
   {
    "repo": "finiteloop/truss",
    "stars": 826,
-   "d24": 65,
-   "est": false,
+   "d24": 169,
+   "est": true,
    "forks": 53,
    "contrib": null,
    "score": 79,
@@ -468,7 +488,7 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1218,
+   "stars": 1219,
    "d24": 42,
    "est": false,
    "forks": 251,
@@ -489,7 +509,7 @@
    "grow": null,
    "score": 97,
    "cat": "Vision",
-   "likes": 4312
+   "likes": 4339
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -501,7 +521,7 @@
    "grow": null,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 1442
+   "likes": 1454
   },
   {
    "name": "Ergo",
@@ -512,7 +532,7 @@
    "grow": 72,
    "score": 89,
    "cat": "Coding",
-   "likes": 2244
+   "likes": 2247
   },
   {
    "name": "Unlimited-SVG",
@@ -523,7 +543,7 @@
    "grow": 15,
    "score": 87,
    "cat": "Vision",
-   "likes": 1815
+   "likes": 1818
   },
   {
    "name": "Inkling-2-Mini",
@@ -534,7 +554,7 @@
    "grow": 9,
    "score": 84,
    "cat": "Vision",
-   "likes": 3970
+   "likes": 3972
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -543,7 +563,7 @@
    "lic": "Open source",
    "at": "2026-11-24T16:32:20.000Z",
    "dl": 1053547,
-   "grow": 9,
+   "grow": null,
    "score": 83,
    "cat": "Agents",
    "likes": 1242
@@ -903,13 +923,6 @@
    "kind": "News"
   },
   {
-   "t": "TSMC announces another $100B investment at the groundbreaking ceremony for the fifth phase of its Phoenix campus, where it began producing chips for AI in 2024",
-   "url": "https://www.techmeme.com/261204/p32#a261204p32",
-   "at": "2026-12-04T20:35:56.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
    "url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
    "at": "2026-12-04T18:12:21Z",
@@ -971,6 +984,13 @@
    "at": "2026-12-04T14:47:55Z",
    "src": "The Guardian",
    "kind": "News"
+  },
+  {
+   "t": "Year Ender 2026: When AI Went Rogue - 5 Incidents That Shocked The World",
+   "url": "https://www.timesnownews.com/technology-science/year-ender-2026-when-ai-went-rogue-5-incidents-that-shocked-the-world-article-156612400",
+   "at": "2026-12-04T14:30:00Z",
+   "src": "Times Now",
+   "kind": "News"
   }
  ],
  "discussions": [
@@ -979,8 +999,8 @@
    "t": "My OpenAI Dot made a discovery without me asking",
    "url": "https://news.ycombinator.com/item?id=50768834",
    "link": "https://echo.ls/dots-cwc/",
-   "up": 126,
-   "com": 32,
+   "up": 171,
+   "com": 65,
    "at": "2026-12-05T00:32:42.000Z"
   },
   {
@@ -988,8 +1008,8 @@
    "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "url": "https://news.ycombinator.com/item?id=50762585",
    "link": "https://an.dywa.ng/ecc.html",
-   "up": 770,
-   "com": 546,
+   "up": 782,
+   "com": 549,
    "at": "2026-12-04T16:00:11.000Z"
   },
   {
@@ -997,35 +1017,35 @@
    "t": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "url": "https://news.ycombinator.com/item?id=50760520",
    "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "up": 569,
-   "com": 320,
+   "up": 571,
+   "com": 321,
    "at": "2026-12-04T13:35:38.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Qwen4-35B-A3B",
-   "url": "https://news.ycombinator.com/item?id=50755448",
-   "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "up": 970,
-   "com": 238,
-   "at": "2026-12-04T02:12:12.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Claude still falls for old jailbreak exploits",
    "url": "https://news.ycombinator.com/item?id=50764475",
    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "up": 307,
-   "com": 173,
+   "up": 316,
+   "com": 177,
    "at": "2026-12-04T18:03:19.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "url": "https://news.ycombinator.com/item?id=50769342",
+   "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "up": 34,
+   "com": 3,
+   "at": "2026-12-05T01:56:13.000Z"
   },
   {
    "src": "Hacker News",
    "t": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
    "url": "https://news.ycombinator.com/item?id=50767789",
    "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-   "up": 110,
-   "com": 46,
+   "up": 124,
+   "com": 49,
    "at": "2026-12-04T22:28:51.000Z"
   }
  ]
