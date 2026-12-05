@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-05T00:30:50.447Z"
+  "updated": "2026-12-05T01:00:57.729Z"
  },
  "pulse": {
   "trending": 78,
-  "accelerating": 0,
+  "accelerating": 2,
   "newModels": 16,
   "discussions": 37,
-  "stars": 2574
+  "stars": 2538
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 97,
-   "grow": 8,
+   "grow": 9,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 7,727",
-    "+1,786 in 24h",
+    "★ 7,755",
+    "+1,759 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -39,13 +39,13 @@
    "cat": "Vision",
    "score": 97,
    "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 4.2K",
+   "desc": "Vision on Hugging Face · open source · ♥ 4.3K",
    "meta": [
-    "12 downloads",
+    "34K downloads",
     "Released 2 days ago"
    ],
    "at": "2026-12-03T02:45:46.000Z",
-   "breakout": 3,
+   "breakout": 4,
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
@@ -53,12 +53,12 @@
    "owner": "sarvarbekabdupattoyev",
    "src": "gh",
    "cat": "Agents",
-   "score": 94,
+   "score": 93,
    "grow": null,
    "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
    "meta": [
     "★ 751",
-    "~488 in 24h",
+    "~481 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-03T11:33:09Z",
@@ -74,7 +74,7 @@
    "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 1.4K",
    "meta": [
-    "0 downloads",
+    "3.6M downloads",
     "Released 2 days ago"
    ],
    "at": "2026-12-03T04:11:31.000Z",
@@ -91,7 +91,7 @@
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
     "★ 1,215",
-    "+41 in 24h",
+    "+38 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -104,10 +104,10 @@
    "src": "hf",
    "cat": "Coding",
    "score": 89,
-   "grow": 0,
+   "grow": 72,
    "desc": "Model on Hugging Face · open weights · ♥ 2.2K",
    "meta": [
-    "10K downloads",
+    "18K downloads",
     "Released 11 days ago"
    ],
    "at": "2026-11-23T19:59:25.000Z",
@@ -120,10 +120,10 @@
    "src": "hf",
    "cat": "Vision",
    "score": 87,
-   "grow": 0,
+   "grow": 15,
    "desc": "Vision on Hugging Face · open source · ♥ 1.8K",
    "meta": [
-    "20K downloads",
+    "23K downloads",
     "Released 10 days ago"
    ],
    "at": "2026-11-25T03:40:42.000Z",
@@ -184,12 +184,17 @@
   {
    "key": "qwen 4",
    "label": "Qwen 4",
-   "n": 3,
+   "n": 4,
    "sources": [
     {
      "src": "Hacker News",
      "t": "Qwen4-35B-A3B",
      "url": "https://news.ycombinator.com/item?id=50755448"
+    },
+    {
+     "src": "DEV",
+     "t": "Qwen4-35B-A3B vs Prelude 9B: what open includes in each release",
+     "url": "https://dev.to/axrisi/qwen4-35b-a3b-vs-prelude-9b-what-open-includes-in-each-release-jj"
     },
     {
      "src": "Hugging Face blog",
@@ -207,7 +212,7 @@
   {
    "key": "qwen4-35b-a3b",
    "label": "Qwen4-35B-A3B",
-   "n": 3,
+   "n": 4,
    "sources": [
     {
      "src": "Hugging Face",
@@ -218,6 +223,11 @@
      "src": "Hacker News",
      "t": "Qwen4-35B-A3B",
      "url": "https://news.ycombinator.com/item?id=50755448"
+    },
+    {
+     "src": "DEV",
+     "t": "Qwen4-35B-A3B vs Prelude 9B: what open includes in each release",
+     "url": "https://dev.to/axrisi/qwen4-35b-a3b-vs-prelude-9b-what-open-includes-in-each-release-jj"
     },
     {
      "src": "GitHub",
@@ -243,20 +253,47 @@
      "url": "https://news.ycombinator.com/item?id=50755448"
     },
     {
+     "src": "DEV",
+     "t": "Qwen4-35B-A3B vs Prelude 9B: what open includes in each release",
+     "url": "https://dev.to/axrisi/qwen4-35b-a3b-vs-prelude-9b-what-open-includes-in-each-release-jj"
+    },
+    {
      "src": "Hugging Face blog",
      "t": "Welcome Qwen 4: Cutting-edge intelligence on-device",
      "url": "https://huggingface.co/blog/qwen4"
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "verdict": "Talk only, no public usage numbers"
+  },
+  {
+   "name": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "from": "Hugging Face",
+   "use": 33535,
+   "useLabel": "34K downloads",
+   "usePct": 0.6875,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "Qwen4-35B-A3B",
+     "url": "https://news.ycombinator.com/item?id=50755448"
+    },
+    {
+     "src": "DEV",
+     "t": "Qwen4-35B-A3B vs Prelude 9B: what open includes in each release",
+     "url": "https://dev.to/axrisi/qwen4-35b-a3b-vs-prelude-9b-what-open-includes-in-each-release-jj"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "The hype matches real use"
   },
   {
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 1786,
-   "useLabel": "+1,786 stars/day",
+   "use": 1759,
+   "useLabel": "+1,759 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -269,29 +306,23 @@
    "verdict": "The hype matches real use"
   },
   {
-   "name": "Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "from": "Hugging Face",
-   "use": 12,
-   "useLabel": "12 downloads",
-   "usePct": 0.34375,
-   "talk": [
-    {
-     "src": "Hacker News",
-     "t": "Qwen4-35B-A3B",
-     "url": "https://news.ycombinator.com/item?id=50755448"
-    }
-   ],
-   "buzz": 1,
-   "verdict": "More talk than use"
-  },
-  {
    "name": "Inkling-2-Mini-GGUF",
    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
    "from": "Hugging Face",
-   "use": 5151924,
-   "useLabel": "5.2M downloads",
+   "use": 5554777,
+   "useLabel": "5.6M downloads",
    "usePct": 1,
+   "talk": [],
+   "buzz": 0,
+   "verdict": "Used a lot, hardly talked about"
+  },
+  {
+   "name": "Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "from": "Hugging Face",
+   "use": 3578373,
+   "useLabel": "3.6M downloads",
+   "usePct": 0.96875,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -302,17 +333,6 @@
    "from": "Hugging Face",
    "use": 1239801,
    "useLabel": "1.2M downloads",
-   "usePct": 0.96875,
-   "talk": [],
-   "buzz": 0,
-   "verdict": "Used a lot, hardly talked about"
-  },
-  {
-   "name": "Ternary-Bonsai-2.5-27B-GGUF",
-   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "from": "Hugging Face",
-   "use": 962541,
-   "useLabel": "963K downloads",
    "usePct": 0.9375,
    "talk": [],
    "buzz": 0,
@@ -320,6 +340,66 @@
   }
  ],
  "receipts": [
+  {
+   "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "kind": "downloads",
+   "first": "2026-11-24T22:31:00.563Z",
+   "firstV": 0,
+   "m": 1000000,
+   "at": "2026-12-05T01:00:57.729Z",
+   "lead": 242.49921277777779
+  },
+  {
+   "name": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "kind": "downloads",
+   "first": "2026-12-04T02:30:56.540Z",
+   "firstV": 12,
+   "m": 10000,
+   "at": "2026-12-05T01:00:57.729Z",
+   "lead": 22.500330277777778
+  },
+  {
+   "name": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "kind": "downloads",
+   "first": "2026-12-04T02:30:56.540Z",
+   "firstV": 0,
+   "m": 1000000,
+   "at": "2026-12-05T01:00:57.729Z",
+   "lead": 22.500330277777778
+  },
+  {
+   "name": "Qwen/Qwen4-35B-A3B-FP8",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+   "kind": "downloads",
+   "first": "2026-12-04T04:01:07.152Z",
+   "firstV": 10,
+   "m": 10000,
+   "at": "2026-12-05T01:00:57.729Z",
+   "lead": 20.9973825
+  },
+  {
+   "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+   "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+   "kind": "downloads",
+   "first": "2026-12-04T13:01:10.967Z",
+   "firstV": 0,
+   "m": 10000,
+   "at": "2026-12-05T01:00:57.729Z",
+   "lead": 11.996322777777777
+  },
+  {
+   "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "kind": "downloads",
+   "first": "2026-12-04T18:59:15.849Z",
+   "firstV": 0,
+   "m": 10000,
+   "at": "2026-12-05T01:00:57.729Z",
+   "lead": 6.0283
+  },
   {
    "name": "google/cellgemma-e4b",
    "url": "https://huggingface.co/google/cellgemma-e4b",
@@ -339,75 +419,15 @@
    "m": 10000,
    "at": "2026-12-05T00:01:11.176Z",
    "lead": 27.99773666666667
-  },
-  {
-   "name": "JimLiu/open-artifact",
-   "url": "https://github.com/JimLiu/open-artifact",
-   "kind": "stars",
-   "first": "2026-12-01T00:01:13.671Z",
-   "firstV": 839,
-   "m": 1000,
-   "at": "2026-12-04T20:30:52.492Z",
-   "lead": 92.49411694444444
-  },
-  {
-   "name": "erkamyaman/safe-anything",
-   "url": "https://github.com/erkamyaman/safe-anything",
-   "kind": "stars",
-   "first": "2026-11-30T00:01:13.610Z",
-   "firstV": 875,
-   "m": 1000,
-   "at": "2026-12-04T16:26:49.095Z",
-   "lead": 112.42652361111111
-  },
-  {
-   "name": "wrong-nebula/forma",
-   "url": "https://github.com/wrong-nebula/forma",
-   "kind": "stars",
-   "first": "2026-12-03T00:30:54.788Z",
-   "firstV": 732,
-   "m": 5000,
-   "at": "2026-12-04T00:32:10.814Z",
-   "lead": 24.021118333333334
-  },
-  {
-   "name": "erkamyaman/unslop-anything",
-   "url": "https://github.com/erkamyaman/unslop-anything",
-   "kind": "stars",
-   "first": "2026-11-30T17:30:58.565Z",
-   "firstV": 941,
-   "m": 2500,
-   "at": "2026-12-03T13:01:11.200Z",
-   "lead": 67.50350972222222
-  },
-  {
-   "name": "baidu/Unlimited-SVG",
-   "url": "https://huggingface.co/baidu/Unlimited-SVG",
-   "kind": "downloads",
-   "first": "2026-12-01T04:30:56.171Z",
-   "firstV": 0,
-   "m": 10000,
-   "at": "2026-12-03T11:01:07.400Z",
-   "lead": 54.503119166666664
-  },
-  {
-   "name": "oracomputing/Inkling-2-Mini-Ora-GGUF",
-   "url": "https://huggingface.co/oracomputing/Inkling-2-Mini-Ora-GGUF",
-   "kind": "downloads",
-   "first": "2026-12-01T18:01:11.352Z",
-   "firstV": 0,
-   "m": 10000,
-   "at": "2026-12-03T11:01:07.400Z",
-   "lead": 40.99890222222222
   }
  ],
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 7727,
-   "d24": 1786,
+   "stars": 7755,
+   "d24": 1759,
    "est": false,
-   "forks": 630,
+   "forks": 634,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
@@ -416,29 +436,29 @@
   {
    "repo": "sarvarbekabdupattoyev/dictator-win",
    "stars": 751,
-   "d24": 488,
+   "d24": 481,
    "est": true,
    "forks": 4,
    "contrib": null,
-   "score": 94,
+   "score": 93,
    "cat": "Agents",
    "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules."
   },
   {
    "repo": "NebuSec/ArtexPot",
-   "stars": 780,
+   "stars": 782,
    "d24": 193,
    "est": true,
    "forks": 239,
    "contrib": null,
-   "score": 83,
+   "score": 82,
    "cat": "Agents",
    "desc": "Honeypots that hack the hacking agent back"
   },
   {
    "repo": "finiteloop/truss",
-   "stars": 823,
-   "d24": 66,
+   "stars": 825,
+   "d24": 67,
    "est": false,
    "forks": 53,
    "contrib": null,
@@ -449,7 +469,7 @@
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
    "stars": 1215,
-   "d24": 41,
+   "d24": 38,
    "est": false,
    "forks": 249,
    "contrib": null,
@@ -465,11 +485,11 @@
    "size": "35B",
    "lic": "Open source",
    "at": "2026-12-03T02:45:46.000Z",
-   "dl": 12,
+   "dl": 33535,
    "grow": null,
    "score": 97,
    "cat": "Vision",
-   "likes": 4246
+   "likes": 4268
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -477,33 +497,33 @@
    "size": "35B",
    "lic": "Open source",
    "at": "2026-12-03T04:11:31.000Z",
-   "dl": 0,
+   "dl": 3578373,
    "grow": null,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 1415
+   "likes": 1424
   },
   {
    "name": "Ergo",
    "org": "Amazon-FMR",
    "lic": "Open weights",
    "at": "2026-11-23T19:59:25.000Z",
-   "dl": 10312,
-   "grow": 0,
+   "dl": 17772,
+   "grow": 72,
    "score": 89,
    "cat": "Coding",
-   "likes": 2238
+   "likes": 2239
   },
   {
    "name": "Unlimited-SVG",
    "org": "baidu",
    "lic": "Open source",
    "at": "2026-11-25T03:40:42.000Z",
-   "dl": 20060,
-   "grow": 0,
+   "dl": 23118,
+   "grow": 15,
    "score": 87,
    "cat": "Vision",
-   "likes": 1808
+   "likes": 1811
   },
   {
    "name": "Inkling-2-Mini",
@@ -514,7 +534,7 @@
    "grow": 9,
    "score": 84,
    "cat": "Vision",
-   "likes": 3968
+   "likes": 3969
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -522,8 +542,8 @@
    "size": "27B",
    "lic": "Open source",
    "at": "2026-11-24T16:32:20.000Z",
-   "dl": 962541,
-   "grow": 0,
+   "dl": 1053547,
+   "grow": 9,
    "score": 83,
    "cat": "Agents",
    "likes": 1242
@@ -861,13 +881,6 @@
    "kind": "News"
   },
   {
-   "t": "Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" as its north star ahead of its IPO, asks staff to focus on growing revenue",
-   "url": "https://www.techmeme.com/261204/p29#a261204p29",
-   "at": "2026-12-04T19:35:37.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
    "url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
    "at": "2026-12-04T18:12:21Z",
@@ -910,6 +923,13 @@
    "kind": "Lab blog"
   },
   {
+   "t": "Post-Quantum news break TechCEO.",
+   "url": "https://www.youtube.com/watch?v=7g2nBn9aO0o",
+   "at": "2026-12-04T15:52:34Z",
+   "src": "Kai Lentit",
+   "kind": "Video"
+  },
+  {
    "t": "Ash: a leading Physical AI model built for the edge",
    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
    "at": "2026-12-04T15:30:06.000Z",
@@ -923,8 +943,8 @@
    "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "url": "https://news.ycombinator.com/item?id=50762585",
    "link": "https://an.dywa.ng/ecc.html",
-   "up": 723,
-   "com": 516,
+   "up": 742,
+   "com": 525,
    "at": "2026-12-04T16:00:11.000Z"
   },
   {
@@ -932,7 +952,7 @@
    "t": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "url": "https://news.ycombinator.com/item?id=50760520",
    "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "up": 561,
+   "up": 565,
    "com": 319,
    "at": "2026-12-04T13:35:38.000Z"
   },
@@ -950,27 +970,27 @@
    "t": "Claude still falls for old jailbreak exploits",
    "url": "https://news.ycombinator.com/item?id=50764475",
    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "up": 275,
-   "com": 156,
+   "up": 287,
+   "com": 166,
    "at": "2026-12-04T18:03:19.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "I quit big tech to build with AI",
-   "url": "https://news.ycombinator.com/item?id=50754860",
-   "link": "https://drawsolve.com/blog/building-with-ai",
-   "up": 834,
-   "com": 451,
-   "at": "2026-12-04T00:55:48.000Z"
   },
   {
    "src": "Hacker News",
    "t": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
    "url": "https://news.ycombinator.com/item?id=50767789",
    "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-   "up": 58,
-   "com": 30,
+   "up": 80,
+   "com": 35,
    "at": "2026-12-04T22:28:51.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Intellectual Debt After Generative AI",
+   "url": "https://news.ycombinator.com/item?id=50757517",
+   "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "up": 465,
+   "com": 342,
+   "at": "2026-12-04T07:24:44.000Z"
   }
  ]
 }
