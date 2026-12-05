@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-05T12:01:03.605Z"
+  "updated": "2026-12-05T12:30:51.939Z"
  },
  "pulse": {
-  "trending": 79,
+  "trending": 80,
   "accelerating": 6,
-  "newModels": 18,
-  "discussions": 43,
-  "stars": 2441
+  "newModels": 19,
+  "discussions": 44,
+  "stars": 2708
  },
  "rising": [
   {
@@ -22,7 +22,7 @@
    "cat": "Vision",
    "score": 97,
    "grow": 530042,
-   "desc": "Vision on Hugging Face · open source · ♥ 4.7K",
+   "desc": "Vision on Hugging Face · open source · ♥ 4.8K",
    "meta": [
     "64K downloads",
     "Released 2 days ago"
@@ -37,16 +37,32 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 20,
+   "grow": 21,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 8,581",
-    "+1,783 in 24h",
+    "★ 8,631",
+    "+1,799 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
    "breakout": null,
    "url": "https://github.com/wrong-nebula/forma"
+  },
+  {
+   "name": "Qwen4-35B-A3B-GGUF",
+   "owner": "unsloth",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 93,
+   "grow": null,
+   "desc": "Model on Hugging Face · open source · ♥ 1.6K",
+   "meta": [
+    "7.4M downloads",
+    "Released 2 days ago"
+   ],
+   "at": "2026-12-03T04:11:31.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
   },
   {
    "name": "dictator-win",
@@ -66,32 +82,16 @@
    "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
   },
   {
-   "name": "Qwen4-35B-A3B-GGUF",
-   "owner": "unsloth",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 92,
-   "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 1.6K",
-   "meta": [
-    "7.4M downloads",
-    "Released 2 days ago"
-   ],
-   "at": "2026-12-03T04:11:31.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
-  },
-  {
    "name": "uncensored-nsfw-ai-zh",
    "owner": "paipiange",
    "src": "gh",
    "cat": "Tools",
    "score": 89,
-   "grow": 3,
+   "grow": null,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,238",
-    "+45 in 24h",
+    "★ 1,239",
+    "~307 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -123,8 +123,8 @@
    "grow": 23,
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "meta": [
-    "★ 898",
-    "+495 in 24h",
+    "★ 905",
+    "+486 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T19:40:17Z",
@@ -152,9 +152,9 @@
    "owner": "Qwen",
    "src": "hf",
    "cat": "Infrastructure",
-   "score": 85,
+   "score": 86,
    "grow": 360050,
-   "desc": "Model on Hugging Face · open source · ♥ 463",
+   "desc": "Model on Hugging Face · open source · ♥ 466",
    "meta": [
     "36K downloads",
     "Released 2 days ago"
@@ -164,21 +164,20 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
   },
   {
-   "name": "SoduWork",
-   "owner": "Product Hunt",
-   "src": "ph",
-   "url": "https://www.producthunt.com/products/soduwork?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29",
-   "cat": "Tools",
+   "name": "Inkling-2-Mini",
+   "owner": "thinkingmachines",
+   "src": "hf",
+   "cat": "Vision",
    "score": 85,
-   "grow": null,
-   "desc": "AI that works for every role",
+   "grow": 3,
+   "desc": "Vision on Hugging Face · open source · ♥ 4K",
    "meta": [
-    "▲ 392 votes",
-    "92 comments",
-    "Launched yesterday"
+    "336K downloads",
+    "Released 19 days ago"
    ],
-   "at": "2026-12-04T08:01:00Z",
-   "breakout": null
+   "at": "2026-11-17T00:26:57.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
   }
  ],
  "breakouts": [],
@@ -187,8 +186,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 1783,
-   "useLabel": "+1,783 stars/day",
+   "use": 1799,
+   "useLabel": "+1,799 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -217,7 +216,7 @@
    "from": "Hugging Face",
    "use": 5779462,
    "useLabel": "5.8M downloads",
-   "usePct": 0.96875,
+   "usePct": 0.9696969696969697,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -228,7 +227,7 @@
    "from": "Hugging Face",
    "use": 1258350,
    "useLabel": "1.3M downloads",
-   "usePct": 0.9375,
+   "usePct": 0.9393939393939394,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -319,10 +318,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 8581,
-   "d24": 1783,
+   "stars": 8631,
+   "d24": 1799,
    "est": false,
-   "forks": 691,
+   "forks": 698,
    "contrib": 12,
    "score": 96,
    "cat": "Agents",
@@ -330,36 +329,36 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 898,
-   "d24": 495,
+   "stars": 905,
+   "d24": 486,
    "est": false,
-   "forks": 102,
+   "forks": 103,
    "contrib": null,
    "score": 88,
    "cat": "Vision",
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
   },
   {
+   "repo": "paipiange/uncensored-nsfw-ai-zh",
+   "stars": 1239,
+   "d24": 307,
+   "est": true,
+   "forks": 256,
+   "contrib": null,
+   "score": 89,
+   "cat": "Tools",
+   "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
+  },
+  {
    "repo": "NebuSec/ArtexPot",
-   "stars": 830,
-   "d24": 100,
+   "stars": 831,
+   "d24": 98,
    "est": false,
    "forks": 249,
    "contrib": null,
    "score": 81,
    "cat": "Agents",
    "desc": "Honeypots that hack the hacking agent back"
-  },
-  {
-   "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1238,
-   "d24": 45,
-   "est": false,
-   "forks": 256,
-   "contrib": null,
-   "score": 89,
-   "cat": "Tools",
-   "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
   },
   {
    "repo": "finiteloop/truss",
@@ -377,7 +376,7 @@
    "stars": 755,
    "d24": 8,
    "est": false,
-   "forks": 5,
+   "forks": 6,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -395,7 +394,7 @@
    "grow": 530042,
    "score": 97,
    "cat": "Vision",
-   "likes": 4732
+   "likes": 4755
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -405,9 +404,9 @@
    "at": "2026-12-03T04:11:31.000Z",
    "dl": 7423061,
    "grow": null,
-   "score": 92,
+   "score": 93,
    "cat": "Infrastructure",
-   "likes": 1586
+   "likes": 1601
   },
   {
    "name": "Ergo",
@@ -418,7 +417,7 @@
    "grow": 14,
    "score": 89,
    "cat": "Coding",
-   "likes": 2294
+   "likes": 2300
   },
   {
    "name": "Unlimited-SVG",
@@ -429,7 +428,7 @@
    "grow": null,
    "score": 87,
    "cat": "Vision",
-   "likes": 1857
+   "likes": 1862
   },
   {
    "name": "Qwen4-35B-A3B-FP8",
@@ -439,9 +438,9 @@
    "at": "2026-12-03T02:46:44.000Z",
    "dl": 36015,
    "grow": 360050,
-   "score": 85,
+   "score": 86,
    "cat": "Infrastructure",
-   "likes": 463
+   "likes": 466
   },
   {
    "name": "Inkling-2-Mini",
@@ -450,9 +449,9 @@
    "at": "2026-11-17T00:26:57.000Z",
    "dl": 335645,
    "grow": 3,
-   "score": 84,
+   "score": 85,
    "cat": "Vision",
-   "likes": 3960
+   "likes": 3964
   }
  ],
  "free": [
@@ -767,6 +766,20 @@
  },
  "headlines": [
   {
+   "t": "Why has MI6 chief issued warnings about Russian AI cyber-attacks?",
+   "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
+   "at": "2026-12-05T12:27:04Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally",
+   "url": "https://www.techmeme.com/261205/p8#a261205p8",
+   "at": "2026-12-05T12:05:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
    "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
    "at": "2026-12-05T12:00:27Z",
@@ -823,6 +836,20 @@
    "kind": "News"
   },
   {
+   "t": "OpenAI's annualized revenue reportedly hovers at $50B",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "at": "2026-12-05T00:14:47Z",
+   "src": "TechCrunch",
+   "kind": "News"
+  },
+  {
+   "t": "Bill Gates warns major cyberattacks could make headlines every week for years",
+   "url": "https://euroweeklynews.com/2026/12/05/bill-gates-warns-major-cyberattacks-could-make-headlines-every-week-for-years/",
+   "at": "2026-12-05T00:12:02Z",
+   "src": "Euro Weekly News",
+   "kind": "News"
+  },
+  {
    "t": "Tread Cautiously",
    "url": "https://www.thehitavada.com/Encyc/2026/12/5/tread-cautiously.html",
    "at": "2026-12-05T00:00:00Z",
@@ -849,34 +876,6 @@
    "at": "2026-12-04T23:35:33Z",
    "src": "Markets Insider",
    "kind": "News"
-  },
-  {
-   "t": "UN Conference Urges Nuclear Nations to Ensure Human Control of All Weapons, Warning of AI Use",
-   "url": "https://www.usnews.com/news/world/articles/2026-12-04/un-conference-urges-nuclear-nations-to-ensure-human-control-of-all-weapons-warning-of-ai-use",
-   "at": "2026-12-04T23:34:00Z",
-   "src": "U.S. News & World Report",
-   "kind": "News"
-  },
-  {
-   "t": "linked hackers likely breached US agencies using artificial intelligence, report reveals",
-   "url": "https://www.lokmattimes.com/international/china-linked-hackers-likely-breached-us-agencies-using-artificial-intelligence-report-reveals-a001-w01/",
-   "at": "2026-12-04T23:30:59Z",
-   "src": "Lokmat Times",
-   "kind": "News"
-  },
-  {
-   "t": "Checks find OpenAI and Anthropic vulnerable to Chinese state-backed hackers",
-   "url": "https://www.newsbytesapp.com/news/science/checks-find-openai-and-anthropic-vulnerable-to-chinese-state-backed-hackers/tldr",
-   "at": "2026-12-04T23:19:59Z",
-   "src": "NewsBytes",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI and Anthropic systems vulnerable to Chinese and other government hackers: Report",
-   "url": "https://www.hindustantimes.com/world-news/us-news/openai-and-anthropic-systems-vulnerable-to-chinese-and-other-government-hackers-report-101796422828655.html",
-   "at": "2026-12-04T23:08:21Z",
-   "src": "Hindustan Times",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -885,8 +884,8 @@
    "t": "My OpenAI Dot made a discovery without me asking",
    "url": "https://news.ycombinator.com/item?id=50768834",
    "link": "https://echo.ls/dots-cwc/",
-   "up": 643,
-   "com": 309,
+   "up": 653,
+   "com": 315,
    "at": "2026-12-05T00:32:42.000Z"
   },
   {
@@ -894,8 +893,8 @@
    "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "url": "https://news.ycombinator.com/item?id=50762585",
    "link": "https://an.dywa.ng/ecc.html",
-   "up": 917,
-   "com": 627,
+   "up": 919,
+   "com": 629,
    "at": "2026-12-04T16:00:11.000Z"
   },
   {
@@ -903,7 +902,7 @@
    "t": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "url": "https://news.ycombinator.com/item?id=50760520",
    "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "up": 602,
+   "up": 603,
    "com": 338,
    "at": "2026-12-04T13:35:38.000Z"
   },
@@ -912,7 +911,7 @@
    "t": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
    "url": "https://news.ycombinator.com/item?id=50767789",
    "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-   "up": 280,
+   "up": 287,
    "com": 109,
    "at": "2026-12-04T22:28:51.000Z"
   },
@@ -921,8 +920,8 @@
    "t": "Claude still falls for old jailbreak exploits",
    "url": "https://news.ycombinator.com/item?id=50764475",
    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "up": 371,
-   "com": 219,
+   "up": 373,
+   "com": 221,
    "at": "2026-12-04T18:03:19.000Z"
   },
   {
@@ -930,8 +929,8 @@
    "t": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
    "url": "https://news.ycombinator.com/item?id=50769342",
    "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-   "up": 207,
-   "com": 132,
+   "up": 212,
+   "com": 136,
    "at": "2026-12-05T01:56:13.000Z"
   }
  ]
