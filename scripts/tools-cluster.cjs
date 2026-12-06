@@ -54,7 +54,7 @@ module.exports = function toolsCluster(last, h) {
 a.tk-card:hover,a.tk-card:focus-visible{transform:translate(-2px,-2px);box-shadow:7px 7px 0 #000}
 .tk-card .ic{display:grid;place-items:center;width:42px;height:42px;border:2px solid #000;border-radius:var(--radius-md);box-shadow:var(--lift-sm);background:var(--c);color:#141311;font:900 22px/1 var(--font-display)}
 .tk-card b{font:900 20px/1.1 var(--font-display);letter-spacing:-.01em}.tk-card span{color:var(--muted);font-size:14.5px}
-.tk-card .go{font:700 12px var(--font-mono);text-transform:uppercase;letter-spacing:.08em;color:var(--c)}
+.tk-card .go{font:700 12px var(--font-mono);text-transform:uppercase;letter-spacing:.08em;color:var(--link)}
 .tk-star{position:absolute;top:12px;right:12px;width:36px;height:36px;border:2px solid var(--line);border-radius:var(--radius-md);background:var(--rail);color:var(--muted);font-size:18px;cursor:pointer}
 .tk-star[aria-pressed=true]{color:#141311;background:var(--accent);border-color:#000}
 .tool{padding:20px clamp(16px,3vw,26px) 24px;background:var(--paper);border:var(--edge);border-radius:var(--radius-lg);box-shadow:var(--lift);display:grid;gap:14px}
