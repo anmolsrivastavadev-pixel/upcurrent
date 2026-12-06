@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-06T23:01:03.148Z"
+  "updated": "2026-12-06T23:30:52.260Z"
  },
  "pulse": {
   "trending": 81,
   "accelerating": 3,
   "newModels": 23,
   "discussions": 31,
-  "stars": 4294
+  "stars": 4193
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 7,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 11,152",
-    "+1,253 in 24h",
+    "★ 11,170",
+    "+1,240 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -57,8 +57,8 @@
    "grow": 18,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 2,531",
-    "+760 in 24h",
+    "★ 2,544",
+    "+755 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -80,6 +80,22 @@
    "at": "2026-12-03T04:11:31.000Z",
    "breakout": null,
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "owner": "ISTA-DASLab",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 90,
+   "grow": null,
+   "desc": "Model on Hugging Face · open source · ♥ 507",
+   "meta": [
+    "0 downloads",
+    "Released yesterday"
+   ],
+   "at": "2026-12-05T18:27:15.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
   },
   {
    "name": "Ergo",
@@ -114,32 +130,16 @@
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   },
   {
-   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "owner": "ISTA-DASLab",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 87,
-   "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 491",
-   "meta": [
-    "0 downloads",
-    "Released yesterday"
-   ],
-   "at": "2026-12-05T18:27:15.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-  },
-  {
    "name": "skills",
    "owner": "ibelick",
    "src": "gh",
    "cat": "Agents",
    "score": 86,
-   "grow": 104,
+   "grow": 105,
    "desc": "Making things with agents.",
    "meta": [
-    "★ 1,691",
-    "+1,722 in 24h",
+    "★ 1,704",
+    "+1,679 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-11-30T08:15:42Z",
@@ -156,7 +156,7 @@
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
     "★ 1,289",
-    "+29 in 24h",
+    "+28 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -260,8 +260,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 1253,
-   "useLabel": "+1,253 stars/day",
+   "use": 1240,
+   "useLabel": "+1,240 stars/day",
    "usePct": 0.8333333333333334,
    "talk": [
     {
@@ -277,8 +277,8 @@
    "name": "skills",
    "url": "https://github.com/ibelick/skills",
    "from": "GitHub",
-   "use": 1722,
-   "useLabel": "+1,722 stars/day",
+   "use": 1679,
+   "useLabel": "+1,679 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -392,10 +392,10 @@
  "github": [
   {
    "repo": "ibelick/skills",
-   "stars": 1691,
-   "d24": 1722,
+   "stars": 1704,
+   "d24": 1679,
    "est": false,
-   "forks": 62,
+   "forks": 63,
    "contrib": null,
    "score": 86,
    "cat": "Agents",
@@ -403,10 +403,10 @@
   },
   {
    "repo": "wrong-nebula/forma",
-   "stars": 11152,
-   "d24": 1253,
+   "stars": 11170,
+   "d24": 1240,
    "est": false,
-   "forks": 897,
+   "forks": 899,
    "contrib": 25,
    "score": 95,
    "cat": "Agents",
@@ -414,10 +414,10 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 2531,
-   "d24": 760,
+   "stars": 2544,
+   "d24": 755,
    "est": false,
-   "forks": 137,
+   "forks": 138,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -425,8 +425,8 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 1192,
-   "d24": 232,
+   "stars": 1193,
+   "d24": 231,
    "est": true,
    "forks": 136,
    "contrib": null,
@@ -436,9 +436,9 @@
   },
   {
    "repo": "NebuSec/ArtexPot",
-   "stars": 1024,
-   "d24": 171,
-   "est": true,
+   "stars": 1026,
+   "d24": 133,
+   "est": false,
    "forks": 291,
    "contrib": null,
    "score": 77,
@@ -459,7 +459,7 @@
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
    "stars": 1289,
-   "d24": 29,
+   "d24": 28,
    "est": false,
    "forks": 264,
    "contrib": null,
@@ -479,7 +479,7 @@
    "grow": 0,
    "score": 95,
    "cat": "Vision",
-   "likes": 5807
+   "likes": 5819
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -491,7 +491,19 @@
    "grow": 0,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 2096
+   "likes": 2102
+  },
+  {
+   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "org": "ISTA-DASLab",
+   "size": "35B",
+   "lic": "Open source",
+   "at": "2026-12-05T18:27:15.000Z",
+   "dl": 0,
+   "grow": null,
+   "score": 90,
+   "cat": "Infrastructure",
+   "likes": 507
   },
   {
    "name": "Ergo",
@@ -502,7 +514,7 @@
    "grow": null,
    "score": 89,
    "cat": "Coding",
-   "likes": 2487
+   "likes": 2488
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -514,19 +526,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 1061
-  },
-  {
-   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "org": "ISTA-DASLab",
-   "size": "35B",
-   "lic": "Open source",
-   "at": "2026-12-05T18:27:15.000Z",
-   "dl": 0,
-   "grow": null,
-   "score": 87,
-   "cat": "Infrastructure",
-   "likes": 491
+   "likes": 1066
   },
   {
    "name": "Unlimited-SVG",
@@ -537,7 +537,7 @@
    "grow": 6,
    "score": 86,
    "cat": "Vision",
-   "likes": 2478
+   "likes": 2481
   }
  ],
  "free": [
@@ -893,6 +893,13 @@
    "kind": "News"
   },
   {
+   "t": "OpenAI, Nvidia: Invest Telangana Global Summit To Host Global Tech Giants",
+   "url": "https://www.ndtv.com/india-news/openai-nvidia-invest-telangana-global-summit-to-host-global-tech-giants-12425171",
+   "at": "2026-12-06T11:13:54Z",
+   "src": "NDTV.com",
+   "kind": "News"
+  },
+  {
    "t": "'Cost-effective': Director defends AI use in 'Vrushakarma'",
    "url": "https://www.newsbytesapp.com/news/entertainment/director-karthik-dandu-embraces-ai-in-vrushakarma/story",
    "at": "2026-12-06T10:54:20Z",
@@ -933,13 +940,6 @@
    "at": "2026-12-06T10:24:00Z",
    "src": "NewsBreak",
    "kind": "News"
-  },
-  {
-   "t": "\"IAF fulfilled its role for Sudarshan Chakra\": Air Chief Marshal Ashutosh Dixit says India's defence capabilities ready to handle any scenario",
-   "url": "https://www.aninews.in/news/national/general-news/iaf-fulfilled-its-role-for-sudarshan-chakra-air-chief-marshal-ashutosh-dixit-says-indias-defence-capabilities-ready-to-handle-any-scenario20261206155358/",
-   "at": "2026-12-06T10:23:58Z",
-   "src": "ANI (Asian News International)",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -948,8 +948,8 @@
    "t": "Making open-source models reliable research assistants for mathematicians",
    "url": "https://news.ycombinator.com/item?id=50784883",
    "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "up": 696,
-   "com": 270,
+   "up": 720,
+   "com": 276,
    "at": "2026-12-06T16:04:41.000Z"
   },
   {
@@ -957,8 +957,8 @@
    "t": "LLM UI smells and how to avoid them",
    "url": "https://news.ycombinator.com/item?id=50783703",
    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "up": 577,
-   "com": 260,
+   "up": 606,
+   "com": 265,
    "at": "2026-12-06T13:36:11.000Z"
   },
   {
@@ -975,8 +975,8 @@
    "t": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
    "url": "https://news.ycombinator.com/item?id=50784182",
    "link": "https://twitter.com/ns123abc/status/2128911006709457268",
-   "up": 325,
-   "com": 190,
+   "up": 331,
+   "com": 191,
    "at": "2026-12-06T14:46:23.000Z"
   },
   {
@@ -984,7 +984,7 @@
    "t": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
    "url": "https://news.ycombinator.com/item?id=50781297",
    "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "up": 400,
+   "up": 404,
    "com": 152,
    "at": "2026-12-06T05:37:18.000Z"
   },
@@ -993,7 +993,7 @@
    "t": "MAI Transcribe 2.5: The new frontier of speech recognition",
    "url": "https://news.ycombinator.com/item?id=50780836",
    "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-   "up": 400,
+   "up": 401,
    "com": 121,
    "at": "2026-12-06T04:03:56.000Z"
   }
