@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-06T11:30:51.690Z"
+  "updated": "2026-12-06T12:01:03.424Z"
  },
  "pulse": {
   "trending": 82,
   "accelerating": 4,
-  "newModels": 18,
-  "discussions": 57,
-  "stars": 4726
+  "newModels": 19,
+  "discussions": 58,
+  "stars": 4730
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 96,
-   "grow": 72,
+   "grow": 75,
    "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
    "meta": [
-    "★ 1,328",
-    "+765 in 24h",
+    "★ 1,349",
+    "+772 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-04T15:01:52Z",
@@ -57,8 +57,8 @@
    "grow": null,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 10,607",
-    "~2,849 in 24h",
+    "★ 10,630",
+    "~2,839 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -72,7 +72,7 @@
    "cat": "Infrastructure",
    "score": 93,
    "grow": 52,
-   "desc": "Model on Hugging Face · open source · ♥ 1.9K",
+   "desc": "Model on Hugging Face · open source · ♥ 2K",
    "meta": [
     "11M downloads",
     "Released 3 days ago"
@@ -90,7 +90,7 @@
    "grow": null,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 2,168",
+    "★ 2,178",
     "~479 in 24h",
     "Created 5 days ago"
    ],
@@ -115,30 +115,13 @@
    "url": "https://huggingface.co/Amazon-FMR/Ergo"
   },
   {
-   "name": "uncensored-nsfw-ai-zh",
-   "owner": "paipiange",
-   "src": "gh",
-   "cat": "Tools",
-   "score": 87,
-   "grow": null,
-   "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-   "meta": [
-    "★ 1,276",
-    "~256 in 24h",
-    "Created 5 days ago"
-   ],
-   "at": "2026-12-01T11:45:03Z",
-   "breakout": null,
-   "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
-  },
-  {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
    "owner": "AtomicChat",
    "src": "hf",
    "cat": "Infrastructure",
-   "score": 87,
+   "score": 89,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 831",
+   "desc": "Model on Hugging Face · open source · ♥ 837",
    "meta": [
     "1.9M downloads",
     "Released 2 days ago"
@@ -148,16 +131,33 @@
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   },
   {
+   "name": "uncensored-nsfw-ai-zh",
+   "owner": "paipiange",
+   "src": "gh",
+   "cat": "Tools",
+   "score": 87,
+   "grow": null,
+   "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+   "meta": [
+    "★ 1,276",
+    "~255 in 24h",
+    "Created 5 days ago"
+   ],
+   "at": "2026-12-01T11:45:03Z",
+   "breakout": null,
+   "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+  },
+  {
    "name": "keystone",
    "owner": "seeARMS",
    "src": "gh",
    "cat": "Vision",
    "score": 86,
-   "grow": 4,
+   "grow": 5,
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "meta": [
-    "★ 1,130",
-    "+105 in 24h",
+    "★ 1,134",
+    "+108 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T19:40:17Z",
@@ -234,8 +234,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 2849,
-   "useLabel": "~2,849 stars/day",
+   "use": 2839,
+   "useLabel": "~2,839 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -383,10 +383,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 10607,
-   "d24": 2849,
+   "stars": 10630,
+   "d24": 2839,
    "est": true,
-   "forks": 833,
+   "forks": 837,
    "contrib": 15,
    "score": 95,
    "cat": "Agents",
@@ -394,8 +394,8 @@
   },
   {
    "repo": "rinbayconra1977/mit-institute-free-ai-api",
-   "stars": 1328,
-   "d24": 765,
+   "stars": 1349,
+   "d24": 772,
    "est": false,
    "forks": 30,
    "contrib": null,
@@ -405,7 +405,7 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 2168,
+   "stars": 2178,
    "d24": 479,
    "est": true,
    "forks": 116,
@@ -417,9 +417,9 @@
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
    "stars": 1276,
-   "d24": 256,
+   "d24": 255,
    "est": true,
-   "forks": 262,
+   "forks": 263,
    "contrib": null,
    "score": 87,
    "cat": "Tools",
@@ -427,10 +427,10 @@
   },
   {
    "repo": "ibelick/skills",
-   "stars": 876,
-   "d24": 143,
+   "stars": 925,
+   "d24": 150,
    "est": true,
-   "forks": 33,
+   "forks": 34,
    "contrib": null,
    "score": 73,
    "cat": "Agents",
@@ -438,10 +438,10 @@
   },
   {
    "repo": "NebuSec/ArtexPot",
-   "stars": 947,
-   "d24": 112,
+   "stars": 948,
+   "d24": 110,
    "est": false,
-   "forks": 273,
+   "forks": 275,
    "contrib": null,
    "score": 78,
    "cat": "Agents",
@@ -449,8 +449,8 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 1130,
-   "d24": 105,
+   "stars": 1134,
+   "d24": 108,
    "est": false,
    "forks": 128,
    "contrib": null,
@@ -481,7 +481,7 @@
    "grow": 62,
    "score": 96,
    "cat": "Vision",
-   "likes": 5482
+   "likes": 5499
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -493,7 +493,7 @@
    "grow": 52,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 1948
+   "likes": 1955
   },
   {
    "name": "Ergo",
@@ -504,7 +504,7 @@
    "grow": 11,
    "score": 89,
    "cat": "Coding",
-   "likes": 2425
+   "likes": 2429
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -514,9 +514,9 @@
    "at": "2026-12-04T06:23:33.000Z",
    "dl": 1876298,
    "grow": null,
-   "score": 87,
+   "score": 89,
    "cat": "Infrastructure",
-   "likes": 831
+   "likes": 837
   },
   {
    "name": "Unlimited-SVG",
@@ -527,7 +527,7 @@
    "grow": null,
    "score": 86,
    "cat": "Vision",
-   "likes": 2394
+   "likes": 2395
   },
   {
    "name": "Inkling-2-Mini",
@@ -538,7 +538,7 @@
    "grow": 4,
    "score": 85,
    "cat": "Vision",
-   "likes": 3999
+   "likes": 4000
   }
  ],
  "free": [
@@ -866,6 +866,20 @@
    "kind": "News"
   },
   {
+   "t": "California judge rules to open Tumbler Ridge shooter's ChatGPT logs",
+   "url": "https://vancouversun.com/news/judge-to-openai-no-continued-secrecy-of-tumbler-ridge-shooters-chatgpt-logs/",
+   "at": "2026-12-05T23:51:49Z",
+   "src": "Vancouver Sun",
+   "kind": "News"
+  },
+  {
+   "t": "Tumbler Ridge shooter’s ChatGPT logs will not be secret after California judge rules against Open AI",
+   "url": "https://theprovince.com/metro-vancouver-news/tumbler-ridge-shooters-chatgpt-logs-will-not-be-secret-after-california-judge-rules-against-open-ai/wcm/d59a8f6a-6b42-43f0-86fb-9e3176d4f239",
+   "at": "2026-12-05T23:51:49Z",
+   "src": "The Province",
+   "kind": "News"
+  },
+  {
    "t": "Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems, raising security concerns",
    "url": "https://timesofindia.indiatimes.com/business/international-business/unreleased-openai-anthropic-ai-models-uncover-weaknesses-in-encryption-systems-raising-security-concerns/articleshow/136491392.cms",
    "at": "2026-12-05T23:23:00Z",
@@ -922,20 +936,6 @@
    "kind": "News"
   },
   {
-   "t": "Andy Burnham's trapped in a different era while UK faces a 'potentially catastrophic' AI risk",
-   "url": "https://www.thesun.co.uk/news/41282475/burnham-trapped-1970s-britain-faces-catastrophic-ai-threat/",
-   "at": "2026-12-05T21:54:51Z",
-   "src": "The Sun",
-   "kind": "News"
-  },
-  {
-   "t": "Tumbler Ridge shooter's ChatGPT conversations ordered",
-   "url": "https://www.cp24.com/news/canada/2026/12/05/us-judge-orders-release-of-tumbler-ridge-shooters-chatgpt-conversations/",
-   "at": "2026-12-05T21:52:11Z",
-   "src": "CP24 Toronto",
-   "kind": "News"
-  },
-  {
    "t": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew",
    "url": "https://www.techmeme.com/261205/p14#a261205p14",
    "at": "2026-12-05T21:30:00.000Z",
@@ -949,8 +949,8 @@
    "t": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://news.ycombinator.com/item?id=50775641",
    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "up": 1122,
-   "com": 750,
+   "up": 1128,
+   "com": 752,
    "at": "2026-12-05T17:22:31.000Z"
   },
   {
@@ -958,8 +958,8 @@
    "t": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
    "url": "https://news.ycombinator.com/item?id=50781297",
    "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "up": 204,
-   "com": 38,
+   "up": 221,
+   "com": 43,
    "at": "2026-12-06T05:37:18.000Z"
   },
   {
@@ -967,8 +967,8 @@
    "t": "MAI Transcribe 2.5: The new frontier of speech recognition",
    "url": "https://news.ycombinator.com/item?id=50780836",
    "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-   "up": 252,
-   "com": 72,
+   "up": 254,
+   "com": 77,
    "at": "2026-12-06T04:03:56.000Z"
   },
   {
@@ -976,8 +976,8 @@
    "t": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
    "url": "https://news.ycombinator.com/item?id=50772977",
    "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-   "up": 608,
-   "com": 307,
+   "up": 609,
+   "com": 310,
    "at": "2026-12-05T12:51:07.000Z"
   },
   {
@@ -985,8 +985,8 @@
    "t": "Mistral Vibe: The coding agent for chonky codebases",
    "url": "https://news.ycombinator.com/item?id=50774578",
    "link": "https://mistral.ai/products/vibe/",
-   "up": 429,
-   "com": 146,
+   "up": 431,
+   "com": 151,
    "at": "2026-12-05T15:38:36.000Z"
   },
   {
@@ -994,8 +994,8 @@
    "t": "The need for at least a third mobile OS option",
    "url": "https://news.ycombinator.com/item?id=50776982",
    "link": "https://blog.ovalerio.net/archives/3359",
-   "up": 299,
-   "com": 236,
+   "up": 308,
+   "com": 247,
    "at": "2026-12-05T19:30:07.000Z"
   }
  ]
