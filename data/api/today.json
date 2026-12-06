@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-06T17:01:06.354Z"
+  "updated": "2026-12-06T17:30:57.349Z"
  },
  "pulse": {
   "trending": 82,
   "accelerating": 4,
-  "newModels": 20,
-  "discussions": 35,
-  "stars": 3272
+  "newModels": 21,
+  "discussions": 32,
+  "stars": 5708
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
    "meta": [
-    "★ 1,520",
-    "~730 in 24h",
+    "★ 1,539",
+    "~732 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-04T15:01:52Z",
@@ -41,8 +41,8 @@
    "grow": 5,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 10,916",
-    "+1,485 in 24h",
+    "★ 10,944",
+    "+1,477 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -87,11 +87,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 90,
-   "grow": null,
+   "grow": 11,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 2,376",
-    "~500 in 24h",
+    "★ 2,394",
+    "+898 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -104,8 +104,8 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 90,
-   "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 981",
+   "grow": 0,
+   "desc": "Model on Hugging Face · open source · ♥ 990",
    "meta": [
     "1.9M downloads",
     "Released 2 days ago"
@@ -139,8 +139,8 @@
    "grow": 1,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,285",
-    "+38 in 24h",
+    "★ 1,286",
+    "+39 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -153,11 +153,11 @@
    "src": "gh",
    "cat": "Vision",
    "score": 86,
-   "grow": 7,
+   "grow": 8,
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "meta": [
-    "★ 1,158",
-    "+110 in 24h",
+    "★ 1,164",
+    "+116 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T19:40:17Z",
@@ -185,8 +185,13 @@
   {
    "key": "qwen 4",
    "label": "Qwen 4",
-   "n": 3,
+   "n": 4,
    "sources": [
+    {
+     "src": "Mastodon",
+     "t": "Neuere KI-Modelle sind nicht zwingend besser: Für die Korrektur unserer Podcast-Transkripte habe ich lokal Qwen3.8 27B und Qwen4 35B-A3B verglichen. Qwen4 ve…",
+     "url": "https://chaos.social/@martinsteiger/117739771822478683"
+    },
     {
      "src": "Hugging Face blog",
      "t": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -231,12 +236,34 @@
  ],
  "hype": [
   {
+   "name": "Qwen 4",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Mastodon",
+     "t": "Neuere KI-Modelle sind nicht zwingend besser: Für die Korrektur unserer Podcast-Transkripte habe ich lokal Qwen3.8 27B und Qwen4 35B-A3B verglichen. Qwen4 ve…",
+     "url": "https://chaos.social/@martinsteiger/117739771822478683"
+    },
+    {
+     "src": "Hugging Face blog",
+     "t": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+     "url": "https://huggingface.co/blog/qwen4"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 1485,
-   "useLabel": "+1,485 stars/day",
-   "usePct": 1,
+   "use": 1477,
+   "useLabel": "+1,477 stars/day",
+   "usePct": 0.8571428571428571,
    "talk": [
     {
      "src": "Mastodon",
@@ -246,6 +273,17 @@
    ],
    "buzz": 1,
    "verdict": "The hype matches real use"
+  },
+  {
+   "name": "skills",
+   "url": "https://github.com/ibelick/skills",
+   "from": "GitHub",
+   "use": 2257,
+   "useLabel": "+2,257 stars/day",
+   "usePct": 1,
+   "talk": [],
+   "buzz": 0,
+   "verdict": "Used a lot, hardly talked about"
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -265,17 +303,6 @@
    "use": 6073224,
    "useLabel": "6.1M downloads",
    "usePct": 0.9696969696969697,
-   "talk": [],
-   "buzz": 0,
-   "verdict": "Used a lot, hardly talked about"
-  },
-  {
-   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "from": "Hugging Face",
-   "use": 1876298,
-   "useLabel": "1.9M downloads",
-   "usePct": 0.9393939393939394,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -365,20 +392,42 @@
  ],
  "github": [
   {
-   "repo": "wrong-nebula/forma",
-   "stars": 10916,
-   "d24": 1485,
+   "repo": "ibelick/skills",
+   "stars": 1441,
+   "d24": 2257,
    "est": false,
-   "forks": 868,
+   "forks": 53,
+   "contrib": null,
+   "score": 83,
+   "cat": "Agents",
+   "desc": "Making things with agents."
+  },
+  {
+   "repo": "wrong-nebula/forma",
+   "stars": 10944,
+   "d24": 1477,
+   "est": false,
+   "forks": 869,
    "contrib": 17,
    "score": 95,
    "cat": "Agents",
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
   },
   {
+   "repo": "openai/mcpfs",
+   "stars": 2394,
+   "d24": 898,
+   "est": false,
+   "forks": 126,
+   "contrib": null,
+   "score": 90,
+   "cat": "Agents",
+   "desc": "MCP Filesystem Tools"
+  },
+  {
    "repo": "rinbayconra1977/mit-institute-free-ai-api",
-   "stars": 1520,
-   "d24": 730,
+   "stars": 1539,
+   "d24": 732,
    "est": true,
    "forks": 32,
    "contrib": null,
@@ -387,33 +436,11 @@
    "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever."
   },
   {
-   "repo": "openai/mcpfs",
-   "stars": 2376,
-   "d24": 500,
-   "est": true,
-   "forks": 125,
-   "contrib": null,
-   "score": 90,
-   "cat": "Agents",
-   "desc": "MCP Filesystem Tools"
-  },
-  {
-   "repo": "ibelick/skills",
-   "stars": 1399,
-   "d24": 220,
-   "est": true,
-   "forks": 50,
-   "contrib": null,
-   "score": 83,
-   "cat": "Agents",
-   "desc": "Making things with agents."
-  },
-  {
    "repo": "NebuSec/ArtexPot",
-   "stars": 990,
+   "stars": 993,
    "d24": 173,
    "est": true,
-   "forks": 282,
+   "forks": 284,
    "contrib": null,
    "score": 77,
    "cat": "Agents",
@@ -421,8 +448,8 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 1158,
-   "d24": 110,
+   "stars": 1164,
+   "d24": 116,
    "est": false,
    "forks": 130,
    "contrib": null,
@@ -432,8 +459,8 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1285,
-   "d24": 38,
+   "stars": 1286,
+   "d24": 39,
    "est": false,
    "forks": 264,
    "contrib": null,
@@ -464,7 +491,7 @@
    "grow": null,
    "score": 95,
    "cat": "Vision",
-   "likes": 5659
+   "likes": 5671
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -476,7 +503,7 @@
    "grow": null,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 2024
+   "likes": 2027
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -485,10 +512,10 @@
    "lic": "Open source",
    "at": "2026-12-04T06:23:33.000Z",
    "dl": 1876298,
-   "grow": null,
+   "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 981
+   "likes": 990
   },
   {
    "name": "Ergo",
@@ -499,7 +526,7 @@
    "grow": 11,
    "score": 89,
    "cat": "Coding",
-   "likes": 2455
+   "likes": 2458
   },
   {
    "name": "Unlimited-SVG",
@@ -510,7 +537,7 @@
    "grow": 6,
    "score": 86,
    "cat": "Vision",
-   "likes": 2433
+   "likes": 2440
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -522,7 +549,7 @@
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 278
+   "likes": 292
   }
  ],
  "free": [
@@ -815,6 +842,13 @@
  },
  "headlines": [
   {
+   "t": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models",
+   "url": "https://www.techmeme.com/261206/p8#a261206p8",
+   "at": "2026-12-06T17:10:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots",
    "url": "https://www.techmeme.com/261206/p7#a261206p7",
    "at": "2026-12-06T16:20:16.000Z",
@@ -871,6 +905,27 @@
    "kind": "News"
   },
   {
+   "t": "Your passwords and chats aren't as safe as you think, even OpenAI and Anthropic are worried",
+   "url": "https://www.indiatoday.in/technology/news/story/your-passwords-and-chats-arent-as-safe-as-you-think-even-openai-and-anthropic-are-worried-3055031-2026-12-06",
+   "at": "2026-12-06T05:24:03Z",
+   "src": "India Today",
+   "kind": "News"
+  },
+  {
+   "t": "Sanders Declares AI “National Emergency” on Senate Floor, Urges Pause and Ban on Superintelligence",
+   "url": "https://www.naturalnews.com/2026-12-06-sanders-declares-ai-national-emergency-on-senate-floor.html",
+   "at": "2026-12-06T05:20:43Z",
+   "src": "Natural News",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI, Anthropic speed up shift to post-quantum cryptography by June 2027: Here’s why",
+   "url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-anthropic-post-quantum-cryptography-by-2027-10993662/",
+   "at": "2026-12-06T05:10:58Z",
+   "src": "The Indian Express",
+   "kind": "News"
+  },
+  {
    "t": "Oxford AI heart attack tool CaRi-Heart backed for NHS use",
    "url": "https://www.oxfordmail.co.uk/news/26781891.oxford-ai-heart-attack-tool-cari-heart-backed-nhs-use/",
    "at": "2026-12-06T05:00:00Z",
@@ -897,34 +952,6 @@
    "at": "2026-12-06T04:25:52Z",
    "src": "CNBC TV18",
    "kind": "News"
-  },
-  {
-   "t": "AI models from Anthropic, OpenAI found weaknesses in some ways data is protected online",
-   "url": "https://www.thehindubusinessline.com/info-tech/ai-models-from-anthropic-openai-found-weaknesses-in-some-ways-data-is-protected-online/article71783067.ece",
-   "at": "2026-12-06T04:05:10Z",
-   "src": "The Hindu Business Line",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI, Anthropic find cryptography weaknesses, tighten access, involve US government",
-   "url": "https://www.newsbytesapp.com/news/science/openai-anthropic-find-cryptography-weaknesses-tighten-access-involve-us-government/tldr",
-   "at": "2026-12-06T04:03:58Z",
-   "src": "NewsBytes",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI and Anthropic to accelerate post",
-   "url": "https://www.lokmattimes.com/technology/openai-and-anthropic-to-accelerate-post-quantum-migration-to-early-2027-a001-w02/",
-   "at": "2026-12-06T03:57:55Z",
-   "src": "Lokmat Times",
-   "kind": "News"
-  },
-  {
-   "t": "AI could crack encryption faster, warns Singapore’s cyber agency",
-   "url": "https://www.malaymail.com/news/singapore/2026/12/06/ai-could-crack-encryption-faster-warns-singapores-cyber-agency/246175",
-   "at": "2026-12-06T03:57:00Z",
-   "src": "Malay Mail",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -933,8 +960,8 @@
    "t": "Tencent solves 65 unsolved math problems with open-weight models and traces",
    "url": "https://news.ycombinator.com/item?id=50784883",
    "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "up": 193,
-   "com": 29,
+   "up": 292,
+   "com": 55,
    "at": "2026-12-06T16:04:41.000Z"
   },
   {
@@ -942,8 +969,8 @@
    "t": "LLM UI Smells and How to Avoid Them",
    "url": "https://news.ycombinator.com/item?id=50783703",
    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "up": 243,
-   "com": 114,
+   "up": 279,
+   "com": 132,
    "at": "2026-12-06T13:36:11.000Z"
   },
   {
@@ -951,26 +978,17 @@
    "t": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
    "url": "https://news.ycombinator.com/item?id=50784182",
    "link": "https://twitter.com/ns123abc/status/2128911006709457268",
-   "up": 119,
-   "com": 52,
+   "up": 154,
+   "com": 71,
    "at": "2026-12-06T14:46:23.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "url": "https://news.ycombinator.com/item?id=50775641",
-   "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "up": 1198,
-   "com": 792,
-   "at": "2026-12-05T17:22:31.000Z"
   },
   {
    "src": "Hacker News",
    "t": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
    "url": "https://news.ycombinator.com/item?id=50781297",
    "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "up": 332,
-   "com": 103,
+   "up": 340,
+   "com": 104,
    "at": "2026-12-06T05:37:18.000Z"
   },
   {
@@ -978,9 +996,18 @@
    "t": "MAI Transcribe 2.5: The new frontier of speech recognition",
    "url": "https://news.ycombinator.com/item?id=50780836",
    "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-   "up": 346,
-   "com": 111,
+   "up": 356,
+   "com": 116,
    "at": "2026-12-06T04:03:56.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "The need for at least a third mobile OS option",
+   "url": "https://news.ycombinator.com/item?id=50776982",
+   "link": "https://blog.ovalerio.net/archives/3359",
+   "up": 384,
+   "com": 326,
+   "at": "2026-12-05T19:30:07.000Z"
   }
  ]
 }
