@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-06T18:31:02.524Z"
+  "updated": "2026-12-06T19:01:12.117Z"
  },
  "pulse": {
   "trending": 81,
-  "accelerating": 4,
+  "accelerating": 3,
   "newModels": 21,
-  "discussions": 34,
-  "stars": 4752
+  "discussions": 31,
+  "stars": 4769
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": 5,
+   "grow": 6,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 10,988",
-    "+1,433 in 24h",
+    "★ 11,001",
+    "+1,392 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -70,11 +70,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 91,
-   "grow": 12,
+   "grow": 13,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 2,417",
-    "+851 in 24h",
+    "★ 2,435",
+    "+852 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -123,45 +123,12 @@
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
     "★ 1,286",
-    "+35 in 24h",
+    "+33 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
    "breakout": null,
    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
-  },
-  {
-   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "owner": "ISTA-DASLab",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 87,
-   "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 316",
-   "meta": [
-    "0 downloads",
-    "Released yesterday"
-   ],
-   "at": "2026-12-05T18:27:15.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-  },
-  {
-   "name": "keystone",
-   "owner": "seeARMS",
-   "src": "gh",
-   "cat": "Vision",
-   "score": 86,
-   "grow": 8,
-   "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-   "meta": [
-    "★ 1,167",
-    "+113 in 24h",
-    "Created 5 days ago"
-   ],
-   "at": "2026-12-01T19:40:17Z",
-   "breakout": null,
-   "url": "https://github.com/seeARMS/keystone"
   },
   {
    "name": "Unlimited-SVG",
@@ -178,19 +145,47 @@
    "at": "2026-11-25T03:40:42.000Z",
    "breakout": null,
    "url": "https://huggingface.co/baidu/Unlimited-SVG"
+  },
+  {
+   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "owner": "ISTA-DASLab",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 86,
+   "grow": null,
+   "desc": "Model on Hugging Face · open source · ♥ 328",
+   "meta": [
+    "0 downloads",
+    "Released yesterday"
+   ],
+   "at": "2026-12-05T18:27:15.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  },
+  {
+   "name": "skills",
+   "owner": "ibelick",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 85,
+   "grow": 83,
+   "desc": "Making things with agents.",
+   "meta": [
+    "★ 1,522",
+    "+2,076 in 24h",
+    "Created 6 days ago"
+   ],
+   "at": "2026-11-30T08:15:42Z",
+   "breakout": null,
+   "url": "https://github.com/ibelick/skills"
   }
  ],
  "breakouts": [
   {
    "key": "qwen 4",
    "label": "Qwen 4",
-   "n": 4,
+   "n": 3,
    "sources": [
-    {
-     "src": "Mastodon",
-     "t": "Neuere KI-Modelle sind nicht zwingend besser: Für die Korrektur unserer Podcast-Transkripte habe ich lokal Qwen3.8 27B und Qwen4 35B-A3B verglichen. Qwen4 ve…",
-     "url": "https://chaos.social/@martinsteiger/117739771822478683"
-    },
     {
      "src": "Hugging Face blog",
      "t": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -235,33 +230,11 @@
  ],
  "hype": [
   {
-   "name": "Qwen 4",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "Mastodon",
-     "t": "Neuere KI-Modelle sind nicht zwingend besser: Für die Korrektur unserer Podcast-Transkripte habe ich lokal Qwen3.8 27B und Qwen4 35B-A3B verglichen. Qwen4 ve…",
-     "url": "https://chaos.social/@martinsteiger/117739771822478683"
-    },
-    {
-     "src": "Hugging Face blog",
-     "t": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-     "url": "https://huggingface.co/blog/qwen4"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
-  },
-  {
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 1433,
-   "useLabel": "+1,433 stars/day",
+   "use": 1392,
+   "useLabel": "+1,392 stars/day",
    "usePct": 0.8333333333333334,
    "talk": [
     {
@@ -277,8 +250,8 @@
    "name": "skills",
    "url": "https://github.com/ibelick/skills",
    "from": "GitHub",
-   "use": 2132,
-   "useLabel": "+2,132 stars/day",
+   "use": 2076,
+   "useLabel": "+2,076 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -392,21 +365,21 @@
  "github": [
   {
    "repo": "ibelick/skills",
-   "stars": 1496,
-   "d24": 2132,
+   "stars": 1522,
+   "d24": 2076,
    "est": false,
-   "forks": 55,
+   "forks": 56,
    "contrib": null,
-   "score": 83,
+   "score": 85,
    "cat": "Agents",
    "desc": "Making things with agents."
   },
   {
    "repo": "wrong-nebula/forma",
-   "stars": 10988,
-   "d24": 1433,
+   "stars": 11001,
+   "d24": 1392,
    "est": false,
-   "forks": 874,
+   "forks": 877,
    "contrib": 17,
    "score": 95,
    "cat": "Agents",
@@ -414,8 +387,8 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 2417,
-   "d24": 851,
+   "stars": 2435,
+   "d24": 852,
    "est": false,
    "forks": 129,
    "contrib": null,
@@ -426,46 +399,46 @@
   {
    "repo": "NebuSec/ArtexPot",
    "stars": 999,
-   "d24": 173,
+   "d24": 172,
    "est": true,
-   "forks": 284,
+   "forks": 285,
    "contrib": null,
    "score": 78,
    "cat": "Agents",
    "desc": "Honeypots that hack the hacking agent back"
   },
   {
+   "repo": "finiteloop/truss",
+   "stars": 856,
+   "d24": 130,
+   "est": true,
+   "forks": 58,
+   "contrib": null,
+   "score": 71,
+   "cat": "Agents",
+   "desc": "Truss is a programming language designed for agent-written software"
+  },
+  {
    "repo": "seeARMS/keystone",
-   "stars": 1167,
-   "d24": 113,
+   "stars": 1170,
+   "d24": 114,
    "est": false,
    "forks": 131,
    "contrib": null,
-   "score": 86,
+   "score": 85,
    "cat": "Vision",
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
    "stars": 1286,
-   "d24": 35,
+   "d24": 33,
    "est": false,
    "forks": 264,
    "contrib": null,
    "score": 87,
    "cat": "Tools",
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
-  },
-  {
-   "repo": "finiteloop/truss",
-   "stars": 856,
-   "d24": 15,
-   "est": false,
-   "forks": 58,
-   "contrib": null,
-   "score": 71,
-   "cat": "Agents",
-   "desc": "Truss is a programming language designed for agent-written software"
   }
  ],
  "models": [
@@ -479,7 +452,7 @@
    "grow": null,
    "score": 95,
    "cat": "Vision",
-   "likes": 5702
+   "likes": 5713
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -491,7 +464,7 @@
    "grow": null,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 2039
+   "likes": 2047
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -503,7 +476,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1013
+   "likes": 1018
   },
   {
    "name": "Ergo",
@@ -514,19 +487,7 @@
    "grow": 11,
    "score": 89,
    "cat": "Coding",
-   "likes": 2464
-  },
-  {
-   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "org": "ISTA-DASLab",
-   "size": "35B",
-   "lic": "Open source",
-   "at": "2026-12-05T18:27:15.000Z",
-   "dl": 0,
-   "grow": null,
-   "score": 87,
-   "cat": "Infrastructure",
-   "likes": 316
+   "likes": 2467
   },
   {
    "name": "Unlimited-SVG",
@@ -537,7 +498,19 @@
    "grow": 6,
    "score": 86,
    "cat": "Vision",
-   "likes": 2450
+   "likes": 2451
+  },
+  {
+   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "org": "ISTA-DASLab",
+   "size": "35B",
+   "lic": "Open source",
+   "at": "2026-12-05T18:27:15.000Z",
+   "dl": 0,
+   "grow": null,
+   "score": 86,
+   "cat": "Infrastructure",
+   "likes": 328
   }
  ],
  "free": [
@@ -830,6 +803,13 @@
  },
  "headlines": [
   {
+   "t": "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases",
+   "url": "https://www.techmeme.com/261206/p10#a261206p10",
+   "at": "2026-12-06T18:35:22.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals",
    "url": "https://www.techmeme.com/261206/p9#a261206p9",
    "at": "2026-12-06T18:20:27.000Z",
@@ -886,6 +866,13 @@
    "kind": "News"
   },
   {
+   "t": "Tech giants warn AI could threaten the world's toughest encryption systems",
+   "url": "https://www.bangkokpost.com/life/tech/3367404/tech-giants-warn-ai-could-threaten-the-worlds-toughest-encryption-systems",
+   "at": "2026-12-06T06:42:00Z",
+   "src": "Bangkok Post",
+   "kind": "News"
+  },
+  {
    "t": "Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues",
    "url": "https://www.techmeme.com/261206/p2#a261206p2",
    "at": "2026-12-06T06:15:00.000Z",
@@ -926,30 +913,16 @@
    "at": "2026-12-06T05:24:03Z",
    "src": "India Today",
    "kind": "News"
-  },
-  {
-   "t": "Sanders Declares AI “National Emergency” on Senate Floor, Urges Pause and Ban on Superintelligence",
-   "url": "https://www.naturalnews.com/2026-12-06-sanders-declares-ai-national-emergency-on-senate-floor.html",
-   "at": "2026-12-06T05:20:43Z",
-   "src": "Natural News",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI, Anthropic speed up shift to post-quantum cryptography by June 2027: Here’s why",
-   "url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-anthropic-post-quantum-cryptography-by-2027-10993662/",
-   "at": "2026-12-06T05:10:58Z",
-   "src": "The Indian Express",
-   "kind": "News"
   }
  ],
  "discussions": [
   {
    "src": "Hacker News",
-   "t": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+   "t": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
    "url": "https://news.ycombinator.com/item?id=50784883",
    "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "up": 452,
-   "com": 135,
+   "up": 515,
+   "com": 168,
    "at": "2026-12-06T16:04:41.000Z"
   },
   {
@@ -957,8 +930,8 @@
    "t": "LLM UI Smells and How to Avoid Them",
    "url": "https://news.ycombinator.com/item?id=50783703",
    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "up": 349,
-   "com": 165,
+   "up": 386,
+   "com": 174,
    "at": "2026-12-06T13:36:11.000Z"
   },
   {
@@ -966,8 +939,8 @@
    "t": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
    "url": "https://news.ycombinator.com/item?id=50784182",
    "link": "https://twitter.com/ns123abc/status/2128911006709457268",
-   "up": 205,
-   "com": 99,
+   "up": 228,
+   "com": 118,
    "at": "2026-12-06T14:46:23.000Z"
   },
   {
@@ -975,8 +948,8 @@
    "t": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
    "url": "https://news.ycombinator.com/item?id=50781297",
    "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "up": 353,
-   "com": 108,
+   "up": 357,
+   "com": 110,
    "at": "2026-12-06T05:37:18.000Z"
   },
   {
@@ -984,7 +957,7 @@
    "t": "MAI Transcribe 2.5: The new frontier of speech recognition",
    "url": "https://news.ycombinator.com/item?id=50780836",
    "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-   "up": 366,
+   "up": 373,
    "com": 117,
    "at": "2026-12-06T04:03:56.000Z"
   },
@@ -993,8 +966,8 @@
    "t": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
    "url": "https://news.ycombinator.com/item?id=50785118",
    "link": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
-   "up": 47,
-   "com": 14,
+   "up": 56,
+   "com": 22,
    "at": "2026-12-06T16:32:32.000Z"
   }
  ]
