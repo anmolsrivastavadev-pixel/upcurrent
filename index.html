@@ -546,7 +546,7 @@ body.filtering #how, body.filtering #nudge, body.filtering #tools, body.filterin
       <ul class="brief" id="brief"></ul>
       <form class="mini-signup nl-form" id="miniSignup" method="post" target="_blank" hidden>
         <div class="nl-proof">
-          <div id="site-visits"><b>999</b><span>site visits as of <time datetime="2026-12-06">Dec 6, 2026</time></span></div>
+          <div id="site-visits"><b>1,000</b><span>site visits as of <time datetime="2026-12-06">Dec 6, 2026</time></span></div>
         </div>
         <label for="miniEmail">The 5 biggest AI moves, in your inbox at 7am</label>
         <div class="mini-row">
@@ -890,7 +890,8 @@ if (GOATCOUNTER) {
   sc.dataset.goatcounter = `${analyticsURL}/count`;
   document.head.appendChild(sc);
 
-  fetch(`${analyticsURL}/counter/TOTAL.json`)
+  // Start before tracking began to retain the full history with a fresh cache entry.
+  fetch(`${analyticsURL}/counter/TOTAL.json?start=2026-01-01`)
     .then(response => response.ok ? response.json() : null)
     .then(data => {
       if (typeof data?.count !== "string" || !data.count.trim()) return;
