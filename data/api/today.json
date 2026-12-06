@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-06T08:30:51.917Z"
+  "updated": "2026-12-06T08:47:56.782Z"
  },
  "pulse": {
   "trending": 81,
   "accelerating": 1,
   "newModels": 17,
   "discussions": 53,
-  "stars": 4856
+  "stars": 5054
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 60,
    "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
    "meta": [
-    "★ 1,232",
-    "+765 in 24h",
+    "★ 1,234",
+    "+753 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-04T15:01:52Z",
@@ -54,11 +54,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": 19,
+   "grow": 20,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 10,378",
-    "+2,077 in 24h",
+    "★ 10,401",
+    "+2,075 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -87,11 +87,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 90,
-   "grow": 159,
+   "grow": 161,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 2,044",
-    "+1,723 in 24h",
+    "★ 2,060",
+    "+1,717 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -121,7 +121,7 @@
    "cat": "Infrastructure",
    "score": 89,
    "grow": 0,
-   "desc": "Model on Hugging Face · open source · ♥ 800",
+   "desc": "Model on Hugging Face · open source · ♥ 806",
    "meta": [
     "473K downloads",
     "Released 2 days ago"
@@ -136,11 +136,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 87,
-   "grow": 3,
+   "grow": null,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
     "★ 1,272",
-    "+40 in 24h",
+    "~261 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -152,12 +152,12 @@
    "owner": "seeARMS",
    "src": "gh",
    "cat": "Vision",
-   "score": 87,
+   "score": 86,
    "grow": 4,
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "meta": [
     "★ 1,125",
-    "+129 in 24h",
+    "+124 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T19:40:17Z",
@@ -234,8 +234,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 2077,
-   "useLabel": "+2,077 stars/day",
+   "use": 2075,
+   "useLabel": "+2,075 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -251,8 +251,8 @@
    "name": "mcpfs",
    "url": "https://github.com/openai/mcpfs",
    "from": "GitHub",
-   "use": 1723,
-   "useLabel": "+1,723 stars/day",
+   "use": 1717,
+   "useLabel": "+1,717 stars/day",
    "usePct": 0.8333333333333334,
    "talk": [
     {
@@ -383,10 +383,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 10378,
-   "d24": 2077,
+   "stars": 10401,
+   "d24": 2075,
    "est": false,
-   "forks": 818,
+   "forks": 822,
    "contrib": 15,
    "score": 95,
    "cat": "Agents",
@@ -394,8 +394,8 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 2044,
-   "d24": 1723,
+   "stars": 2060,
+   "d24": 1717,
    "est": false,
    "forks": 110,
    "contrib": null,
@@ -405,8 +405,8 @@
   },
   {
    "repo": "rinbayconra1977/mit-institute-free-ai-api",
-   "stars": 1232,
-   "d24": 765,
+   "stars": 1234,
+   "d24": 753,
    "est": false,
    "forks": 26,
    "contrib": null,
@@ -415,19 +415,30 @@
    "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever."
   },
   {
+   "repo": "paipiange/uncensored-nsfw-ai-zh",
+   "stars": 1272,
+   "d24": 261,
+   "est": true,
+   "forks": 262,
+   "contrib": null,
+   "score": 87,
+   "cat": "Tools",
+   "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
+  },
+  {
    "repo": "seeARMS/keystone",
    "stars": 1125,
-   "d24": 129,
+   "d24": 124,
    "est": false,
    "forks": 128,
    "contrib": null,
-   "score": 87,
+   "score": 86,
    "cat": "Vision",
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
   },
   {
    "repo": "NebuSec/ArtexPot",
-   "stars": 929,
+   "stars": 930,
    "d24": 104,
    "est": false,
    "forks": 268,
@@ -437,24 +448,13 @@
    "desc": "Honeypots that hack the hacking agent back"
   },
   {
-   "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1272,
-   "d24": 40,
-   "est": false,
-   "forks": 262,
-   "contrib": null,
-   "score": 87,
-   "cat": "Tools",
-   "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
-  },
-  {
    "repo": "finiteloop/truss",
-   "stars": 851,
-   "d24": 18,
+   "stars": 852,
+   "d24": 20,
    "est": false,
    "forks": 57,
    "contrib": null,
-   "score": 73,
+   "score": 72,
    "cat": "Agents",
    "desc": "Truss is a programming language designed for agent-written software"
   }
@@ -470,7 +470,7 @@
    "grow": 0,
    "score": 96,
    "cat": "Vision",
-   "likes": 5400
+   "likes": 5407
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -482,7 +482,7 @@
    "grow": 0,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 1904
+   "likes": 1906
   },
   {
    "name": "Ergo",
@@ -505,7 +505,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 800
+   "likes": 806
   },
   {
    "name": "Unlimited-SVG",
@@ -528,7 +528,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Agents",
-   "likes": 1309
+   "likes": 1310
   }
  ],
  "free": [
@@ -856,6 +856,13 @@
    "kind": "News"
   },
   {
+   "t": "U.S. judge orders release of Tumbler Ridge shooter’s ChatGPT messages",
+   "url": "https://www.theglobeandmail.com/canada/article-tumbler-ridge-shooter-chatgpt-logs-judge-decision-openai/",
+   "at": "2026-12-05T20:41:23Z",
+   "src": "The Globe and Mail",
+   "kind": "News"
+  },
+  {
    "t": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
    "at": "2026-12-05T20:22:40Z",
@@ -919,13 +926,6 @@
    "kind": "News"
   },
   {
-   "t": "AI companies say their discovery of cyber risks prompted cryptography push",
-   "url": "https://www.washingtonexaminer.com/policy/technology/4824334/anthropic-openai-cybersecurity-weakness-cryptography/",
-   "at": "2026-12-05T19:13:37Z",
-   "src": "Washington Examiner",
-   "kind": "News"
-  },
-  {
    "t": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC",
    "url": "https://www.techmeme.com/261205/p12#a261205p12",
    "at": "2026-12-05T17:35:01.000Z",
@@ -939,8 +939,8 @@
    "t": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://news.ycombinator.com/item?id=50775641",
    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "up": 1081,
-   "com": 728,
+   "up": 1085,
+   "com": 730,
    "at": "2026-12-05T17:22:31.000Z"
   },
   {
@@ -948,8 +948,8 @@
    "t": "MAI Transcribe 2.5: The new frontier of speech recognition",
    "url": "https://news.ycombinator.com/item?id=50780836",
    "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-   "up": 181,
-   "com": 44,
+   "up": 189,
+   "com": 51,
    "at": "2026-12-06T04:03:56.000Z"
   },
   {
@@ -957,8 +957,8 @@
    "t": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
    "url": "https://news.ycombinator.com/item?id=50781297",
    "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "up": 92,
-   "com": 15,
+   "up": 104,
+   "com": 18,
    "at": "2026-12-06T05:37:18.000Z"
   },
   {
@@ -966,8 +966,8 @@
    "t": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
    "url": "https://news.ycombinator.com/item?id=50772977",
    "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-   "up": 600,
-   "com": 302,
+   "up": 601,
+   "com": 301,
    "at": "2026-12-05T12:51:07.000Z"
   },
   {
@@ -975,8 +975,8 @@
    "t": "Mistral Vibe: The coding agent for chonky codebases",
    "url": "https://news.ycombinator.com/item?id=50774578",
    "link": "https://mistral.ai/products/vibe/",
-   "up": 393,
-   "com": 137,
+   "up": 400,
+   "com": 138,
    "at": "2026-12-05T15:38:36.000Z"
   },
   {
@@ -984,8 +984,8 @@
    "t": "The need for at least a third mobile OS option",
    "url": "https://news.ycombinator.com/item?id=50776982",
    "link": "https://blog.ovalerio.net/archives/3359",
-   "up": 241,
-   "com": 167,
+   "up": 246,
+   "com": 168,
    "at": "2026-12-05T19:30:07.000Z"
   }
  ]
