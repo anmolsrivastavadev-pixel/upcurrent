@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-06T06:01:01.510Z"
+  "updated": "2026-12-06T06:30:49.605Z"
  },
  "pulse": {
   "trending": 81,
   "accelerating": 1,
-  "newModels": 18,
+  "newModels": 17,
   "discussions": 52,
-  "stars": 5141
+  "stars": 5027
  },
  "rising": [
   {
@@ -21,33 +21,16 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 97,
-   "grow": 56,
+   "grow": 58,
    "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
    "meta": [
-    "★ 1,198",
-    "+856 in 24h",
+    "★ 1,218",
+    "+860 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-04T15:01:52Z",
    "breakout": null,
    "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
-  },
-  {
-   "name": "forma",
-   "owner": "wrong-nebula",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 96,
-   "grow": 17,
-   "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-   "meta": [
-    "★ 10,168",
-    "+2,085 in 24h",
-    "Created 3 days ago"
-   ],
-   "at": "2026-12-02T18:09:07Z",
-   "breakout": null,
-   "url": "https://github.com/wrong-nebula/forma"
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -64,6 +47,23 @@
    "at": "2026-12-03T02:45:46.000Z",
    "breakout": null,
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "name": "forma",
+   "owner": "wrong-nebula",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 95,
+   "grow": 18,
+   "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "meta": [
+    "★ 10,217",
+    "+2,093 in 24h",
+    "Created 4 days ago"
+   ],
+   "at": "2026-12-02T18:09:07Z",
+   "breakout": null,
+   "url": "https://github.com/wrong-nebula/forma"
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -87,11 +87,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 89,
-   "grow": 143,
+   "grow": 146,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 1,916",
-    "+1,805 in 24h",
+    "★ 1,940",
+    "+1,784 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -104,7 +104,7 @@
    "src": "hf",
    "cat": "Coding",
    "score": 89,
-   "grow": null,
+   "grow": 0,
    "desc": "Model on Hugging Face · open weights · ♥ 2.4K",
    "meta": [
     "20K downloads",
@@ -121,7 +121,7 @@
    "cat": "Infrastructure",
    "score": 89,
    "grow": 0,
-   "desc": "Model on Hugging Face · open source · ♥ 776",
+   "desc": "Model on Hugging Face · open source · ♥ 779",
    "meta": [
     "473K downloads",
     "Released 2 days ago"
@@ -136,11 +136,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 87,
-   "grow": 2,
+   "grow": 3,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,268",
-    "+40 in 24h",
+    "★ 1,270",
+    "+41 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -153,11 +153,11 @@
    "src": "gh",
    "cat": "Vision",
    "score": 87,
-   "grow": null,
+   "grow": 3,
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "meta": [
-    "★ 1,117",
-    "~252 in 24h",
+    "★ 1,118",
+    "+144 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T19:40:17Z",
@@ -170,8 +170,8 @@
    "src": "hf",
    "cat": "Vision",
    "score": 86,
-   "grow": 4,
-   "desc": "Vision on Hugging Face · open source · ♥ 2.3K",
+   "grow": null,
+   "desc": "Vision on Hugging Face · open source · ♥ 2.4K",
    "meta": [
     "24K downloads",
     "Released 11 days ago"
@@ -187,8 +187,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 2085,
-   "useLabel": "+2,085 stars/day",
+   "use": 2093,
+   "useLabel": "+2,093 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -204,8 +204,8 @@
    "name": "mcpfs",
    "url": "https://github.com/openai/mcpfs",
    "from": "GitHub",
-   "use": 1805,
-   "useLabel": "+1,805 stars/day",
+   "use": 1784,
+   "useLabel": "+1,784 stars/day",
    "usePct": 0.8333333333333334,
    "talk": [
     {
@@ -336,21 +336,21 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 10168,
-   "d24": 2085,
+   "stars": 10217,
+   "d24": 2093,
    "est": false,
-   "forks": 808,
+   "forks": 809,
    "contrib": 15,
-   "score": 96,
+   "score": 95,
    "cat": "Agents",
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 1916,
-   "d24": 1805,
+   "stars": 1940,
+   "d24": 1784,
    "est": false,
-   "forks": 101,
+   "forks": 103,
    "contrib": null,
    "score": 89,
    "cat": "Agents",
@@ -358,8 +358,8 @@
   },
   {
    "repo": "rinbayconra1977/mit-institute-free-ai-api",
-   "stars": 1198,
-   "d24": 856,
+   "stars": 1218,
+   "d24": 860,
    "est": false,
    "forks": 26,
    "contrib": null,
@@ -369,9 +369,9 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 1117,
-   "d24": 252,
-   "est": true,
+   "stars": 1118,
+   "d24": 144,
+   "est": false,
    "forks": 125,
    "contrib": null,
    "score": 87,
@@ -380,7 +380,7 @@
   },
   {
    "repo": "NebuSec/ArtexPot",
-   "stars": 911,
+   "stars": 913,
    "d24": 86,
    "est": false,
    "forks": 263,
@@ -391,8 +391,8 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1268,
-   "d24": 40,
+   "stars": 1270,
+   "d24": 41,
    "est": false,
    "forks": 261,
    "contrib": null,
@@ -402,8 +402,8 @@
   },
   {
    "repo": "finiteloop/truss",
-   "stars": 849,
-   "d24": 17,
+   "stars": 850,
+   "d24": 19,
    "est": false,
    "forks": 56,
    "contrib": null,
@@ -423,7 +423,7 @@
    "grow": 0,
    "score": 96,
    "cat": "Vision",
-   "likes": 5324
+   "likes": 5336
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -435,7 +435,7 @@
    "grow": 0,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 1872
+   "likes": 1875
   },
   {
    "name": "Ergo",
@@ -443,10 +443,10 @@
    "lic": "Open weights",
    "at": "2026-11-23T19:59:25.000Z",
    "dl": 20274,
-   "grow": null,
+   "grow": 0,
    "score": 89,
    "cat": "Coding",
-   "likes": 2398
+   "likes": 2400
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -458,7 +458,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 776
+   "likes": 779
   },
   {
    "name": "Unlimited-SVG",
@@ -466,10 +466,10 @@
    "lic": "Open source",
    "at": "2026-11-25T03:40:42.000Z",
    "dl": 24016,
-   "grow": 4,
+   "grow": null,
    "score": 86,
    "cat": "Vision",
-   "likes": 2258
+   "likes": 2365
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -774,6 +774,20 @@
  },
  "headlines": [
   {
+   "t": "Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues",
+   "url": "https://www.techmeme.com/261206/p2#a261206p2",
+   "at": "2026-12-06T06:15:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+   "at": "2026-12-06T06:00:48Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew",
    "url": "https://www.techmeme.com/261205/p14#a261205p14",
    "at": "2026-12-05T21:30:00.000Z",
@@ -785,6 +799,41 @@
    "url": "https://www.techmeme.com/261205/p13#a261205p13",
    "at": "2026-12-05T19:55:01.000Z",
    "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+   "url": "https://www.devdiscourse.com/article/international/4017231-openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks",
+   "at": "2026-12-05T18:28:12Z",
+   "src": "Devdiscourse",
+   "kind": "News"
+  },
+  {
+   "t": "British spy chief warns of AI’s 'catastrophic risks' and widespread cyber disruption ahead",
+   "url": "https://nypost.com/2026/12/05/world-news/british-spy-chief-warns-of-ais-catastrophic-risks-and-widespread-cyber-disruption-ahead/",
+   "at": "2026-12-05T18:22:57Z",
+   "src": "New York Post",
+   "kind": "News"
+  },
+  {
+   "t": "AI, drone threats in focus at Quad's counterterror meet",
+   "url": "https://economictimes.indiatimes.com/news/defence/ai-drone-threats-in-focus-at-quads-counterterror-meet/articleshow/136487718.cms",
+   "at": "2026-12-05T18:21:00Z",
+   "src": "The Economic Times",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "at": "2026-12-05T18:12:00Z",
+   "src": "The Hacker News",
+   "kind": "News"
+  },
+  {
+   "t": "Anthropic and OpenAI Say AI Is Exposing Old Flaws in Internet Security",
+   "url": "https://www.businessinsider.com/anthropic-openai-nsa-disclosure-cryptography-2026-12",
+   "at": "2026-12-05T18:03:24Z",
+   "src": "Business Insider",
    "kind": "News"
   },
   {
@@ -835,55 +884,6 @@
    "at": "2026-12-05T16:45:01.000Z",
    "src": "Techmeme",
    "kind": "News"
-  },
-  {
-   "t": "Quantum Encryption After NSA Advisory – NaturalNews.com",
-   "url": "https://www.naturalnews.com/2026-12-05-tech-coalition-urges-shift-post-quantum-encryption.html",
-   "at": "2026-12-05T16:30:23Z",
-   "src": "Natural News",
-   "kind": "News"
-  },
-  {
-   "t": "Tradition meets tech: Filtra Timber introduces Tim the Tarsier, its 24/7 AI wood expert",
-   "url": "https://www.manilatimes.net/2026/12/06/tmt-newswire/%20/tradition-meets-tech-filtra-timber-introduces-tim-the-tarsier-its-247-ai-wood-expert/2484242",
-   "at": "2026-12-05T16:07:00Z",
-   "src": "The Manila Times",
-   "kind": "News"
-  },
-  {
-   "t": "Palanca Awards literary talents persist amid AI",
-   "url": "https://www.manilatimes.net/2026/12/06/the-sunday-times/cover-story/palanca-awards-literary-talents-persist-amid-ai/2484228",
-   "at": "2026-12-05T16:05:00Z",
-   "src": "The Manila Times",
-   "kind": "News"
-  },
-  {
-   "t": "Employers are thinking about AI wrong",
-   "url": "https://www.manilatimes.net/2026/12/06/opinion/world/employers-are-thinking-about-ai-wrong/2484263",
-   "at": "2026-12-05T16:02:00Z",
-   "src": "The Manila Times",
-   "kind": "News"
-  },
-  {
-   "t": "‘China’ hackers used AI to breach US agencies",
-   "url": "https://www.manilatimes.net/2026/12/06/world/asia-oceania/china-hackers-used-ai-to-breach-us-agencies/2484278",
-   "at": "2026-12-05T16:02:00Z",
-   "src": "The Manila Times",
-   "kind": "News"
-  },
-  {
-   "t": "Trust gap challenges Philippine employers",
-   "url": "https://www.manilatimes.net/2026/12/06/business/sunday-business-it/trust-gap-challenges-philippine-employers/2484194",
-   "at": "2026-12-05T16:02:00Z",
-   "src": "The Manila Times",
-   "kind": "News"
-  },
-  {
-   "t": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\"",
-   "url": "https://www.techmeme.com/261205/p10#a261205p10",
-   "at": "2026-12-05T16:01:44.000Z",
-   "src": "Techmeme",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -892,8 +892,8 @@
    "t": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://news.ycombinator.com/item?id=50775641",
    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "up": 1032,
-   "com": 707,
+   "up": 1041,
+   "com": 711,
    "at": "2026-12-05T17:22:31.000Z"
   },
   {
@@ -901,8 +901,8 @@
    "t": "MAI Transcribe 2.5: The new frontier of speech recognition",
    "url": "https://news.ycombinator.com/item?id=50780836",
    "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-   "up": 92,
-   "com": 19,
+   "up": 121,
+   "com": 25,
    "at": "2026-12-06T04:03:56.000Z"
   },
   {
@@ -910,8 +910,8 @@
    "t": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
    "url": "https://news.ycombinator.com/item?id=50772977",
    "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-   "up": 595,
-   "com": 295,
+   "up": 597,
+   "com": 297,
    "at": "2026-12-05T12:51:07.000Z"
   },
   {
@@ -919,7 +919,7 @@
    "t": "Mistral Vibe: The coding agent for chonky codebases",
    "url": "https://news.ycombinator.com/item?id=50774578",
    "link": "https://mistral.ai/products/vibe/",
-   "up": 367,
+   "up": 371,
    "com": 129,
    "at": "2026-12-05T15:38:36.000Z"
   },
@@ -937,8 +937,8 @@
    "t": "The need for at least a third mobile OS option",
    "url": "https://news.ycombinator.com/item?id=50776982",
    "link": "https://blog.ovalerio.net/archives/3359",
-   "up": 195,
-   "com": 143,
+   "up": 201,
+   "com": 146,
    "at": "2026-12-05T19:30:07.000Z"
   }
  ]
