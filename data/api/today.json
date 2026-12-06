@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-06T07:30:50.767Z"
+  "updated": "2026-12-06T08:01:01.308Z"
  },
  "pulse": {
   "trending": 81,
   "accelerating": 1,
   "newModels": 17,
   "discussions": 53,
-  "stars": 4920
+  "stars": 4901
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 96,
-   "grow": 59,
+   "grow": 60,
    "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
    "meta": [
-    "★ 1,227",
-    "+813 in 24h",
+    "★ 1,229",
+    "+787 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-04T15:01:52Z",
@@ -45,7 +45,7 @@
     "Released 3 days ago"
    ],
    "at": "2026-12-03T02:45:46.000Z",
-   "breakout": null,
+   "breakout": 3,
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
@@ -54,11 +54,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": 18,
+   "grow": 19,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 10,293",
-    "+2,079 in 24h",
+    "★ 10,345",
+    "+2,089 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -87,11 +87,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 90,
-   "grow": 152,
+   "grow": 156,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 1,989",
-    "+1,747 in 24h",
+    "★ 2,021",
+    "+1,741 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -108,7 +108,7 @@
    "desc": "Model on Hugging Face · open weights · ♥ 2.4K",
    "meta": [
     "20K downloads",
-    "Released 12 days ago"
+    "Released 13 days ago"
    ],
    "at": "2026-11-23T19:59:25.000Z",
    "breakout": null,
@@ -121,7 +121,7 @@
    "cat": "Infrastructure",
    "score": 89,
    "grow": 0,
-   "desc": "Model on Hugging Face · open source · ♥ 790",
+   "desc": "Model on Hugging Face · open source · ♥ 795",
    "meta": [
     "473K downloads",
     "Released 2 days ago"
@@ -140,7 +140,7 @@
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
     "★ 1,271",
-    "+40 in 24h",
+    "+39 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -153,12 +153,12 @@
    "src": "gh",
    "cat": "Vision",
    "score": 87,
-   "grow": 3,
+   "grow": 4,
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "meta": [
-    "★ 1,119",
-    "+127 in 24h",
-    "Created 4 days ago"
+    "★ 1,121",
+    "+124 in 24h",
+    "Created 5 days ago"
    ],
    "at": "2026-12-01T19:40:17Z",
    "breakout": null,
@@ -181,14 +181,61 @@
    "url": "https://huggingface.co/baidu/Unlimited-SVG"
   }
  ],
- "breakouts": [],
+ "breakouts": [
+  {
+   "key": "qwen 4",
+   "label": "Qwen 4",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Hugging Face blog",
+     "t": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+     "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+     "src": "Product Hunt",
+     "t": "Qwen4-35B-A3B",
+     "url": "https://www.producthunt.com/products/qwen3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+    },
+    {
+     "src": "GitHub",
+     "t": "alesha-pro/llm.asm",
+     "url": "https://github.com/alesha-pro/llm.asm"
+    }
+   ],
+   "since": "2026-12-04T19:30:56.847Z"
+  },
+  {
+   "key": "qwen4-35b-a3b",
+   "label": "Qwen4-35B-A3B",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Hugging Face",
+     "t": "Qwen/Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+     "src": "Product Hunt",
+     "t": "Qwen4-35B-A3B",
+     "url": "https://www.producthunt.com/products/qwen3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+    },
+    {
+     "src": "GitHub",
+     "t": "alesha-pro/llm.asm",
+     "url": "https://github.com/alesha-pro/llm.asm"
+    }
+   ],
+   "since": "2026-12-04T19:30:56.847Z"
+  }
+ ],
  "hype": [
   {
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 2079,
-   "useLabel": "+2,079 stars/day",
+   "use": 2089,
+   "useLabel": "+2,089 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -204,8 +251,8 @@
    "name": "mcpfs",
    "url": "https://github.com/openai/mcpfs",
    "from": "GitHub",
-   "use": 1747,
-   "useLabel": "+1,747 stars/day",
+   "use": 1741,
+   "useLabel": "+1,741 stars/day",
    "usePct": 0.8333333333333334,
    "talk": [
     {
@@ -336,10 +383,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 10293,
-   "d24": 2079,
+   "stars": 10345,
+   "d24": 2089,
    "est": false,
-   "forks": 813,
+   "forks": 818,
    "contrib": 15,
    "score": 95,
    "cat": "Agents",
@@ -347,8 +394,8 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 1989,
-   "d24": 1747,
+   "stars": 2021,
+   "d24": 1741,
    "est": false,
    "forks": 107,
    "contrib": null,
@@ -358,8 +405,8 @@
   },
   {
    "repo": "rinbayconra1977/mit-institute-free-ai-api",
-   "stars": 1227,
-   "d24": 813,
+   "stars": 1229,
+   "d24": 787,
    "est": false,
    "forks": 26,
    "contrib": null,
@@ -369,10 +416,10 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 1119,
-   "d24": 127,
+   "stars": 1121,
+   "d24": 124,
    "est": false,
-   "forks": 125,
+   "forks": 127,
    "contrib": null,
    "score": 87,
    "cat": "Vision",
@@ -380,10 +427,10 @@
   },
   {
    "repo": "NebuSec/ArtexPot",
-   "stars": 920,
-   "d24": 94,
+   "stars": 926,
+   "d24": 102,
    "est": false,
-   "forks": 266,
+   "forks": 267,
    "contrib": null,
    "score": 78,
    "cat": "Agents",
@@ -392,7 +439,7 @@
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
    "stars": 1271,
-   "d24": 40,
+   "d24": 39,
    "est": false,
    "forks": 261,
    "contrib": null,
@@ -403,7 +450,7 @@
   {
    "repo": "finiteloop/truss",
    "stars": 851,
-   "d24": 20,
+   "d24": 19,
    "est": false,
    "forks": 56,
    "contrib": null,
@@ -423,7 +470,7 @@
    "grow": 0,
    "score": 96,
    "cat": "Vision",
-   "likes": 5370
+   "likes": 5383
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -435,7 +482,7 @@
    "grow": 0,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 1890
+   "likes": 1898
   },
   {
    "name": "Ergo",
@@ -446,7 +493,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Coding",
-   "likes": 2409
+   "likes": 2410
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -458,7 +505,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 790
+   "likes": 795
   },
   {
    "name": "Unlimited-SVG",
@@ -469,7 +516,7 @@
    "grow": null,
    "score": 86,
    "cat": "Vision",
-   "likes": 2370
+   "likes": 2371
   },
   {
    "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -481,7 +528,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Agents",
-   "likes": 1307
+   "likes": 1309
   }
  ],
  "free": [
@@ -774,6 +821,13 @@
  },
  "headlines": [
   {
+   "t": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+   "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+   "at": "2026-12-06T08:00:50Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Economists studying AI's impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important",
    "url": "https://www.techmeme.com/261206/p4#a261206p4",
    "at": "2026-12-06T07:00:01.000Z",
@@ -806,6 +860,34 @@
    "url": "https://www.techmeme.com/261205/p13#a261205p13",
    "at": "2026-12-05T19:55:01.000Z",
    "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "at": "2026-12-05T19:49:32Z",
+   "src": "The Verge",
+   "kind": "News"
+  },
+  {
+   "t": "Anthropic, OpenAI Say Encryption Flaws No Immediate Threat",
+   "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+   "at": "2026-12-05T19:48:22Z",
+   "src": "Bitcoin Magazine",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI And Anthropic Confirm Their Models Found Weaknesses In The Internet's Encryption",
+   "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+   "at": "2026-12-05T19:44:38Z",
+   "src": "Engadget",
+   "kind": "News"
+  },
+  {
+   "t": "Anthropic, OpenAI fast-track AI safeguards to protect internet encryption from cyberattacks",
+   "url": "https://www.firstpost.com/tech/anthropic-openai-fast-track-ai-safeguards-to-protect-internet-encryption-from-cyberattacks-14064781.html",
+   "at": "2026-12-05T19:34:59Z",
+   "src": "Firstpost",
    "kind": "News"
   },
   {
@@ -849,41 +931,6 @@
    "at": "2026-12-05T18:48:13Z",
    "src": "Times Now",
    "kind": "News"
-  },
-  {
-   "t": "Anthropic, OpenAI Issue Joint Statement On Encryption Flaws; Here's What The \"Walkback\" Means For Bitcoin, Cyber Stocks, & Gold",
-   "url": "https://www.zerohedge.com/markets/anthropic-openai-issue-joint-statement-encryption-flaws-heres-what-walkback-means-bitcoin",
-   "at": "2026-12-05T18:45:00Z",
-   "src": "ZeroHedge",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI, Anthropic Speed up Efforts to Prevent Cryptography Attacks",
-   "url": "https://www.usnews.com/news/top-news/articles/2026-12-05/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks",
-   "at": "2026-12-05T18:44:00Z",
-   "src": "U.S. News & World Report",
-   "kind": "News"
-  },
-  {
-   "t": "AI firms fast-track security fixes against cyber attacks",
-   "url": "https://www.deccanherald.com/business/companies/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-4243683",
-   "at": "2026-12-05T18:39:12Z",
-   "src": "Deccan Herald",
-   "kind": "News"
-  },
-  {
-   "t": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC",
-   "url": "https://www.techmeme.com/261205/p12#a261205p12",
-   "at": "2026-12-05T17:35:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Why one AI investor fears human extinction 'within years' | BBC News",
-   "url": "https://www.youtube.com/watch?v=mj8bAWEsiHc",
-   "at": "2026-12-05T17:30:22Z",
-   "src": "BBC News",
-   "kind": "Video"
   }
  ],
  "discussions": [
@@ -892,8 +939,8 @@
    "t": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://news.ycombinator.com/item?id=50775641",
    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "up": 1060,
-   "com": 719,
+   "up": 1071,
+   "com": 721,
    "at": "2026-12-05T17:22:31.000Z"
   },
   {
@@ -901,8 +948,8 @@
    "t": "MAI Transcribe 2.5: The new frontier of speech recognition",
    "url": "https://news.ycombinator.com/item?id=50780836",
    "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-   "up": 163,
-   "com": 36,
+   "up": 173,
+   "com": 42,
    "at": "2026-12-06T04:03:56.000Z"
   },
   {
@@ -919,8 +966,8 @@
    "t": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
    "url": "https://news.ycombinator.com/item?id=50781297",
    "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "up": 54,
-   "com": 13,
+   "up": 73,
+   "com": 14,
    "at": "2026-12-06T05:37:18.000Z"
   },
   {
@@ -928,7 +975,7 @@
    "t": "Mistral Vibe: The coding agent for chonky codebases",
    "url": "https://news.ycombinator.com/item?id=50774578",
    "link": "https://mistral.ai/products/vibe/",
-   "up": 381,
+   "up": 385,
    "com": 131,
    "at": "2026-12-05T15:38:36.000Z"
   },
@@ -937,8 +984,8 @@
    "t": "The need for at least a third mobile OS option",
    "url": "https://news.ycombinator.com/item?id=50776982",
    "link": "https://blog.ovalerio.net/archives/3359",
-   "up": 223,
-   "com": 156,
+   "up": 231,
+   "com": 160,
    "at": "2026-12-05T19:30:07.000Z"
   }
  ]
