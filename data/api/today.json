@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-06T12:01:03.424Z"
+  "updated": "2026-12-06T12:31:04.120Z"
  },
  "pulse": {
   "trending": 82,
   "accelerating": 4,
   "newModels": 19,
-  "discussions": 58,
-  "stars": 4730
+  "discussions": 56,
+  "stars": 4733
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 96,
-   "grow": 75,
+   "grow": 78,
    "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
    "meta": [
-    "★ 1,349",
-    "+772 in 24h",
+    "★ 1,368",
+    "+776 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-04T15:01:52Z",
@@ -57,8 +57,8 @@
    "grow": null,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 10,630",
-    "~2,839 in 24h",
+    "★ 10,652",
+    "~2,829 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -90,13 +90,29 @@
    "grow": null,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 2,178",
-    "~479 in 24h",
+    "★ 2,198",
+    "~481 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
    "breakout": null,
    "url": "https://github.com/openai/mcpfs"
+  },
+  {
+   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+   "owner": "AtomicChat",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 90,
+   "grow": null,
+   "desc": "Model on Hugging Face · open source · ♥ 845",
+   "meta": [
+    "1.9M downloads",
+    "Released 2 days ago"
+   ],
+   "at": "2026-12-04T06:23:33.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   },
   {
    "name": "Ergo",
@@ -115,22 +131,6 @@
    "url": "https://huggingface.co/Amazon-FMR/Ergo"
   },
   {
-   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-   "owner": "AtomicChat",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 89,
-   "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 837",
-   "meta": [
-    "1.9M downloads",
-    "Released 2 days ago"
-   ],
-   "at": "2026-12-04T06:23:33.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
-  },
-  {
    "name": "uncensored-nsfw-ai-zh",
    "owner": "paipiange",
    "src": "gh",
@@ -140,7 +140,7 @@
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
     "★ 1,276",
-    "~255 in 24h",
+    "~254 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -156,8 +156,8 @@
    "grow": 5,
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "meta": [
-    "★ 1,134",
-    "+108 in 24h",
+    "★ 1,137",
+    "+110 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T19:40:17Z",
@@ -170,7 +170,7 @@
    "src": "hf",
    "cat": "Vision",
    "score": 86,
-   "grow": null,
+   "grow": 6,
    "desc": "Vision on Hugging Face · open source · ♥ 2.4K",
    "meta": [
     "25K downloads",
@@ -234,8 +234,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 2839,
-   "useLabel": "~2,839 stars/day",
+   "use": 2829,
+   "useLabel": "~2,829 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -251,8 +251,8 @@
    "name": "mcpfs",
    "url": "https://github.com/openai/mcpfs",
    "from": "GitHub",
-   "use": 479,
-   "useLabel": "~479 stars/day",
+   "use": 481,
+   "useLabel": "~481 stars/day",
    "usePct": 0.7142857142857143,
    "talk": [
     {
@@ -383,10 +383,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 10630,
-   "d24": 2839,
+   "stars": 10652,
+   "d24": 2829,
    "est": true,
-   "forks": 837,
+   "forks": 840,
    "contrib": 15,
    "score": 95,
    "cat": "Agents",
@@ -394,8 +394,8 @@
   },
   {
    "repo": "rinbayconra1977/mit-institute-free-ai-api",
-   "stars": 1349,
-   "d24": 772,
+   "stars": 1368,
+   "d24": 776,
    "est": false,
    "forks": 30,
    "contrib": null,
@@ -405,8 +405,8 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 2178,
-   "d24": 479,
+   "stars": 2198,
+   "d24": 481,
    "est": true,
    "forks": 116,
    "contrib": null,
@@ -417,7 +417,7 @@
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
    "stars": 1276,
-   "d24": 255,
+   "d24": 254,
    "est": true,
    "forks": 263,
    "contrib": null,
@@ -427,19 +427,19 @@
   },
   {
    "repo": "ibelick/skills",
-   "stars": 925,
-   "d24": 150,
+   "stars": 965,
+   "d24": 156,
    "est": true,
-   "forks": 34,
+   "forks": 37,
    "contrib": null,
-   "score": 73,
+   "score": 75,
    "cat": "Agents",
    "desc": "Making things with agents."
   },
   {
    "repo": "NebuSec/ArtexPot",
-   "stars": 948,
-   "d24": 110,
+   "stars": 951,
+   "d24": 111,
    "est": false,
    "forks": 275,
    "contrib": null,
@@ -449,8 +449,8 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 1134,
-   "d24": 108,
+   "stars": 1137,
+   "d24": 110,
    "est": false,
    "forks": 128,
    "contrib": null,
@@ -461,9 +461,9 @@
   {
    "repo": "finiteloop/truss",
    "stars": 853,
-   "d24": 17,
+   "d24": 16,
    "est": false,
-   "forks": 57,
+   "forks": 58,
    "contrib": null,
    "score": 71,
    "cat": "Agents",
@@ -481,7 +481,7 @@
    "grow": 62,
    "score": 96,
    "cat": "Vision",
-   "likes": 5499
+   "likes": 5512
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -493,7 +493,19 @@
    "grow": 52,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 1955
+   "likes": 1967
+  },
+  {
+   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+   "org": "AtomicChat",
+   "size": "35B",
+   "lic": "Open source",
+   "at": "2026-12-04T06:23:33.000Z",
+   "dl": 1876298,
+   "grow": null,
+   "score": 90,
+   "cat": "Infrastructure",
+   "likes": 845
   },
   {
    "name": "Ergo",
@@ -504,19 +516,7 @@
    "grow": 11,
    "score": 89,
    "cat": "Coding",
-   "likes": 2429
-  },
-  {
-   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-   "org": "AtomicChat",
-   "size": "35B",
-   "lic": "Open source",
-   "at": "2026-12-04T06:23:33.000Z",
-   "dl": 1876298,
-   "grow": null,
-   "score": 89,
-   "cat": "Infrastructure",
-   "likes": 837
+   "likes": 2433
   },
   {
    "name": "Unlimited-SVG",
@@ -524,10 +524,10 @@
    "lic": "Open source",
    "at": "2026-11-25T03:40:42.000Z",
    "dl": 25432,
-   "grow": null,
+   "grow": 6,
    "score": 86,
    "cat": "Vision",
-   "likes": 2395
+   "likes": 2397
   },
   {
    "name": "Inkling-2-Mini",
@@ -831,6 +831,13 @@
  },
  "headlines": [
   {
+   "t": "How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats",
+   "url": "https://www.techmeme.com/261206/p6#a261206p6",
+   "at": "2026-12-06T12:05:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "UK business secretary rejects calls for new law to regulate AI",
    "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
    "at": "2026-12-06T10:28:41Z",
@@ -934,13 +941,6 @@
    "at": "2026-12-05T22:01:06Z",
    "src": "Breitbart News Network",
    "kind": "News"
-  },
-  {
-   "t": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew",
-   "url": "https://www.techmeme.com/261205/p14#a261205p14",
-   "at": "2026-12-05T21:30:00.000Z",
-   "src": "Techmeme",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -949,8 +949,8 @@
    "t": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://news.ycombinator.com/item?id=50775641",
    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "up": 1128,
-   "com": 752,
+   "up": 1137,
+   "com": 754,
    "at": "2026-12-05T17:22:31.000Z"
   },
   {
@@ -958,8 +958,8 @@
    "t": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
    "url": "https://news.ycombinator.com/item?id=50781297",
    "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "up": 221,
-   "com": 43,
+   "up": 229,
+   "com": 46,
    "at": "2026-12-06T05:37:18.000Z"
   },
   {
@@ -967,8 +967,8 @@
    "t": "MAI Transcribe 2.5: The new frontier of speech recognition",
    "url": "https://news.ycombinator.com/item?id=50780836",
    "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-   "up": 254,
-   "com": 77,
+   "up": 265,
+   "com": 82,
    "at": "2026-12-06T04:03:56.000Z"
   },
   {
@@ -977,7 +977,7 @@
    "url": "https://news.ycombinator.com/item?id=50772977",
    "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
    "up": 609,
-   "com": 310,
+   "com": 311,
    "at": "2026-12-05T12:51:07.000Z"
   },
   {
@@ -985,7 +985,7 @@
    "t": "Mistral Vibe: The coding agent for chonky codebases",
    "url": "https://news.ycombinator.com/item?id=50774578",
    "link": "https://mistral.ai/products/vibe/",
-   "up": 431,
+   "up": 434,
    "com": 151,
    "at": "2026-12-05T15:38:36.000Z"
   },
@@ -994,8 +994,8 @@
    "t": "The need for at least a third mobile OS option",
    "url": "https://news.ycombinator.com/item?id=50776982",
    "link": "https://blog.ovalerio.net/archives/3359",
-   "up": 308,
-   "com": 247,
+   "up": 314,
+   "com": 258,
    "at": "2026-12-05T19:30:07.000Z"
   }
  ]
