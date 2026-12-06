@@ -545,7 +545,9 @@ body.filtering #how, body.filtering #nudge, body.filtering #tools, body.filterin
       <div class="tia-h">Today in AI <span>· 30-second read</span></div>
       <ul class="brief" id="brief"></ul>
       <form class="mini-signup nl-form" id="miniSignup" method="post" target="_blank" hidden>
-        <div class="nl-proof" hidden></div>
+        <div class="nl-proof">
+          <div id="site-visits"><b>999</b><span>site visits as of <time datetime="2026-12-06">Dec 6, 2026</time></span></div>
+        </div>
         <label for="miniEmail">The 5 biggest AI moves, in your inbox at 7am</label>
         <div class="mini-row">
           <input type="email" id="miniEmail" name="email" required placeholder="you@example.com" autocomplete="email">
@@ -882,10 +884,21 @@ function heat(score) {
 // Visitor counter (GoatCounter: free, no cookies). Set this to your GoatCounter code to start counting.
 const GOATCOUNTER = "upcurrent";
 if (GOATCOUNTER) {
+  const analyticsURL = `https://${GOATCOUNTER}.goatcounter.com`;
   const sc = document.createElement("script");
   sc.async = true; sc.src = "https://gc.zgo.at/count.js";
-  sc.dataset.goatcounter = `https://${GOATCOUNTER}.goatcounter.com/count`;
+  sc.dataset.goatcounter = `${analyticsURL}/count`;
   document.head.appendChild(sc);
+
+  fetch(`${analyticsURL}/counter/TOTAL.json`)
+    .then(response => response.ok ? response.json() : null)
+    .then(data => {
+      if (typeof data?.count !== "string" || !data.count.trim()) return;
+      const counter = document.getElementById("site-visits");
+      counter.querySelector("b").textContent = data.count;
+      counter.querySelector("span").textContent = "total site visits";
+    })
+    .catch(() => { /* Keep the dated count if GoatCounter is unavailable. */ });
 }
 // Suggests a fix for common email typos (gmial.com -> gmail.com) before the reader submits.
 function ucFix(v){var m=/^([^@\s]+)@([^@\s]+)$/.exec(v.trim());if(!m)return null;var d=m[2].toLowerCase(),fix={"gmial.com":"gmail.com","gmai.com":"gmail.com","gamil.com":"gmail.com","gmail.co":"gmail.com","gmail.con":"gmail.com","gnail.com":"gmail.com","gmal.com":"gmail.com","hotmial.com":"hotmail.com","hotmai.com":"hotmail.com","hotmail.co":"hotmail.com","outlok.com":"outlook.com","outloo.com":"outlook.com","yaho.com":"yahoo.com","yahooo.com":"yahoo.com","yahoo.co":"yahoo.com","icloud.co":"icloud.com","iclod.com":"icloud.com"}[d];return fix?m[1]+"@"+fix:null}
@@ -919,7 +932,10 @@ if (NEWSLETTER) {
     const cells = [[n.morning_email_subscribers, n.morning_email_subscribers === 1 ? "reader gets it every morning" : "readers get it every morning"]];
     if (w.emails_sent && w.people_who_opened) cells.push([w.people_who_opened, "opened it in the last 7 days"]);
     const html = cells.map(([v, l]) => `<div><b>${f(v)}</b><span>${l}</span></div>`).join("");
-    document.querySelectorAll(".nl-proof").forEach(el => { el.innerHTML = html; el.hidden = false; });
+    document.querySelectorAll(".nl-proof").forEach(el => {
+      el.insertAdjacentHTML("afterbegin", html);
+      el.hidden = false;
+    });
   }).catch(() => {});
 }
 // One-question reader poll. Answers are counted as GoatCounter events (no cookies, no personal data), once per browser.
