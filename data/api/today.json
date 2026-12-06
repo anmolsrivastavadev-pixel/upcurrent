@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-06T00:01:02.836Z"
+  "updated": "2026-12-06T00:29:55.652Z"
  },
  "pulse": {
-  "trending": 82,
+  "trending": 81,
   "accelerating": 3,
-  "newModels": 18,
-  "discussions": 54,
-  "stars": 6305
+  "newModels": 19,
+  "discussions": 55,
+  "stars": 5805
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 12,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 9,728",
-    "+2,262 in 24h",
+    "★ 9,754",
+    "+2,222 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 96,
-   "grow": 25,
+   "grow": 29,
    "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
    "meta": [
-    "★ 965",
-    "+780 in 24h",
+    "★ 990",
+    "+815 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-04T15:01:52Z",
@@ -87,33 +87,16 @@
    "src": "gh",
    "cat": "Agents",
    "score": 89,
-   "grow": 104,
+   "grow": 108,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 1,609",
-    "+2,189 in 24h",
+    "★ 1,638",
+    "+2,152 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
    "breakout": null,
    "url": "https://github.com/openai/mcpfs"
-  },
-  {
-   "name": "dictator-win",
-   "owner": "sarvarbekabdupattoyev",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 89,
-   "grow": null,
-   "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-   "meta": [
-    "★ 758",
-    "~301 in 24h",
-    "Created 3 days ago"
-   ],
-   "at": "2026-12-03T11:33:09Z",
-   "breakout": null,
-   "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
   },
   {
    "name": "Ergo",
@@ -140,8 +123,8 @@
    "grow": 1,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "meta": [
-    "★ 1,256",
-    "+35 in 24h",
+    "★ 1,257",
+    "+36 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T11:45:03Z",
@@ -153,12 +136,12 @@
    "owner": "seeARMS",
    "src": "gh",
    "cat": "Vision",
-   "score": 86,
-   "grow": 47,
+   "score": 87,
+   "grow": null,
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "meta": [
-    "★ 1,079",
-    "+415 in 24h",
+    "★ 1,082",
+    "~258 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-01T19:40:17Z",
@@ -180,6 +163,22 @@
    "at": "2026-11-25T03:40:42.000Z",
    "breakout": null,
    "url": "https://huggingface.co/baidu/Unlimited-SVG"
+  },
+  {
+   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+   "owner": "AtomicChat",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 86,
+   "grow": 0,
+   "desc": "Model on Hugging Face · open source · ♥ 707",
+   "meta": [
+    "473K downloads",
+    "Released 2 days ago"
+   ],
+   "at": "2026-12-04T06:23:33.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   }
  ],
  "breakouts": [],
@@ -188,8 +187,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 2262,
-   "useLabel": "+2,262 stars/day",
+   "use": 2222,
+   "useLabel": "+2,222 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -205,9 +204,9 @@
    "name": "mcpfs",
    "url": "https://github.com/openai/mcpfs",
    "from": "GitHub",
-   "use": 2189,
-   "useLabel": "+2,189 stars/day",
-   "usePct": 0.8571428571428571,
+   "use": 2152,
+   "useLabel": "+2,152 stars/day",
+   "usePct": 0.8333333333333334,
    "talk": [
     {
      "src": "Hacker News",
@@ -337,10 +336,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 9728,
-   "d24": 2262,
+   "stars": 9754,
+   "d24": 2222,
    "est": false,
-   "forks": 776,
+   "forks": 780,
    "contrib": 15,
    "score": 96,
    "cat": "Agents",
@@ -348,10 +347,10 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 1609,
-   "d24": 2189,
+   "stars": 1638,
+   "d24": 2152,
    "est": false,
-   "forks": 77,
+   "forks": 79,
    "contrib": null,
    "score": 89,
    "cat": "Agents",
@@ -359,8 +358,8 @@
   },
   {
    "repo": "rinbayconra1977/mit-institute-free-ai-api",
-   "stars": 965,
-   "d24": 780,
+   "stars": 990,
+   "d24": 815,
    "est": false,
    "forks": 24,
    "contrib": null,
@@ -370,29 +369,18 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 1079,
-   "d24": 415,
-   "est": false,
+   "stars": 1082,
+   "d24": 258,
+   "est": true,
    "forks": 119,
    "contrib": null,
-   "score": 86,
+   "score": 87,
    "cat": "Vision",
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
   },
   {
-   "repo": "sarvarbekabdupattoyev/dictator-win",
-   "stars": 758,
-   "d24": 301,
-   "est": true,
-   "forks": 5,
-   "contrib": null,
-   "score": 89,
-   "cat": "Agents",
-   "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules."
-  },
-  {
    "repo": "NebuSec/ArtexPot",
-   "stars": 889,
+   "stars": 890,
    "d24": 177,
    "est": true,
    "forks": 256,
@@ -404,18 +392,18 @@
   {
    "repo": "finiteloop/truss",
    "stars": 844,
-   "d24": 146,
+   "d24": 145,
    "est": true,
    "forks": 56,
    "contrib": null,
-   "score": 73,
+   "score": 74,
    "cat": "Agents",
    "desc": "Truss is a programming language designed for agent-written software"
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1256,
-   "d24": 35,
+   "stars": 1257,
+   "d24": 36,
    "est": false,
    "forks": 260,
    "contrib": null,
@@ -435,7 +423,7 @@
    "grow": null,
    "score": 96,
    "cat": "Vision",
-   "likes": 5182
+   "likes": 5191
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -447,7 +435,7 @@
    "grow": null,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 1812
+   "likes": 1815
   },
   {
    "name": "Ergo",
@@ -458,7 +446,7 @@
    "grow": null,
    "score": 89,
    "cat": "Coding",
-   "likes": 2362
+   "likes": 2365
   },
   {
    "name": "Unlimited-SVG",
@@ -469,7 +457,7 @@
    "grow": 4,
    "score": 86,
    "cat": "Vision",
-   "likes": 1935
+   "likes": 1940
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -481,7 +469,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 699
+   "likes": 707
   },
   {
    "name": "Inkling-2-Mini",
@@ -918,35 +906,35 @@
    "t": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://news.ycombinator.com/item?id=50775641",
    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "up": 822,
-   "com": 606,
+   "up": 844,
+   "com": 624,
    "at": "2026-12-05T17:22:31.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-   "url": "https://news.ycombinator.com/item?id=50777949",
-   "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-   "up": 124,
-   "com": 37,
-   "at": "2026-12-05T21:20:56.000Z"
   },
   {
    "src": "Hacker News",
    "t": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
    "url": "https://news.ycombinator.com/item?id=50772977",
    "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-   "up": 518,
-   "com": 264,
+   "up": 526,
+   "com": 269,
    "at": "2026-12-05T12:51:07.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "url": "https://news.ycombinator.com/item?id=50777949",
+   "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "up": 132,
+   "com": 39,
+   "at": "2026-12-05T21:20:56.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Mistral Vibe: The coding agent for chonky codebases",
    "url": "https://news.ycombinator.com/item?id=50774578",
    "link": "https://mistral.ai/products/vibe/",
-   "up": 300,
-   "com": 112,
+   "up": 306,
+   "com": 115,
    "at": "2026-12-05T15:38:36.000Z"
   },
   {
@@ -954,7 +942,7 @@
    "t": "My OpenAI Dot made a discovery without me asking",
    "url": "https://news.ycombinator.com/item?id=50768834",
    "link": "https://echo.ls/dots-cwc/",
-   "up": 794,
+   "up": 795,
    "com": 408,
    "at": "2026-12-05T00:32:42.000Z"
   },
@@ -963,8 +951,8 @@
    "t": "Cryptography rumors are getting more specific",
    "url": "https://news.ycombinator.com/item?id=50777765",
    "link": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-   "up": 67,
-   "com": 38,
+   "up": 90,
+   "com": 48,
    "at": "2026-12-05T20:59:58.000Z"
   }
  ]
