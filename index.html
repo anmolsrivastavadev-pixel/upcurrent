@@ -890,16 +890,25 @@ if (GOATCOUNTER) {
   sc.dataset.goatcounter = `${analyticsURL}/count`;
   document.head.appendChild(sc);
 
-  // Start before tracking began to retain the full history with a fresh cache entry.
-  fetch(`${analyticsURL}/counter/TOTAL.json?start=2026-01-01`)
-    .then(response => response.ok ? response.json() : null)
-    .then(data => {
-      if (typeof data?.count !== "string" || !data.count.trim()) return;
-      const counter = document.getElementById("site-visits");
-      counter.querySelector("b").textContent = data.count;
-      counter.querySelector("span").textContent = "total site visits";
-    })
-    .catch(() => { /* Keep the dated count if GoatCounter is unavailable. */ });
+  const visitRefreshMs = 15 * 60 * 1000;
+  const dayMs = 24 * 60 * 60 * 1000;
+  const refreshSiteVisits = () => {
+    // All visitors share one cache entry per 15-minute UTC window. The start
+    // dates all precede tracking and are reused only after the four-hour cache expires.
+    const slot = Math.floor((Date.now() % dayMs) / visitRefreshMs);
+    const start = new Date(Date.UTC(2025, 0, 1) + slot * dayMs).toISOString().slice(0, 10);
+    fetch(`${analyticsURL}/counter/TOTAL.json?start=${start}`)
+      .then(response => response.ok ? response.json() : null)
+      .then(data => {
+        if (typeof data?.count !== "string" || !data.count.trim()) return;
+        const counter = document.getElementById("site-visits");
+        counter.querySelector("b").textContent = data.count;
+        counter.querySelector("span").textContent = "total site visits";
+      })
+      .catch(() => { /* Keep the last displayed count if GoatCounter is unavailable. */ });
+  };
+  refreshSiteVisits();
+  setInterval(refreshSiteVisits, visitRefreshMs);
 }
 // Suggests a fix for common email typos (gmial.com -> gmail.com) before the reader submits.
 function ucFix(v){var m=/^([^@\s]+)@([^@\s]+)$/.exec(v.trim());if(!m)return null;var d=m[2].toLowerCase(),fix={"gmial.com":"gmail.com","gmai.com":"gmail.com","gamil.com":"gmail.com","gmail.co":"gmail.com","gmail.con":"gmail.com","gnail.com":"gmail.com","gmal.com":"gmail.com","hotmial.com":"hotmail.com","hotmai.com":"hotmail.com","hotmail.co":"hotmail.com","outlok.com":"outlook.com","outloo.com":"outlook.com","yaho.com":"yahoo.com","yahooo.com":"yahoo.com","yahoo.co":"yahoo.com","icloud.co":"icloud.com","iclod.com":"icloud.com"}[d];return fix?m[1]+"@"+fix:null}
