@@ -1,9 +1,18 @@
 // The LLM API pricing cluster: one funnel built around the /llm-api-pricing/ money page.
 //   Middle (comparing before buying): /llm-api-pricing/<lab>/, /cheapest/, /calculator/, and "X vs Y" pages.
 //   Top (learning): /llm-api/ guides on what an LLM API is, tokens, API keys, Python, caching and cutting costs.
-// Every number comes from data/api/llm-pricing.json (OpenRouter's live price list, refreshed every 30 minutes).
+// Comparison prices come from OpenRouter's live list. Direct rates below use the provider's own docs.
 // Provider facts below were checked by hand against each provider's own docs on CHECKED; re-check monthly.
 const CHECKED = "22 November 2026";
+const DEEPSEEK_CHECKED = "7 December 2026";
+const DEEPSEEK_PRICING = "https://api-docs.deepseek.com/quick_start/pricing/";
+const DEEPSEEK_HOURS = "Peak hours are 01:00 to 04:00 and 06:00 to 10:00 UTC, Monday to Friday, excluding Chinese public holidays. All other hours are off-peak.";
+const DEEPSEEK_DIRECT = [
+  ["deepseek-flash", "Off-peak", "$0.003", "$0.15", "$0.60"],
+  ["deepseek-flash", "Peak", "$0.006", "$0.30", "$1.20"],
+  ["deepseek-v4-pro", "Off-peak", "$0.022", "$0.66", "$1.98"],
+  ["deepseek-v4-pro", "Peak", "$0.044", "$1.32", "$3.96"]
+];
 
 module.exports = function pricingCluster(P, h) {
   const { page, esc, link, faq, faqHtml, breadcrumb, clip, asOf, chart, SITE } = h;
@@ -63,14 +72,13 @@ module.exports = function pricingCluster(P, h) {
         "Caching: implicit caching is on by default for Gemini 2.5 and newer, and Google passes the savings on automatically when a request hits the cache."
       ],
       qa: [["Is the Gemini API free?", "Partly. Google AI Studio has a free tier with lower rate limits; paid use is billed per token at the prices above. See the Gemini API free tier guide for the current limits."]] },
-    { slug: "deepseek", labs: ["deepseek"], brand: "DeepSeek", maker: "DeepSeek", official: "https://api-docs.deepseek.com/quick_start/pricing", key: "https://platform.deepseek.com/api_keys",
+    { slug: "deepseek", labs: ["deepseek"], brand: "DeepSeek", maker: "DeepSeek", official: DEEPSEEK_PRICING,
+      directRates: DEEPSEEK_DIRECT, key: "https://platform.deepseek.com/api_keys",
       facts: [
-        "Peak and off-peak: buying direct from DeepSeek, off-peak prices are half the peak prices. Peak hours are 01:00 to 04:00 and 06:00 to 10:00 UTC, Monday to Friday (UK time in winter; add an hour in summer). Weekends are off-peak all day.",
-        "Direct prices for deepseek-flash: $0.15 per million input tokens off-peak ($0.30 peak), $0.60 per million output off-peak ($1.20 peak), and $0.003 for cached input off-peak.",
-        "Direct prices for deepseek-v4-pro: $0.66 input and $1.98 output off-peak, $1.32 and $3.96 at peak.",
+        `Off-peak rates are half the peak rates when buying directly from DeepSeek. ${DEEPSEEK_HOURS}`,
         "The API works with the OpenAI and Anthropic SDKs: base URL https://api.deepseek.com (or /anthropic)."
       ],
-      qa: [["When is DeepSeek API cheapest?", "Off-peak, when direct prices are half. Peak hours are 01:00 to 04:00 and 06:00 to 10:00 UTC on weekdays; every other hour, and all weekend, is off-peak."]] },
+      qa: [["When is DeepSeek API cheapest?", `Off-peak, when direct prices are half. ${DEEPSEEK_HOURS}`]] },
     { slug: "grok", labs: ["x-ai"], brand: "Grok", maker: "SpaceXSI (formerly xAI)", official: "https://docs.x.ai/developers/pricing", key: "https://console.x.ai",
       facts: [
         "Credits first: you sign up at console.x.ai and load credits before the API will answer.",
@@ -97,23 +105,34 @@ module.exports = function pricingCluster(P, h) {
     const newest = ms[0];
     const batched = ms.filter(batchOf).slice(0, 6);
     const cachedOnes = top.filter(m => m.cached != null && m.in > 0);
-    const lede = `${L.brand} API pricing: ${newest.name.replace(/^[^:]+:\s*/, "")} costs ${usd(newest.in)} per million input tokens and ${usd(newest.out)} per million output tokens. Here is every current ${L.maker} model's price, what typical jobs cost, and how to pay less.`;
+    const lede = L.directRates
+      ? "Compare DeepSeek’s official peak and off-peak rates for Flash and V4 Pro, plus OpenRouter prices and typical job costs."
+      : `${L.brand} API pricing: ${newest.name.replace(/^[^:]+:\s*/, "")} costs ${usd(newest.in)} per million input tokens and ${usd(newest.out)} per million output tokens. Here is every current ${L.maker} model's price, what typical jobs cost, and how to pay less.`;
     const chartFig = chart(`llm-api-pricing/${L.slug}/${L.slug}-api-cost-1000-replies.svg`, `${L.slug}-api-cost-1000-replies.svg`,
       { title: `${L.brand} API: cost of 1,000 support replies`, sub: `2,000 tokens in, 400 out each · OpenRouter prices, ${mon}`, horizontal: true,
         rows: [...ms.slice(0, 8)].sort((a, b) => cost(b, 2e6, 4e5) - cost(a, 2e6, 4e5)).map(m => [short(m), cost(m, 2e6, 4e5), money(cost(m, 2e6, 4e5))]) },
       `Bar chart: cost of 1,000 support replies on ${L.brand} models. ${ms.slice(0, 8).map(m => `${short(m)} ${money(cost(m, 2e6, 4e5))}`).join(", ")}.`,
       `What 1,000 replies (2,000 tokens in and 400 out each) cost on ${ms.slice(0, 8).length} recent ${L.brand} models.`);
+    const priceContext = L.directRates ? " on OpenRouter" : "";
     const qa = [
-      [`How much does the ${L.brand} API cost?`, `It depends on the model. Right now ${short(newest)} costs ${usd(newest.in)} per million input tokens and ${usd(newest.out)} per million output tokens. The cheapest ${L.brand} model, ${short(cheapest)}, costs ${usd(cheapest.in)} in and ${usd(cheapest.out)} out.`],
-      [`How much does the ${L.brand} API cost per token?`, `Divide the per-million price by a million. ${short(newest)} costs $${(newest.in / 1e6).toPrecision(2)} per input token and $${(newest.out / 1e6).toPrecision(2)} per output token. A token is about three quarters of an English word.`],
-      [`What is the cheapest ${L.brand} model?`, `${short(cheapest)}, at ${usd(cheapest.in)} per million input tokens and ${usd(cheapest.out)} per million output tokens, with a ${ctxS(cheapest.ctx)}-token context window.`],
-      [`How much does a typical ${L.brand} API request cost?`, `A chatbot reply of about 1,500 tokens in and 400 out costs ${money(cost(newest, 1500, 400))} on ${short(newest)} and ${money(cost(cheapest, 1500, 400))} on ${short(cheapest)}.`],
+      [`How much does the ${L.brand} API cost${priceContext}?`, `It depends on the model. Right now ${short(newest)} costs ${usd(newest.in)} per million input tokens and ${usd(newest.out)} per million output tokens. The cheapest ${L.brand} model, ${short(cheapest)}, costs ${usd(cheapest.in)} in and ${usd(cheapest.out)} out.`],
+      [`How much does the ${L.brand} API cost per token${priceContext}?`, `Divide the per-million price by a million. ${short(newest)} costs $${(newest.in / 1e6).toPrecision(2)} per input token and $${(newest.out / 1e6).toPrecision(2)} per output token. A token is about three quarters of an English word.`],
+      [`What is the cheapest ${L.brand} model${priceContext}?`, `${short(cheapest)}, at ${usd(cheapest.in)} per million input tokens and ${usd(cheapest.out)} per million output tokens, with a ${ctxS(cheapest.ctx)}-token context window.`],
+      [`How much does a typical ${L.brand} API request cost${priceContext}?`, `A chatbot reply of about 1,500 tokens in and 400 out costs ${money(cost(newest, 1500, 400))} on ${short(newest)} and ${money(cost(cheapest, 1500, 400))} on ${short(cheapest)}.`],
       ...L.qa
     ];
-    const body = `<section><div class="eyebrow">LLM API pricing · ${esc(L.brand)}</div><h1>${esc(L.brand)} API pricing</h1><p class="lede">${esc(lede)}</p>${asof}${labNav(L.slug)}</section>
-<section id="newest"><h2>Newest ${esc(L.brand)} models and prices</h2>${table(top)}<p>Highest price: ${esc(short(priciest))} at ${usd(priciest.in)} in and ${usd(priciest.out)} out. Biggest context window: ${esc(short(biggest))} with ${ctxS(biggest.ctx)} tokens. Output tokens cost more than input on almost every model, so long answers matter more than long prompts.</p></section>
-<section id="jobs"><h2>What typical jobs cost on ${esc(L.brand)}</h2><p>Per-million prices are hard to picture, so here is the same work priced on the newest models. Change the numbers in the <a href="../calculator/">LLM API cost calculator</a>.</p>${jobTable(top)}${chartFig}</section>
-${L.facts.length ? `<section id="direct"><h2>${esc(L.maker)} pricing rules worth knowing</h2><ul class="rows">${L.facts.map(f => `<li><span class="m">${esc(f)}</span></li>`).join("")}</ul><p class="asof">Checked against ${L.official ? `<a href="${L.official}" rel="noopener">${esc(L.maker)}'s pricing docs</a>` : "the provider's docs"} on ${CHECKED}.${L.free ? ` Free use is covered in the <a href="${L.free}">${esc(L.brand)} free tier guide</a>.` : ""}</p></section>` : ""}
+    const directTable = L.directRates ? `<section id="direct">
+<h2>Direct DeepSeek API rates</h2>
+<p>Prices in US dollars per 1 million tokens when billed by DeepSeek.</p>
+<div class="tablewrap"><table><thead><tr><th scope="col">API model</th><th scope="col">Rate</th><th scope="col">Cached input</th><th scope="col">Uncached input</th><th scope="col">Output</th></tr></thead>
+<tbody>${L.directRates.map(([id, rate, cached, input, output]) => `<tr><th scope="row"><code>${esc(id)}</code></th><td>${esc(rate)}</td><td class="num">${cached}</td><td class="num">${input}</td><td class="num">${output}</td></tr>`).join("")}</tbody></table></div>
+<p>${esc(L.facts[0])}</p><p>${esc(L.facts[1])}</p>
+<p class="asof">Checked on ${DEEPSEEK_CHECKED} against <a href="${L.official}" rel="noopener">DeepSeek’s official pricing</a>.</p></section>` : "";
+    const body = `<section><div class="eyebrow">LLM API pricing · ${esc(L.brand)}</div><h1>${esc(L.brand)} API pricing</h1><p class="lede">${esc(lede)}</p>${L.directRates ? "" : asof}${labNav(L.slug)}</section>
+${directTable}
+<section id="newest"><h2>${L.directRates ? "DeepSeek model prices on OpenRouter" : `Newest ${esc(L.brand)} models and prices`}</h2>${L.directRates ? asof : ""}${table(top)}<p>Highest price: ${esc(short(priciest))} at ${usd(priciest.in)} in and ${usd(priciest.out)} out. Biggest context window: ${esc(short(biggest))} with ${ctxS(biggest.ctx)} tokens. Output tokens cost more than input on almost every model, so long answers matter more than long prompts.</p></section>
+<section id="jobs"><h2>What typical jobs cost on ${esc(L.brand)}${priceContext}</h2><p>Per-million prices are hard to picture, so here is the same work priced on the newest models. Change the numbers in the <a href="../calculator/">LLM API cost calculator</a>.</p>${jobTable(top)}${chartFig}</section>
+${L.facts.length && !L.directRates ? `<section id="direct"><h2>${esc(L.maker)} pricing rules worth knowing</h2><ul class="rows">${L.facts.map(f => `<li><span class="m">${esc(f)}</span></li>`).join("")}</ul><p class="asof">Checked against ${L.official ? `<a href="${L.official}" rel="noopener">${esc(L.maker)}'s pricing docs</a>` : "the provider's docs"} on ${CHECKED}.${L.free ? ` Free use is covered in the <a href="${L.free}">${esc(L.brand)} free tier guide</a>.` : ""}</p></section>` : ""}
 ${batched.length ? `<section id="batch"><h2>${esc(L.brand)} batch prices</h2><p>If an answer can wait, the batch version of a model costs less. These are the batch prices OpenRouter lists today.</p><div class="tablewrap"><table><thead><tr><th>Model</th><th>Normal in / out</th><th>Batch in / out</th><th>Saving on output</th></tr></thead><tbody>${batched.map(m => { const b = batchOf(m); return `<tr><th scope="row">${esc(short(m))}</th><td class="num">${usd(m.in)} / ${usd(m.out)}</td><td class="num">${usd(b.in)} / ${usd(b.out)}</td><td class="num">${m.out ? Math.round((1 - b.out / m.out) * 100) + "%" : "—"}</td></tr>`; }).join("")}</tbody></table></div></section>` : ""}
 ${cachedOnes.length ? `<section id="caching"><h2>Cached input on ${esc(L.brand)}</h2><p>When you send the same long prompt again (a system prompt, a document, a codebase), the repeated part can be read from a cache at a much lower price. ${cachedOnes.map(m => `${esc(short(m))}: ${usd(m.cached)} cached against ${usd(m.in)} normal, ${Math.round((1 - m.cached / m.in) * 100)}% off`).join("; ")}. How it works: <a href="../../llm-api/prompt-caching/">prompt caching explained</a>.</p></section>` : ""}
 <section id="all"><h2>Every current ${esc(L.brand)} model</h2><p>${ms.length} ${esc(L.brand)} models are on OpenRouter's list today${ms.length > 20 ? "; these are the 20 newest" : ""}, newest first.</p>${table(recent)}</section>
@@ -378,7 +397,7 @@ print(response.output_text)`)}<p>OpenRouter uses <code>https://openrouter.ai/api
 <section id="cache"><h2>3. Cache the parts you repeat</h2><p>Put your fixed instructions and documents at the start of every prompt so they can be cached; reads cost about 10% of the normal price. See <a href="../prompt-caching/">prompt caching explained</a> for the rules and a worked example.</p></section>
 <section id="output"><h2>4. Cap and shorten the output</h2><p>Output costs ${(() => { const r = flag.map(([, m]) => m.out / m.in).filter(Boolean); return `${Math.min(...r).toFixed(0)} to ${Math.max(...r).toFixed(0)}`; })()} times more than input on the big labs' newest models. Ask for short answers, set <code>max_tokens</code> (or <code>max_output_tokens</code>), and remember reasoning models bill their hidden thinking as output.</p></section>
 <section id="prompt"><h2>5. Send fewer input tokens</h2><p>Trim old chat history, summarise long threads, and send only the parts of a document that matter. Count before you send: OpenAI's input-token counting endpoint is free.</p></section>
-<section id="offpeak"><h2>6. Use off-peak hours where they exist</h2><p>DeepSeek charges half price off-peak when you buy direct. Peak hours are 01:00 to 04:00 and 06:00 to 10:00 UTC on weekdays; everything else, including weekends, is off-peak.</p></section>
+<section id="offpeak"><h2>6. Use off-peak hours where they exist</h2><p>DeepSeek charges half price off-peak when you buy direct. ${DEEPSEEK_HOURS} See the <a href="../../llm-api-pricing/deepseek/#direct">official DeepSeek rates for both models</a>, checked ${DEEPSEEK_CHECKED}.</p></section>
 <section id="free"><h2>7. Use free tiers for testing</h2><p>Build and test on free models, then switch to paid for production. The <a href="../../free-ai-models/api/">free LLM API guide</a> lists what's free today, with limits.</p></section>
 <section id="shop"><h2>8. Compare prices regularly</h2><p>New models often launch cheaper than the ones they replace. The <a href="../../llm-api-pricing/cheapest/">cheapest LLM API list</a> updates every 30 minutes; right now the cheapest is ${esc(cheapAny.name)} at ${usd(cheapAny.in)} in and ${usd(cheapAny.out)} out per million tokens.</p><p class="asof">Provider rules checked ${CHECKED}; prices from OpenRouter, ${esc(when)}.</p></section>`,
       qa: [["What is the easiest way to cut LLM API costs?", "Switch the requests that don't need the top model to a smaller one. Within one lab, the newest and cheapest models can differ in price by 10 times or more."],
