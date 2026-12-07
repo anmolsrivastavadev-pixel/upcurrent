@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-07T02:30:48.306Z"
+  "updated": "2026-12-07T03:01:02.359Z"
  },
  "pulse": {
   "trending": 82,
   "accelerating": 2,
   "newModels": 22,
-  "discussions": 37,
-  "stars": 5173
+  "discussions": 36,
+  "stars": 5093
  },
  "rising": [
   {
@@ -24,9 +24,9 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 824",
-    "~928 in 24h",
-    "Created 21h ago"
+    "★ 867",
+    "~954 in 24h",
+    "Created 22h ago"
    ],
    "at": "2026-12-06T05:12:35Z",
    "breakout": null,
@@ -41,8 +41,8 @@
    "grow": 9,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 11,352",
-    "+1,277 in 24h",
+    "★ 11,393",
+    "+1,296 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -90,8 +90,8 @@
    "grow": 21,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 2,592",
-    "+683 in 24h",
+    "★ 2,598",
+    "+671 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -107,8 +107,8 @@
    "grow": null,
    "desc": "An Agent Skill for making pixel art games and animations",
    "meta": [
-    "★ 863",
-    "~281 in 24h",
+    "★ 898",
+    "~291 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-04T00:52:37Z",
@@ -154,7 +154,7 @@
    "cat": "Infrastructure",
    "score": 89,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 556",
+   "desc": "Model on Hugging Face · open source · ♥ 565",
    "meta": [
     "0 downloads",
     "Released yesterday"
@@ -169,7 +169,7 @@
    "src": "hf",
    "cat": "Vision",
    "score": 86,
-   "grow": 6,
+   "grow": null,
    "desc": "Vision on Hugging Face · open source · ♥ 2.5K",
    "meta": [
     "25K downloads",
@@ -181,29 +181,6 @@
   }
  ],
  "breakouts": [
-  {
-   "key": "qwen 4",
-   "label": "Qwen 4",
-   "n": 3,
-   "sources": [
-    {
-     "src": "YouTube",
-     "t": "Qwen 4 35B vs Claude Opus: Free Local AI Tested",
-     "url": "https://www.youtube.com/watch?v=fLcLeMZ1g10"
-    },
-    {
-     "src": "Product Hunt",
-     "t": "Qwen4-35B-A3B",
-     "url": "https://www.producthunt.com/products/qwen3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
-    },
-    {
-     "src": "GitHub",
-     "t": "alesha-pro/llm.asm",
-     "url": "https://github.com/alesha-pro/llm.asm"
-    }
-   ],
-   "since": "2026-12-04T19:30:56.847Z"
-  },
   {
    "key": "qwen4-35b-a3b",
    "label": "Qwen4-35B-A3B",
@@ -233,8 +210,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 1277,
-   "useLabel": "+1,277 stars/day",
+   "use": 1296,
+   "useLabel": "+1,296 stars/day",
    "usePct": 0.875,
    "talk": [
     {
@@ -250,8 +227,8 @@
    "name": "skills",
    "url": "https://github.com/ibelick/skills",
    "from": "GitHub",
-   "use": 1554,
-   "useLabel": "+1,554 stars/day",
+   "use": 1536,
+   "useLabel": "+1,536 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -365,8 +342,8 @@
  "github": [
   {
    "repo": "ibelick/skills",
-   "stars": 1833,
-   "d24": 1554,
+   "stars": 1854,
+   "d24": 1536,
    "est": false,
    "forks": 71,
    "contrib": null,
@@ -376,10 +353,10 @@
   },
   {
    "repo": "wrong-nebula/forma",
-   "stars": 11352,
-   "d24": 1277,
+   "stars": 11393,
+   "d24": 1296,
    "est": false,
-   "forks": 917,
+   "forks": 923,
    "contrib": 25,
    "score": 95,
    "cat": "Agents",
@@ -387,10 +364,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 824,
-   "d24": 928,
+   "stars": 867,
+   "d24": 954,
    "est": true,
-   "forks": 78,
+   "forks": 86,
    "contrib": null,
    "score": 97,
    "cat": "Agents",
@@ -398,8 +375,8 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 2592,
-   "d24": 683,
+   "stars": 2598,
+   "d24": 671,
    "est": false,
    "forks": 141,
    "contrib": null,
@@ -409,30 +386,19 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 863,
-   "d24": 281,
+   "stars": 898,
+   "d24": 291,
    "est": true,
-   "forks": 80,
+   "forks": 85,
    "contrib": null,
    "score": 90,
    "cat": "Agents",
    "desc": "An Agent Skill for making pixel art games and animations"
   },
   {
-   "repo": "seeARMS/keystone",
-   "stars": 1204,
-   "d24": 228,
-   "est": true,
-   "forks": 137,
-   "contrib": null,
-   "score": 84,
-   "cat": "Vision",
-   "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
-  },
-  {
    "repo": "NebuSec/ArtexPot",
-   "stars": 1063,
-   "d24": 185,
+   "stars": 1073,
+   "d24": 199,
    "est": false,
    "forks": 305,
    "contrib": null,
@@ -441,9 +407,20 @@
    "desc": "Honeypots that hack the hacking agent back"
   },
   {
+   "repo": "seeARMS/keystone",
+   "stars": 1210,
+   "d24": 111,
+   "est": false,
+   "forks": 137,
+   "contrib": null,
+   "score": 84,
+   "cat": "Vision",
+   "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
+  },
+  {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
    "stars": 1292,
-   "d24": 27,
+   "d24": 26,
    "est": false,
    "forks": 264,
    "contrib": null,
@@ -454,7 +431,7 @@
   {
    "repo": "finiteloop/truss",
    "stars": 859,
-   "d24": 10,
+   "d24": 9,
    "est": false,
    "forks": 59,
    "contrib": null,
@@ -474,7 +451,7 @@
    "grow": 0,
    "score": 95,
    "cat": "Vision",
-   "likes": 5891
+   "likes": 5902
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -486,7 +463,7 @@
    "grow": 0,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 2143
+   "likes": 2148
   },
   {
    "name": "Ergo",
@@ -497,7 +474,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Coding",
-   "likes": 2494
+   "likes": 2495
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -509,7 +486,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 1101
+   "likes": 1107
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -521,7 +498,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 556
+   "likes": 565
   },
   {
    "name": "Unlimited-SVG",
@@ -529,10 +506,10 @@
    "lic": "Open source",
    "at": "2026-11-25T03:40:42.000Z",
    "dl": 25432,
-   "grow": 6,
+   "grow": null,
    "score": 86,
    "cat": "Vision",
-   "likes": 2497
+   "likes": 2498
   }
  ],
  "free": [
@@ -860,13 +837,6 @@
    "kind": "News"
   },
   {
-   "t": "A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech",
-   "url": "https://www.techmeme.com/261206/p11#a261206p11",
-   "at": "2026-12-06T19:35:36.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases",
    "url": "https://www.techmeme.com/261206/p10#a261206p10",
    "at": "2026-12-06T18:35:22.000Z",
@@ -892,6 +862,13 @@
    "url": "https://www.techmeme.com/261206/p7#a261206p7",
    "at": "2026-12-06T16:20:16.000Z",
    "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Quantum Stocks Hit by OpenAI Rumor: What’s Next for IONQ, RGTI, and QBTS?",
+   "url": "https://markets.businessinsider.com/news/stocks/quantum-stocks-hit-by-openai-rumor-what-s-next-for-ionq-rgti-and-qbts-1036827241",
+   "at": "2026-12-06T14:37:47Z",
+   "src": "Markets Insider",
    "kind": "News"
   },
   {
@@ -943,8 +920,8 @@
    "t": "Making open-source models reliable research assistants for mathematicians",
    "url": "https://news.ycombinator.com/item?id=50784883",
    "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "up": 794,
-   "com": 290,
+   "up": 803,
+   "com": 295,
    "at": "2026-12-06T16:04:41.000Z"
   },
   {
@@ -952,8 +929,8 @@
    "t": "LLM UI smells and how to avoid them",
    "url": "https://news.ycombinator.com/item?id=50783703",
    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "up": 764,
-   "com": 283,
+   "up": 783,
+   "com": 284,
    "at": "2026-12-06T13:36:11.000Z"
   },
   {
@@ -961,8 +938,8 @@
    "t": "Claude now burns your own tokens preparing bug reports for Anthropic",
    "url": "https://news.ycombinator.com/item?id=50788769",
    "link": "https://twitter.com/game00dev/status/2129709935953076495",
-   "up": 155,
-   "com": 39,
+   "up": 178,
+   "com": 42,
    "at": "2026-12-06T22:53:09.000Z"
   },
   {
@@ -971,7 +948,7 @@
    "url": "https://news.ycombinator.com/item?id=50789257",
    "link": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
    "up": 95,
-   "com": 146,
+   "com": 150,
    "at": "2026-12-07T00:02:37.000Z"
   },
   {
@@ -979,8 +956,8 @@
    "t": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
    "url": "https://news.ycombinator.com/item?id=50788570",
    "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-   "up": 125,
-   "com": 50,
+   "up": 136,
+   "com": 52,
    "at": "2026-12-06T22:32:45.000Z"
   },
   {
@@ -989,7 +966,7 @@
    "url": "https://news.ycombinator.com/item?id=50784182",
    "link": "https://twitter.com/ns123abc/status/2128911006709457268",
    "up": 340,
-   "com": 193,
+   "com": 194,
    "at": "2026-12-06T14:46:23.000Z"
   }
  ]
