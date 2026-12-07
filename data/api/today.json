@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-07T13:30:55.849Z"
+  "updated": "2026-12-07T14:01:06.811Z"
  },
  "pulse": {
   "trending": 81,
-  "accelerating": 1,
+  "accelerating": 4,
   "newModels": 23,
-  "discussions": 39,
-  "stars": 5999
+  "discussions": 37,
+  "stars": 6570
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 97,
-   "grow": 120,
+   "grow": 125,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 1,737",
-    "+1,975 in 24h",
+    "★ 1,776",
+    "+1,970 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -41,7 +41,7 @@
    "grow": null,
    "desc": "Vision on Hugging Face · open source · ♥ 6.2K",
    "meta": [
-    "103K downloads",
+    "133K downloads",
     "Released 4 days ago"
    ],
    "at": "2026-12-03T02:45:46.000Z",
@@ -49,21 +49,21 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
-   "name": "forma",
+   "name": "sculta",
    "owner": "wrong-nebula",
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 6,
+   "grow": null,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 12,229",
-    "+1,943 in 24h",
+    "★ 12,259",
+    "~2,539 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
    "breakout": null,
-   "url": "https://github.com/wrong-nebula/forma"
+   "url": "https://github.com/wrong-nebula/sculta"
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -74,7 +74,7 @@
    "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 2.3K",
    "meta": [
-    "11M downloads",
+    "14M downloads",
     "Released 4 days ago"
    ],
    "at": "2026-12-03T04:11:31.000Z",
@@ -90,8 +90,8 @@
    "grow": 5,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 2,829",
-    "+532 in 24h",
+    "★ 2,835",
+    "+513 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -104,10 +104,10 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 90,
-   "grow": 0,
+   "grow": 81,
    "desc": "Model on Hugging Face · open source · ♥ 1.3K",
    "meta": [
-    "1.9M downloads",
+    "3.4M downloads",
     "Released 3 days ago"
    ],
    "at": "2026-12-04T06:23:33.000Z",
@@ -121,9 +121,9 @@
    "cat": "Infrastructure",
    "score": 90,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 727",
+   "desc": "Model on Hugging Face · open source · ♥ 731",
    "meta": [
-    "0 downloads",
+    "491K downloads",
     "Released 2 days ago"
    ],
    "at": "2026-12-05T18:27:15.000Z",
@@ -136,11 +136,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 89,
-   "grow": 63,
+   "grow": 65,
    "desc": "An Agent Skill for making pixel art games and animations",
    "meta": [
-    "★ 1,294",
-    "+889 in 24h",
+    "★ 1,307",
+    "+880 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-04T00:52:37Z",
@@ -153,10 +153,10 @@
    "src": "hf",
    "cat": "Coding",
    "score": 89,
-   "grow": 0,
+   "grow": 21,
    "desc": "Model on Hugging Face · open weights · ♥ 2.6K",
    "meta": [
-    "23K downloads",
+    "27K downloads",
     "Released 14 days ago"
    ],
    "at": "2026-11-23T19:59:25.000Z",
@@ -172,7 +172,7 @@
    "grow": null,
    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
    "meta": [
-    "★ 825",
+    "★ 828",
     "~254 in 24h",
     "Created 3 days ago"
    ],
@@ -182,6 +182,29 @@
   }
  ],
  "breakouts": [
+  {
+   "key": "gemini 4",
+   "label": "Gemini 4",
+   "n": 3,
+   "sources": [
+    {
+     "src": "9to5google.com",
+     "t": "Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats",
+     "url": "https://9to5google.com/2026/12/06/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-new-security-threats/"
+    },
+    {
+     "src": "YouTube",
+     "t": "Gemini 4 Cobalt & Gluon, Claude Sonnet 5.6 Next Week, Anthropic Model 5 & Grok 4.8! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=n4yMBKCmlfU"
+    },
+    {
+     "src": "Product Hunt",
+     "t": "Gemini 4 Live & Live Translate",
+     "url": "https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+    }
+   ],
+   "since": "2026-10-01T18:14:41.538Z"
+  },
   {
    "key": "qwen4-35b-a3b",
    "label": "Qwen4-35B-A3B",
@@ -208,45 +231,33 @@
  ],
  "hype": [
   {
-   "name": "forma",
-   "url": "https://github.com/wrong-nebula/forma",
-   "from": "GitHub",
-   "use": 1943,
-   "useLabel": "+1,943 stars/day",
-   "usePct": 0.8571428571428571,
+   "name": "Gemini 4",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
    "talk": [
     {
-     "src": "Mastodon",
-     "t": "«El pago por las obras contenidas en los actuales conjuntos de datos NO es la solución, ya que sería una forma de respaldar este hecho delictivo y de que est…",
-     "url": "https://mastodon.social/@arteesetica/117737256973861088"
-    }
-   ],
-   "buzz": 1,
-   "verdict": "The hype matches real use"
-  },
-  {
-   "name": "mirage",
-   "url": "https://huggingface.co/Cactus-Compute/mirage",
-   "from": "Hugging Face",
-   "use": 112429,
-   "useLabel": "112K downloads",
-   "usePct": 0.65625,
-   "talk": [
+     "src": "9to5google.com",
+     "t": "Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats",
+     "url": "https://9to5google.com/2026/12/06/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-new-security-threats/"
+    },
     {
-     "src": "Hacker News",
-     "t": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
-     "url": "https://news.ycombinator.com/item?id=50785139"
+     "src": "YouTube",
+     "t": "Gemini 4 Cobalt & Gluon, Claude Sonnet 5.6 Next Week, Anthropic Model 5 & Grok 4.8! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=n4yMBKCmlfU"
     }
    ],
-   "buzz": 1,
-   "verdict": "The hype matches real use"
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "Game-Anything",
-   "url": "https://github.com/HKUDS/Game-Anything",
+   "name": "sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
    "from": "GitHub",
-   "use": 1975,
-   "useLabel": "+1,975 stars/day",
+   "use": 2539,
+   "useLabel": "~2,539 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -256,8 +267,8 @@
    "name": "Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "from": "Hugging Face",
-   "use": 11246009,
-   "useLabel": "11M downloads",
+   "use": 14430809,
+   "useLabel": "14M downloads",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -267,8 +278,8 @@
    "name": "Inkling-2-Mini-GGUF",
    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
    "from": "Hugging Face",
-   "use": 6073224,
-   "useLabel": "6.1M downloads",
+   "use": 6321964,
+   "useLabel": "6.3M downloads",
    "usePct": 0.96875,
    "talk": [],
    "buzz": 0,
@@ -276,6 +287,36 @@
   }
  ],
  "receipts": [
+  {
+   "name": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+   "url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+   "kind": "downloads",
+   "first": "2026-12-05T02:30:49.127Z",
+   "firstV": 294,
+   "m": 100000,
+   "at": "2026-12-07T14:01:06.811Z",
+   "lead": 59.504912222222224
+  },
+  {
+   "name": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+   "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+   "kind": "downloads",
+   "first": "2026-12-05T23:30:48.982Z",
+   "firstV": 173664,
+   "m": 1000000,
+   "at": "2026-12-07T14:01:06.811Z",
+   "lead": 38.5049525
+  },
+  {
+   "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "kind": "downloads",
+   "first": "2026-12-06T10:30:52.030Z",
+   "firstV": 0,
+   "m": 100000,
+   "at": "2026-12-07T14:01:06.811Z",
+   "lead": 27.504105833333334
+  },
   {
    "name": "ZiChuanLan/freebie-radar",
    "url": "https://github.com/ZiChuanLan/freebie-radar",
@@ -325,55 +366,14 @@
    "m": 1000,
    "at": "2026-12-06T14:01:01.415Z",
    "lead": 9.501927777777778
-  },
-  {
-   "name": "kandinskylab/Kandinsky-ImageSR-2.0",
-   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-   "kind": "downloads",
-   "first": "2026-11-26T14:01:04.385Z",
-   "firstV": 4,
-   "m": 10000,
-   "at": "2026-12-06T10:30:52.030Z",
-   "lead": 236.49656805555554
-  },
-  {
-   "name": "openbmb/MiniCPM5-15B-A2.5B",
-   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-   "kind": "downloads",
-   "first": "2026-12-03T15:01:08.643Z",
-   "firstV": 15,
-   "m": 10000,
-   "at": "2026-12-06T10:30:52.030Z",
-   "lead": 67.49538527777777
-  },
-  {
-   "name": "Qwen/Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "kind": "downloads",
-   "first": "2026-12-04T02:30:56.540Z",
-   "firstV": 12,
-   "m": 100000,
-   "at": "2026-12-06T10:30:52.030Z",
-   "lead": 55.99874722222222
   }
  ],
  "github": [
   {
-   "repo": "HKUDS/Game-Anything",
-   "stars": 1737,
-   "d24": 1975,
-   "est": false,
-   "forks": 173,
-   "contrib": null,
-   "score": 97,
-   "cat": "Agents",
-   "desc": "Game-Anything: Play Games. Learn Anything"
-  },
-  {
-   "repo": "wrong-nebula/forma",
-   "stars": 12229,
-   "d24": 1943,
-   "est": false,
+   "repo": "wrong-nebula/sculta",
+   "stars": 12259,
+   "d24": 2539,
+   "est": true,
    "forks": 988,
    "contrib": 25,
    "score": 94,
@@ -381,11 +381,22 @@
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
   },
   {
-   "repo": "xikhar/pixelcore",
-   "stars": 1294,
-   "d24": 889,
+   "repo": "HKUDS/Game-Anything",
+   "stars": 1776,
+   "d24": 1970,
    "est": false,
-   "forks": 122,
+   "forks": 177,
+   "contrib": null,
+   "score": 97,
+   "cat": "Agents",
+   "desc": "Game-Anything: Play Games. Learn Anything"
+  },
+  {
+   "repo": "xikhar/pixelcore",
+   "stars": 1307,
+   "d24": 880,
+   "est": false,
+   "forks": 123,
    "contrib": null,
    "score": 89,
    "cat": "Agents",
@@ -393,8 +404,8 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 2829,
-   "d24": 532,
+   "stars": 2835,
+   "d24": 513,
    "est": false,
    "forks": 156,
    "contrib": null,
@@ -404,7 +415,7 @@
   },
   {
    "repo": "DimitriFourny/vibeOS",
-   "stars": 825,
+   "stars": 828,
    "d24": 254,
    "est": true,
    "forks": 94,
@@ -415,10 +426,10 @@
   },
   {
    "repo": "NebuSec/ArtexPot",
-   "stars": 1160,
+   "stars": 1164,
    "d24": 176,
    "est": true,
-   "forks": 337,
+   "forks": 340,
    "contrib": null,
    "score": 75,
    "cat": "Agents",
@@ -426,8 +437,8 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1342,
-   "d24": 130,
+   "stars": 1345,
+   "d24": 131,
    "est": false,
    "forks": 274,
    "contrib": null,
@@ -437,10 +448,10 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 1251,
-   "d24": 100,
+   "stars": 1258,
+   "d24": 107,
    "est": false,
-   "forks": 138,
+   "forks": 139,
    "contrib": null,
    "score": 81,
    "cat": "Vision",
@@ -454,11 +465,11 @@
    "size": "35B",
    "lic": "Open source",
    "at": "2026-12-03T02:45:46.000Z",
-   "dl": 102783,
+   "dl": 133411,
    "grow": null,
    "score": 95,
    "cat": "Vision",
-   "likes": 6178
+   "likes": 6193
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -466,11 +477,11 @@
    "size": "35B",
    "lic": "Open source",
    "at": "2026-12-03T04:11:31.000Z",
-   "dl": 11246009,
+   "dl": 14430809,
    "grow": null,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 2292
+   "likes": 2299
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -478,11 +489,11 @@
    "size": "35B",
    "lic": "Open source",
    "at": "2026-12-04T06:23:33.000Z",
-   "dl": 1876298,
-   "grow": 0,
+   "dl": 3389710,
+   "grow": 81,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1280
+   "likes": 1285
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -490,33 +501,33 @@
    "size": "35B",
    "lic": "Open source",
    "at": "2026-12-05T18:27:15.000Z",
-   "dl": 0,
+   "dl": 491350,
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 727
+   "likes": 731
   },
   {
    "name": "Ergo",
    "org": "Amazon-FMR",
    "lic": "Open weights",
    "at": "2026-11-23T19:59:25.000Z",
-   "dl": 22534,
-   "grow": 0,
+   "dl": 27306,
+   "grow": 21,
    "score": 89,
    "cat": "Coding",
-   "likes": 2599
+   "likes": 2601
   },
   {
    "name": "Unlimited-SVG",
    "org": "baidu",
    "lic": "Open source",
    "at": "2026-11-25T03:40:42.000Z",
-   "dl": 25432,
-   "grow": 0,
+   "dl": 28491,
+   "grow": 12,
    "score": 86,
    "cat": "Vision",
-   "likes": 2631
+   "likes": 2634
   }
  ],
  "free": [
@@ -806,6 +817,13 @@
  },
  "headlines": [
   {
+   "t": "Jensen Huang's ouster stems from his support for open-source AI, which threatens AI labs; Anthropic and the EA movement \"did the dirty work by spreading rumors\"",
+   "url": "https://www.techmeme.com/261207/p39#a261207p39",
+   "at": "2026-12-07T13:50:03.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "AI is raising concerns over digital security: tell us how you are responding",
    "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
    "at": "2026-12-07T13:16:42Z",
@@ -862,34 +880,6 @@
    "kind": "News"
   },
   {
-   "t": "The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines",
-   "url": "https://www.techmeme.com/261207/p24#a261207p24",
-   "at": "2026-12-07T09:45:00.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI",
-   "url": "https://www.techmeme.com/261207/p23#a261207p23",
-   "at": "2026-12-07T09:30:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Analysts: US AI labs may widen their lead over Chinese rivals in 2027, as Chinese labs face new chip access restrictions and domestic supply constraints",
-   "url": "https://www.techmeme.com/261207/p22#a261207p22",
-   "at": "2026-12-07T09:20:00.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "TIM ZAHLER REACTS TO WORLD STAGED NEWS! IRA N/ AI THREAT?GATES &MUSK FEUD/ ALTMAN/Huang N MORE!",
-   "url": "https://www.youtube.com/watch?v=GJn9o5bvptA",
-   "at": "2026-12-07T08:51:43Z",
-   "src": "Tim Zahler ",
-   "kind": "Video"
-  },
-  {
    "t": "Magnifica Humanitas by Pope Leo review – an urgent message on AI that everyone should hear",
    "url": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
    "at": "2026-12-07T07:00:18Z",
@@ -901,6 +891,20 @@
    "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
    "at": "2026-12-07T06:00:17Z",
    "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "NSA weighs AI cryptography restrictions",
+   "url": "https://www.straitstimes.com/world/united-states/us-intelligence-agency-weighing-restrictions-on-ai-powered-cryptography-work",
+   "at": "2026-12-07T01:57:00Z",
+   "src": "The Straits Times",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI's Altman says US government to oversee cryptography",
+   "url": "https://www.bangkokpost.com/business/general/3367895/openais-altman-says-us-government-to-oversee-cryptography",
+   "at": "2026-12-07T01:48:00Z",
+   "src": "Bangkok Post",
    "kind": "News"
   },
   {
@@ -916,6 +920,13 @@
    "at": "2026-12-07T01:20:00Z",
    "src": "Malay Mail",
    "kind": "News"
+  },
+  {
+   "t": "NSA weighs strict controls, Google and OpenAI pause research",
+   "url": "https://www.deccanherald.com/world/us/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work-4244671",
+   "at": "2026-12-07T01:14:06Z",
+   "src": "Deccan Herald",
+   "kind": "News"
   }
  ],
  "discussions": [
@@ -924,8 +935,8 @@
    "t": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
    "url": "https://news.ycombinator.com/item?id=50790743",
    "link": "https://chetaslua.github.io/pelican-ride/",
-   "up": 583,
-   "com": 128,
+   "up": 598,
+   "com": 135,
    "at": "2026-12-07T03:41:28.000Z"
   },
   {
@@ -933,26 +944,17 @@
    "t": "Making open-source models reliable research assistants for mathematicians",
    "url": "https://news.ycombinator.com/item?id=50784883",
    "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "up": 941,
+   "up": 948,
    "com": 327,
    "at": "2026-12-06T16:04:41.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "LLM UI smells and how to avoid them",
-   "url": "https://news.ycombinator.com/item?id=50783703",
-   "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "up": 1011,
-   "com": 321,
-   "at": "2026-12-06T13:36:11.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Claude now burns your own tokens preparing bug reports for Anthropic",
    "url": "https://news.ycombinator.com/item?id=50788769",
    "link": "https://twitter.com/game00dev/status/2129709935953076495",
-   "up": 495,
-   "com": 142,
+   "up": 503,
+   "com": 144,
    "at": "2026-12-06T22:53:09.000Z"
   },
   {
@@ -960,17 +962,25 @@
    "t": "The smooth 4D Poincaré conjecture is false",
    "url": "https://news.ycombinator.com/item?id=50794140",
    "link": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
-   "up": 51,
-   "com": 20,
+   "up": 61,
+   "com": 26,
    "at": "2026-12-07T11:53:21.000Z"
+  },
+  {
+   "src": "DEV",
+   "t": "I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)",
+   "url": "https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3",
+   "up": 23,
+   "com": 2,
+   "at": "2026-12-07T13:05:47Z"
   },
   {
    "src": "Hacker News",
    "t": "NSA weighing restrictions on AI-powered cryptography work",
    "url": "https://news.ycombinator.com/item?id=50787397",
    "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-   "up": 378,
-   "com": 386,
+   "up": 389,
+   "com": 393,
    "at": "2026-12-06T20:29:13.000Z"
   }
  ]
