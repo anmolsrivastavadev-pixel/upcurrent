@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-07T07:01:02.377Z"
+  "updated": "2026-12-07T07:30:55.353Z"
  },
  "pulse": {
   "trending": 81,
-  "accelerating": 1,
+  "accelerating": 0,
   "newModels": 23,
-  "discussions": 30,
-  "stars": 7264
+  "discussions": 29,
+  "stars": 6004
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 1,153",
-    "~1,072 in 24h",
+    "★ 1,196",
+    "~1,091 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -57,8 +57,8 @@
    "grow": null,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 11,704",
-    "~2,580 in 24h",
+    "★ 11,745",
+    "~2,577 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -87,11 +87,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 91,
-   "grow": 24,
+   "grow": null,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 2,677",
-    "+631 in 24h",
+    "★ 2,696",
+    "~503 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -104,11 +104,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 90,
-   "grow": 37,
+   "grow": 40,
    "desc": "An Agent Skill for making pixel art games and animations",
    "meta": [
-    "★ 1,088",
-    "+1,008 in 24h",
+    "★ 1,110",
+    "+1,012 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-04T00:52:37Z",
@@ -137,7 +137,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 89,
-   "grow": 0,
+   "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 1.2K",
    "meta": [
     "1.9M downloads",
@@ -154,7 +154,7 @@
    "cat": "Infrastructure",
    "score": 89,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 648",
+   "desc": "Model on Hugging Face · open source · ♥ 652",
    "meta": [
     "0 downloads",
     "Released 2 days ago"
@@ -184,12 +184,17 @@
   {
    "key": "qwen 4",
    "label": "Qwen 4",
-   "n": 3,
+   "n": 4,
    "sources": [
     {
      "src": "Github.com",
      "t": "Show HN: AirMind – Zig and Metal Qwen4-35B engine and local agent for 16GB Macs",
      "url": "https://github.com/fxsjy/AirMind"
+    },
+    {
+     "src": "YouTube",
+     "t": "Qwen 4 35B vs Claude Opus: Free Local AI Tested",
+     "url": "https://www.youtube.com/watch?v=fLcLeMZ1g10"
     },
     {
      "src": "Product Hunt",
@@ -230,11 +235,33 @@
  ],
  "hype": [
   {
+   "name": "Qwen 4",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Github.com",
+     "t": "Show HN: AirMind – Zig and Metal Qwen4-35B engine and local agent for 16GB Macs",
+     "url": "https://github.com/fxsjy/AirMind"
+    },
+    {
+     "src": "YouTube",
+     "t": "Qwen 4 35B vs Claude Opus: Free Local AI Tested",
+     "url": "https://www.youtube.com/watch?v=fLcLeMZ1g10"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 2580,
-   "useLabel": "~2,580 stars/day",
+   "use": 2577,
+   "useLabel": "~2,577 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -365,32 +392,21 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 11704,
-   "d24": 2580,
+   "stars": 11745,
+   "d24": 2577,
    "est": true,
-   "forks": 951,
+   "forks": 961,
    "contrib": 25,
    "score": 94,
    "cat": "Agents",
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
   },
   {
-   "repo": "ibelick/skills",
-   "stars": 2028,
-   "d24": 1438,
-   "est": false,
-   "forks": 78,
-   "contrib": null,
-   "score": 85,
-   "cat": "Agents",
-   "desc": "Making things with agents."
-  },
-  {
    "repo": "HKUDS/Game-Anything",
-   "stars": 1153,
-   "d24": 1072,
+   "stars": 1196,
+   "d24": 1091,
    "est": true,
-   "forks": 118,
+   "forks": 125,
    "contrib": null,
    "score": 97,
    "cat": "Agents",
@@ -398,10 +414,10 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 1088,
-   "d24": 1008,
+   "stars": 1110,
+   "d24": 1012,
    "est": false,
-   "forks": 101,
+   "forks": 102,
    "contrib": null,
    "score": 90,
    "cat": "Agents",
@@ -409,9 +425,9 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 2677,
-   "d24": 631,
-   "est": false,
+   "stars": 2696,
+   "d24": 503,
+   "est": true,
    "forks": 148,
    "contrib": null,
    "score": 91,
@@ -419,22 +435,33 @@
    "desc": "MCP Filesystem Tools"
   },
   {
+   "repo": "ibelick/skills",
+   "stars": 2052,
+   "d24": 294,
+   "est": true,
+   "forks": 79,
+   "contrib": null,
+   "score": 85,
+   "cat": "Agents",
+   "desc": "Making things with agents."
+  },
+  {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1300,
+   "stars": 1305,
    "d24": 224,
    "est": true,
-   "forks": 265,
+   "forks": 266,
    "contrib": null,
-   "score": 83,
+   "score": 84,
    "cat": "Tools",
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
   },
   {
    "repo": "NebuSec/ArtexPot",
-   "stars": 1109,
-   "d24": 204,
+   "stars": 1111,
+   "d24": 200,
    "est": false,
-   "forks": 316,
+   "forks": 317,
    "contrib": null,
    "score": 76,
    "cat": "Agents",
@@ -443,11 +470,11 @@
   {
    "repo": "seeARMS/keystone",
    "stars": 1227,
-   "d24": 107,
+   "d24": 103,
    "est": false,
    "forks": 137,
    "contrib": null,
-   "score": 84,
+   "score": 83,
    "cat": "Vision",
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
   }
@@ -463,7 +490,7 @@
    "grow": 0,
    "score": 95,
    "cat": "Vision",
-   "likes": 6003
+   "likes": 6009
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -475,7 +502,7 @@
    "grow": 0,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 2221
+   "likes": 2226
   },
   {
    "name": "Ergo",
@@ -486,7 +513,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Coding",
-   "likes": 2571
+   "likes": 2573
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -495,10 +522,10 @@
    "lic": "Open source",
    "at": "2026-12-04T06:23:33.000Z",
    "dl": 1876298,
-   "grow": 0,
+   "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 1186
+   "likes": 1194
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -510,7 +537,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 648
+   "likes": 652
   },
   {
    "name": "Unlimited-SVG",
@@ -521,7 +548,7 @@
    "grow": null,
    "score": 86,
    "cat": "Vision",
-   "likes": 2579
+   "likes": 2583
   }
  ],
  "free": [
@@ -811,10 +838,31 @@
  },
  "headlines": [
   {
+   "t": "Dario Amodei defends Anthropic's AI regulation push, rejecting claims it settled for a \"watered-down law\" in SB 53, arguing it \"tried to get the strongest bill\"",
+   "url": "https://www.techmeme.com/261207/p11#a261207p11",
+   "at": "2026-12-07T07:30:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Indeed: US senior-level job listings are up 18% YoY, while entry-level postings dip slightly, as employers value experienced workers who can oversee AI systems",
+   "url": "https://www.techmeme.com/261207/p10#a261207p10",
+   "at": "2026-12-07T07:25:14.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Magnifica Humanitas by Pope Leo review – an urgent message on AI that everyone should hear",
    "url": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
    "at": "2026-12-07T07:00:18Z",
    "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Research: as of April, 2.9% of US consumers paid for AI services from OpenAI, Anthropic, Google, or xAI; nearly all chose basic plans costing $30/month or less",
+   "url": "https://www.techmeme.com/261207/p8#a261207p8",
+   "at": "2026-12-07T07:00:01.000Z",
+   "src": "Techmeme",
    "kind": "News"
   },
   {
@@ -881,24 +929,17 @@
    "kind": "News"
   },
   {
-   "t": "Slovenia-based Sunrise Robotics, which builds AI-powered robotic work cells to help factories in Europe automate tasks, raised a $40M Series A led by Atomico",
-   "url": "https://www.techmeme.com/261206/p18#a261206p18",
-   "at": "2026-12-07T03:15:01.000Z",
-   "src": "Techmeme",
+   "t": "The Future of AI Video Generation: How Seedance 3.0 Is Transforming Digital Content Creation",
+   "url": "https://techbullion.com/the-future-of-ai-video-generation-how-seedance-3-0-is-transforming-digital-content-creation/",
+   "at": "2026-12-06T19:23:01Z",
+   "src": "TechBullion",
    "kind": "News"
   },
   {
-   "t": "OpenAI claims to have refuted the smooth 4D Poincaré conjecture, a longstanding topology problem; Anthropic's Levent Alpöge reportedly obtained similar results",
-   "url": "https://www.techmeme.com/261206/p17#a261206p17",
-   "at": "2026-12-07T02:30:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Filing: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on",
-   "url": "https://www.techmeme.com/261206/p15#a261206p15",
-   "at": "2026-12-07T00:55:02.000Z",
-   "src": "Techmeme",
+   "t": "Anthropic and OpenAI warn US intelligence agencies about AI's potential encryption threat: Report",
+   "url": "https://www.firstpost.com/tech/anthropic-and-openai-warn-us-intelligence-agencies-about-ais-potential-encryption-threat-report-14064886.html",
+   "at": "2026-12-06T19:17:47Z",
+   "src": "Firstpost",
    "kind": "News"
   },
   {
@@ -906,20 +947,6 @@
    "url": "https://www.thenews.com.pk/latest/1426622-apple-explores-dedicated-app-store-for-ai-agents",
    "at": "2026-12-06T17:56:00Z",
    "src": "The News International",
-   "kind": "News"
-  },
-  {
-   "t": "Assisted Data Breach Affecting User Contact Information – NaturalNews.com",
-   "url": "https://www.naturalnews.com/2026-12-06-doordash-reports-ai-data-breach-user-info.html",
-   "at": "2026-12-06T17:05:55Z",
-   "src": "Natural News",
-   "kind": "News"
-  },
-  {
-   "t": "AI Cryptography Advances Prompt Bitcoin Encryption Concerns",
-   "url": "https://www.naturalnews.com/2026-12-06-ai-cryptography-advances-prompt-bitcoin-encryption-concerns.html",
-   "at": "2026-12-06T16:55:44Z",
-   "src": "Natural News",
    "kind": "News"
   }
  ],
@@ -929,8 +956,8 @@
    "t": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
    "url": "https://news.ycombinator.com/item?id=50790743",
    "link": "https://chetaslua.github.io/pelican-ride/",
-   "up": 345,
-   "com": 74,
+   "up": 366,
+   "com": 79,
    "at": "2026-12-07T03:41:28.000Z"
   },
   {
@@ -938,8 +965,8 @@
    "t": "Making open-source models reliable research assistants for mathematicians",
    "url": "https://news.ycombinator.com/item?id=50784883",
    "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "up": 858,
-   "com": 305,
+   "up": 866,
+   "com": 306,
    "at": "2026-12-06T16:04:41.000Z"
   },
   {
@@ -947,8 +974,8 @@
    "t": "LLM UI smells and how to avoid them",
    "url": "https://news.ycombinator.com/item?id=50783703",
    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "up": 896,
-   "com": 298,
+   "up": 904,
+   "com": 299,
    "at": "2026-12-06T13:36:11.000Z"
   },
   {
@@ -956,8 +983,8 @@
    "t": "Claude now burns your own tokens preparing bug reports for Anthropic",
    "url": "https://news.ycombinator.com/item?id=50788769",
    "link": "https://twitter.com/game00dev/status/2129709935953076495",
-   "up": 319,
-   "com": 86,
+   "up": 335,
+   "com": 88,
    "at": "2026-12-06T22:53:09.000Z"
   },
   {
@@ -965,8 +992,8 @@
    "t": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
    "url": "https://news.ycombinator.com/item?id=50790856",
    "link": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
-   "up": 96,
-   "com": 23,
+   "up": 102,
+   "com": 24,
    "at": "2026-12-07T03:57:18.000Z"
   },
   {
@@ -974,8 +1001,8 @@
    "t": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
    "url": "https://news.ycombinator.com/item?id=50788570",
    "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-   "up": 217,
-   "com": 69,
+   "up": 227,
+   "com": 70,
    "at": "2026-12-06T22:32:45.000Z"
   }
  ]
