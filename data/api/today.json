@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-07T23:01:01.091Z"
+  "updated": "2026-12-07T23:30:59.444Z"
  },
  "pulse": {
   "trending": 82,
-  "accelerating": 1,
+  "accelerating": 0,
   "newModels": 23,
-  "discussions": 48,
-  "stars": 3601
+  "discussions": 49,
+  "stars": 3480
  },
  "rising": [
   {
@@ -24,7 +24,7 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 2,293",
+    "★ 2,319",
     "~1,316 in 24h",
     "Created 2 days ago"
    ],
@@ -41,8 +41,8 @@
    "grow": 3,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 12,650",
-    "+1,043 in 24h",
+    "★ 12,670",
+    "+1,039 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -90,8 +90,8 @@
    "grow": 10,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 2,967",
-    "+420 in 24h",
+    "★ 2,968",
+    "+408 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -121,7 +121,7 @@
    "cat": "Infrastructure",
    "score": 90,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 832",
+   "desc": "Model on Hugging Face · open source · ♥ 836",
    "meta": [
     "491K downloads",
     "Released 2 days ago"
@@ -139,7 +139,7 @@
    "grow": null,
    "desc": "An Agent Skill for making pixel art games and animations",
    "meta": [
-    "★ 1,441",
+    "★ 1,448",
     "~367 in 24h",
     "Created 4 days ago"
    ],
@@ -154,7 +154,7 @@
    "cat": "Coding",
    "score": 87,
    "grow": 0,
-   "desc": "Model on Hugging Face · open weights · ♥ 2.6K",
+   "desc": "Model on Hugging Face · open weights · ♥ 2.7K",
    "meta": [
     "27K downloads",
     "Released 14 days ago"
@@ -173,7 +173,7 @@
    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
    "meta": [
     "★ 862",
-    "+96 in 24h",
+    "+92 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-04T07:40:42Z",
@@ -243,6 +243,16 @@
  ],
  "receipts": [
   {
+   "name": "jesdga/Qwen4-35B-A3B-Basalt",
+   "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+   "kind": "downloads",
+   "first": "2026-12-05T10:31:02.850Z",
+   "firstV": 65754,
+   "m": 1000000,
+   "at": "2026-12-07T23:30:59.444Z",
+   "lead": 60.99905388888889
+  },
+  {
    "name": "boringmarketer/boring-marketing-skills",
    "url": "https://github.com/boringmarketer/boring-marketing-skills",
    "kind": "stars",
@@ -311,25 +321,15 @@
    "m": 1000,
    "at": "2026-12-07T10:30:57.085Z",
    "lead": 52.00129805555556
-  },
-  {
-   "name": "openai/mcpfs",
-   "url": "https://github.com/openai/mcpfs",
-   "kind": "stars",
-   "first": "2026-12-05T15:01:04.998Z",
-   "firstV": 788,
-   "m": 2500,
-   "at": "2026-12-06T22:01:12.332Z",
-   "lead": 31.00203722222222
   }
  ],
  "github": [
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 2293,
+   "stars": 2319,
    "d24": 1316,
    "est": true,
-   "forks": 221,
+   "forks": 224,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -337,8 +337,8 @@
   },
   {
    "repo": "wrong-nebula/sculta",
-   "stars": 12650,
-   "d24": 1043,
+   "stars": 12670,
+   "d24": 1039,
    "est": false,
    "forks": 1018,
    "contrib": 25,
@@ -348,8 +348,8 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 2967,
-   "d24": 420,
+   "stars": 2968,
+   "d24": 408,
    "est": false,
    "forks": 162,
    "contrib": null,
@@ -359,7 +359,7 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 1441,
+   "stars": 1448,
    "d24": 367,
    "est": true,
    "forks": 128,
@@ -370,9 +370,9 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 1313,
-   "d24": 214,
-   "est": true,
+   "stars": 1314,
+   "d24": 118,
+   "est": false,
    "forks": 144,
    "contrib": null,
    "score": 81,
@@ -382,7 +382,7 @@
   {
    "repo": "DimitriFourny/vibeOS",
    "stars": 862,
-   "d24": 96,
+   "d24": 92,
    "est": false,
    "forks": 98,
    "contrib": null,
@@ -393,7 +393,7 @@
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
    "stars": 1351,
-   "d24": 73,
+   "d24": 71,
    "est": false,
    "forks": 275,
    "contrib": null,
@@ -404,7 +404,7 @@
   {
    "repo": "NebuSec/ArtexPot",
    "stars": 1188,
-   "d24": 72,
+   "d24": 69,
    "est": false,
    "forks": 345,
    "contrib": null,
@@ -424,7 +424,7 @@
    "grow": 30,
    "score": 94,
    "cat": "Vision",
-   "likes": 6427
+   "likes": 6441
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -436,7 +436,7 @@
    "grow": 28,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 2438
+   "likes": 2446
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -448,7 +448,7 @@
    "grow": 81,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1411
+   "likes": 1416
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -460,7 +460,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 832
+   "likes": 836
   },
   {
    "name": "Ergo",
@@ -471,7 +471,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Coding",
-   "likes": 2650
+   "likes": 2654
   },
   {
    "name": "Unlimited-SVG",
@@ -479,10 +479,10 @@
    "lic": "Open source",
    "at": "2026-11-25T03:40:42.000Z",
    "dl": 28491,
-   "grow": 12,
+   "grow": null,
    "score": 86,
    "cat": "Vision",
-   "likes": 2708
+   "likes": 2713
   }
  ],
  "free": [
@@ -772,6 +772,13 @@
  },
  "headlines": [
   {
+   "t": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "at": "2026-12-07T23:05:46.000Z",
+   "src": "NVIDIA",
+   "kind": "Lab blog"
+  },
+  {
    "t": "Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the company",
    "url": "https://www.techmeme.com/261207/p58#a261207p58",
    "at": "2026-12-07T22:20:14.000Z",
@@ -856,13 +863,6 @@
    "kind": "News"
   },
   {
-   "t": "An interview with OpenAI's Jakub Pachocki on enforcing a slowdown using \"perplexity\" scores, RSI progress, Anthropic sharing its perplexity scores, and more",
-   "url": "https://www.techmeme.com/261207/p45#a261207p45",
-   "at": "2026-12-07T15:45:00.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "AI is raising concerns over digital security: tell us how you are responding",
    "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
    "at": "2026-12-07T13:16:42Z",
@@ -870,17 +870,17 @@
    "kind": "News"
   },
   {
-   "t": "A TV channel where I’m the star? Great, as long as it’s not based on my actual life",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/07/tv-channel-where-i-am-the-star-google-patent",
-   "at": "2026-12-07T11:00:23Z",
-   "src": "The Guardian",
-   "kind": "News"
+   "t": "美國AI帝國連環爆！OpenAI營收熄火450億燒光！甲骨文淪垃圾債、CoreWeave利率破15%！孫大千：AI債務骨牌恐全面引爆【#環球大戰線】20261207P1 葉思敏 孫大千 黃裕鈞 黃征輝",
+   "url": "https://www.youtube.com/watch?v=Vt0SzypNf68",
+   "at": "2026-12-07T13:00:26Z",
+   "src": "寰宇新聞 頻道",
+   "kind": "Video"
   },
   {
-   "t": "Teachers unions partner with Anthropic to integrate AI into classrooms",
-   "url": "https://www.washingtonexaminer.com/policy/education/4823708/teachers-unions-anthropic-ai-classrooms/",
-   "at": "2026-12-07T11:00:00Z",
-   "src": "Washington Examiner",
+   "t": "AvenuesAI secures INR 90-crore international AI deal, driving growth beyond payments",
+   "url": "https://www.devdiscourse.com/article/business/4017701-avenuesai-secures-inr-90-crore-international-ai-deal-driving-growth-beyond-payments",
+   "at": "2026-12-07T11:29:14Z",
+   "src": "Devdiscourse",
    "kind": "News"
   }
  ],
@@ -890,8 +890,8 @@
    "t": "Thank You HN: Six Years of Mathematics",
    "url": "https://news.ycombinator.com/item?id=50798828",
    "link": "",
-   "up": 497,
-   "com": 66,
+   "up": 536,
+   "com": 72,
    "at": "2026-12-07T18:46:09.000Z"
   },
   {
@@ -899,7 +899,7 @@
    "t": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
    "url": "https://news.ycombinator.com/item?id=50790743",
    "link": "https://chetaslua.github.io/pelican-ride/",
-   "up": 685,
+   "up": 686,
    "com": 152,
    "at": "2026-12-07T03:41:28.000Z"
   },
@@ -908,8 +908,8 @@
    "t": "Ask HN: Is Learning a Waste of Time?",
    "url": "https://news.ycombinator.com/item?id=50797973",
    "link": "",
-   "up": 172,
-   "com": 190,
+   "up": 203,
+   "com": 214,
    "at": "2026-12-07T17:37:36.000Z"
   },
   {
@@ -917,7 +917,7 @@
    "t": "GitHub needs collective moderation primitives",
    "url": "https://news.ycombinator.com/item?id=50797440",
    "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-   "up": 161,
+   "up": 166,
    "com": 86,
    "at": "2026-12-07T16:54:26.000Z"
   },
@@ -927,7 +927,7 @@
    "url": "https://news.ycombinator.com/item?id=50798847",
    "link": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
    "up": 109,
-   "com": 71,
+   "com": 72,
    "at": "2026-12-07T18:47:02.000Z"
   },
   {
@@ -935,8 +935,8 @@
    "t": "Disruption with GitHub Actions",
    "url": "https://news.ycombinator.com/item?id=50799396",
    "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-   "up": 82,
-   "com": 48,
+   "up": 86,
+   "com": 51,
    "at": "2026-12-07T19:30:37.000Z"
   }
  ]
