@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-07T10:30:57.085Z"
+  "updated": "2026-12-07T11:01:05.180Z"
  },
  "pulse": {
   "trending": 81,
   "accelerating": 0,
   "newModels": 24,
-  "discussions": 32,
-  "stars": 6790
+  "discussions": 33,
+  "stars": 6786
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 97,
-   "grow": 89,
+   "grow": 95,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 1,493",
-    "+1,983 in 24h",
+    "★ 1,545",
+    "+2,011 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -57,8 +57,8 @@
    "grow": null,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 11,966",
-    "~2,556 in 24h",
+    "★ 12,011",
+    "~2,554 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -90,9 +90,9 @@
    "grow": null,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 2,775",
-    "~506 in 24h",
-    "Created 5 days ago"
+    "★ 2,783",
+    "~505 in 24h",
+    "Created 6 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
    "breakout": null,
@@ -115,16 +115,32 @@
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   },
   {
+   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "owner": "ISTA-DASLab",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 90,
+   "grow": null,
+   "desc": "Model on Hugging Face · open source · ♥ 698",
+   "meta": [
+    "0 downloads",
+    "Released 2 days ago"
+   ],
+   "at": "2026-12-05T18:27:15.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  },
+  {
    "name": "pixelcore",
    "owner": "xikhar",
    "src": "gh",
    "cat": "Agents",
    "score": 89,
-   "grow": 52,
+   "grow": 53,
    "desc": "An Agent Skill for making pixel art games and animations",
    "meta": [
-    "★ 1,210",
-    "+951 in 24h",
+    "★ 1,217",
+    "+923 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-04T00:52:37Z",
@@ -148,22 +164,6 @@
    "url": "https://huggingface.co/Amazon-FMR/Ergo"
   },
   {
-   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "owner": "ISTA-DASLab",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 89,
-   "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 691",
-   "meta": [
-    "0 downloads",
-    "Released 2 days ago"
-   ],
-   "at": "2026-12-05T18:27:15.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-  },
-  {
    "name": "vibeOS",
    "owner": "DimitriFourny",
    "src": "gh",
@@ -172,7 +172,7 @@
    "grow": null,
    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
    "meta": [
-    "★ 812",
+    "★ 815",
     "~260 in 24h",
     "Created 3 days ago"
    ],
@@ -234,8 +234,8 @@
    "name": "forma",
    "url": "https://github.com/wrong-nebula/forma",
    "from": "GitHub",
-   "use": 2556,
-   "useLabel": "~2,556 stars/day",
+   "use": 2554,
+   "useLabel": "~2,554 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -366,10 +366,10 @@
  "github": [
   {
    "repo": "wrong-nebula/forma",
-   "stars": 11966,
-   "d24": 2556,
+   "stars": 12011,
+   "d24": 2554,
    "est": true,
-   "forks": 972,
+   "forks": 976,
    "contrib": 25,
    "score": 94,
    "cat": "Agents",
@@ -377,10 +377,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 1493,
-   "d24": 1983,
+   "stars": 1545,
+   "d24": 2011,
    "est": false,
-   "forks": 150,
+   "forks": 154,
    "contrib": null,
    "score": 97,
    "cat": "Agents",
@@ -388,10 +388,10 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 1210,
-   "d24": 951,
+   "stars": 1217,
+   "d24": 923,
    "est": false,
-   "forks": 111,
+   "forks": 113,
    "contrib": null,
    "score": 89,
    "cat": "Agents",
@@ -399,8 +399,8 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 2775,
-   "d24": 506,
+   "stars": 2783,
+   "d24": 505,
    "est": true,
    "forks": 153,
    "contrib": null,
@@ -410,7 +410,7 @@
   },
   {
    "repo": "DimitriFourny/vibeOS",
-   "stars": 812,
+   "stars": 815,
    "d24": 260,
    "est": true,
    "forks": 91,
@@ -422,7 +422,7 @@
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
    "stars": 1331,
-   "d24": 224,
+   "d24": 223,
    "est": true,
    "forks": 271,
    "contrib": null,
@@ -432,7 +432,7 @@
   },
   {
    "repo": "NebuSec/ArtexPot",
-   "stars": 1144,
+   "stars": 1148,
    "d24": 211,
    "est": false,
    "forks": 330,
@@ -443,12 +443,12 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 1238,
+   "stars": 1240,
    "d24": 99,
    "est": false,
    "forks": 137,
    "contrib": null,
-   "score": 83,
+   "score": 82,
    "cat": "Vision",
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
   }
@@ -464,7 +464,7 @@
    "grow": 0,
    "score": 95,
    "cat": "Vision",
-   "likes": 6088
+   "likes": 6106
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -476,7 +476,7 @@
    "grow": 0,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 2252
+   "likes": 2257
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -488,7 +488,19 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1239
+   "likes": 1245
+  },
+  {
+   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "org": "ISTA-DASLab",
+   "size": "35B",
+   "lic": "Open source",
+   "at": "2026-12-05T18:27:15.000Z",
+   "dl": 0,
+   "grow": null,
+   "score": 90,
+   "cat": "Infrastructure",
+   "likes": 698
   },
   {
    "name": "Ergo",
@@ -499,19 +511,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Coding",
-   "likes": 2584
-  },
-  {
-   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "org": "ISTA-DASLab",
-   "size": "35B",
-   "lic": "Open source",
-   "at": "2026-12-05T18:27:15.000Z",
-   "dl": 0,
-   "grow": null,
-   "score": 89,
-   "cat": "Infrastructure",
-   "likes": 691
+   "likes": 2587
   },
   {
    "name": "Unlimited-SVG",
@@ -522,7 +522,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Vision",
-   "likes": 2606
+   "likes": 2607
   }
  ],
  "free": [
@@ -812,6 +812,20 @@
  },
  "headlines": [
   {
+   "t": "A TV channel where I’m the star? Great, as long as it’s not based on my actual life",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/07/tv-channel-where-i-am-the-star-google-patent",
+   "at": "2026-12-07T11:00:23Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Blue Origin raised $10B+ from Amazon, Coatue, Accel, OpenAI, and Nvidia in its first external round at a $140B+ valuation; sources say Jeff Bezos invested $2B",
+   "url": "https://www.techmeme.com/261207/p25#a261207p25",
+   "at": "2026-12-07T10:40:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines",
    "url": "https://www.techmeme.com/261207/p24#a261207p24",
    "at": "2026-12-07T09:45:00.000Z",
@@ -882,13 +896,6 @@
    "kind": "News"
   },
   {
-   "t": "Indeed: US senior-level job listings are up 18% YoY, while entry-level postings dip slightly, as employers value experienced workers who can oversee AI systems",
-   "url": "https://www.techmeme.com/261207/p10#a261207p10",
-   "at": "2026-12-07T07:25:14.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Magnifica Humanitas by Pope Leo review – an urgent message on AI that everyone should hear",
    "url": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
    "at": "2026-12-07T07:00:18Z",
@@ -903,24 +910,17 @@
    "kind": "News"
   },
   {
+   "t": "NSA is weighing restrictions on AI-powered cryptography work",
+   "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+   "at": "2026-12-06T22:41:45Z",
+   "src": "CNBC",
+   "kind": "News"
+  },
+  {
    "t": "AI can be new beginning for science, say Nobel medicine laureates",
    "url": "https://phys.org/news/2026-12-ai-science-nobel-medicine-laureates.html",
    "at": "2026-12-06T20:29:48Z",
    "src": "Phys.org",
-   "kind": "News"
-  },
-  {
-   "t": "The Future of AI Video Generation: How Seedance 3.0 Is Transforming Digital Content Creation",
-   "url": "https://techbullion.com/the-future-of-ai-video-generation-how-seedance-3-0-is-transforming-digital-content-creation/",
-   "at": "2026-12-06T19:23:01Z",
-   "src": "TechBullion",
-   "kind": "News"
-  },
-  {
-   "t": "Anthropic and OpenAI warn US intelligence agencies about AI's potential encryption threat: Report",
-   "url": "https://www.firstpost.com/tech/anthropic-and-openai-warn-us-intelligence-agencies-about-ais-potential-encryption-threat-report-14064886.html",
-   "at": "2026-12-06T19:17:47Z",
-   "src": "Firstpost",
    "kind": "News"
   }
  ],
@@ -930,8 +930,8 @@
    "t": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
    "url": "https://news.ycombinator.com/item?id=50790743",
    "link": "https://chetaslua.github.io/pelican-ride/",
-   "up": 482,
-   "com": 98,
+   "up": 506,
+   "com": 103,
    "at": "2026-12-07T03:41:28.000Z"
   },
   {
@@ -939,8 +939,8 @@
    "t": "Making open-source models reliable research assistants for mathematicians",
    "url": "https://news.ycombinator.com/item?id=50784883",
    "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "up": 919,
-   "com": 319,
+   "up": 921,
+   "com": 322,
    "at": "2026-12-06T16:04:41.000Z"
   },
   {
@@ -948,8 +948,8 @@
    "t": "LLM UI smells and how to avoid them",
    "url": "https://news.ycombinator.com/item?id=50783703",
    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "up": 965,
-   "com": 315,
+   "up": 979,
+   "com": 316,
    "at": "2026-12-06T13:36:11.000Z"
   },
   {
@@ -957,8 +957,8 @@
    "t": "Claude now burns your own tokens preparing bug reports for Anthropic",
    "url": "https://news.ycombinator.com/item?id=50788769",
    "link": "https://twitter.com/game00dev/status/2129709935953076495",
-   "up": 423,
-   "com": 115,
+   "up": 439,
+   "com": 117,
    "at": "2026-12-06T22:53:09.000Z"
   },
   {
@@ -966,8 +966,8 @@
    "t": "NSA weighing restrictions on AI-powered cryptography work",
    "url": "https://news.ycombinator.com/item?id=50787397",
    "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-   "up": 328,
-   "com": 325,
+   "up": 338,
+   "com": 339,
    "at": "2026-12-06T20:29:13.000Z"
   },
   {
@@ -975,7 +975,7 @@
    "t": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
    "url": "https://news.ycombinator.com/item?id=50788570",
    "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-   "up": 263,
+   "up": 264,
    "com": 95,
    "at": "2026-12-06T22:32:45.000Z"
   }
