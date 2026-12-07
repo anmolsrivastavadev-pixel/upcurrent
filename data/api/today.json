@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-07T19:01:03.130Z"
+  "updated": "2026-12-07T19:33:50.120Z"
  },
  "pulse": {
-  "trending": 82,
+  "trending": 81,
   "accelerating": 2,
   "newModels": 23,
-  "discussions": 47,
-  "stars": 6193
+  "discussions": 50,
+  "stars": 6065
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 97,
-   "grow": 170,
+   "grow": 173,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 2,134",
-    "+1,896 in 24h",
+    "★ 2,161",
+    "+1,874 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 12,504",
-    "~2,483 in 24h",
+    "★ 12,521",
+    "~2,475 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -87,11 +87,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 90,
-   "grow": 8,
+   "grow": 9,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 2,920",
-    "+467 in 24h",
+    "★ 2,927",
+    "+460 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -121,7 +121,7 @@
    "cat": "Infrastructure",
    "score": 90,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 790",
+   "desc": "Model on Hugging Face · open source · ♥ 797",
    "meta": [
     "491K downloads",
     "Released 2 days ago"
@@ -136,11 +136,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 89,
-   "grow": 76,
+   "grow": 77,
    "desc": "An Agent Skill for making pixel art games and animations",
    "meta": [
-    "★ 1,397",
-    "+762 in 24h",
+    "★ 1,405",
+    "+750 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-04T00:52:37Z",
@@ -172,8 +172,8 @@
    "grow": 5,
    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
    "meta": [
-    "★ 849",
-    "+104 in 24h",
+    "★ 852",
+    "+106 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-04T07:40:42Z",
@@ -182,6 +182,29 @@
   }
  ],
  "breakouts": [
+  {
+   "key": "qwen 4",
+   "label": "Qwen 4",
+   "n": 3,
+   "sources": [
+    {
+     "src": "YouTube",
+     "t": "Qwen 4 35B vs Claude Opus: Free Local AI Tested",
+     "url": "https://www.youtube.com/watch?v=fLcLeMZ1g10"
+    },
+    {
+     "src": "Product Hunt",
+     "t": "Qwen4-35B-A3B",
+     "url": "https://www.producthunt.com/products/qwen3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+    },
+    {
+     "src": "GitHub",
+     "t": "alesha-pro/llm.asm",
+     "url": "https://github.com/alesha-pro/llm.asm"
+    }
+   ],
+   "since": "2026-12-04T19:30:56.847Z"
+  },
   {
    "key": "qwen4-35b-a3b",
    "label": "Qwen4-35B-A3B",
@@ -211,8 +234,8 @@
    "name": "sculta",
    "url": "https://github.com/wrong-nebula/sculta",
    "from": "GitHub",
-   "use": 2483,
-   "useLabel": "~2,483 stars/day",
+   "use": 2475,
+   "useLabel": "~2,475 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -230,12 +253,12 @@
    "verdict": "Used a lot, hardly talked about"
   },
   {
-   "name": "Inkling-2-Mini-GGUF",
-   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "from": "Hugging Face",
-   "use": 6321964,
-   "useLabel": "6.3M downloads",
-   "usePct": 0.9696969696969697,
+   "use": 3389710,
+   "useLabel": "3.4M downloads",
+   "usePct": 0.96875,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -326,8 +349,8 @@
  "github": [
   {
    "repo": "wrong-nebula/sculta",
-   "stars": 12504,
-   "d24": 2483,
+   "stars": 12521,
+   "d24": 2475,
    "est": true,
    "forks": 1002,
    "contrib": 25,
@@ -337,8 +360,8 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 2134,
-   "d24": 1896,
+   "stars": 2161,
+   "d24": 1874,
    "est": false,
    "forks": 207,
    "contrib": null,
@@ -348,10 +371,10 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 1397,
-   "d24": 762,
+   "stars": 1405,
+   "d24": 750,
    "est": false,
-   "forks": 126,
+   "forks": 127,
    "contrib": null,
    "score": 89,
    "cat": "Agents",
@@ -359,8 +382,8 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 2920,
-   "d24": 467,
+   "stars": 2927,
+   "d24": 460,
    "est": false,
    "forks": 159,
    "contrib": null,
@@ -370,7 +393,7 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 1292,
+   "stars": 1294,
    "d24": 216,
    "est": true,
    "forks": 143,
@@ -380,20 +403,9 @@
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
   },
   {
-   "repo": "NebuSec/ArtexPot",
-   "stars": 1182,
-   "d24": 174,
-   "est": true,
-   "forks": 344,
-   "contrib": null,
-   "score": 74,
-   "cat": "Agents",
-   "desc": "Honeypots that hack the hacking agent back"
-  },
-  {
    "repo": "DimitriFourny/vibeOS",
-   "stars": 849,
-   "d24": 104,
+   "stars": 852,
+   "d24": 106,
    "est": false,
    "forks": 96,
    "contrib": null,
@@ -402,9 +414,20 @@
    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
   },
   {
+   "repo": "NebuSec/ArtexPot",
+   "stars": 1184,
+   "d24": 95,
+   "est": false,
+   "forks": 344,
+   "contrib": null,
+   "score": 74,
+   "cat": "Agents",
+   "desc": "Honeypots that hack the hacking agent back"
+  },
+  {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1349,
-   "d24": 91,
+   "stars": 1350,
+   "d24": 89,
    "est": false,
    "forks": 274,
    "contrib": null,
@@ -424,7 +447,7 @@
    "grow": 30,
    "score": 94,
    "cat": "Vision",
-   "likes": 6324
+   "likes": 6338
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -436,7 +459,7 @@
    "grow": 28,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 2370
+   "likes": 2380
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -448,7 +471,7 @@
    "grow": 81,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1356
+   "likes": 1364
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -460,7 +483,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 790
+   "likes": 797
   },
   {
    "name": "Ergo",
@@ -471,7 +494,7 @@
    "grow": null,
    "score": 87,
    "cat": "Coding",
-   "likes": 2622
+   "likes": 2627
   },
   {
    "name": "Unlimited-SVG",
@@ -482,7 +505,7 @@
    "grow": 12,
    "score": 86,
    "cat": "Vision",
-   "likes": 2670
+   "likes": 2673
   }
  ],
  "free": [
@@ -772,6 +795,13 @@
  },
  "headlines": [
   {
+   "t": "MiniMax's AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption",
+   "url": "https://www.techmeme.com/261207/p54#a261207p54",
+   "at": "2026-12-07T19:15:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "NYC tops the Bay Area in emerging fund closes for the first time in 20+ years, as AI draws capital to Bay Area's largest firms, squeezing out emerging managers",
    "url": "https://www.techmeme.com/261207/p53#a261207p53",
    "at": "2026-12-07T18:50:01.000Z",
@@ -849,13 +879,6 @@
    "kind": "News"
   },
   {
-   "t": "Jensen Huang's ouster stems from his support for open-source AI, which threatens AI labs; Anthropic and the EA movement \"did the dirty work by spreading rumors\"",
-   "url": "https://www.techmeme.com/261207/p39#a261207p39",
-   "at": "2026-12-07T13:50:03.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "AI is raising concerns over digital security: tell us how you are responding",
    "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
    "at": "2026-12-07T13:16:42Z",
@@ -877,67 +900,67 @@
    "kind": "Video"
   },
   {
-   "t": "Magnifica Humanitas by Pope Leo review – an urgent message on AI that everyone should hear",
-   "url": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
-   "at": "2026-12-07T07:00:18Z",
-   "src": "The Guardian",
+   "t": "India’s data centre capacity to nearly triple by 2030, Mumbai leads expansion plans: CBRE survey",
+   "url": "https://www.aninews.in/news/business/india8217s-data-centre-capacity-to-nearly-triple-by-2030-mumbai-leads-expansion-plans-cbre-survey20261207130346/",
+   "at": "2026-12-07T07:33:46Z",
+   "src": "ANI (Asian News International)",
    "kind": "News"
   }
  ],
  "discussions": [
   {
    "src": "Hacker News",
-   "t": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-   "url": "https://news.ycombinator.com/item?id=50790743",
-   "link": "https://chetaslua.github.io/pelican-ride/",
-   "up": 672,
-   "com": 148,
-   "at": "2026-12-07T03:41:28.000Z"
+   "t": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+   "url": "https://news.ycombinator.com/item?id=50798847",
+   "link": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+   "up": 68,
+   "com": 36,
+   "at": "2026-12-07T18:47:02.000Z"
   },
   {
    "src": "Hacker News",
    "t": "GitHub needs collective moderation primitives",
    "url": "https://news.ycombinator.com/item?id=50797440",
    "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-   "up": 87,
-   "com": 29,
+   "up": 115,
+   "com": 42,
    "at": "2026-12-07T16:54:26.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Ask HN: Is Learning a Waste of Time?",
-   "url": "https://news.ycombinator.com/item?id=50797973",
-   "link": "",
-   "up": 48,
-   "com": 64,
-   "at": "2026-12-07T17:37:36.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Jensen Huang Says Quiet Part Out Loud: In Silicon Valley, Laws Are Optional",
-   "url": "https://news.ycombinator.com/item?id=50797974",
-   "link": "https://www.techpolicy.press/jensen-huang-says-quiet-part-out-loud-in-silicon-valley-laws-are-optional/",
-   "up": 44,
-   "com": 12,
-   "at": "2026-12-07T17:37:37.000Z"
+   "t": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+   "url": "https://news.ycombinator.com/item?id=50790743",
+   "link": "https://chetaslua.github.io/pelican-ride/",
+   "up": 673,
+   "com": 148,
+   "at": "2026-12-07T03:41:28.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Claude now burns your own tokens preparing bug reports for Anthropic",
    "url": "https://news.ycombinator.com/item?id=50788769",
    "link": "https://twitter.com/game00dev/status/2129709935953076495",
-   "up": 554,
+   "up": 557,
    "com": 159,
    "at": "2026-12-06T22:53:09.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "The Flattening of Culture Enters the A.I. Era",
-   "url": "https://news.ycombinator.com/item?id=50795092",
-   "link": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-   "up": 126,
-   "com": 85,
-   "at": "2026-12-07T13:37:15.000Z"
+   "t": "Jensen Huang Says Quiet Part Out Loud: In Silicon Valley, Laws Are Optional",
+   "url": "https://news.ycombinator.com/item?id=50797974",
+   "link": "https://www.techpolicy.press/jensen-huang-says-quiet-part-out-loud-in-silicon-valley-laws-are-optional/",
+   "up": 52,
+   "com": 13,
+   "at": "2026-12-07T17:37:37.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Ask HN: Is Learning a Waste of Time?",
+   "url": "https://news.ycombinator.com/item?id=50797973",
+   "link": "",
+   "up": 49,
+   "com": 70,
+   "at": "2026-12-07T17:37:36.000Z"
   }
  ]
 }
