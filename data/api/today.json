@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-08T11:01:07.589Z"
+  "updated": "2026-12-08T11:31:00.548Z"
  },
  "pulse": {
   "trending": 84,
   "accelerating": 0,
   "newModels": 23,
-  "discussions": 43,
-  "stars": 6007
+  "discussions": 40,
+  "stars": 5959
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 38,
+   "grow": 39,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 3,143",
-    "+1,668 in 24h",
+    "★ 3,171",
+    "+1,656 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -57,8 +57,8 @@
    "grow": null,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 13,352",
-    "~2,341 in 24h",
+    "★ 13,374",
+    "~2,337 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -82,29 +82,13 @@
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
   },
   {
-   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-   "owner": "AtomicChat",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 90,
-   "grow": 0,
-   "desc": "Model on Hugging Face · open source · ♥ 1.5K",
-   "meta": [
-    "3.4M downloads",
-    "Released 4 days ago"
-   ],
-   "at": "2026-12-04T06:23:33.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
-  },
-  {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "owner": "ISTA-DASLab",
    "src": "hf",
    "cat": "Infrastructure",
    "score": 90,
    "grow": 0,
-   "desc": "Model on Hugging Face · open source · ♥ 892",
+   "desc": "Model on Hugging Face · open source · ♥ 897",
    "meta": [
     "491K downloads",
     "Released 3 days ago"
@@ -122,8 +106,8 @@
    "grow": 2,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 3,091",
-    "+213 in 24h",
+    "★ 3,092",
+    "+202 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -131,16 +115,32 @@
    "url": "https://github.com/openai/mcpfs"
   },
   {
+   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+   "owner": "AtomicChat",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 89,
+   "grow": 0,
+   "desc": "Model on Hugging Face · open source · ♥ 1.5K",
+   "meta": [
+    "3.4M downloads",
+    "Released 4 days ago"
+   ],
+   "at": "2026-12-04T06:23:33.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+  },
+  {
    "name": "pixelcore",
    "owner": "xikhar",
    "src": "gh",
    "cat": "Agents",
    "score": 88,
-   "grow": 21,
+   "grow": 22,
    "desc": "An Agent Skill for making pixel art games and animations",
    "meta": [
-    "★ 1,719",
-    "+501 in 24h",
+    "★ 1,731",
+    "+504 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-04T00:52:37Z",
@@ -153,11 +153,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 87,
-   "grow": 29,
+   "grow": 30,
    "desc": "📚 《从零开始设计智能体》",
    "meta": [
-    "★ 1,092",
-    "+691 in 24h",
+    "★ 1,099",
+    "+672 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-04T11:00:47Z",
@@ -187,8 +187,8 @@
    "name": "sculta",
    "url": "https://github.com/wrong-nebula/sculta",
    "from": "GitHub",
-   "use": 2341,
-   "useLabel": "~2,341 stars/day",
+   "use": 2337,
+   "useLabel": "~2,337 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -302,10 +302,10 @@
  "github": [
   {
    "repo": "wrong-nebula/sculta",
-   "stars": 13352,
-   "d24": 2341,
+   "stars": 13374,
+   "d24": 2337,
    "est": true,
-   "forks": 1081,
+   "forks": 1082,
    "contrib": 27,
    "score": 93,
    "cat": "Agents",
@@ -313,10 +313,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 3143,
-   "d24": 1668,
+   "stars": 3171,
+   "d24": 1656,
    "est": false,
-   "forks": 326,
+   "forks": 330,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -324,8 +324,8 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1092,
-   "d24": 691,
+   "stars": 1099,
+   "d24": 672,
    "est": false,
    "forks": 105,
    "contrib": null,
@@ -335,10 +335,10 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 1719,
-   "d24": 501,
+   "stars": 1731,
+   "d24": 504,
    "est": false,
-   "forks": 152,
+   "forks": 153,
    "contrib": null,
    "score": 88,
    "cat": "Agents",
@@ -346,8 +346,8 @@
   },
   {
    "repo": "DimitriFourny/vibeOS",
-   "stars": 886,
-   "d24": 214,
+   "stars": 887,
+   "d24": 213,
    "est": true,
    "forks": 102,
    "contrib": null,
@@ -357,8 +357,8 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 3091,
-   "d24": 213,
+   "stars": 3092,
+   "d24": 202,
    "est": false,
    "forks": 172,
    "contrib": null,
@@ -368,19 +368,19 @@
   },
   {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 881,
-   "d24": 190,
+   "stars": 889,
+   "d24": 191,
    "est": true,
-   "forks": 63,
+   "forks": 64,
    "contrib": null,
-   "score": 79,
+   "score": 80,
    "cat": "Agents",
    "desc": "Blender MCP, in Rust. 20x faster tool calls."
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1394,
-   "d24": 98,
+   "stars": 1395,
+   "d24": 96,
    "est": false,
    "forks": 289,
    "contrib": null,
@@ -391,7 +391,7 @@
   {
    "repo": "seeARMS/keystone",
    "stars": 1350,
-   "d24": 91,
+   "d24": 88,
    "est": false,
    "forks": 149,
    "contrib": null,
@@ -411,7 +411,7 @@
    "grow": null,
    "score": 94,
    "cat": "Vision",
-   "likes": 6659
+   "likes": 6666
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -423,19 +423,7 @@
    "grow": null,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 2541
-  },
-  {
-   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-   "org": "AtomicChat",
-   "size": "35B",
-   "lic": "Open source",
-   "at": "2026-12-04T06:23:33.000Z",
-   "dl": 3389710,
-   "grow": 0,
-   "score": 90,
-   "cat": "Infrastructure",
-   "likes": 1500
+   "likes": 2544
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -447,7 +435,19 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 892
+   "likes": 897
+  },
+  {
+   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+   "org": "AtomicChat",
+   "size": "35B",
+   "lic": "Open source",
+   "at": "2026-12-04T06:23:33.000Z",
+   "dl": 3389710,
+   "grow": 0,
+   "score": 89,
+   "cat": "Infrastructure",
+   "likes": 1505
   },
   {
    "name": "Ergo",
@@ -458,7 +458,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Coding",
-   "likes": 2661
+   "likes": 2664
   },
   {
    "name": "Unlimited-SVG",
@@ -469,7 +469,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Vision",
-   "likes": 2737
+   "likes": 2740
   }
  ],
  "free": [
@@ -751,6 +751,27 @@
  },
  "headlines": [
   {
+   "t": "Survey: 15% of Americans report getting news from AI chatbots at least sometimes, up from 9% in 2025; only 1% identify chatbots as their preferred news source",
+   "url": "https://www.techmeme.com/261208/p13#a261208p13",
+   "at": "2026-12-08T11:06:05.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "New York Times sues Elon Musk’s AI company for copyright infringement",
+   "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+   "at": "2026-12-08T11:01:22Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI claims breakthrough on century-old mathematics question",
+   "url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
+   "at": "2026-12-08T11:00:48Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "White Circle, which is developing an independent AI supervisory layer to red-team target models, raised a $60M Series A led by DST Global at a $500M valuation",
    "url": "https://www.techmeme.com/261208/p12#a261208p12",
    "at": "2026-12-08T10:50:53.000Z",
@@ -807,13 +828,6 @@
    "kind": "News"
   },
   {
-   "t": "Suno says it agrees \"with the spirit\" of YouTube's move to demonetize AI tracks and plans a \"human-authored\" badge for songs with \"verifiable\" human creativity",
-   "url": "https://www.techmeme.com/261207/p67#a261207p67",
-   "at": "2026-12-08T03:31:40.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Post-quantum SSH on the Hub",
    "url": "https://huggingface.co/blog/ssh-post-quantum",
    "at": "2026-12-08T00:00:00.000Z",
@@ -825,6 +839,13 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
    "at": "2026-12-07T23:36:26Z",
    "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/08/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports",
+   "at": "2026-12-07T23:12:00Z",
+   "src": "The Star",
    "kind": "News"
   },
   {
@@ -840,27 +861,6 @@
    "at": "2026-12-07T22:59:58Z",
    "src": "Deccan Herald",
    "kind": "News"
-  },
-  {
-   "t": "Council forecasts 2027 exports of up to $440bn",
-   "url": "https://www.bangkokpost.com/business/general/3368319/council-forecasts-2027-exports-of-up-to-440bn",
-   "at": "2026-12-07T22:57:00Z",
-   "src": "Bangkok Post",
-   "kind": "News"
-  },
-  {
-   "t": "Oracle: No End In Sight For The OpenAI Overhang",
-   "url": "https://seekingalpha.com/article/4975586-oracle-no-end-in-sight-for-the-openai-overhang",
-   "at": "2026-12-07T22:52:56Z",
-   "src": "Seeking Alpha",
-   "kind": "News"
-  },
-  {
-   "t": "Microsoft AI's CEO Says It Lags OpenAI and Anthropic 'Deliberately'",
-   "url": "https://www.europesays.com/3427746/",
-   "at": "2026-12-07T22:34:13Z",
-   "src": "EUROPE SAYS",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -869,8 +869,8 @@
    "t": "Ten years ago I asked HN for help",
    "url": "https://news.ycombinator.com/item?id=50805617",
    "link": "",
-   "up": 330,
-   "com": 37,
+   "up": 400,
+   "com": 55,
    "at": "2026-12-08T08:17:34.000Z"
   },
   {
@@ -878,8 +878,8 @@
    "t": "Thank You HN: Six Years of Mathematics",
    "url": "https://news.ycombinator.com/item?id=50798828",
    "link": "",
-   "up": 1074,
-   "com": 125,
+   "up": 1084,
+   "com": 128,
    "at": "2026-12-07T18:46:09.000Z"
   },
   {
@@ -887,15 +887,15 @@
    "t": "Ask HN: Is learning a waste of time?",
    "url": "https://news.ycombinator.com/item?id=50797973",
    "link": "",
-   "up": 739,
-   "com": 637,
+   "up": 757,
+   "com": 649,
    "at": "2026-12-07T17:37:36.000Z"
   },
   {
    "src": "DEV",
    "t": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
    "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
-   "up": 39,
+   "up": 49,
    "com": 14,
    "at": "2026-12-08T10:07:41Z"
   },
@@ -904,8 +904,8 @@
    "t": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "url": "https://news.ycombinator.com/item?id=50796504",
    "link": "",
-   "up": 377,
-   "com": 338,
+   "up": 380,
+   "com": 343,
    "at": "2026-12-07T15:39:06.000Z"
   },
   {
@@ -913,7 +913,7 @@
    "t": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
    "url": "https://news.ycombinator.com/item?id=50803387",
    "link": "https://zhoujingyu.com/nedo/",
-   "up": 126,
+   "up": 128,
    "com": 14,
    "at": "2026-12-08T02:03:23.000Z"
   }
