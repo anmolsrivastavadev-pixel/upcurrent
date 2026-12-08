@@ -5,13 +5,13 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-08T14:01:10.676Z"
+  "updated": "2026-12-08T14:30:55.616Z"
  },
  "pulse": {
-  "trending": 84,
+  "trending": 83,
   "accelerating": 2,
   "newModels": 23,
-  "discussions": 36,
+  "discussions": 35,
   "stars": 6356
  },
  "rising": [
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 45,
+   "grow": 46,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 3,294",
-    "+1,579 in 24h",
+    "★ 3,325",
+    "+1,576 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 909",
-    "~703 in 24h",
+    "★ 931",
+    "~708 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -55,7 +55,7 @@
    "src": "hf",
    "cat": "Vision",
    "score": 94,
-   "grow": null,
+   "grow": 17,
    "desc": "Vision on Hugging Face · open source · ♥ 6.7K",
    "meta": [
     "155K downloads",
@@ -74,8 +74,8 @@
    "grow": null,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 13,508",
-    "~2,318 in 24h",
+    "★ 13,535",
+    "~2,314 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -88,7 +88,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 92,
-   "grow": null,
+   "grow": 18,
    "desc": "Model on Hugging Face · open source · ♥ 2.6K",
    "meta": [
     "17M downloads",
@@ -119,9 +119,9 @@
    "owner": "ISTA-DASLab",
    "src": "hf",
    "cat": "Infrastructure",
-   "score": 90,
+   "score": 91,
    "grow": 94,
-   "desc": "Model on Hugging Face · open source · ♥ 924",
+   "desc": "Model on Hugging Face · open source · ♥ 927",
    "meta": [
     "952K downloads",
     "Released 3 days ago"
@@ -139,8 +139,8 @@
    "grow": 3,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 3,110",
-    "+194 in 24h",
+    "★ 3,118",
+    "+203 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -153,11 +153,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 88,
-   "grow": 27,
+   "grow": 28,
    "desc": "An Agent Skill for making pixel art games and animations",
    "meta": [
-    "★ 1,802",
-    "+529 in 24h",
+    "★ 1,814",
+    "+531 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-04T00:52:37Z",
@@ -187,8 +187,8 @@
    "name": "sculta",
    "url": "https://github.com/wrong-nebula/sculta",
    "from": "GitHub",
-   "use": 2318,
-   "useLabel": "~2,318 stars/day",
+   "use": 2314,
+   "useLabel": "~2,314 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -211,13 +211,23 @@
    "from": "Hugging Face",
    "use": 4287411,
    "useLabel": "4.3M downloads",
-   "usePct": 0.9705882352941176,
+   "usePct": 0.9696969696969697,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
   }
  ],
  "receipts": [
+  {
+   "name": "gary23w/f-ck_data_brokers",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "kind": "stars",
+   "first": "2026-11-28T11:09:27.610Z",
+   "firstV": 1024,
+   "m": 5000,
+   "at": "2026-12-08T14:30:55.616Z",
+   "lead": 243.35777944444445
+  },
   {
    "name": "Qwen/Qwen4-35B-A3B-FP8",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
@@ -287,36 +297,26 @@
    "m": 5000,
    "at": "2026-12-07T16:01:01.989Z",
    "lead": 98.99744138888889
-  },
-  {
-   "name": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
-   "url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
-   "kind": "downloads",
-   "first": "2026-12-05T02:30:49.127Z",
-   "firstV": 294,
-   "m": 100000,
-   "at": "2026-12-07T14:01:06.811Z",
-   "lead": 59.504912222222224
   }
  ],
  "github": [
   {
    "repo": "wrong-nebula/sculta",
-   "stars": 13508,
-   "d24": 2318,
+   "stars": 13535,
+   "d24": 2314,
    "est": true,
-   "forks": 1100,
-   "contrib": 27,
+   "forks": 1104,
+   "contrib": 34,
    "score": 93,
    "cat": "Agents",
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 3294,
-   "d24": 1579,
+   "stars": 3325,
+   "d24": 1576,
    "est": false,
-   "forks": 344,
+   "forks": 346,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -324,8 +324,8 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 909,
-   "d24": 703,
+   "stars": 931,
+   "d24": 708,
    "est": true,
    "forks": 104,
    "contrib": null,
@@ -335,10 +335,10 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1130,
-   "d24": 590,
+   "stars": 1137,
+   "d24": 580,
    "est": false,
-   "forks": 107,
+   "forks": 108,
    "contrib": null,
    "score": 86,
    "cat": "Agents",
@@ -346,18 +346,29 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 1802,
-   "d24": 529,
+   "stars": 1814,
+   "d24": 531,
    "est": false,
-   "forks": 156,
+   "forks": 157,
    "contrib": null,
    "score": 88,
    "cat": "Agents",
    "desc": "An Agent Skill for making pixel art games and animations"
   },
   {
+   "repo": "openai/mcpfs",
+   "stars": 3118,
+   "d24": 203,
+   "est": false,
+   "forks": 174,
+   "contrib": null,
+   "score": 88,
+   "cat": "Agents",
+   "desc": "MCP Filesystem Tools"
+  },
+  {
    "repo": "seeARMS/keystone",
-   "stars": 1352,
+   "stars": 1354,
    "d24": 200,
    "est": true,
    "forks": 149,
@@ -367,22 +378,11 @@
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong."
   },
   {
-   "repo": "openai/mcpfs",
-   "stars": 3110,
-   "d24": 194,
-   "est": false,
-   "forks": 174,
-   "contrib": null,
-   "score": 88,
-   "cat": "Agents",
-   "desc": "MCP Filesystem Tools"
-  },
-  {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 918,
-   "d24": 192,
+   "stars": 926,
+   "d24": 193,
    "est": true,
-   "forks": 66,
+   "forks": 67,
    "contrib": null,
    "score": 79,
    "cat": "Agents",
@@ -390,7 +390,7 @@
   },
   {
    "repo": "DimitriFourny/vibeOS",
-   "stars": 889,
+   "stars": 890,
    "d24": 51,
    "est": false,
    "forks": 104,
@@ -408,10 +408,10 @@
    "lic": "Open source",
    "at": "2026-12-03T02:45:46.000Z",
    "dl": 155467,
-   "grow": null,
+   "grow": 17,
    "score": 94,
    "cat": "Vision",
-   "likes": 6719
+   "likes": 6725
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -420,10 +420,10 @@
    "lic": "Open source",
    "at": "2026-12-03T04:11:31.000Z",
    "dl": 17046819,
-   "grow": null,
+   "grow": 18,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 2567
+   "likes": 2573
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -435,7 +435,7 @@
    "grow": 26,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 1528
+   "likes": 1532
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -445,9 +445,9 @@
    "at": "2026-12-05T18:27:15.000Z",
    "dl": 951905,
    "grow": 94,
-   "score": 90,
+   "score": 91,
    "cat": "Infrastructure",
-   "likes": 924
+   "likes": 927
   },
   {
    "name": "Ergo",
@@ -458,7 +458,7 @@
    "grow": null,
    "score": 87,
    "cat": "Coding",
-   "likes": 2671
+   "likes": 2672
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -469,7 +469,7 @@
    "grow": 33240,
    "score": 86,
    "cat": "Tools",
-   "likes": 366
+   "likes": 372
   }
  ],
  "free": [
@@ -751,6 +751,41 @@
  },
  "headlines": [
   {
+   "t": "Sources: Amazon is favored over Google and OpenAI to build the UK's largest data center, in Teesside with 1.4GW by 2029, after Anthropic exited exclusive talks",
+   "url": "https://www.techmeme.com/261208/p20#a261208p20",
+   "at": "2026-12-08T14:30:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ ",
+   "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+   "at": "2026-12-08T14:22:39Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Roblox rolls out Build, its mobile AI game creation tool, in the US for age-verified players aged 9+; 1.3M+ players have used it to publish 300K+ games so far",
+   "url": "https://www.techmeme.com/261208/p18#a261208p18",
+   "at": "2026-12-08T14:21:09.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material",
+   "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
+   "at": "2026-12-08T14:00:42Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Labor unions representing 200 million workers issue report calling for AI regulation and policymaking",
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
+   "at": "2026-12-08T14:00:41Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Microsoft urges Congress to pass AI laws in H1 2027: government power to halt frontier AI releases, limits on \"dangerous\" capabilities like RSI, KYC, and more",
    "url": "https://www.techmeme.com/261208/p16#a261208p16",
    "at": "2026-12-08T12:35:55.000Z",
@@ -826,41 +861,6 @@
    "at": "2026-12-08T06:55:01.000Z",
    "src": "Techmeme",
    "kind": "News"
-  },
-  {
-   "t": "Sources: Chinese smugglers have turned to the UK, France, Germany, and Denmark to purchase Nvidia AI chips after a US crackdown on illegal trading via SE Asia",
-   "url": "https://www.techmeme.com/261208/p5#a261208p5",
-   "at": "2026-12-08T06:15:02.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "An analysis of 28K messages between the Tumbler Ridge shooting suspect and ChatGPT: the suspect pushed past ChatGPT's refusals hundreds of times to plan attacks",
-   "url": "https://www.techmeme.com/261208/p4#a261208p4",
-   "at": "2026-12-08T06:01:39.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Transcript: Tim Teter pointed to the role of executives Jay Puri and Raymond Teh in vetting Nvidia's Asia-based customers for potential chip smuggling links",
-   "url": "https://www.techmeme.com/261208/p3#a261208p3",
-   "at": "2026-12-08T05:45:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Millennium expands access to OpenAI models and expertise",
-   "url": "https://openai.com/index/millennium-expands-openai-access",
-   "at": "2026-12-08T05:00:00.000Z",
-   "src": "OpenAI",
-   "kind": "Lab blog"
-  },
-  {
-   "t": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
-   "url": "https://www.thedailystar.net/business/news/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-4355606",
-   "at": "2026-12-08T02:00:00Z",
-   "src": "The Daily Star",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -869,8 +869,8 @@
    "t": "Ten years ago I asked HN for help",
    "url": "https://news.ycombinator.com/item?id=50805617",
    "link": "",
-   "up": 740,
-   "com": 114,
+   "up": 803,
+   "com": 120,
    "at": "2026-12-08T08:17:34.000Z"
   },
   {
@@ -878,8 +878,8 @@
    "t": "Thank You HN: Six Years of Mathematics",
    "url": "https://news.ycombinator.com/item?id=50798828",
    "link": "",
-   "up": 1146,
-   "com": 136,
+   "up": 1163,
+   "com": 138,
    "at": "2026-12-07T18:46:09.000Z"
   },
   {
@@ -887,8 +887,8 @@
    "t": "Ask HN: Is learning a waste of time?",
    "url": "https://news.ycombinator.com/item?id=50797973",
    "link": "",
-   "up": 829,
-   "com": 730,
+   "up": 840,
+   "com": 745,
    "at": "2026-12-07T17:37:36.000Z"
   },
   {
@@ -896,8 +896,8 @@
    "t": "Local LLM Development is here?",
    "url": "https://news.ycombinator.com/item?id=50806994",
    "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-   "up": 78,
-   "com": 100,
+   "up": 79,
+   "com": 121,
    "at": "2026-12-08T11:43:29.000Z"
   },
   {
@@ -905,8 +905,8 @@
    "t": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "url": "https://news.ycombinator.com/item?id=50796504",
    "link": "",
-   "up": 417,
-   "com": 370,
+   "up": 424,
+   "com": 379,
    "at": "2026-12-07T15:39:06.000Z"
   },
   {
@@ -914,8 +914,8 @@
    "t": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
    "url": "https://news.ycombinator.com/item?id=50805459",
    "link": "https://carol-lyh.github.io/Jeveration/",
-   "up": 96,
-   "com": 16,
+   "up": 106,
+   "com": 17,
    "at": "2026-12-08T07:54:20.000Z"
   }
  ]
