@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-08T07:30:53.948Z"
+  "updated": "2026-12-08T07:38:09.053Z"
  },
  "pulse": {
   "trending": 82,
   "accelerating": 0,
   "newModels": 24,
-  "discussions": 47,
-  "stars": 4576
+  "discussions": 46,
+  "stars": 4601
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 28,
+   "grow": 29,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 2,910",
-    "+1,696 in 24h",
+    "★ 2,925",
+    "+1,713 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -57,8 +57,8 @@
    "grow": 7,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 13,151",
-    "+1,224 in 24h",
+    "★ 13,157",
+    "+1,223 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -90,7 +90,7 @@
    "grow": null,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 3,065",
+    "★ 3,067",
     "~482 in 24h",
     "Created 6 days ago"
    ],
@@ -123,8 +123,8 @@
    "grow": 16,
    "desc": "An Agent Skill for making pixel art games and animations",
    "meta": [
-    "★ 1,637",
-    "+482 in 24h",
+    "★ 1,641",
+    "+486 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-04T00:52:37Z",
@@ -156,8 +156,8 @@
    "grow": null,
    "desc": "📚 《从零开始设计智能体》",
    "meta": [
-    "★ 1,000",
-    "~259 in 24h",
+    "★ 1,007",
+    "~261 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-04T11:00:47Z",
@@ -211,8 +211,8 @@
    "name": "Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "from": "GitHub",
-   "use": 1696,
-   "useLabel": "+1,696 stars/day",
+   "use": 1713,
+   "useLabel": "+1,713 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -326,10 +326,10 @@
  "github": [
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 2910,
-   "d24": 1696,
+   "stars": 2925,
+   "d24": 1713,
    "est": false,
-   "forks": 294,
+   "forks": 296,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -337,8 +337,8 @@
   },
   {
    "repo": "wrong-nebula/sculta",
-   "stars": 13151,
-   "d24": 1224,
+   "stars": 13157,
+   "d24": 1223,
    "est": false,
    "forks": 1067,
    "contrib": 27,
@@ -347,8 +347,19 @@
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
   },
   {
+   "repo": "xikhar/pixelcore",
+   "stars": 1641,
+   "d24": 486,
+   "est": false,
+   "forks": 147,
+   "contrib": null,
+   "score": 89,
+   "cat": "Agents",
+   "desc": "An Agent Skill for making pixel art games and animations"
+  },
+  {
    "repo": "openai/mcpfs",
-   "stars": 3065,
+   "stars": 3067,
    "d24": 482,
    "est": true,
    "forks": 168,
@@ -358,22 +369,11 @@
    "desc": "MCP Filesystem Tools"
   },
   {
-   "repo": "xikhar/pixelcore",
-   "stars": 1637,
-   "d24": 482,
-   "est": false,
-   "forks": 146,
-   "contrib": null,
-   "score": 89,
-   "cat": "Agents",
-   "desc": "An Agent Skill for making pixel art games and animations"
-  },
-  {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1000,
-   "d24": 259,
+   "stars": 1007,
+   "d24": 261,
    "est": true,
-   "forks": 90,
+   "forks": 91,
    "contrib": null,
    "score": 87,
    "cat": "Agents",
@@ -381,7 +381,7 @@
   },
   {
    "repo": "DimitriFourny/vibeOS",
-   "stars": 875,
+   "stars": 876,
    "d24": 219,
    "est": true,
    "forks": 102,
@@ -392,8 +392,8 @@
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1385,
-   "d24": 120,
+   "stars": 1386,
+   "d24": 122,
    "est": false,
    "forks": 285,
    "contrib": null,
@@ -403,8 +403,8 @@
   },
   {
    "repo": "seeARMS/keystone",
-   "stars": 1339,
-   "d24": 94,
+   "stars": 1340,
+   "d24": 95,
    "est": false,
    "forks": 147,
    "contrib": null,
@@ -424,7 +424,7 @@
    "grow": 30,
    "score": 94,
    "cat": "Vision",
-   "likes": 6603
+   "likes": 6605
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -436,7 +436,7 @@
    "grow": 28,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 2534
+   "likes": 2535
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -460,7 +460,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 1496
+   "likes": 1498
   },
   {
    "name": "Ergo",
@@ -834,6 +834,13 @@
    "kind": "News"
   },
   {
+   "t": "Post-quantum SSH on the Hub",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "at": "2026-12-08T00:00:00.000Z",
+   "src": "Hugging Face",
+   "kind": "Lab blog"
+  },
+  {
    "t": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
    "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
    "at": "2026-12-07T23:36:26Z",
@@ -862,17 +869,10 @@
    "kind": "Video"
   },
   {
-   "t": "Bezos' Blue Origin raises $10B from a who's who of Silicon Valley and Wall Street",
-   "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-   "at": "2026-12-07T18:37:57Z",
-   "src": "TechCrunch",
-   "kind": "News"
-  },
-  {
-   "t": "Bill Gates urges Congress to address AI as its highest priority",
-   "url": "https://www.spokesman.com/stories/2026/dec/07/bill-gates-urges-congress-to-address-ai-as-its-hig/",
-   "at": "2026-12-07T18:12:00Z",
-   "src": "Spokane Spokesman-Review",
+   "t": "AI Could Unlock NATO's Military Secrets Sooner Than Feared. Mark Rutte Says The Threat Is Being Taken 'Extremely Seriously.'",
+   "url": "https://www.ibtimes.com/nato-ai-threatens-military-encryption-3810604",
+   "at": "2026-12-07T19:31:11Z",
+   "src": "International Business Times",
    "kind": "News"
   }
  ],
@@ -882,8 +882,8 @@
    "t": "Thank You HN: Six Years of Mathematics",
    "url": "https://news.ycombinator.com/item?id=50798828",
    "link": "",
-   "up": 883,
-   "com": 97,
+   "up": 888,
+   "com": 99,
    "at": "2026-12-07T18:46:09.000Z"
   },
   {
@@ -891,8 +891,8 @@
    "t": "Ask HN: Is learning a waste of time?",
    "url": "https://news.ycombinator.com/item?id=50797973",
    "link": "",
-   "up": 589,
-   "com": 508,
+   "up": 594,
+   "com": 513,
    "at": "2026-12-07T17:37:36.000Z"
   },
   {
@@ -908,8 +908,8 @@
    "t": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "url": "https://news.ycombinator.com/item?id=50796504",
    "link": "",
-   "up": 296,
-   "com": 268,
+   "up": 302,
+   "com": 271,
    "at": "2026-12-07T15:39:06.000Z"
   },
   {
@@ -917,7 +917,7 @@
    "t": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
    "url": "https://news.ycombinator.com/item?id=50803387",
    "link": "https://zhoujingyu.com/nedo/",
-   "up": 84,
+   "up": 88,
    "com": 10,
    "at": "2026-12-08T02:03:23.000Z"
   },
@@ -926,8 +926,8 @@
    "t": "GitHub needs collective moderation primitives",
    "url": "https://news.ycombinator.com/item?id=50797440",
    "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-   "up": 202,
-   "com": 112,
+   "up": 203,
+   "com": 114,
    "at": "2026-12-07T16:54:26.000Z"
   }
  ]
