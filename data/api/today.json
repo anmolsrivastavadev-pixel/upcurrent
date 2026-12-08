@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-08T15:30:54.654Z"
+  "updated": "2026-12-08T16:01:02.310Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 1,
-  "newModels": 22,
-  "discussions": 40,
-  "stars": 6318
+  "newModels": 21,
+  "discussions": 39,
+  "stars": 6413
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 48,
+   "grow": 49,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 3,373",
-    "+1,551 in 24h",
+    "★ 3,394",
+    "+1,536 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 985",
-    "~726 in 24h",
+    "★ 1,007",
+    "~731 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 13,579",
-    "~2,305 in 24h",
+    "★ 13,593",
+    "~2,300 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -121,7 +121,7 @@
    "cat": "Infrastructure",
    "score": 91,
    "grow": 94,
-   "desc": "Model on Hugging Face · open source · ♥ 933",
+   "desc": "Model on Hugging Face · open source · ♥ 935",
    "meta": [
     "952K downloads",
     "Released 3 days ago"
@@ -139,8 +139,8 @@
    "grow": 3,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 3,124",
-    "+198 in 24h",
+    "★ 3,133",
+    "+208 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -153,11 +153,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 88,
-   "grow": 30,
+   "grow": 31,
    "desc": "An Agent Skill for making pixel art games and animations",
    "meta": [
-    "★ 1,839",
-    "+534 in 24h",
+    "★ 1,853",
+    "+538 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-04T00:52:37Z",
@@ -187,8 +187,8 @@
    "name": "sculta",
    "url": "https://github.com/wrong-nebula/sculta",
    "from": "GitHub",
-   "use": 2305,
-   "useLabel": "~2,305 stars/day",
+   "use": 2300,
+   "useLabel": "~2,300 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -302,10 +302,10 @@
  "github": [
   {
    "repo": "wrong-nebula/sculta",
-   "stars": 13579,
-   "d24": 2305,
+   "stars": 13593,
+   "d24": 2300,
    "est": true,
-   "forks": 1109,
+   "forks": 1111,
    "contrib": 34,
    "score": 93,
    "cat": "Agents",
@@ -313,10 +313,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 3373,
-   "d24": 1551,
+   "stars": 3394,
+   "d24": 1536,
    "est": false,
-   "forks": 347,
+   "forks": 352,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -324,10 +324,10 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 985,
-   "d24": 726,
+   "stars": 1007,
+   "d24": 731,
    "est": true,
-   "forks": 111,
+   "forks": 112,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -335,8 +335,8 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1152,
-   "d24": 563,
+   "stars": 1154,
+   "d24": 546,
    "est": false,
    "forks": 109,
    "contrib": null,
@@ -346,19 +346,41 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 1839,
-   "d24": 534,
+   "stars": 1853,
+   "d24": 538,
    "est": false,
-   "forks": 158,
+   "forks": 159,
    "contrib": null,
    "score": 88,
    "cat": "Agents",
    "desc": "An Agent Skill for making pixel art games and animations"
   },
   {
+   "repo": "EL4CTEO/rust-blender-mcp",
+   "stars": 944,
+   "d24": 308,
+   "est": false,
+   "forks": 68,
+   "contrib": null,
+   "score": 79,
+   "cat": "Agents",
+   "desc": "Blender MCP, in Rust. 20x faster tool calls."
+  },
+  {
+   "repo": "openai/mcpfs",
+   "stars": 3133,
+   "d24": 208,
+   "est": false,
+   "forks": 176,
+   "contrib": null,
+   "score": 88,
+   "cat": "Agents",
+   "desc": "MCP Filesystem Tools"
+  },
+  {
    "repo": "seeARMS/keystone",
-   "stars": 1357,
-   "d24": 199,
+   "stars": 1358,
+   "d24": 198,
    "est": true,
    "forks": 149,
    "contrib": null,
@@ -367,30 +389,8 @@
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong."
   },
   {
-   "repo": "openai/mcpfs",
-   "stars": 3124,
-   "d24": 198,
-   "est": false,
-   "forks": 175,
-   "contrib": null,
-   "score": 88,
-   "cat": "Agents",
-   "desc": "MCP Filesystem Tools"
-  },
-  {
-   "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 937,
-   "d24": 194,
-   "est": true,
-   "forks": 67,
-   "contrib": null,
-   "score": 79,
-   "cat": "Agents",
-   "desc": "Blender MCP, in Rust. 20x faster tool calls."
-  },
-  {
    "repo": "DimitriFourny/vibeOS",
-   "stars": 891,
+   "stars": 892,
    "d24": 48,
    "est": false,
    "forks": 105,
@@ -411,7 +411,7 @@
    "grow": 17,
    "score": 93,
    "cat": "Vision",
-   "likes": 6759
+   "likes": 6769
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -423,7 +423,7 @@
    "grow": 18,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 2586
+   "likes": 2593
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -435,7 +435,7 @@
    "grow": 26,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 1551
+   "likes": 1558
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -447,7 +447,7 @@
    "grow": 94,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 933
+   "likes": 935
   },
   {
    "name": "Ergo",
@@ -458,7 +458,7 @@
    "grow": null,
    "score": 87,
    "cat": "Coding",
-   "likes": 2674
+   "likes": 2678
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -469,7 +469,7 @@
    "grow": null,
    "score": 85,
    "cat": "Tools",
-   "likes": 389
+   "likes": 392
   }
  ],
  "free": [
@@ -800,14 +800,14 @@
    "kind": "News"
   },
   {
-   "t": "Labor unions representing 200 million workers issue report calling for AI regulation and policymaking",
+   "t": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
    "url": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
    "at": "2026-12-08T14:00:41Z",
    "src": "The Guardian",
    "kind": "News"
   },
   {
-   "t": "Microsoft urges Congress to pass AI laws in H1 2027: government power to halt frontier AI releases, limits on \"dangerous\" capabilities like RSI, KYC, and more",
+   "t": "Microsoft urges Congress to pass AI laws in H1 2027: government power to halt AI model releases, KYC requirements, banning RSI with unlimited compute, and more",
    "url": "https://www.techmeme.com/261208/p16#a261208p16",
    "at": "2026-12-08T12:35:55.000Z",
    "src": "Techmeme",
@@ -856,10 +856,10 @@
    "kind": "News"
   },
   {
-   "t": "A look at Utopai Studios, which raised $60M at a $1B valuation in October and combines its Utopai X AI video generation model with human creatives to make films",
-   "url": "https://www.techmeme.com/261208/p10#a261208p10",
-   "at": "2026-12-08T09:40:01.000Z",
-   "src": "Techmeme",
+   "t": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+   "at": "2026-12-08T07:00:53Z",
+   "src": "The Guardian",
    "kind": "News"
   }
  ],
@@ -869,8 +869,8 @@
    "t": "Ten years ago I asked HN for help",
    "url": "https://news.ycombinator.com/item?id=50805617",
    "link": "",
-   "up": 941,
-   "com": 161,
+   "up": 999,
+   "com": 167,
    "at": "2026-12-08T08:17:34.000Z"
   },
   {
@@ -878,8 +878,8 @@
    "t": "Thank You HN: Six Years of Mathematics",
    "url": "https://news.ycombinator.com/item?id=50798828",
    "link": "",
-   "up": 1185,
-   "com": 144,
+   "up": 1195,
+   "com": 145,
    "at": "2026-12-07T18:46:09.000Z"
   },
   {
@@ -887,8 +887,8 @@
    "t": "Ask HN: Is learning a waste of time?",
    "url": "https://news.ycombinator.com/item?id=50797973",
    "link": "",
-   "up": 878,
-   "com": 768,
+   "up": 897,
+   "com": 775,
    "at": "2026-12-07T17:37:36.000Z"
   },
   {
@@ -896,27 +896,27 @@
    "t": "Local LLM Development is here?",
    "url": "https://news.ycombinator.com/item?id=50806994",
    "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-   "up": 79,
-   "com": 127,
+   "up": 83,
+   "com": 128,
    "at": "2026-12-08T11:43:29.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Ask HN: Is AI \"Skill\" Irrelevant?",
-   "url": "https://news.ycombinator.com/item?id=50796504",
-   "link": "",
-   "up": 440,
-   "com": 392,
-   "at": "2026-12-07T15:39:06.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
    "url": "https://news.ycombinator.com/item?id=50805459",
    "link": "https://carol-lyh.github.io/Jeveration/",
-   "up": 120,
-   "com": 17,
+   "up": 124,
+   "com": 18,
    "at": "2026-12-08T07:54:20.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+   "url": "https://news.ycombinator.com/item?id=50803387",
+   "link": "https://zhoujingyu.com/nedo/",
+   "up": 154,
+   "com": 21,
+   "at": "2026-12-08T02:03:23.000Z"
   }
  ]
 }
