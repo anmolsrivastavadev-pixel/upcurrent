@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-08T02:00:59.758Z"
+  "updated": "2026-12-08T02:30:52.540Z"
  },
  "pulse": {
-  "trending": 81,
+  "trending": 82,
   "accelerating": 0,
   "newModels": 23,
-  "discussions": 52,
-  "stars": 3606
+  "discussions": 51,
+  "stars": 3869
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 2,479",
-    "~1,328 in 24h",
+    "★ 2,521",
+    "~1,335 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 4,
+   "grow": 5,
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "meta": [
-    "★ 12,808",
-    "+1,098 in 24h",
+    "★ 12,849",
+    "+1,133 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -87,11 +87,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 90,
-   "grow": 11,
+   "grow": 12,
    "desc": "MCP Filesystem Tools",
    "meta": [
-    "★ 3,000",
-    "+394 in 24h",
+    "★ 3,007",
+    "+393 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-01T22:52:12Z",
@@ -121,7 +121,7 @@
    "cat": "Infrastructure",
    "score": 90,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 859",
+   "desc": "Model on Hugging Face · open source · ♥ 860",
    "meta": [
     "491K downloads",
     "Released 2 days ago"
@@ -139,7 +139,7 @@
    "grow": null,
    "desc": "An Agent Skill for making pixel art games and animations",
    "meta": [
-    "★ 1,501",
+    "★ 1,509",
     "~371 in 24h",
     "Created 4 days ago"
    ],
@@ -164,21 +164,21 @@
    "url": "https://huggingface.co/Amazon-FMR/Ergo"
   },
   {
-   "name": "vibeOS",
-   "owner": "DimitriFourny",
+   "name": "how-agentic",
+   "owner": "datawhalechina",
    "src": "gh",
-   "cat": "Infrastructure",
+   "cat": "Agents",
    "score": 86,
-   "grow": 7,
-   "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+   "grow": null,
+   "desc": "📚 《从零开始设计智能体》",
    "meta": [
-    "★ 868",
-    "+87 in 24h",
+    "★ 847",
+    "~232 in 24h",
     "Created 4 days ago"
    ],
-   "at": "2026-12-04T07:40:42Z",
+   "at": "2026-12-04T11:00:47Z",
    "breakout": null,
-   "url": "https://github.com/DimitriFourny/vibeOS"
+   "url": "https://github.com/datawhalechina/how-agentic"
   }
  ],
  "breakouts": [
@@ -211,8 +211,8 @@
    "name": "Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "from": "GitHub",
-   "use": 1328,
-   "useLabel": "~1,328 stars/day",
+   "use": 1335,
+   "useLabel": "~1,335 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -242,6 +242,16 @@
   }
  ],
  "receipts": [
+  {
+   "name": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "kind": "stars",
+   "first": "2026-12-07T02:01:03.092Z",
+   "firstV": 791,
+   "m": 2500,
+   "at": "2026-12-08T02:30:52.540Z",
+   "lead": 24.49706888888889
+  },
   {
    "name": "ibelick/skills",
    "url": "https://github.com/ibelick/skills",
@@ -311,25 +321,15 @@
    "m": 100000,
    "at": "2026-12-07T14:01:06.811Z",
    "lead": 27.504105833333334
-  },
-  {
-   "name": "ZiChuanLan/freebie-radar",
-   "url": "https://github.com/ZiChuanLan/freebie-radar",
-   "kind": "stars",
-   "first": "2026-11-17T05:01:18.584Z",
-   "firstV": 1206,
-   "m": 5000,
-   "at": "2026-12-07T10:30:57.085Z",
-   "lead": 485.49402805555553
   }
  ],
  "github": [
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 2479,
-   "d24": 1328,
+   "stars": 2521,
+   "d24": 1335,
    "est": true,
-   "forks": 240,
+   "forks": 245,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -337,10 +337,10 @@
   },
   {
    "repo": "wrong-nebula/sculta",
-   "stars": 12808,
-   "d24": 1098,
+   "stars": 12849,
+   "d24": 1133,
    "est": false,
-   "forks": 1030,
+   "forks": 1031,
    "contrib": 25,
    "score": 94,
    "cat": "Agents",
@@ -348,8 +348,8 @@
   },
   {
    "repo": "openai/mcpfs",
-   "stars": 3000,
-   "d24": 394,
+   "stars": 3007,
+   "d24": 393,
    "est": false,
    "forks": 164,
    "contrib": null,
@@ -359,14 +359,25 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 1501,
+   "stars": 1509,
    "d24": 371,
    "est": true,
-   "forks": 130,
+   "forks": 132,
    "contrib": null,
    "score": 89,
    "cat": "Agents",
    "desc": "An Agent Skill for making pixel art games and animations"
+  },
+  {
+   "repo": "datawhalechina/how-agentic",
+   "stars": 847,
+   "d24": 232,
+   "est": true,
+   "forks": 62,
+   "contrib": null,
+   "score": 86,
+   "cat": "Agents",
+   "desc": "📚 《从零开始设计智能体》"
   },
   {
    "repo": "paipiange/uncensored-nsfw-ai-zh",
@@ -375,14 +386,14 @@
    "est": true,
    "forks": 275,
    "contrib": null,
-   "score": 80,
+   "score": 79,
    "cat": "Tools",
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
   },
   {
    "repo": "seeARMS/keystone",
    "stars": 1328,
-   "d24": 123,
+   "d24": 116,
    "est": false,
    "forks": 145,
    "contrib": null,
@@ -393,11 +404,11 @@
   {
    "repo": "DimitriFourny/vibeOS",
    "stars": 868,
-   "d24": 87,
+   "d24": 84,
    "est": false,
    "forks": 101,
    "contrib": null,
-   "score": 86,
+   "score": 85,
    "cat": "Infrastructure",
    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
   }
@@ -413,7 +424,7 @@
    "grow": 30,
    "score": 94,
    "cat": "Vision",
-   "likes": 6499
+   "likes": 6507
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -425,7 +436,7 @@
    "grow": 28,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 2484
+   "likes": 2490
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -437,7 +448,7 @@
    "grow": 81,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1444
+   "likes": 1445
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -449,7 +460,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 859
+   "likes": 860
   },
   {
    "name": "Ergo",
@@ -460,7 +471,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Coding",
-   "likes": 2668
+   "likes": 2670
   },
   {
    "name": "Unlimited-SVG",
@@ -471,7 +482,7 @@
    "grow": null,
    "score": 86,
    "cat": "Vision",
-   "likes": 2732
+   "likes": 2738
   }
  ],
  "free": [
@@ -761,6 +772,13 @@
  },
  "headlines": [
   {
+   "t": "Nvidia falls 6% after delaying its 10-Q, Anthropic drops 8%, CoreWeave 6%, and the Philadelphia Semiconductor index 4%; the Nasdaq is 13%+ below its October ATH",
+   "url": "https://www.techmeme.com/261207/p64#a261207p64",
+   "at": "2026-12-08T02:20:27.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Transcript: Tim Teter said Nvidia blocked several Super Micro deals over concerns about potential end users; Nvidia tracks who buys its chips via server makers",
    "url": "https://www.techmeme.com/261207/p62#a261207p62",
    "at": "2026-12-08T00:55:03.000Z",
@@ -852,13 +870,6 @@
    "kind": "News"
   },
   {
-   "t": "London-based Arondite, whose AI tools help militaries manage drones, robots, and sensors from different manufacturers, raised a $30M Series A led by HV Capital",
-   "url": "https://www.techmeme.com/261207/p49#a261207p49",
-   "at": "2026-12-07T17:40:03.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Is this what life in wartime looks like? | Brief letters",
    "url": "https://www.theguardian.com/technology/2026/dec/07/is-this-what-life-in-wartime-looks-like",
    "at": "2026-12-07T17:30:18Z",
@@ -866,10 +877,10 @@
    "kind": "News"
   },
   {
-   "t": "Blue Origin closes $10bn round backed by Amazon, Nvidia and OpenAI",
-   "url": "https://thenextweb.com/news/blue-origin-10bn-first-outside-round-140bn",
-   "at": "2026-12-07T13:51:37Z",
-   "src": "TNW",
+   "t": "A twist in magnetism: Möbius bands open new possibilities for 3D data storage",
+   "url": "https://phys.org/news/2026-12-magnetism-mbius-bands-possibilities-3d.html",
+   "at": "2026-12-07T14:20:06Z",
+   "src": "Phys.org",
    "kind": "News"
   }
  ],
@@ -879,8 +890,8 @@
    "t": "Thank You HN: Six Years of Mathematics",
    "url": "https://news.ycombinator.com/item?id=50798828",
    "link": "",
-   "up": 660,
-   "com": 78,
+   "up": 684,
+   "com": 79,
    "at": "2026-12-07T18:46:09.000Z"
   },
   {
@@ -888,8 +899,8 @@
    "t": "Ask HN: Is Learning a Waste of Time?",
    "url": "https://news.ycombinator.com/item?id=50797973",
    "link": "",
-   "up": 340,
-   "com": 330,
+   "up": 364,
+   "com": 346,
    "at": "2026-12-07T17:37:36.000Z"
   },
   {
@@ -897,7 +908,7 @@
    "t": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
    "url": "https://news.ycombinator.com/item?id=50790743",
    "link": "https://chetaslua.github.io/pelican-ride/",
-   "up": 693,
+   "up": 696,
    "com": 151,
    "at": "2026-12-07T03:41:28.000Z"
   },
@@ -907,7 +918,7 @@
    "url": "https://news.ycombinator.com/item?id=50802529",
    "link": "https://ai-circular-economy.com/",
    "up": 48,
-   "com": 64,
+   "com": 65,
    "at": "2026-12-08T00:08:07.000Z"
   },
   {
@@ -915,8 +926,8 @@
    "t": "Beyond the Theorem Economy",
    "url": "https://news.ycombinator.com/item?id=50802424",
    "link": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
-   "up": 42,
-   "com": 11,
+   "up": 49,
+   "com": 14,
    "at": "2026-12-07T23:56:19.000Z"
   },
   {
@@ -924,8 +935,8 @@
    "t": "GitHub needs collective moderation primitives",
    "url": "https://news.ycombinator.com/item?id=50797440",
    "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-   "up": 180,
-   "com": 91,
+   "up": 181,
+   "com": 94,
    "at": "2026-12-07T16:54:26.000Z"
   }
  ]
