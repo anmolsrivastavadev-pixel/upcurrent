@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-08T23:30:54.324Z"
+  "updated": "2026-12-09T00:01:04.726Z"
  },
  "pulse": {
-  "trending": 81,
+  "trending": 82,
   "accelerating": 0,
   "newModels": 21,
-  "discussions": 42,
-  "stars": 4052
+  "discussions": 40,
+  "stars": 4352
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 41,
+   "grow": 42,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,242",
-    "+866 in 24h",
+    "★ 1,253",
+    "+850 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 3,548",
-    "~1,284 in 24h",
+    "★ 3,553",
+    "~1,276 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -58,8 +58,8 @@
    "grow": 5,
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "meta": [
-    "★ 13,928",
-    "+1,119 in 24h",
+    "★ 13,953",
+    "+1,121 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -104,7 +104,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 90,
-   "grow": 26,
+   "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 1.7K",
    "meta": [
     "4.3M downloads",
@@ -139,13 +139,30 @@
    "grow": 4,
    "desc": "An Agent Skill for making pixel art games and animations",
    "meta": [
-    "★ 1,933",
-    "+240 in 24h",
+    "★ 1,939",
+    "+243 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-04T00:52:37Z",
    "breakout": null,
    "url": "https://github.com/xikhar/pixelcore"
+  },
+  {
+   "name": "fastsh",
+   "owner": "QwinkleTee",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 87,
+   "grow": null,
+   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+   "meta": [
+    "★ 827",
+    "~321 in 24h",
+    "Created 3 days ago"
+   ],
+   "at": "2026-12-06T10:15:16Z",
+   "breakout": null,
+   "url": "https://github.com/QwinkleTee/fastsh"
   },
   {
    "name": "Ergo",
@@ -162,23 +179,6 @@
    "at": "2026-11-23T19:59:25.000Z",
    "breakout": null,
    "url": "https://huggingface.co/Amazon-FMR/Ergo"
-  },
-  {
-   "name": "how-agentic",
-   "owner": "datawhalechina",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 85,
-   "grow": null,
-   "desc": "📚 《从零开始设计智能体》",
-   "meta": [
-    "★ 1,164",
-    "~257 in 24h",
-    "Created 5 days ago"
-   ],
-   "at": "2026-12-04T11:00:47Z",
-   "breakout": null,
-   "url": "https://github.com/datawhalechina/how-agentic"
   }
  ],
  "breakouts": [],
@@ -187,8 +187,8 @@
    "name": "Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "from": "GitHub",
-   "use": 1284,
-   "useLabel": "~1,284 stars/day",
+   "use": 1276,
+   "useLabel": "~1,276 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -302,8 +302,8 @@
  "github": [
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 3548,
-   "d24": 1284,
+   "stars": 3553,
+   "d24": 1276,
    "est": true,
    "forks": 363,
    "contrib": null,
@@ -313,10 +313,10 @@
   },
   {
    "repo": "wrong-nebula/sculta",
-   "stars": 13928,
-   "d24": 1119,
+   "stars": 13953,
+   "d24": 1121,
    "est": false,
-   "forks": 1144,
+   "forks": 1145,
    "contrib": 34,
    "score": 93,
    "cat": "Agents",
@@ -324,18 +324,29 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 1242,
-   "d24": 866,
+   "stars": 1253,
+   "d24": 850,
    "est": false,
-   "forks": 139,
+   "forks": 140,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
   },
   {
+   "repo": "QwinkleTee/fastsh",
+   "stars": 827,
+   "d24": 321,
+   "est": true,
+   "forks": 44,
+   "contrib": null,
+   "score": 87,
+   "cat": "Agents",
+   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
+  },
+  {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1164,
+   "stars": 1167,
    "d24": 257,
    "est": true,
    "forks": 109,
@@ -345,20 +356,9 @@
    "desc": "📚 《从零开始设计智能体》"
   },
   {
-   "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1003,
-   "d24": 242,
-   "est": false,
-   "forks": 72,
-   "contrib": null,
-   "score": 81,
-   "cat": "Agents",
-   "desc": "Blender MCP, in Rust. 20x faster tool calls."
-  },
-  {
    "repo": "xikhar/pixelcore",
-   "stars": 1933,
-   "d24": 240,
+   "stars": 1939,
+   "d24": 243,
    "est": false,
    "forks": 166,
    "contrib": null,
@@ -367,13 +367,24 @@
    "desc": "An Agent Skill for making pixel art games and animations"
   },
   {
+   "repo": "EL4CTEO/rust-blender-mcp",
+   "stars": 1008,
+   "d24": 242,
+   "est": false,
+   "forks": 72,
+   "contrib": null,
+   "score": 80,
+   "cat": "Agents",
+   "desc": "Blender MCP, in Rust. 20x faster tool calls."
+  },
+  {
    "repo": "DimitriFourny/vibeOS",
    "stars": 904,
-   "d24": 44,
+   "d24": 42,
    "est": false,
    "forks": 107,
    "contrib": null,
-   "score": 81,
+   "score": 80,
    "cat": "Infrastructure",
    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
   }
@@ -389,7 +400,7 @@
    "grow": 17,
    "score": 93,
    "cat": "Vision",
-   "likes": 6965
+   "likes": 6979
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -401,7 +412,7 @@
    "grow": 18,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 2693
+   "likes": 2697
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -410,10 +421,10 @@
    "lic": "Open source",
    "at": "2026-12-04T06:23:33.000Z",
    "dl": 4287411,
-   "grow": 26,
+   "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1661
+   "likes": 1670
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -425,7 +436,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1034
+   "likes": 1042
   },
   {
    "name": "Ergo",
@@ -436,7 +447,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Coding",
-   "likes": 2720
+   "likes": 2724
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -447,7 +458,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Tools",
-   "likes": 452
+   "likes": 463
   }
  ],
  "free": [
@@ -758,6 +769,13 @@
  },
  "headlines": [
   {
+   "t": "New York-based Reflexivity, which provides AI research agents for trading desks and institutional investors, raised a $52M Series C led by LSEG",
+   "url": "https://www.techmeme.com/261208/p57#a261208p57",
+   "at": "2026-12-08T23:30:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Microsoft's December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI's Daybreak models",
    "url": "https://www.techmeme.com/261208/p54#a261208p54",
    "at": "2026-12-08T22:45:01.000Z",
@@ -861,13 +879,6 @@
    "at": "2026-12-08T16:12:03.000Z",
    "src": "NVIDIA",
    "kind": "Lab blog"
-  },
-  {
-   "t": "New York Times sues Elon Musk’s AI company for copyright infringement",
-   "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-   "at": "2026-12-08T14:52:05Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -876,8 +887,8 @@
    "t": "Nano Banana 3",
    "url": "https://news.ycombinator.com/item?id=50810966",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "up": 754,
-   "com": 371,
+   "up": 773,
+   "com": 384,
    "at": "2026-12-08T17:03:55.000Z"
   },
   {
@@ -885,7 +896,7 @@
    "t": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
    "url": "https://news.ycombinator.com/item?id=50812001",
    "link": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-   "up": 533,
+   "up": 536,
    "com": 277,
    "at": "2026-12-08T18:09:27.000Z"
   },
@@ -894,8 +905,8 @@
    "t": "Tell HN: Ten years ago I asked HN for help",
    "url": "https://news.ycombinator.com/item?id=50805617",
    "link": "",
-   "up": 1392,
-   "com": 235,
+   "up": 1401,
+   "com": 236,
    "at": "2026-12-08T08:17:34.000Z"
   },
   {
@@ -903,8 +914,8 @@
    "t": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
    "url": "https://news.ycombinator.com/item?id=50809071",
    "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "up": 589,
-   "com": 443,
+   "up": 602,
+   "com": 454,
    "at": "2026-12-08T14:48:53.000Z"
   },
   {
@@ -912,8 +923,8 @@
    "t": "Ask HN: I'm burned out",
    "url": "https://news.ycombinator.com/item?id=50808749",
    "link": "",
-   "up": 555,
-   "com": 292,
+   "up": 580,
+   "com": 310,
    "at": "2026-12-08T14:25:02.000Z"
   },
   {
@@ -921,8 +932,8 @@
    "t": "State of AI, 2026",
    "url": "https://news.ycombinator.com/item?id=50810899",
    "link": "https://openrouter.ai/state-of-ai/2026",
-   "up": 260,
-   "com": 99,
+   "up": 269,
+   "com": 107,
    "at": "2026-12-08T17:00:16.000Z"
   }
  ]
