@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-09T01:00:59.146Z"
+  "updated": "2026-12-09T01:30:48.984Z"
  },
  "pulse": {
-  "trending": 82,
+  "trending": 83,
   "accelerating": 0,
-  "newModels": 20,
-  "discussions": 37,
-  "stars": 3427
+  "newModels": 21,
+  "discussions": 38,
+  "stars": 3474
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 45,
+   "grow": 48,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,280",
-    "+833 in 24h",
+    "★ 1,303",
+    "+844 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -41,8 +41,8 @@
    "grow": 3,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 3,564",
-    "+380 in 24h",
+    "★ 3,581",
+    "+412 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -58,8 +58,8 @@
    "grow": 5,
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "meta": [
-    "★ 13,994",
-    "+1,112 in 24h",
+    "★ 14,012",
+    "+1,104 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -139,8 +139,8 @@
    "grow": null,
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 853",
-    "~326 in 24h",
+    "★ 861",
+    "~327 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-06T10:15:16Z",
@@ -156,8 +156,8 @@
    "grow": 5,
    "desc": "An Agent Skill for making pixel art games and animations",
    "meta": [
-    "★ 1,952",
-    "+251 in 24h",
+    "★ 1,962",
+    "+264 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-04T00:52:37Z",
@@ -187,8 +187,8 @@
    "name": "sculta",
    "url": "https://github.com/wrong-nebula/sculta",
    "from": "GitHub",
-   "use": 1112,
-   "useLabel": "+1,112 stars/day",
+   "use": 1104,
+   "useLabel": "+1,104 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -211,7 +211,7 @@
    "from": "Hugging Face",
    "use": 4287411,
    "useLabel": "4.3M downloads",
-   "usePct": 0.9696969696969697,
+   "usePct": 0.9705882352941176,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -302,8 +302,8 @@
  "github": [
   {
    "repo": "wrong-nebula/sculta",
-   "stars": 13994,
-   "d24": 1112,
+   "stars": 14012,
+   "d24": 1104,
    "est": false,
    "forks": 1152,
    "contrib": 34,
@@ -313,10 +313,10 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 1280,
-   "d24": 833,
+   "stars": 1303,
+   "d24": 844,
    "est": false,
-   "forks": 146,
+   "forks": 147,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -324,10 +324,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 3564,
-   "d24": 380,
+   "stars": 3581,
+   "d24": 412,
    "est": false,
-   "forks": 369,
+   "forks": 370,
    "contrib": null,
    "score": 95,
    "cat": "Agents",
@@ -335,30 +335,19 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 853,
-   "d24": 326,
+   "stars": 861,
+   "d24": 327,
    "est": true,
-   "forks": 48,
+   "forks": 49,
    "contrib": null,
    "score": 88,
    "cat": "Agents",
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
   },
   {
-   "repo": "datawhalechina/how-agentic",
-   "stars": 1170,
-   "d24": 255,
-   "est": true,
-   "forks": 109,
-   "contrib": null,
-   "score": 85,
-   "cat": "Agents",
-   "desc": "📚 《从零开始设计智能体》"
-  },
-  {
    "repo": "xikhar/pixelcore",
-   "stars": 1952,
-   "d24": 251,
+   "stars": 1962,
+   "d24": 264,
    "est": false,
    "forks": 167,
    "contrib": null,
@@ -367,9 +356,20 @@
    "desc": "An Agent Skill for making pixel art games and animations"
   },
   {
+   "repo": "datawhalechina/how-agentic",
+   "stars": 1176,
+   "d24": 255,
+   "est": true,
+   "forks": 110,
+   "contrib": null,
+   "score": 84,
+   "cat": "Agents",
+   "desc": "📚 《从零开始设计智能体》"
+  },
+  {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1011,
-   "d24": 230,
+   "stars": 1014,
+   "d24": 228,
    "est": false,
    "forks": 72,
    "contrib": null,
@@ -379,7 +379,7 @@
   },
   {
    "repo": "DimitriFourny/vibeOS",
-   "stars": 904,
+   "stars": 905,
    "d24": 40,
    "est": false,
    "forks": 107,
@@ -400,7 +400,7 @@
    "grow": 17,
    "score": 93,
    "cat": "Vision",
-   "likes": 6998
+   "likes": 7011
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -412,7 +412,7 @@
    "grow": 18,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 2712
+   "likes": 2716
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -424,7 +424,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1692
+   "likes": 1705
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -436,7 +436,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1051
+   "likes": 1062
   },
   {
    "name": "Ergo",
@@ -447,7 +447,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Coding",
-   "likes": 2734
+   "likes": 2739
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -458,7 +458,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Tools",
-   "likes": 472
+   "likes": 477
   }
  ],
  "free": [
@@ -769,6 +769,20 @@
  },
  "headlines": [
   {
+   "t": "The House's annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act",
+   "url": "https://www.techmeme.com/261208/p66#a261208p66",
+   "at": "2026-12-09T01:25:14.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Inside OpenAI's effort to stop rogue AI agents in training, including an automated \"Control Room\" that halts runs on its own if engineers are slow to respond",
+   "url": "https://www.techmeme.com/261208/p65#a261208p65",
+   "at": "2026-12-09T01:20:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy for data centers",
    "url": "https://www.techmeme.com/261208/p64#a261208p64",
    "at": "2026-12-09T00:50:04.000Z",
@@ -832,13 +846,6 @@
    "kind": "News"
   },
   {
-   "t": "Dario Amodei says Anthropic is \"broadly happy to see\" state AI safety bills unveiled this week, expects \"movement on serious efforts in Congress\" next month",
-   "url": "https://www.techmeme.com/261208/p51#a261208p51",
-   "at": "2026-12-08T22:05:00.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "SPECTER3: Embeddings for scientific search and patent retrieval",
    "url": "https://huggingface.co/blog/allenai/specter3",
    "at": "2026-12-08T20:06:21.000Z",
@@ -872,13 +879,6 @@
    "at": "2026-12-08T17:50:08Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "AI companies are fueling fears of catastrophe. The US government is finally responding",
-   "url": "https://www.theguardian.com/global/2026/dec/08/ai-companies-catastrophe-fears-government-response",
-   "at": "2026-12-08T16:32:15Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -887,8 +887,8 @@
    "t": "Nano Banana 3",
    "url": "https://news.ycombinator.com/item?id=50810966",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "up": 793,
-   "com": 392,
+   "up": 826,
+   "com": 410,
    "at": "2026-12-08T17:03:55.000Z"
   },
   {
@@ -896,8 +896,8 @@
    "t": "Tell HN: Ten years ago I asked HN for help",
    "url": "https://news.ycombinator.com/item?id=50805617",
    "link": "",
-   "up": 1411,
-   "com": 236,
+   "up": 1426,
+   "com": 238,
    "at": "2026-12-08T08:17:34.000Z"
   },
   {
@@ -905,8 +905,8 @@
    "t": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
    "url": "https://news.ycombinator.com/item?id=50812001",
    "link": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-   "up": 539,
-   "com": 281,
+   "up": 545,
+   "com": 284,
    "at": "2026-12-08T18:09:27.000Z"
   },
   {
@@ -914,8 +914,8 @@
    "t": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
    "url": "https://news.ycombinator.com/item?id=50809071",
    "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "up": 620,
-   "com": 462,
+   "up": 649,
+   "com": 472,
    "at": "2026-12-08T14:48:53.000Z"
   },
   {
@@ -923,8 +923,8 @@
    "t": "Ask HN: I'm burned out",
    "url": "https://news.ycombinator.com/item?id=50808749",
    "link": "",
-   "up": 597,
-   "com": 323,
+   "up": 638,
+   "com": 354,
    "at": "2026-12-08T14:25:02.000Z"
   },
   {
@@ -932,8 +932,8 @@
    "t": "State of AI, 2026",
    "url": "https://news.ycombinator.com/item?id=50810899",
    "link": "https://openrouter.ai/state-of-ai/2026",
-   "up": 281,
-   "com": 108,
+   "up": 298,
+   "com": 113,
    "at": "2026-12-08T17:00:16.000Z"
   }
  ]
