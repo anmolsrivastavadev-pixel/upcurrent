@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-09T15:31:03.903Z"
+  "updated": "2026-12-09T16:01:16.550Z"
  },
  "pulse": {
   "trending": 85,
-  "accelerating": 4,
+  "accelerating": 3,
   "newModels": 23,
-  "discussions": 38,
-  "stars": 9707
+  "discussions": 37,
+  "stars": 9528
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 98,
-   "grow": 220,
+   "grow": 227,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 2,866",
-    "+3,636 in 24h",
+    "★ 2,933",
+    "+3,619 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 4,242",
-    "~1,237 in 24h",
+    "★ 4,276",
+    "~1,239 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": null,
+   "grow": 8,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,702",
-    "~722 in 24h",
+    "★ 1,714",
+    "+480 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -71,12 +71,12 @@
    "owner": "liebridunin1973",
    "src": "gh",
    "cat": "Agents",
-   "score": 93,
+   "score": 92,
    "grow": null,
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
    "meta": [
-    "★ 1,233",
-    "~475 in 24h",
+    "★ 1,239",
+    "~474 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T01:16:07Z",
@@ -105,11 +105,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 91,
-   "grow": 5,
+   "grow": 6,
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "meta": [
-    "★ 15,059",
-    "+2,010 in 24h",
+    "★ 15,120",
+    "+2,058 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -169,12 +169,12 @@
    "owner": "QwinkleTee",
    "src": "gh",
    "cat": "Agents",
-   "score": 88,
-   "grow": 58,
+   "score": 89,
+   "grow": 63,
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 1,309",
-    "+746 in 24h",
+    "★ 1,347",
+    "+780 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-06T10:15:16Z",
@@ -234,8 +234,8 @@
    "name": "awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "from": "GitHub",
-   "use": 3636,
-   "useLabel": "+3,636 stars/day",
+   "use": 3619,
+   "useLabel": "+3,619 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -265,6 +265,16 @@
   }
  ],
  "receipts": [
+  {
+   "name": "xuliang2024/video-watermark-remover",
+   "url": "https://github.com/xuliang2024/video-watermark-remover",
+   "kind": "stars",
+   "first": "2026-12-08T18:01:14.853Z",
+   "firstV": 892,
+   "m": 1000,
+   "at": "2026-12-09T16:01:16.550Z",
+   "lead": 22.00047138888889
+  },
   {
    "name": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
    "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
@@ -334,25 +344,15 @@
    "m": 1000,
    "at": "2026-12-09T08:30:53.452Z",
    "lead": 8.496868333333333
-  },
-  {
-   "name": "Belluxx/sharp-search",
-   "url": "https://github.com/Belluxx/sharp-search",
-   "kind": "stars",
-   "first": "2026-12-06T17:48:51.103Z",
-   "firstV": 789,
-   "m": 1000,
-   "at": "2026-12-09T07:30:56.692Z",
-   "lead": 61.7015525
   }
  ],
  "github": [
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 2866,
-   "d24": 3636,
+   "stars": 2933,
+   "d24": 3619,
    "est": false,
-   "forks": 409,
+   "forks": 418,
    "contrib": null,
    "score": 98,
    "cat": "Tools",
@@ -360,10 +360,10 @@
   },
   {
    "repo": "wrong-nebula/sculta",
-   "stars": 15059,
-   "d24": 2010,
+   "stars": 15120,
+   "d24": 2058,
    "est": false,
-   "forks": 1236,
+   "forks": 1242,
    "contrib": 34,
    "score": 91,
    "cat": "Agents",
@@ -371,10 +371,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 4242,
-   "d24": 1237,
+   "stars": 4276,
+   "d24": 1239,
    "est": true,
-   "forks": 422,
+   "forks": 426,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -382,21 +382,21 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1309,
-   "d24": 746,
+   "stars": 1347,
+   "d24": 780,
    "est": false,
-   "forks": 82,
+   "forks": 84,
    "contrib": null,
-   "score": 88,
+   "score": 89,
    "cat": "Agents",
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 1702,
-   "d24": 722,
-   "est": true,
-   "forks": 206,
+   "stars": 1714,
+   "d24": 480,
+   "est": false,
+   "forks": 207,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -404,19 +404,19 @@
   },
   {
    "repo": "liebridunin1973/meshmuse",
-   "stars": 1233,
-   "d24": 475,
+   "stars": 1239,
+   "d24": 474,
    "est": true,
    "forks": 15,
    "contrib": null,
-   "score": 93,
+   "score": 92,
    "cat": "Agents",
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 2197,
-   "d24": 392,
+   "stars": 2201,
+   "d24": 391,
    "est": true,
    "forks": 185,
    "contrib": null,
@@ -426,8 +426,8 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1325,
-   "d24": 236,
+   "stars": 1327,
+   "d24": 231,
    "est": false,
    "forks": 126,
    "contrib": null,
@@ -437,8 +437,8 @@
   },
   {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1113,
-   "d24": 169,
+   "stars": 1118,
+   "d24": 173,
    "est": false,
    "forks": 86,
    "contrib": null,
@@ -448,12 +448,12 @@
   },
   {
    "repo": "DimitriFourny/vibeOS",
-   "stars": 952,
-   "d24": 84,
+   "stars": 953,
+   "d24": 83,
    "est": false,
-   "forks": 113,
+   "forks": 114,
    "contrib": null,
-   "score": 76,
+   "score": 75,
    "cat": "Infrastructure",
    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
   }
@@ -469,7 +469,7 @@
    "grow": 19,
    "score": 92,
    "cat": "Vision",
-   "likes": 7324
+   "likes": 7333
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -481,7 +481,7 @@
    "grow": 15,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 2870
+   "likes": 2877
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -493,7 +493,7 @@
    "grow": 23,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1939
+   "likes": 1943
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -505,7 +505,7 @@
    "grow": 68,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1187
+   "likes": 1189
   },
   {
    "name": "Ergo",
@@ -516,7 +516,7 @@
    "grow": 11,
    "score": 87,
    "cat": "Coding",
-   "likes": 2819
+   "likes": 2821
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -527,7 +527,7 @@
    "grow": null,
    "score": 86,
    "cat": "Tools",
-   "likes": 590
+   "likes": 592
   }
  ],
  "free": [
@@ -838,6 +838,13 @@
  },
  "headlines": [
   {
+   "t": "Survey: 52% of Americans expect AI to negatively impact the environment over the next 20 years, up from 25% in 2024; ~50% expect negative impacts on K-12",
+   "url": "https://www.techmeme.com/261209/p32#a261209p32",
+   "at": "2026-12-09T15:30:06.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks",
    "url": "https://www.techmeme.com/261209/p31#a261209p31",
    "at": "2026-12-09T14:40:00.000Z",
@@ -894,13 +901,6 @@
    "kind": "News"
   },
   {
-   "t": "AI capabilities in \"unverifiable\" fuzzy domains like social judgment are progressing rapidly, although hard-to-verify tasks may still bottleneck AI progress",
-   "url": "https://www.techmeme.com/261209/p17#a261209p17",
-   "at": "2026-12-09T10:55:00.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
    "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
    "at": "2026-12-09T06:00:05Z",
@@ -912,6 +912,27 @@
    "url": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
    "at": "2026-12-09T05:00:04Z",
    "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Apple pushes to launch robotic version of HomeView speaker in 2027",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/09/apple-pushes-to-launch-robotic-version-of-homeview-speaker-in-2027",
+   "at": "2026-12-09T04:00:00Z",
+   "src": "The Star",
+   "kind": "News"
+  },
+  {
+   "t": "ChatGPT safeguards failed within seconds, alleges Canada mass shooting complaint",
+   "url": "https://www.thehindu.com/sci-tech/technology/chatgpt-safeguards-failed-within-seconds-alleges-canada-mass-shooting-complaint/article71794057.ece",
+   "at": "2026-12-09T03:56:47Z",
+   "src": "The Hindu",
+   "kind": "News"
+  },
+  {
+   "t": "Days after issuing a rare joint statement with its biggest rival, OpenAI; Anthropic changes its Claude usage policy; says: Starting today, Claude cannot be used to ...",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/days-after-issuing-a-rare-joint-statement-with-its-biggest-rival-openai-anthropic-changes-its-claude-usage-policy-says-starting-today-claude-cannot-be-used-to-/articleshow/136579376.cms",
+   "at": "2026-12-09T03:54:00Z",
+   "src": "Times of India",
    "kind": "News"
   },
   {
@@ -927,37 +948,34 @@
    "at": "2026-12-09T03:20:00Z",
    "src": "The Star",
    "kind": "News"
-  },
-  {
-   "t": "Nancy Pelosi warns of potential AI ‘dangers’ and jokes she’s excited to see House Dems ‘throw a few punches’ in farewell speech",
-   "url": "https://nypost.com/2026/12/08/us-news/nancy-pelosi-warns-of-potential-ai-dangers-and-jokes-shes-excited-to-see-house-dems-throw-a-few-punches-in-farewell-speech/",
-   "at": "2026-12-09T03:18:46Z",
-   "src": "New York Post",
-   "kind": "News"
-  },
-  {
-   "t": "Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-   "url": "https://www.chicagotribune.com/2026/12/08/megaspeed-nvidia-indictment/",
-   "at": "2026-12-09T02:59:38Z",
-   "src": "Chicago Tribune",
-   "kind": "News"
-  },
-  {
-   "t": "CIA shares China AI intelligence with OpenAI, Anthropic, Google and Meta",
-   "url": "https://www.foxnews.com/politics/cia-sharing-top-secret-china-intel-american-ai-giants-major-policy-shift",
-   "at": "2026-12-09T02:53:09Z",
-   "src": "Fox News",
-   "kind": "News"
   }
  ],
  "discussions": [
   {
    "src": "Hacker News",
+   "t": "Why are we taking AI executives seriously?",
+   "url": "https://news.ycombinator.com/item?id=50822944",
+   "link": "",
+   "up": 179,
+   "com": 86,
+   "at": "2026-12-09T14:23:33.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Theta. The first foundation model of neural networks",
+   "url": "https://news.ycombinator.com/item?id=50823377",
+   "link": "https://weightspacelabs.ai/theta/",
+   "up": 59,
+   "com": 17,
+   "at": "2026-12-09T14:59:58.000Z"
+  },
+  {
+   "src": "Hacker News",
    "t": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
    "url": "https://news.ycombinator.com/item?id=50823054",
    "link": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
-   "up": 64,
-   "com": 58,
+   "up": 83,
+   "com": 103,
    "at": "2026-12-09T14:33:33.000Z"
   },
   {
@@ -965,8 +983,8 @@
    "t": "Nano Banana 3",
    "url": "https://news.ycombinator.com/item?id=50810966",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "up": 1198,
-   "com": 552,
+   "up": 1210,
+   "com": 556,
    "at": "2026-12-08T17:03:55.000Z"
   },
   {
@@ -974,8 +992,8 @@
    "t": "Anneal – Formal verification for Rust programs in Lean 4",
    "url": "https://news.ycombinator.com/item?id=50818064",
    "link": "https://github.com/google/anneal",
-   "up": 571,
-   "com": 169,
+   "up": 591,
+   "com": 177,
    "at": "2026-12-09T03:30:24.000Z"
   },
   {
@@ -983,27 +1001,9 @@
    "t": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
    "url": "https://news.ycombinator.com/item?id=50812001",
    "link": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-   "up": 574,
-   "com": 313,
+   "up": 575,
+   "com": 316,
    "at": "2026-12-08T18:09:27.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "State of AI, 2026",
-   "url": "https://news.ycombinator.com/item?id=50810899",
-   "link": "https://openrouter.ai/state-of-ai/2026",
-   "up": 545,
-   "com": 183,
-   "at": "2026-12-08T17:00:16.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Why are we taking AI executives seriously?",
-   "url": "https://news.ycombinator.com/item?id=50822944",
-   "link": "",
-   "up": 26,
-   "com": 6,
-   "at": "2026-12-09T14:23:33.000Z"
   }
  ]
 }
