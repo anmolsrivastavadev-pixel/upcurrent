@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-09T00:30:53.063Z"
+  "updated": "2026-12-09T01:00:59.146Z"
  },
  "pulse": {
   "trending": 82,
   "accelerating": 0,
   "newModels": 20,
   "discussions": 37,
-  "stars": 4319
+  "stars": 3427
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 44,
+   "grow": 45,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,266",
-    "+840 in 24h",
+    "★ 1,280",
+    "+833 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": null,
+   "grow": 3,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 3,559",
-    "~1,269 in 24h",
+    "★ 3,564",
+    "+380 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -58,8 +58,8 @@
    "grow": 5,
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "meta": [
-    "★ 13,972",
-    "+1,114 in 24h",
+    "★ 13,994",
+    "+1,112 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -121,7 +121,7 @@
    "cat": "Infrastructure",
    "score": 90,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 1K",
+   "desc": "Model on Hugging Face · open source · ♥ 1.1K",
    "meta": [
     "952K downloads",
     "Released 3 days ago"
@@ -139,8 +139,8 @@
    "grow": null,
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 840",
-    "~324 in 24h",
+    "★ 853",
+    "~326 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-06T10:15:16Z",
@@ -153,11 +153,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 87,
-   "grow": 4,
+   "grow": 5,
    "desc": "An Agent Skill for making pixel art games and animations",
    "meta": [
-    "★ 1,943",
-    "+240 in 24h",
+    "★ 1,952",
+    "+251 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-04T00:52:37Z",
@@ -184,11 +184,11 @@
  "breakouts": [],
  "hype": [
   {
-   "name": "Game-Anything",
-   "url": "https://github.com/HKUDS/Game-Anything",
+   "name": "sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
    "from": "GitHub",
-   "use": 1269,
-   "useLabel": "~1,269 stars/day",
+   "use": 1112,
+   "useLabel": "+1,112 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -301,22 +301,11 @@
  ],
  "github": [
   {
-   "repo": "HKUDS/Game-Anything",
-   "stars": 3559,
-   "d24": 1269,
-   "est": true,
-   "forks": 367,
-   "contrib": null,
-   "score": 95,
-   "cat": "Agents",
-   "desc": "Game-Anything: Play Games. Learn Anything"
-  },
-  {
    "repo": "wrong-nebula/sculta",
-   "stars": 13972,
-   "d24": 1114,
+   "stars": 13994,
+   "d24": 1112,
    "est": false,
-   "forks": 1151,
+   "forks": 1152,
    "contrib": 34,
    "score": 93,
    "cat": "Agents",
@@ -324,21 +313,32 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 1266,
-   "d24": 840,
+   "stars": 1280,
+   "d24": 833,
    "est": false,
-   "forks": 143,
+   "forks": 146,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
   },
   {
+   "repo": "HKUDS/Game-Anything",
+   "stars": 3564,
+   "d24": 380,
+   "est": false,
+   "forks": 369,
+   "contrib": null,
+   "score": 95,
+   "cat": "Agents",
+   "desc": "Game-Anything: Play Games. Learn Anything"
+  },
+  {
    "repo": "QwinkleTee/fastsh",
-   "stars": 840,
-   "d24": 324,
+   "stars": 853,
+   "d24": 326,
    "est": true,
-   "forks": 45,
+   "forks": 48,
    "contrib": null,
    "score": 88,
    "cat": "Agents",
@@ -346,8 +346,8 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1167,
-   "d24": 256,
+   "stars": 1170,
+   "d24": 255,
    "est": true,
    "forks": 109,
    "contrib": null,
@@ -357,8 +357,8 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 1943,
-   "d24": 240,
+   "stars": 1952,
+   "d24": 251,
    "est": false,
    "forks": 167,
    "contrib": null,
@@ -368,8 +368,8 @@
   },
   {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1009,
-   "d24": 235,
+   "stars": 1011,
+   "d24": 230,
    "est": false,
    "forks": 72,
    "contrib": null,
@@ -380,7 +380,7 @@
   {
    "repo": "DimitriFourny/vibeOS",
    "stars": 904,
-   "d24": 41,
+   "d24": 40,
    "est": false,
    "forks": 107,
    "contrib": null,
@@ -400,7 +400,7 @@
    "grow": 17,
    "score": 93,
    "cat": "Vision",
-   "likes": 6987
+   "likes": 6998
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -412,7 +412,7 @@
    "grow": 18,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 2704
+   "likes": 2712
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -424,7 +424,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1682
+   "likes": 1692
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -436,7 +436,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1047
+   "likes": 1051
   },
   {
    "name": "Ergo",
@@ -447,7 +447,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Coding",
-   "likes": 2730
+   "likes": 2734
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -458,7 +458,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Tools",
-   "likes": 468
+   "likes": 472
   }
  ],
  "free": [
@@ -769,6 +769,20 @@
  },
  "headlines": [
   {
+   "t": "Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy for data centers",
+   "url": "https://www.techmeme.com/261208/p64#a261208p64",
+   "at": "2026-12-09T00:50:04.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Sources: the CIA is sharing some top-secret intelligence on China's AI work with leading US AI companies to help them maintain their lead over China",
+   "url": "https://www.techmeme.com/261208/p63#a261208p63",
+   "at": "2026-12-09T00:35:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Nikita Bier unveils Foil, a startup he co-founded to detect AI agents committing fraud, launching with an agent browser and an agent detection tool",
    "url": "https://www.techmeme.com/261208/p62#a261208p62",
    "at": "2026-12-09T00:25:01.000Z",
@@ -825,13 +839,6 @@
    "kind": "News"
   },
   {
-   "t": "Obin, which deploys AI agents inside financial institutions' existing tech stacks, raised a $28M Series A led by Peak XV, bringing its total funding to $35M",
-   "url": "https://www.techmeme.com/261208/p49#a261208p49",
-   "at": "2026-12-08T21:30:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "SPECTER3: Embeddings for scientific search and patent retrieval",
    "url": "https://huggingface.co/blog/allenai/specter3",
    "at": "2026-12-08T20:06:21.000Z",
@@ -872,13 +879,6 @@
    "at": "2026-12-08T16:32:15Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-   "at": "2026-12-08T16:12:03.000Z",
-   "src": "NVIDIA",
-   "kind": "Lab blog"
   }
  ],
  "discussions": [
