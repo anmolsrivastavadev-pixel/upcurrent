@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-09T08:01:09.516Z"
+  "updated": "2026-12-09T08:30:53.452Z"
  },
  "pulse": {
   "trending": 84,
-  "accelerating": 0,
+  "accelerating": 1,
   "newModels": 21,
-  "discussions": 38,
-  "stars": 7085
+  "discussions": 39,
+  "stars": 9007
  },
  "rising": [
   {
@@ -21,12 +21,12 @@
    "src": "gh",
    "cat": "Tools",
    "score": 97,
-   "grow": null,
+   "grow": 109,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 1,807",
-    "~2,051 in 24h",
-    "Created 21h ago"
+    "★ 1,877",
+    "+3,924 in 24h",
+    "Created 22h ago"
    ],
    "at": "2026-12-08T10:52:45Z",
    "breakout": null,
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": 74,
+   "grow": 76,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,537",
-    "+851 in 24h",
+    "★ 1,548",
+    "+843 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 9,
+   "grow": 10,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 3,771",
-    "+551 in 24h",
+    "★ 3,791",
+    "+566 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -91,8 +91,8 @@
    "grow": null,
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "meta": [
-    "★ 14,404",
-    "~2,190 in 24h",
+    "★ 14,433",
+    "~2,187 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -104,7 +104,7 @@
    "owner": "unsloth",
    "src": "hf",
    "cat": "Infrastructure",
-   "score": 92,
+   "score": 91,
    "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 2.8K",
    "meta": [
@@ -153,11 +153,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 87,
-   "grow": 19,
+   "grow": 22,
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 985",
-    "+474 in 24h",
+    "★ 1,007",
+    "+508 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-06T10:15:16Z",
@@ -184,11 +184,11 @@
  "breakouts": [],
  "hype": [
   {
-   "name": "sculta",
-   "url": "https://github.com/wrong-nebula/sculta",
+   "name": "awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "from": "GitHub",
-   "use": 2190,
-   "useLabel": "~2,190 stars/day",
+   "use": 3924,
+   "useLabel": "+3,924 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -218,6 +218,26 @@
   }
  ],
  "receipts": [
+  {
+   "name": "sherwinvishesh/clara",
+   "url": "https://github.com/sherwinvishesh/clara",
+   "kind": "stars",
+   "first": "2026-12-03T00:01:11.402Z",
+   "firstV": 748,
+   "m": 1000,
+   "at": "2026-12-09T08:30:53.452Z",
+   "lead": 152.49501388888888
+  },
+  {
+   "name": "QwinkleTee/fastsh",
+   "url": "https://github.com/QwinkleTee/fastsh",
+   "kind": "stars",
+   "first": "2026-12-09T00:01:04.726Z",
+   "firstV": 827,
+   "m": 1000,
+   "at": "2026-12-09T08:30:53.452Z",
+   "lead": 8.496868333333333
+  },
   {
    "name": "Belluxx/sharp-search",
    "url": "https://github.com/Belluxx/sharp-search",
@@ -277,33 +297,24 @@
    "m": 1000000,
    "at": "2026-12-08T12:31:01.439Z",
    "lead": 76.00261277777778
-  },
-  {
-   "name": "HKUDS/Game-Anything",
-   "url": "https://github.com/HKUDS/Game-Anything",
-   "kind": "stars",
-   "first": "2026-12-07T02:01:03.092Z",
-   "firstV": 791,
-   "m": 2500,
-   "at": "2026-12-08T02:30:52.540Z",
-   "lead": 24.49706888888889
-  },
-  {
-   "name": "ibelick/skills",
-   "url": "https://github.com/ibelick/skills",
-   "kind": "stars",
-   "first": "2026-12-06T11:01:07.587Z",
-   "firstV": 830,
-   "m": 2500,
-   "at": "2026-12-08T01:30:52.191Z",
-   "lead": 38.49572333333333
   }
  ],
  "github": [
   {
+   "repo": "RitOnchain/awesome-claude-trading",
+   "stars": 1877,
+   "d24": 3924,
+   "est": false,
+   "forks": 291,
+   "contrib": null,
+   "score": 97,
+   "cat": "Tools",
+   "desc": "Curated list of awesome Claude trading resources."
+  },
+  {
    "repo": "wrong-nebula/sculta",
-   "stars": 14404,
-   "d24": 2190,
+   "stars": 14433,
+   "d24": 2187,
    "est": true,
    "forks": 1183,
    "contrib": 34,
@@ -312,20 +323,9 @@
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
   },
   {
-   "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 1807,
-   "d24": 2051,
-   "est": true,
-   "forks": 282,
-   "contrib": null,
-   "score": 97,
-   "cat": "Tools",
-   "desc": "Curated list of awesome Claude trading resources."
-  },
-  {
    "repo": "sai2fast/zword",
-   "stars": 1537,
-   "d24": 851,
+   "stars": 1548,
+   "d24": 843,
    "est": false,
    "forks": 177,
    "contrib": null,
@@ -335,10 +335,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 3771,
-   "d24": 551,
+   "stars": 3791,
+   "d24": 566,
    "est": false,
-   "forks": 398,
+   "forks": 399,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -346,10 +346,10 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 985,
-   "d24": 474,
+   "stars": 1007,
+   "d24": 508,
    "est": false,
-   "forks": 57,
+   "forks": 60,
    "contrib": null,
    "score": 87,
    "cat": "Agents",
@@ -357,8 +357,8 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 2086,
-   "d24": 345,
+   "stars": 2092,
+   "d24": 344,
    "est": false,
    "forks": 178,
    "contrib": null,
@@ -368,8 +368,8 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1256,
-   "d24": 248,
+   "stars": 1266,
+   "d24": 260,
    "est": false,
    "forks": 115,
    "contrib": null,
@@ -379,10 +379,10 @@
   },
   {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1060,
+   "stars": 1063,
    "d24": 192,
    "est": true,
-   "forks": 80,
+   "forks": 81,
    "contrib": null,
    "score": 79,
    "cat": "Agents",
@@ -390,12 +390,12 @@
   },
   {
    "repo": "DimitriFourny/vibeOS",
-   "stars": 920,
+   "stars": 921,
    "d24": 183,
    "est": true,
    "forks": 109,
    "contrib": null,
-   "score": 78,
+   "score": 77,
    "cat": "Infrastructure",
    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
   }
@@ -411,7 +411,7 @@
    "grow": null,
    "score": 93,
    "cat": "Vision",
-   "likes": 7174
+   "likes": 7189
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -421,9 +421,9 @@
    "at": "2026-12-03T04:11:31.000Z",
    "dl": 17046819,
    "grow": null,
-   "score": 92,
+   "score": 91,
    "cat": "Infrastructure",
-   "likes": 2799
+   "likes": 2810
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -435,7 +435,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1788
+   "likes": 1797
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -447,7 +447,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1125
+   "likes": 1130
   },
   {
    "name": "Ergo",
@@ -458,7 +458,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Coding",
-   "likes": 2795
+   "likes": 2796
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -469,7 +469,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Tools",
-   "likes": 550
+   "likes": 553
   }
  ],
  "free": [
@@ -843,13 +843,6 @@
    "kind": "News"
   },
   {
-   "t": "The House's annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act",
-   "url": "https://www.techmeme.com/261208/p66#a261208p66",
-   "at": "2026-12-09T01:25:14.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Anthropic bans using Claude chatbot to crack encryption systems",
    "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
    "at": "2026-12-08T22:37:46Z",
@@ -864,31 +857,38 @@
    "kind": "Lab blog"
   },
   {
-   "t": "SPECTER3: Embeddings for scientific search and patent retrieval",
-   "url": "https://huggingface.co/blog/allenai/specter3",
-   "at": "2026-12-08T20:06:21.000Z",
-   "src": "Hugging Face",
-   "kind": "Lab blog"
-  },
-  {
-   "t": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-   "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-   "at": "2026-12-08T20:05:39Z",
-   "src": "The Guardian",
+   "t": "Some AI may be too dangerous for private firms to possess, Microsoft says",
+   "url": "https://www.nzherald.co.nz/business/some-ai-may-be-too-dangerous-for-private-firms-to-possess-microsoft-says/NJ2GTKUO5ZCPLHJ3CKYTXXCZYA/",
+   "at": "2026-12-08T20:29:16Z",
+   "src": "The New Zealand Herald",
    "kind": "News"
   },
   {
-   "t": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
-   "url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
-   "at": "2026-12-08T19:46:03Z",
-   "src": "Decrypt",
+   "t": "ChatGPT allegedly wrote violent stories for Tumbler Ridge shooter: court documents",
+   "url": "https://globalnews.ca/news/12183955/chatgpt-allegedly-violent-stories-tumbler-ridge-shooter-lawsuit/",
+   "at": "2026-12-08T20:28:19Z",
+   "src": "Global News",
    "kind": "News"
   },
   {
-   "t": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids",
-   "url": "https://www.livemint.com/market/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids-11796758938413.html",
-   "at": "2026-12-08T19:42:17Z",
-   "src": "Livemint",
+   "t": "Mark Zuckerberg and Priscilla Chan invested $500 million in AI to advance medical research; she recalled how her grandfather’s death at 12 inspired her mission to understand disease",
+   "url": "https://timesofindia.indiatimes.com/world/us/mark-zuckerberg-and-priscilla-chan-invested-500-million-in-ai-to-advance-medical-research-she-recalled-how-her-grandfathers-death-at-12-inspired-her-mission-to-understand-disease/articleshow/136573332.cms",
+   "at": "2026-12-08T20:14:00Z",
+   "src": "Times of India",
+   "kind": "News"
+  },
+  {
+   "t": "Leading Global Investors Gather at Asset Abu Dhabi as AI and Private Markets Reshape Allocation",
+   "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/leading-global-investors-gather-at-asset-abu-dhabi-as-ai-and-private-markets-reshape-allocation/2486295",
+   "at": "2026-12-08T20:11:41Z",
+   "src": "The Manila Times",
+   "kind": "News"
+  },
+  {
+   "t": "AI safety letter urges red lines at OpenAI and Anthropic",
+   "url": "https://www.straitstimes.com/world/nobel-laureates-urge-ai-lab-employees-to-define-limits-of-ai-development",
+   "at": "2026-12-08T20:11:15Z",
+   "src": "The Straits Times",
    "kind": "News"
   }
  ],
@@ -898,26 +898,17 @@
    "t": "Nano Banana 3",
    "url": "https://news.ycombinator.com/item?id=50810966",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "up": 1010,
-   "com": 490,
+   "up": 1024,
+   "com": 494,
    "at": "2026-12-08T17:03:55.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Tell HN: Ten years ago I asked HN for help",
-   "url": "https://news.ycombinator.com/item?id=50805617",
-   "link": "",
-   "up": 1468,
-   "com": 248,
-   "at": "2026-12-08T08:17:34.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Anneal – Formal verification for Rust programs in Lean 4",
    "url": "https://news.ycombinator.com/item?id=50818064",
    "link": "https://github.com/google/anneal",
-   "up": 233,
-   "com": 80,
+   "up": 250,
+   "com": 85,
    "at": "2026-12-09T03:30:24.000Z"
   },
   {
@@ -925,8 +916,8 @@
    "t": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
    "url": "https://news.ycombinator.com/item?id=50809071",
    "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "up": 835,
-   "com": 560,
+   "up": 849,
+   "com": 563,
    "at": "2026-12-08T14:48:53.000Z"
   },
   {
@@ -934,8 +925,8 @@
    "t": "Ask HN: I'm burned out",
    "url": "https://news.ycombinator.com/item?id=50808749",
    "link": "",
-   "up": 831,
-   "com": 453,
+   "up": 846,
+   "com": 460,
    "at": "2026-12-08T14:25:02.000Z"
   },
   {
@@ -943,9 +934,18 @@
    "t": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
    "url": "https://news.ycombinator.com/item?id=50812001",
    "link": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-   "up": 562,
-   "com": 294,
+   "up": 564,
+   "com": 295,
    "at": "2026-12-08T18:09:27.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "State of AI, 2026",
+   "url": "https://news.ycombinator.com/item?id=50810899",
+   "link": "https://openrouter.ai/state-of-ai/2026",
+   "up": 441,
+   "com": 148,
+   "at": "2026-12-08T17:00:16.000Z"
   }
  ]
 }
