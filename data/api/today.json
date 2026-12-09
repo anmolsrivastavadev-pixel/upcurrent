@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-09T19:30:55.179Z"
+  "updated": "2026-12-09T20:01:06.007Z"
  },
  "pulse": {
   "trending": 85,
   "accelerating": 3,
   "newModels": 23,
-  "discussions": 35,
-  "stars": 7995
+  "discussions": 33,
+  "stars": 7619
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 98,
-   "grow": 262,
+   "grow": 266,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 3,241",
-    "+3,310 in 24h",
+    "★ 3,278",
+    "+3,266 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -41,7 +41,7 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 4,485",
+    "★ 4,510",
     "~1,247 in 24h",
     "Created 4 days ago"
    ],
@@ -58,8 +58,8 @@
    "grow": 11,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,762",
-    "+425 in 24h",
+    "★ 1,768",
+    "+418 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -72,11 +72,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": 44,
+   "grow": 50,
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
    "meta": [
-    "★ 1,351",
-    "+1,413 in 24h",
+    "★ 1,410",
+    "+1,507 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T01:16:07Z",
@@ -121,7 +121,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 91,
-   "grow": 23,
+   "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 2K",
    "meta": [
     "5.3M downloads",
@@ -153,11 +153,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 89,
-   "grow": 83,
+   "grow": null,
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 1,510",
-    "+841 in 24h",
+    "★ 1,517",
+    "~445 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-06T10:15:16Z",
@@ -171,7 +171,7 @@
    "cat": "Tools",
    "score": 87,
    "grow": 221,
-   "desc": "Model on Hugging Face · open source · ♥ 616",
+   "desc": "Model on Hugging Face · open source · ♥ 626",
    "meta": [
     "11K downloads",
     "Released 5 days ago"
@@ -181,14 +181,60 @@
    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
   }
  ],
- "breakouts": [],
+ "breakouts": [
+  {
+   "key": "nano banana 3",
+   "label": "Nano Banana 3",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Product Hunt",
+     "t": "Nano Banana 3",
+     "url": "https://www.producthunt.com/products/nano-banana-3-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+    },
+    {
+     "src": "Google DeepMind blog",
+     "t": "Nano Banana 3 brings precise creative control to your images",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+     "src": "Decrypt",
+     "t": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
+     "url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop"
+    }
+   ],
+   "since": "2026-12-09T15:01:10.587Z"
+  }
+ ],
  "hype": [
+  {
+   "name": "Nano Banana 3",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Google DeepMind blog",
+     "t": "Nano Banana 3 brings precise creative control to your images",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+     "src": "Decrypt",
+     "t": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
+     "url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
   {
    "name": "awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "from": "GitHub",
-   "use": 3310,
-   "useLabel": "+3,310 stars/day",
+   "use": 3266,
+   "useLabel": "+3,266 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -302,10 +348,10 @@
  "github": [
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 3241,
-   "d24": 3310,
+   "stars": 3278,
+   "d24": 3266,
    "est": false,
-   "forks": 465,
+   "forks": 469,
    "contrib": null,
    "score": 98,
    "cat": "Tools",
@@ -313,10 +359,10 @@
   },
   {
    "repo": "liebridunin1973/meshmuse",
-   "stars": 1351,
-   "d24": 1413,
+   "stars": 1410,
+   "d24": 1507,
    "est": false,
-   "forks": 18,
+   "forks": 19,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -324,10 +370,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 4485,
+   "stars": 4510,
    "d24": 1247,
    "est": true,
-   "forks": 444,
+   "forks": 447,
    "contrib": 10,
    "score": 94,
    "cat": "Agents",
@@ -335,10 +381,10 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1510,
-   "d24": 841,
-   "est": false,
-   "forks": 90,
+   "stars": 1517,
+   "d24": 445,
+   "est": true,
+   "forks": 91,
    "contrib": null,
    "score": 89,
    "cat": "Agents",
@@ -346,8 +392,8 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 1762,
-   "d24": 425,
+   "stars": 1768,
+   "d24": 418,
    "est": false,
    "forks": 212,
    "contrib": null,
@@ -357,8 +403,8 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 2234,
-   "d24": 266,
+   "stars": 2235,
+   "d24": 250,
    "est": false,
    "forks": 190,
    "contrib": null,
@@ -369,7 +415,7 @@
   {
    "repo": "datawhalechina/how-agentic",
    "stars": 1339,
-   "d24": 250,
+   "d24": 249,
    "est": true,
    "forks": 127,
    "contrib": null,
@@ -379,10 +425,10 @@
   },
   {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1137,
-   "d24": 162,
+   "stars": 1138,
+   "d24": 158,
    "est": false,
-   "forks": 86,
+   "forks": 87,
    "contrib": null,
    "score": 78,
    "cat": "Agents",
@@ -391,7 +437,7 @@
   {
    "repo": "DimitriFourny/vibeOS",
    "stars": 964,
-   "d24": 81,
+   "d24": 79,
    "est": false,
    "forks": 114,
    "contrib": null,
@@ -411,7 +457,7 @@
    "grow": 19,
    "score": 92,
    "cat": "Vision",
-   "likes": 7400
+   "likes": 7418
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -423,7 +469,7 @@
    "grow": 15,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 2921
+   "likes": 2935
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -432,10 +478,10 @@
    "lic": "Open source",
    "at": "2026-12-04T06:23:33.000Z",
    "dl": 5282855,
-   "grow": 23,
+   "grow": null,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 1998
+   "likes": 2010
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -447,7 +493,7 @@
    "grow": null,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 1227
+   "likes": 1236
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -458,7 +504,7 @@
    "grow": 221,
    "score": 87,
    "cat": "Tools",
-   "likes": 616
+   "likes": 626
   },
   {
    "name": "Ergo",
@@ -469,7 +515,7 @@
    "grow": 11,
    "score": 85,
    "cat": "Coding",
-   "likes": 2837
+   "likes": 2845
   }
  ],
  "free": [
@@ -835,31 +881,31 @@
    "kind": "News"
   },
   {
-   "t": "Amazon Bee Eclipse review: the $100 card-sized AI notetaker offers good advice based on conversations, but can't save original audio due to privacy safeguards",
+   "t": "Amazon Bee Eclipse review: the $100 AI notetaker offers good advice from everyday conversations but deletes audio for privacy, limiting its usefulness at work",
    "url": "https://www.techmeme.com/261209/p29#a261209p29",
    "at": "2026-12-09T14:10:00.000Z",
    "src": "Techmeme",
    "kind": "News"
   },
   {
-   "t": "As several tech leaders warn of AI models becoming dangerous, Elon Musk agrees AI is is rapidly surpassing human capabilities; but sees positives; says: Can help solve ...",
-   "url": "https://timesofindia.indiatimes.com/technology/tech-news/as-several-tech-leaders-warn-of-ai-models-becoming-dangerous-elon-musk-agrees-ai-is-is-rapidly-surpassing-human-capabilities-but-sees-positives-says-can-help-solve-/articleshow/136584378.cms",
-   "at": "2026-12-09T07:29:00Z",
-   "src": "Times of India",
+   "t": "CEO indicted in AI chip export case",
+   "url": "https://www.arkansasonline.com/news/2026/dec/09/ceo-indicted-in-ai-chip-export-case/",
+   "at": "2026-12-09T08:01:00Z",
+   "src": "Arkansas Online",
    "kind": "News"
   },
   {
-   "t": "Global semiconductor equipment sales to hit record US$279bil in 2028",
-   "url": "https://www.thestar.com.my/business/business-news/2026/12/09/global-semiconductor-equipment-sales-to-hit-record-us279bil-in-2028",
-   "at": "2026-12-09T07:26:00Z",
-   "src": "The Star",
+   "t": "Tamil Nadu needs 16.97% annual nominal growth to achieve $1.5 trillion economy target by 2036: Report",
+   "url": "https://www.thehindubusinessline.com/news/national/tamil-nadu-needs-1697-annual-nominal-growth-to-achieve-15-trillion-economy-target-by-2036-report/article71794394.ece",
+   "at": "2026-12-09T08:00:52Z",
+   "src": "The Hindu Business Line",
    "kind": "News"
   },
   {
-   "t": "Rich Dad Poor Dad author Robert Kiyosaki reveals what would bring him back to crypto after a 100% exit; ‘I invest in the facts’",
-   "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/rich-dad-poor-dad-author-robert-kiyosaki-reveals-what-would-bring-him-back-to-crypto-after-a-100-exit-i-invest-in-the-facts/articleshow/136583983.cms",
-   "at": "2026-12-09T07:18:40Z",
-   "src": "The Economic Times",
+   "t": "O.P. Jindal Global University Convenes Global Leaders from 60+ Countries to Shape a Sustainable Future in the Age of AI",
+   "url": "https://www.lokmattimes.com/business/op-jindal-global-university-convenes-global-leaders-from-60-countries-to-shape-a-sustainable-future-in-the-age-of-ai-a001-w01/",
+   "at": "2026-12-09T07:59:19Z",
+   "src": "Lokmat Times",
    "kind": "News"
   }
  ],
@@ -869,8 +915,8 @@
    "t": "Why are we taking AI executives seriously?",
    "url": "https://news.ycombinator.com/item?id=50822944",
    "link": "",
-   "up": 657,
-   "com": 603,
+   "up": 667,
+   "com": 622,
    "at": "2026-12-09T14:23:33.000Z"
   },
   {
@@ -878,8 +924,8 @@
    "t": "Theta – A foundation model trained on neural network weights directly",
    "url": "https://news.ycombinator.com/item?id=50823377",
    "link": "https://weightspacelabs.ai/theta/",
-   "up": 355,
-   "com": 129,
+   "up": 373,
+   "com": 136,
    "at": "2026-12-09T14:59:58.000Z"
   },
   {
@@ -887,8 +933,8 @@
    "t": "Anthropic tries to block Claude from being used to crack security systems",
    "url": "https://news.ycombinator.com/item?id=50825328",
    "link": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-   "up": 136,
-   "com": 109,
+   "up": 149,
+   "com": 140,
    "at": "2026-12-09T17:06:21.000Z"
   },
   {
@@ -896,8 +942,8 @@
    "t": "Anneal – Formal verification for Rust programs in Lean 4",
    "url": "https://news.ycombinator.com/item?id=50818064",
    "link": "https://github.com/google/anneal",
-   "up": 687,
-   "com": 199,
+   "up": 696,
+   "com": 200,
    "at": "2026-12-09T03:30:24.000Z"
   },
   {
@@ -905,8 +951,8 @@
    "t": "Proofs for Free",
    "url": "https://news.ycombinator.com/item?id=50826406",
    "link": "https://elm-lang.org/news/proofs-for-free",
-   "up": 37,
-   "com": 6,
+   "up": 56,
+   "com": 11,
    "at": "2026-12-09T18:22:51.000Z"
   },
   {
@@ -914,8 +960,8 @@
    "t": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
    "url": "https://news.ycombinator.com/item?id=50826435",
    "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "up": 31,
-   "com": 3,
+   "up": 52,
+   "com": 19,
    "at": "2026-12-09T18:24:12.000Z"
   }
  ]
