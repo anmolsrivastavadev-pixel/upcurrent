@@ -5,32 +5,32 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-09T02:01:03.324Z"
+  "updated": "2026-12-09T02:30:50.812Z"
  },
  "pulse": {
-  "trending": 83,
+  "trending": 84,
   "accelerating": 0,
   "newModels": 21,
-  "discussions": 34,
-  "stars": 3499
+  "discussions": 38,
+  "stars": 4897
  },
  "rising": [
   {
-   "name": "zword",
-   "owner": "sai2fast",
+   "name": "awesome-claude-trading",
+   "owner": "RitOnchain",
    "src": "gh",
-   "cat": "Agents",
-   "score": 96,
-   "grow": 49,
-   "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "cat": "Tools",
+   "score": 98,
+   "grow": null,
+   "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 1,315",
-    "+833 in 24h",
-    "Created 2 days ago"
+    "★ 896",
+    "~1,375 in 24h",
+    "Created 16h ago"
    ],
-   "at": "2026-12-07T06:58:03Z",
+   "at": "2026-12-08T10:52:45Z",
    "breakout": null,
-   "url": "https://github.com/sai2fast/zword"
+   "url": "https://github.com/RitOnchain/awesome-claude-trading"
   },
   {
    "name": "Game-Anything",
@@ -41,8 +41,8 @@
    "grow": 4,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 3,595",
-    "+429 in 24h",
+    "★ 3,609",
+    "+444 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -50,16 +50,33 @@
    "url": "https://github.com/HKUDS/Game-Anything"
   },
   {
+   "name": "zword",
+   "owner": "sai2fast",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 95,
+   "grow": 51,
+   "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "meta": [
+    "★ 1,334",
+    "+836 in 24h",
+    "Created 2 days ago"
+   ],
+   "at": "2026-12-07T06:58:03Z",
+   "breakout": null,
+   "url": "https://github.com/sai2fast/zword"
+  },
+  {
    "name": "sculta",
    "owner": "wrong-nebula",
    "src": "gh",
    "cat": "Agents",
    "score": 93,
-   "grow": 5,
+   "grow": 6,
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "meta": [
-    "★ 14,038",
-    "+1,108 in 24h",
+    "★ 14,063",
+    "+1,112 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -135,34 +152,17 @@
    "owner": "QwinkleTee",
    "src": "gh",
    "cat": "Agents",
-   "score": 88,
+   "score": 87,
    "grow": null,
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 875",
-    "~329 in 24h",
+    "★ 887",
+    "~331 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-06T10:15:16Z",
    "breakout": null,
    "url": "https://github.com/QwinkleTee/fastsh"
-  },
-  {
-   "name": "pixelcore",
-   "owner": "xikhar",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 87,
-   "grow": 6,
-   "desc": "An Agent Skill for making pixel art games and animations",
-   "meta": [
-    "★ 1,973",
-    "+278 in 24h",
-    "Created 5 days ago"
-   ],
-   "at": "2026-12-04T00:52:37Z",
-   "breakout": null,
-   "url": "https://github.com/xikhar/pixelcore"
   },
   {
    "name": "Ergo",
@@ -184,11 +184,11 @@
  "breakouts": [],
  "hype": [
   {
-   "name": "sculta",
-   "url": "https://github.com/wrong-nebula/sculta",
+   "name": "awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "from": "GitHub",
-   "use": 1108,
-   "useLabel": "+1,108 stars/day",
+   "use": 1375,
+   "useLabel": "~1,375 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -301,11 +301,22 @@
  ],
  "github": [
   {
+   "repo": "RitOnchain/awesome-claude-trading",
+   "stars": 896,
+   "d24": 1375,
+   "est": true,
+   "forks": 151,
+   "contrib": null,
+   "score": 98,
+   "cat": "Tools",
+   "desc": "Curated list of awesome Claude trading resources."
+  },
+  {
    "repo": "wrong-nebula/sculta",
-   "stars": 14038,
-   "d24": 1108,
+   "stars": 14063,
+   "d24": 1112,
    "est": false,
-   "forks": 1153,
+   "forks": 1156,
    "contrib": 34,
    "score": 93,
    "cat": "Agents",
@@ -313,21 +324,21 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 1315,
-   "d24": 833,
+   "stars": 1334,
+   "d24": 836,
    "est": false,
-   "forks": 149,
+   "forks": 153,
    "contrib": null,
-   "score": 96,
+   "score": 95,
    "cat": "Agents",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 3595,
-   "d24": 429,
+   "stars": 3609,
+   "d24": 444,
    "est": false,
-   "forks": 372,
+   "forks": 374,
    "contrib": null,
    "score": 95,
    "cat": "Agents",
@@ -335,32 +346,32 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 875,
-   "d24": 329,
+   "stars": 887,
+   "d24": 331,
    "est": true,
-   "forks": 51,
+   "forks": 52,
    "contrib": null,
-   "score": 88,
+   "score": 87,
    "cat": "Agents",
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 1973,
-   "d24": 278,
+   "stars": 1980,
+   "d24": 281,
    "est": false,
-   "forks": 169,
+   "forks": 170,
    "contrib": null,
-   "score": 87,
+   "score": 86,
    "cat": "Agents",
    "desc": "An Agent Skill for making pixel art games and animations"
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1187,
-   "d24": 257,
+   "stars": 1190,
+   "d24": 256,
    "est": true,
-   "forks": 110,
+   "forks": 111,
    "contrib": null,
    "score": 84,
    "cat": "Agents",
@@ -368,23 +379,23 @@
   },
   {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1017,
-   "d24": 225,
+   "stars": 1020,
+   "d24": 223,
    "est": false,
    "forks": 73,
    "contrib": null,
-   "score": 80,
+   "score": 79,
    "cat": "Agents",
    "desc": "Blender MCP, in Rust. 20x faster tool calls."
   },
   {
    "repo": "DimitriFourny/vibeOS",
    "stars": 906,
-   "d24": 40,
+   "d24": 39,
    "est": false,
    "forks": 107,
    "contrib": null,
-   "score": 80,
+   "score": 79,
    "cat": "Infrastructure",
    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
   }
@@ -400,7 +411,7 @@
    "grow": 17,
    "score": 93,
    "cat": "Vision",
-   "likes": 7024
+   "likes": 7036
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -412,7 +423,7 @@
    "grow": 18,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 2723
+   "likes": 2731
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -424,7 +435,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1714
+   "likes": 1718
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -436,7 +447,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1069
+   "likes": 1072
   },
   {
    "name": "Ergo",
@@ -447,7 +458,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Coding",
-   "likes": 2744
+   "likes": 2746
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -458,7 +469,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Tools",
-   "likes": 481
+   "likes": 485
   }
  ],
  "free": [
@@ -769,6 +780,13 @@
  },
  "headlines": [
   {
+   "t": "How security analysts are using AI to detect the \"shadow fleet\" of oil tankers that Russia is using to circumvent Western sanctions and the G7 oil price cap",
+   "url": "https://www.techmeme.com/261208/p67#a261208p67",
+   "at": "2026-12-09T02:20:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "The House's annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act",
    "url": "https://www.techmeme.com/261208/p66#a261208p66",
    "at": "2026-12-09T01:25:14.000Z",
@@ -839,13 +857,6 @@
    "kind": "Lab blog"
   },
   {
-   "t": "OpenAI says an internal model showed instances of \"update-aware reasoning\" during post-training, weighing how its actions in training might shape future models",
-   "url": "https://www.techmeme.com/261208/p52#a261208p52",
-   "at": "2026-12-08T22:25:02.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "SPECTER3: Embeddings for scientific search and patent retrieval",
    "url": "https://huggingface.co/blog/allenai/specter3",
    "at": "2026-12-08T20:06:21.000Z",
@@ -887,8 +898,8 @@
    "t": "Nano Banana 3",
    "url": "https://news.ycombinator.com/item?id=50810966",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "up": 852,
-   "com": 421,
+   "up": 870,
+   "com": 429,
    "at": "2026-12-08T17:03:55.000Z"
   },
   {
@@ -896,7 +907,7 @@
    "t": "Tell HN: Ten years ago I asked HN for help",
    "url": "https://news.ycombinator.com/item?id=50805617",
    "link": "",
-   "up": 1431,
+   "up": 1434,
    "com": 240,
    "at": "2026-12-08T08:17:34.000Z"
   },
@@ -905,17 +916,26 @@
    "t": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
    "url": "https://news.ycombinator.com/item?id=50812001",
    "link": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-   "up": 546,
+   "up": 547,
    "com": 285,
    "at": "2026-12-08T18:09:27.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "url": "https://news.ycombinator.com/item?id=50809071",
+   "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "up": 683,
+   "com": 488,
+   "at": "2026-12-08T14:48:53.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Ask HN: I'm burned out",
    "url": "https://news.ycombinator.com/item?id=50808749",
    "link": "",
-   "up": 650,
-   "com": 360,
+   "up": 657,
+   "com": 368,
    "at": "2026-12-08T14:25:02.000Z"
   },
   {
@@ -923,18 +943,9 @@
    "t": "State of AI, 2026",
    "url": "https://news.ycombinator.com/item?id=50810899",
    "link": "https://openrouter.ai/state-of-ai/2026",
-   "up": 312,
-   "com": 114,
+   "up": 326,
+   "com": 117,
    "at": "2026-12-08T17:00:16.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-   "url": "https://news.ycombinator.com/item?id=50813672",
-   "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-   "up": 204,
-   "com": 67,
-   "at": "2026-12-08T19:57:30.000Z"
   }
  ]
 }
