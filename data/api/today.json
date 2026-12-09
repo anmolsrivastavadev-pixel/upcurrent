@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-09T22:01:02.013Z"
+  "updated": "2026-12-09T22:30:53.817Z"
  },
  "pulse": {
   "trending": 84,
-  "accelerating": 2,
+  "accelerating": 1,
   "newModels": 19,
-  "discussions": 30,
-  "stars": 7263
+  "discussions": 34,
+  "stars": 6367
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 98,
-   "grow": 284,
+   "grow": null,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 3,439",
-    "+3,129 in 24h",
+    "★ 3,466",
+    "~2,334 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 10,
+   "grow": 11,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 4,594",
-    "+1,392 in 24h",
+    "★ 4,615",
+    "+1,368 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 12,
+   "grow": 13,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,791",
-    "+394 in 24h",
+    "★ 1,795",
+    "+386 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -76,7 +76,7 @@
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
    "meta": [
     "★ 1,416",
-    "+1,205 in 24h",
+    "+1,145 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T01:16:07Z",
@@ -136,7 +136,7 @@
    "owner": "ISTA-DASLab",
    "src": "hf",
    "cat": "Infrastructure",
-   "score": 90,
+   "score": 91,
    "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 1.3K",
    "meta": [
@@ -156,9 +156,9 @@
    "grow": null,
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 1,540",
-    "~441 in 24h",
-    "Created 3 days ago"
+    "★ 1,553",
+    "~442 in 24h",
+    "Created 4 days ago"
    ],
    "at": "2026-12-06T10:15:16Z",
    "breakout": null,
@@ -169,8 +169,8 @@
    "owner": "baidu",
    "src": "hf",
    "cat": "Vision",
-   "score": 86,
-   "grow": null,
+   "score": 85,
+   "grow": 0,
    "desc": "Vision on Hugging Face · open source · ♥ 3K",
    "meta": [
     "33K downloads",
@@ -187,8 +187,8 @@
    "name": "awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "from": "GitHub",
-   "use": 3129,
-   "useLabel": "+3,129 stars/day",
+   "use": 2334,
+   "useLabel": "~2,334 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -302,10 +302,10 @@
  "github": [
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 3439,
-   "d24": 3129,
-   "est": false,
-   "forks": 491,
+   "stars": 3466,
+   "d24": 2334,
+   "est": true,
+   "forks": 497,
    "contrib": null,
    "score": 98,
    "cat": "Tools",
@@ -313,8 +313,8 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 4594,
-   "d24": 1392,
+   "stars": 4615,
+   "d24": 1368,
    "est": false,
    "forks": 451,
    "contrib": 10,
@@ -325,7 +325,7 @@
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1416,
-   "d24": 1205,
+   "d24": 1145,
    "est": false,
    "forks": 19,
    "contrib": null,
@@ -335,8 +335,8 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1540,
-   "d24": 441,
+   "stars": 1553,
+   "d24": 442,
    "est": true,
    "forks": 96,
    "contrib": null,
@@ -346,10 +346,10 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 1791,
-   "d24": 394,
+   "stars": 1795,
+   "d24": 386,
    "est": false,
-   "forks": 213,
+   "forks": 214,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -368,8 +368,8 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 2248,
-   "d24": 229,
+   "stars": 2249,
+   "d24": 220,
    "est": false,
    "forks": 191,
    "contrib": null,
@@ -379,8 +379,8 @@
   },
   {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1146,
-   "d24": 150,
+   "stars": 1150,
+   "d24": 151,
    "est": false,
    "forks": 88,
    "contrib": null,
@@ -391,9 +391,9 @@
   {
    "repo": "DimitriFourny/vibeOS",
    "stars": 970,
-   "d24": 78,
+   "d24": 76,
    "est": false,
-   "forks": 114,
+   "forks": 116,
    "contrib": null,
    "score": 74,
    "cat": "Infrastructure",
@@ -411,7 +411,7 @@
    "grow": 19,
    "score": 92,
    "cat": "Vision",
-   "likes": 7467
+   "likes": 7477
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -423,7 +423,7 @@
    "grow": 15,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 2981
+   "likes": 2996
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -435,7 +435,7 @@
    "grow": null,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 2039
+   "likes": 2047
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -445,9 +445,9 @@
    "at": "2026-12-05T18:27:15.000Z",
    "dl": 1597387,
    "grow": null,
-   "score": 90,
+   "score": 91,
    "cat": "Infrastructure",
-   "likes": 1270
+   "likes": 1277
   },
   {
    "name": "Unlimited-SVG",
@@ -455,10 +455,10 @@
    "lic": "Open source",
    "at": "2026-11-25T03:40:42.000Z",
    "dl": 33180,
-   "grow": null,
-   "score": 86,
+   "grow": 0,
+   "score": 85,
    "cat": "Vision",
-   "likes": 2968
+   "likes": 2976
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -467,9 +467,9 @@
    "at": "2026-12-04T16:26:20.000Z",
    "dl": 10709,
    "grow": 221,
-   "score": 85,
+   "score": 84,
    "cat": "Tools",
-   "likes": 652
+   "likes": 657
   }
  ],
  "free": [
@@ -766,6 +766,20 @@
  },
  "headlines": [
   {
+   "t": "10-Q: Nvidia discloses SEC, DOJ, Commerce, and state probes into matters including Megaspeed, export controls, Jensen Huang's relationships, and board decisions",
+   "url": "https://www.techmeme.com/261209/p48#a261209p48",
+   "at": "2026-12-09T22:27:33.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Nvidia files its 10-Q before the SEC's final deadline, days after saying it would miss the initial one and citing \"material weaknesses\" in reporting safeguards",
+   "url": "https://www.techmeme.com/261209/p47#a261209p47",
+   "at": "2026-12-09T22:02:58.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Broadcom reports Q4 revenue up 97% YoY to $35.4B, vs. $34.9B est., AI chip revenue up 245% to $22.3B, vs. $21.3B est., and forecasts Q1 revenue above estimates",
    "url": "https://www.techmeme.com/261209/p46#a261209p46",
    "at": "2026-12-09T21:45:01.000Z",
@@ -829,13 +843,6 @@
    "kind": "Lab blog"
   },
   {
-   "t": "Hercules, which lets businesses use AI to create applications for CRM, ERP, and supply chain management systems, raised a $41M Series A led by General Catalyst",
-   "url": "https://www.techmeme.com/261209/p40#a261209p40",
-   "at": "2026-12-09T17:50:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Brain Co., which helps insurers, real estate firms, governments, and others incorporate AI, raised a $150M Series B led by Kleiner Perkins at a $1B valuation",
    "url": "https://www.techmeme.com/261209/p38#a261209p38",
    "at": "2026-12-09T17:30:03.000Z",
@@ -869,50 +876,34 @@
    "at": "2026-12-09T16:00:00.000Z",
    "src": "OpenAI",
    "kind": "Lab blog"
-  },
-  {
-   "t": "Survey: 52% of Americans expect AI to negatively impact the environment over 20 years, up from 25% in 2024, and 51% expect negative impacts on K-12, up from 34%",
-   "url": "https://www.techmeme.com/261209/p32#a261209p32",
-   "at": "2026-12-09T15:30:06.000Z",
-   "src": "Techmeme",
-   "kind": "News"
   }
  ],
  "discussions": [
   {
    "src": "Hacker News",
-   "t": "Why are we taking AI executives seriously?",
-   "url": "https://news.ycombinator.com/item?id=50822944",
-   "link": "",
-   "up": 692,
-   "com": 657,
-   "at": "2026-12-09T14:23:33.000Z"
-  },
-  {
-   "src": "Hacker News",
    "t": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
    "url": "https://news.ycombinator.com/item?id=50826766",
    "link": "https://twitter.com/i/trending/2130681329087906197",
-   "up": 255,
-   "com": 115,
+   "up": 330,
+   "com": 160,
    "at": "2026-12-09T18:43:50.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "How much water and electricity does AI use?",
-   "url": "https://news.ycombinator.com/item?id=50828791",
-   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-   "up": 61,
-   "com": 53,
-   "at": "2026-12-09T21:02:22.000Z"
+   "t": "Why are we taking AI executives seriously?",
+   "url": "https://news.ycombinator.com/item?id=50822944",
+   "link": "",
+   "up": 695,
+   "com": 661,
+   "at": "2026-12-09T14:23:33.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Theta – A foundation model trained on neural network weights directly",
    "url": "https://news.ycombinator.com/item?id=50823377",
    "link": "https://weightspacelabs.ai/theta/",
-   "up": 425,
-   "com": 153,
+   "up": 438,
+   "com": 154,
    "at": "2026-12-09T14:59:58.000Z"
   },
   {
@@ -920,18 +911,27 @@
    "t": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
    "url": "https://news.ycombinator.com/item?id=50826435",
    "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "up": 197,
-   "com": 68,
+   "up": 218,
+   "com": 78,
    "at": "2026-12-09T18:24:12.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Anthropic tries to block Claude from being used to crack security systems",
-   "url": "https://news.ycombinator.com/item?id=50825328",
-   "link": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-   "up": 191,
-   "com": 178,
-   "at": "2026-12-09T17:06:21.000Z"
+   "t": "How much water and electricity does AI use?",
+   "url": "https://news.ycombinator.com/item?id=50828791",
+   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+   "up": 76,
+   "com": 92,
+   "at": "2026-12-09T21:02:22.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "After Oakland installed classroom air purifiers, kids missed less school",
+   "url": "https://news.ycombinator.com/item?id=50828982",
+   "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+   "up": 58,
+   "com": 18,
+   "at": "2026-12-09T21:16:45.000Z"
   }
  ]
 }
