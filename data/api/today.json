@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-09T00:01:04.726Z"
+  "updated": "2026-12-09T00:30:53.063Z"
  },
  "pulse": {
   "trending": 82,
   "accelerating": 0,
-  "newModels": 21,
-  "discussions": 40,
-  "stars": 4352
+  "newModels": 20,
+  "discussions": 37,
+  "stars": 4319
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 42,
+   "grow": 44,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,253",
-    "+850 in 24h",
+    "★ 1,266",
+    "+840 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 3,553",
-    "~1,276 in 24h",
+    "★ 3,559",
+    "~1,269 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -58,8 +58,8 @@
    "grow": 5,
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "meta": [
-    "★ 13,953",
-    "+1,121 in 24h",
+    "★ 13,972",
+    "+1,114 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -131,6 +131,23 @@
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
   },
   {
+   "name": "fastsh",
+   "owner": "QwinkleTee",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 88,
+   "grow": null,
+   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+   "meta": [
+    "★ 840",
+    "~324 in 24h",
+    "Created 3 days ago"
+   ],
+   "at": "2026-12-06T10:15:16Z",
+   "breakout": null,
+   "url": "https://github.com/QwinkleTee/fastsh"
+  },
+  {
    "name": "pixelcore",
    "owner": "xikhar",
    "src": "gh",
@@ -139,30 +156,13 @@
    "grow": 4,
    "desc": "An Agent Skill for making pixel art games and animations",
    "meta": [
-    "★ 1,939",
-    "+243 in 24h",
+    "★ 1,943",
+    "+240 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-04T00:52:37Z",
    "breakout": null,
    "url": "https://github.com/xikhar/pixelcore"
-  },
-  {
-   "name": "fastsh",
-   "owner": "QwinkleTee",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 87,
-   "grow": null,
-   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-   "meta": [
-    "★ 827",
-    "~321 in 24h",
-    "Created 3 days ago"
-   ],
-   "at": "2026-12-06T10:15:16Z",
-   "breakout": null,
-   "url": "https://github.com/QwinkleTee/fastsh"
   },
   {
    "name": "Ergo",
@@ -187,8 +187,8 @@
    "name": "Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "from": "GitHub",
-   "use": 1276,
-   "useLabel": "~1,276 stars/day",
+   "use": 1269,
+   "useLabel": "~1,269 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -302,10 +302,10 @@
  "github": [
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 3553,
-   "d24": 1276,
+   "stars": 3559,
+   "d24": 1269,
    "est": true,
-   "forks": 363,
+   "forks": 367,
    "contrib": null,
    "score": 95,
    "cat": "Agents",
@@ -313,10 +313,10 @@
   },
   {
    "repo": "wrong-nebula/sculta",
-   "stars": 13953,
-   "d24": 1121,
+   "stars": 13972,
+   "d24": 1114,
    "est": false,
-   "forks": 1145,
+   "forks": 1151,
    "contrib": 34,
    "score": 93,
    "cat": "Agents",
@@ -324,10 +324,10 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 1253,
-   "d24": 850,
+   "stars": 1266,
+   "d24": 840,
    "est": false,
-   "forks": 140,
+   "forks": 143,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -335,19 +335,19 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 827,
-   "d24": 321,
+   "stars": 840,
+   "d24": 324,
    "est": true,
-   "forks": 44,
+   "forks": 45,
    "contrib": null,
-   "score": 87,
+   "score": 88,
    "cat": "Agents",
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
   },
   {
    "repo": "datawhalechina/how-agentic",
    "stars": 1167,
-   "d24": 257,
+   "d24": 256,
    "est": true,
    "forks": 109,
    "contrib": null,
@@ -357,10 +357,10 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 1939,
-   "d24": 243,
+   "stars": 1943,
+   "d24": 240,
    "est": false,
-   "forks": 166,
+   "forks": 167,
    "contrib": null,
    "score": 87,
    "cat": "Agents",
@@ -368,8 +368,8 @@
   },
   {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1008,
-   "d24": 242,
+   "stars": 1009,
+   "d24": 235,
    "est": false,
    "forks": 72,
    "contrib": null,
@@ -380,7 +380,7 @@
   {
    "repo": "DimitriFourny/vibeOS",
    "stars": 904,
-   "d24": 42,
+   "d24": 41,
    "est": false,
    "forks": 107,
    "contrib": null,
@@ -400,7 +400,7 @@
    "grow": 17,
    "score": 93,
    "cat": "Vision",
-   "likes": 6979
+   "likes": 6987
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -412,7 +412,7 @@
    "grow": 18,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 2697
+   "likes": 2704
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -424,7 +424,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1670
+   "likes": 1682
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -436,7 +436,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1042
+   "likes": 1047
   },
   {
    "name": "Ergo",
@@ -447,7 +447,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Coding",
-   "likes": 2724
+   "likes": 2730
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -458,7 +458,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Tools",
-   "likes": 463
+   "likes": 468
   }
  ],
  "free": [
@@ -769,6 +769,20 @@
  },
  "headlines": [
   {
+   "t": "Nikita Bier unveils Foil, a startup he co-founded to detect AI agents committing fraud, launching with an agent browser and an agent detection tool",
+   "url": "https://www.techmeme.com/261208/p62#a261208p62",
+   "at": "2026-12-09T00:25:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "The Faith Family Technology Network releases a statement signed by 150+ Christian leaders, academics, and others opposing AI agents' legal and moral personhood",
+   "url": "https://www.techmeme.com/261208/p60#a261208p60",
+   "at": "2026-12-09T00:15:02.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "New York-based Reflexivity, which provides AI research agents for trading desks and institutional investors, raised a $52M Series C led by LSEG",
    "url": "https://www.techmeme.com/261208/p57#a261208p57",
    "at": "2026-12-08T23:30:00.000Z",
@@ -818,13 +832,6 @@
    "kind": "News"
   },
   {
-   "t": "Concept, which debuted Operator, an AI agent designed to substitute for a human worker and onboarded like a new hire, raised an $18M seed led by a16z",
-   "url": "https://www.techmeme.com/261208/p47#a261208p47",
-   "at": "2026-12-08T20:50:02.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "SPECTER3: Embeddings for scientific search and patent retrieval",
    "url": "https://huggingface.co/blog/allenai/specter3",
    "at": "2026-12-08T20:06:21.000Z",
@@ -836,13 +843,6 @@
    "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
    "at": "2026-12-08T20:05:39Z",
    "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "Memo: ByteDance CEO Rubo Liang takes direct control of AI unit Seed, as the company tries to catch up to DeepSeek after ByteDance's founder forbade distillation",
-   "url": "https://www.techmeme.com/261208/p45#a261208p45",
-   "at": "2026-12-08T19:55:15.000Z",
-   "src": "Techmeme",
    "kind": "News"
   },
   {
@@ -887,35 +887,35 @@
    "t": "Nano Banana 3",
    "url": "https://news.ycombinator.com/item?id=50810966",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "up": 773,
-   "com": 384,
+   "up": 793,
+   "com": 392,
    "at": "2026-12-08T17:03:55.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-   "url": "https://news.ycombinator.com/item?id=50812001",
-   "link": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-   "up": 536,
-   "com": 277,
-   "at": "2026-12-08T18:09:27.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Tell HN: Ten years ago I asked HN for help",
    "url": "https://news.ycombinator.com/item?id=50805617",
    "link": "",
-   "up": 1401,
+   "up": 1411,
    "com": 236,
    "at": "2026-12-08T08:17:34.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "url": "https://news.ycombinator.com/item?id=50812001",
+   "link": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+   "up": 539,
+   "com": 281,
+   "at": "2026-12-08T18:09:27.000Z"
   },
   {
    "src": "Hacker News",
    "t": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
    "url": "https://news.ycombinator.com/item?id=50809071",
    "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "up": 602,
-   "com": 454,
+   "up": 620,
+   "com": 462,
    "at": "2026-12-08T14:48:53.000Z"
   },
   {
@@ -923,8 +923,8 @@
    "t": "Ask HN: I'm burned out",
    "url": "https://news.ycombinator.com/item?id=50808749",
    "link": "",
-   "up": 580,
-   "com": 310,
+   "up": 597,
+   "com": 323,
    "at": "2026-12-08T14:25:02.000Z"
   },
   {
@@ -932,8 +932,8 @@
    "t": "State of AI, 2026",
    "url": "https://news.ycombinator.com/item?id=50810899",
    "link": "https://openrouter.ai/state-of-ai/2026",
-   "up": 269,
-   "com": 107,
+   "up": 281,
+   "com": 108,
    "at": "2026-12-08T17:00:16.000Z"
   }
  ]
