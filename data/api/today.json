@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-09T14:01:03.423Z"
+  "updated": "2026-12-09T14:30:57.679Z"
  },
  "pulse": {
   "trending": 85,
   "accelerating": 4,
-  "newModels": 21,
-  "discussions": 39,
-  "stars": 9070
+  "newModels": 22,
+  "discussions": 37,
+  "stars": 9533
  },
  "rising": [
   {
@@ -21,10 +21,10 @@
    "src": "gh",
    "cat": "Tools",
    "score": 98,
-   "grow": 195,
+   "grow": 203,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 2,642",
+    "★ 2,718",
     "+3,643 in 24h",
     "Created yesterday"
    ],
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 19,
+   "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 4,113",
-    "+802 in 24h",
+    "★ 4,159",
+    "~1,228 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,675",
-    "~730 in 24h",
+    "★ 1,686",
+    "~728 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -83,6 +83,23 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
+   "name": "meshmuse",
+   "owner": "liebridunin1973",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 92,
+   "grow": null,
+   "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+   "meta": [
+    "★ 1,186",
+    "~465 in 24h",
+    "Created 3 days ago"
+   ],
+   "at": "2026-12-07T01:16:07Z",
+   "breakout": null,
+   "url": "https://github.com/liebridunin1973/meshmuse"
+  },
+  {
    "name": "sculta",
    "owner": "wrong-nebula",
    "src": "gh",
@@ -91,8 +108,8 @@
    "grow": 4,
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "meta": [
-    "★ 14,903",
-    "+1,913 in 24h",
+    "★ 14,945",
+    "+1,920 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-02T18:09:07Z",
@@ -114,23 +131,6 @@
    "at": "2026-12-03T04:11:31.000Z",
    "breakout": null,
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
-  },
-  {
-   "name": "meshmuse",
-   "owner": "liebridunin1973",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 90,
-   "grow": null,
-   "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-   "meta": [
-    "★ 1,128",
-    "~446 in 24h",
-    "Created 3 days ago"
-   ],
-   "at": "2026-12-07T01:16:07Z",
-   "breakout": null,
-   "url": "https://github.com/liebridunin1973/meshmuse"
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -165,20 +165,21 @@
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
   },
   {
-   "name": "Ergo",
-   "owner": "Amazon-FMR",
-   "src": "hf",
-   "cat": "Coding",
+   "name": "fastsh",
+   "owner": "QwinkleTee",
+   "src": "gh",
+   "cat": "Agents",
    "score": 87,
-   "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 2.8K",
+   "grow": 51,
+   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "35K downloads",
-    "Released 16 days ago"
+    "★ 1,248",
+    "+697 in 24h",
+    "Created 3 days ago"
    ],
-   "at": "2026-11-23T19:59:25.000Z",
+   "at": "2026-12-06T10:15:16Z",
    "breakout": null,
-   "url": "https://huggingface.co/Amazon-FMR/Ergo"
+   "url": "https://github.com/QwinkleTee/fastsh"
   }
  ],
  "breakouts": [],
@@ -302,10 +303,10 @@
  "github": [
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 2642,
+   "stars": 2718,
    "d24": 3643,
    "est": false,
-   "forks": 380,
+   "forks": 390,
    "contrib": null,
    "score": 98,
    "cat": "Tools",
@@ -313,10 +314,10 @@
   },
   {
    "repo": "wrong-nebula/sculta",
-   "stars": 14903,
-   "d24": 1913,
+   "stars": 14945,
+   "d24": 1920,
    "est": false,
-   "forks": 1227,
+   "forks": 1228,
    "contrib": 34,
    "score": 91,
    "cat": "Agents",
@@ -324,10 +325,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 4113,
-   "d24": 802,
-   "est": false,
-   "forks": 418,
+   "stars": 4159,
+   "d24": 1228,
+   "est": true,
+   "forks": 420,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -335,10 +336,10 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 1675,
-   "d24": 730,
+   "stars": 1686,
+   "d24": 728,
    "est": true,
-   "forks": 201,
+   "forks": 203,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -346,32 +347,32 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1228,
-   "d24": 687,
+   "stars": 1248,
+   "d24": 697,
    "est": false,
-   "forks": 77,
+   "forks": 79,
    "contrib": null,
-   "score": 86,
+   "score": 87,
    "cat": "Agents",
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
   },
   {
    "repo": "liebridunin1973/meshmuse",
-   "stars": 1128,
-   "d24": 446,
+   "stars": 1186,
+   "d24": 465,
    "est": true,
-   "forks": 13,
+   "forks": 15,
    "contrib": null,
-   "score": 90,
+   "score": 92,
    "cat": "Agents",
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 2179,
-   "d24": 393,
+   "stars": 2185,
+   "d24": 392,
    "est": true,
-   "forks": 182,
+   "forks": 183,
    "contrib": null,
    "score": 84,
    "cat": "Agents",
@@ -379,8 +380,8 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1305,
-   "d24": 227,
+   "stars": 1309,
+   "d24": 226,
    "est": false,
    "forks": 124,
    "contrib": null,
@@ -390,10 +391,10 @@
   },
   {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1096,
-   "d24": 150,
+   "stars": 1101,
+   "d24": 155,
    "est": false,
-   "forks": 84,
+   "forks": 85,
    "contrib": null,
    "score": 78,
    "cat": "Agents",
@@ -401,7 +402,7 @@
   },
   {
    "repo": "DimitriFourny/vibeOS",
-   "stars": 944,
+   "stars": 946,
    "d24": 79,
    "est": false,
    "forks": 113,
@@ -422,7 +423,7 @@
    "grow": 19,
    "score": 93,
    "cat": "Vision",
-   "likes": 7295
+   "likes": 7306
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -434,7 +435,7 @@
    "grow": 15,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 2852
+   "likes": 2855
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -446,7 +447,7 @@
    "grow": 23,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1917
+   "likes": 1924
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -458,7 +459,7 @@
    "grow": 68,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1168
+   "likes": 1173
   },
   {
    "name": "Ergo",
@@ -469,7 +470,7 @@
    "grow": null,
    "score": 87,
    "cat": "Coding",
-   "likes": 2809
+   "likes": 2811
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -480,7 +481,7 @@
    "grow": null,
    "score": 86,
    "cat": "Tools",
-   "likes": 579
+   "likes": 582
   }
  ],
  "free": [
@@ -791,6 +792,13 @@
  },
  "headlines": [
   {
+   "t": "Amazon Bee Eclipse review: the $100 card-sized AI notetaker offers good advice based on conversations, but can't save original audio due to privacy safeguards",
+   "url": "https://www.techmeme.com/261209/p29#a261209p29",
+   "at": "2026-12-09T14:10:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Megaspeed says Chinese businessman Shuwei Shao, whom the DOJ accused of working with the company to divert Nvidia servers to China, has never been an employee",
    "url": "https://www.techmeme.com/261209/p28#a261209p28",
    "at": "2026-12-09T13:50:01.000Z",
@@ -840,20 +848,6 @@
    "kind": "News"
   },
   {
-   "t": "London-based Nscale terminates its $1.65B all-stock acquisition of Anyscale to manage a cash crunch; sources say backstop discussions with Nvidia have stalled",
-   "url": "https://www.techmeme.com/261209/p15#a261209p15",
-   "at": "2026-12-09T10:35:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Sources: Malaysia is preparing to establish two separate sovereign AI systems, one involving US tech and the other using Chinese tech, following a US request",
-   "url": "https://www.techmeme.com/261209/p14#a261209p14",
-   "at": "2026-12-09T09:15:03.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
    "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
    "at": "2026-12-09T06:00:05Z",
@@ -868,38 +862,45 @@
    "kind": "News"
   },
   {
-   "t": "UAE businesses urged to have 'kill switch' for AI agents amid growing security risks",
-   "url": "https://www.thenationalnews.com/news/uae/2026/12/09/uae-businesses-urged-to-have-kill-switch-for-ai-agents-amid-growing-security-risks/",
-   "at": "2026-12-09T02:00:01Z",
-   "src": "The National",
-   "kind": "News"
-  },
-  {
-   "t": "ChatGPT safeguards failed within seconds",
-   "url": "https://www.bangkokpost.com/life/tech/3369140/chatgpt-safeguards-failed-within-seconds-canada-mass-shooting-complaint",
-   "at": "2026-12-09T01:45:00Z",
-   "src": "Bangkok Post",
-   "kind": "News"
-  },
-  {
-   "t": "The Crisis In Advertising | Rediffusion’s Sandeep Goyal | The Brand Equity Show",
-   "url": "https://economictimes.indiatimes.com/industry/services/advertising/the-crisis-in-advertising-rediffusions-sandeep-goyal-the-brand-equity-show/videoshow/136577351.cms",
-   "at": "2026-12-09T01:45:00Z",
+   "t": "Ethereum Foundation targets early 2027 for quantum security upgrade",
+   "url": "https://economictimes.indiatimes.com/tech/technology/ethereum-foundation-targets-early-2027-for-quantum-security-upgrade/articleshow/136578070.cms",
+   "at": "2026-12-09T02:29:03Z",
    "src": "The Economic Times",
    "kind": "News"
   },
   {
-   "t": "'Trust breached': Australia Post apologises for hack",
-   "url": "https://www.canberratimes.com.au/story/9405759/trust-breached-australia-post-apologises-for-hack/",
-   "at": "2026-12-09T01:44:36Z",
-   "src": "The Canberra Times",
+   "t": "Microsoft CEO Satya Nadella calls for AI development safeguards modelled on aerospace and nuclear sectors",
+   "url": "https://www.lokmattimes.com/business/microsoft-ceo-satya-nadella-calls-for-ai-development-safeguards-modelled-on-aerospace-and-nuclear-sectors-a001-w01/",
+   "at": "2026-12-09T02:28:57Z",
+   "src": "Lokmat Times",
    "kind": "News"
   },
   {
-   "t": "How scholars are using computing to study literature and history",
-   "url": "https://phys.org/news/2026-12-scholars-literature-history.html",
-   "at": "2026-12-09T01:20:01Z",
-   "src": "Phys.org",
+   "t": "Anthropic restricts Claude from helping users develop ways to break encryption",
+   "url": "https://www.tribuneindia.com/news/business/anthropic-restricts-claude-from-helping-users-develop-ways-to-break-encryption/",
+   "at": "2026-12-09T02:27:45Z",
+   "src": "The Tribune",
+   "kind": "News"
+  },
+  {
+   "t": "Popular VC Paul Graham credits Grok for contradicting Elon Musk's retweets, Tesla CEO replies: ‘Take this lesson …’",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/popular-vc-paul-graham-credits-grok-for-contradicting-elon-musks-retweets-tesla-ceo-replies-take-this-lesson-/articleshow/136578040.cms",
+   "at": "2026-12-09T02:27:00Z",
+   "src": "Times of India",
+   "kind": "News"
+  },
+  {
+   "t": "Data centers can produce pollution that is detectable from space, MIT study finds",
+   "url": "https://www.europesays.com/3430417/",
+   "at": "2026-12-09T02:25:07Z",
+   "src": "EUROPE SAYS",
+   "kind": "News"
+  },
+  {
+   "t": "iFLYTEK Showcases AI Applications for Real",
+   "url": "https://www.lokmattimes.com/business/iflytek-showcases-ai-applications-for-real-world-impact-at-gitex-global-2026-a001-w01/",
+   "at": "2026-12-09T02:24:40Z",
+   "src": "Lokmat Times",
    "kind": "News"
   }
  ],
@@ -909,8 +910,8 @@
    "t": "Nano Banana 3",
    "url": "https://news.ycombinator.com/item?id=50810966",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "up": 1160,
-   "com": 533,
+   "up": 1170,
+   "com": 538,
    "at": "2026-12-08T17:03:55.000Z"
   },
   {
@@ -918,26 +919,17 @@
    "t": "Anneal – Formal verification for Rust programs in Lean 4",
    "url": "https://news.ycombinator.com/item?id=50818064",
    "link": "https://github.com/google/anneal",
-   "up": 498,
-   "com": 143,
+   "up": 532,
+   "com": 149,
    "at": "2026-12-09T03:30:24.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Ask HN: I'm burned out",
-   "url": "https://news.ycombinator.com/item?id=50808749",
-   "link": "",
-   "up": 980,
-   "com": 538,
-   "at": "2026-12-08T14:25:02.000Z"
   },
   {
    "src": "Hacker News",
    "t": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
    "url": "https://news.ycombinator.com/item?id=50809071",
    "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "up": 953,
-   "com": 610,
+   "up": 964,
+   "com": 615,
    "at": "2026-12-08T14:48:53.000Z"
   },
   {
@@ -946,7 +938,7 @@
    "url": "https://news.ycombinator.com/item?id=50812001",
    "link": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
    "up": 572,
-   "com": 306,
+   "com": 310,
    "at": "2026-12-08T18:09:27.000Z"
   },
   {
@@ -954,9 +946,18 @@
    "t": "State of AI, 2026",
    "url": "https://news.ycombinator.com/item?id=50810899",
    "link": "https://openrouter.ai/state-of-ai/2026",
-   "up": 521,
-   "com": 173,
+   "up": 531,
+   "com": 178,
    "at": "2026-12-08T17:00:16.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "url": "https://news.ycombinator.com/item?id=50813672",
+   "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "up": 415,
+   "com": 165,
+   "at": "2026-12-08T19:57:30.000Z"
   }
  ]
 }
