@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-09T18:01:05.503Z"
+  "updated": "2026-12-09T18:30:59.972Z"
  },
  "pulse": {
-  "trending": 86,
+  "trending": 85,
   "accelerating": 4,
   "newModels": 24,
-  "discussions": 39,
-  "stars": 9517
+  "discussions": 37,
+  "stars": 8004
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 98,
-   "grow": 250,
+   "grow": 255,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 3,138",
-    "+3,471 in 24h",
+    "★ 3,179",
+    "+3,424 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 4,417",
-    "~1,250 in 24h",
+    "★ 4,439",
+    "~1,249 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 9,
+   "grow": 10,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,743",
-    "+447 in 24h",
+    "★ 1,748",
+    "+435 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -72,11 +72,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": null,
+   "grow": 32,
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
    "meta": [
     "★ 1,240",
-    "~460 in 24h",
+    "+1,204 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T01:16:07Z",
@@ -98,23 +98,6 @@
    "at": "2026-12-03T02:45:46.000Z",
    "breakout": null,
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-  },
-  {
-   "name": "sculta",
-   "owner": "wrong-nebula",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 91,
-   "grow": 7,
-   "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-   "meta": [
-    "★ 15,359",
-    "+2,199 in 24h",
-    "Created 7 days ago"
-   ],
-   "at": "2026-12-02T18:09:07Z",
-   "breakout": null,
-   "url": "https://github.com/wrong-nebula/sculta"
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -142,7 +125,7 @@
    "desc": "Model on Hugging Face · open source · ♥ 2K",
    "meta": [
     "5.3M downloads",
-    "Released 5 days ago"
+    "Released 6 days ago"
    ],
    "at": "2026-12-04T06:23:33.000Z",
    "breakout": null,
@@ -170,72 +153,42 @@
    "src": "gh",
    "cat": "Agents",
    "score": 89,
-   "grow": 76,
+   "grow": 78,
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 1,454",
-    "+836 in 24h",
+    "★ 1,475",
+    "+841 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-06T10:15:16Z",
    "breakout": null,
    "url": "https://github.com/QwinkleTee/fastsh"
-  }
- ],
- "breakouts": [
-  {
-   "key": "nano banana 3",
-   "label": "Nano Banana 3",
-   "n": 3,
-   "sources": [
-    {
-     "src": "Product Hunt",
-     "t": "Nano Banana 3",
-     "url": "https://www.producthunt.com/products/nano-banana-3-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
-    },
-    {
-     "src": "Google DeepMind blog",
-     "t": "Nano Banana 3 brings precise creative control to your images",
-     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
-    },
-    {
-     "src": "YouTube",
-     "t": "Claude Opera 5.6 LEAK? GPT-6.3 Astra Incoming, Nano Banana 3 & Gemini 4 Krypton! AI NEWS",
-     "url": "https://www.youtube.com/watch?v=Ha6MDD5Bl10"
-    }
-   ],
-   "since": "2026-12-09T15:01:10.587Z"
-  }
- ],
- "hype": [
-  {
-   "name": "Nano Banana 3",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "Google DeepMind blog",
-     "t": "Nano Banana 3 brings precise creative control to your images",
-     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
-    },
-    {
-     "src": "YouTube",
-     "t": "Claude Opera 5.6 LEAK? GPT-6.3 Astra Incoming, Nano Banana 3 & Gemini 4 Krypton! AI NEWS",
-     "url": "https://www.youtube.com/watch?v=Ha6MDD5Bl10"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
   },
+  {
+   "name": "cohere-transcribe-2.0",
+   "owner": "CohereLabs",
+   "src": "hf",
+   "cat": "Tools",
+   "score": 86,
+   "grow": 221,
+   "desc": "Model on Hugging Face · open source · ♥ 605",
+   "meta": [
+    "11K downloads",
+    "Released 5 days ago"
+   ],
+   "at": "2026-12-04T16:26:20.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+  }
+ ],
+ "breakouts": [],
+ "hype": [
   {
    "name": "awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "from": "GitHub",
-   "use": 3471,
-   "useLabel": "+3,471 stars/day",
+   "use": 3424,
+   "useLabel": "+3,424 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -349,41 +302,41 @@
  "github": [
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 3138,
-   "d24": 3471,
+   "stars": 3179,
+   "d24": 3424,
    "est": false,
-   "forks": 455,
+   "forks": 461,
    "contrib": null,
    "score": 98,
    "cat": "Tools",
    "desc": "Curated list of awesome Claude trading resources."
   },
   {
-   "repo": "wrong-nebula/sculta",
-   "stars": 15359,
-   "d24": 2199,
-   "est": false,
-   "forks": 1259,
-   "contrib": 34,
-   "score": 91,
-   "cat": "Agents",
-   "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
-  },
-  {
    "repo": "HKUDS/Game-Anything",
-   "stars": 4417,
-   "d24": 1250,
+   "stars": 4439,
+   "d24": 1249,
    "est": true,
-   "forks": 440,
+   "forks": 442,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
    "desc": "Game-Anything: Play Games. Learn Anything"
   },
   {
+   "repo": "liebridunin1973/meshmuse",
+   "stars": 1240,
+   "d24": 1204,
+   "est": false,
+   "forks": 15,
+   "contrib": null,
+   "score": 92,
+   "cat": "Agents",
+   "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
+  },
+  {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1454,
-   "d24": 836,
+   "stars": 1475,
+   "d24": 841,
    "est": false,
    "forks": 87,
    "contrib": null,
@@ -392,22 +345,11 @@
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
   },
   {
-   "repo": "liebridunin1973/meshmuse",
-   "stars": 1240,
-   "d24": 460,
-   "est": true,
-   "forks": 15,
-   "contrib": null,
-   "score": 92,
-   "cat": "Agents",
-   "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
-  },
-  {
    "repo": "sai2fast/zword",
-   "stars": 1743,
-   "d24": 447,
+   "stars": 1748,
+   "d24": 435,
    "est": false,
-   "forks": 209,
+   "forks": 210,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -415,8 +357,8 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 2225,
-   "d24": 389,
+   "stars": 2228,
+   "d24": 388,
    "est": true,
    "forks": 188,
    "contrib": null,
@@ -426,8 +368,8 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1333,
-   "d24": 215,
+   "stars": 1336,
+   "d24": 213,
    "est": false,
    "forks": 127,
    "contrib": null,
@@ -437,8 +379,8 @@
   },
   {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1130,
-   "d24": 168,
+   "stars": 1134,
+   "d24": 169,
    "est": false,
    "forks": 86,
    "contrib": null,
@@ -448,12 +390,12 @@
   },
   {
    "repo": "DimitriFourny/vibeOS",
-   "stars": 959,
-   "d24": 82,
+   "stars": 960,
+   "d24": 81,
    "est": false,
    "forks": 114,
    "contrib": null,
-   "score": 75,
+   "score": 74,
    "cat": "Infrastructure",
    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
   }
@@ -469,7 +411,7 @@
    "grow": 19,
    "score": 92,
    "cat": "Vision",
-   "likes": 7376
+   "likes": 7385
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -481,7 +423,7 @@
    "grow": 15,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 2907
+   "likes": 2909
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -493,7 +435,7 @@
    "grow": 23,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 1976
+   "likes": 1984
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -505,18 +447,7 @@
    "grow": 68,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1203
-  },
-  {
-   "name": "Ergo",
-   "org": "Amazon-FMR",
-   "lic": "Open weights",
-   "at": "2026-11-23T19:59:25.000Z",
-   "dl": 35188,
-   "grow": 11,
-   "score": 86,
-   "cat": "Coding",
-   "likes": 2830
+   "likes": 1207
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -527,7 +458,18 @@
    "grow": 221,
    "score": 86,
    "cat": "Tools",
-   "likes": 604
+   "likes": 605
+  },
+  {
+   "name": "Ergo",
+   "org": "Amazon-FMR",
+   "lic": "Open weights",
+   "at": "2026-11-23T19:59:25.000Z",
+   "dl": 35188,
+   "grow": 11,
+   "score": 85,
+   "cat": "Coding",
+   "likes": 2832
   }
  ],
  "free": [
@@ -893,11 +835,18 @@
    "kind": "News"
   },
   {
-   "t": "Claude Opera 5.6 LEAK? GPT-6.3 Astra Incoming, Nano Banana 3 & Gemini 4 Krypton! AI NEWS",
-   "url": "https://www.youtube.com/watch?v=Ha6MDD5Bl10",
-   "at": "2026-12-09T07:05:05Z",
-   "src": "WorldofAI",
-   "kind": "Video"
+   "t": "led services to drive growth acceleration from FY28, says CEO Venu Lambu",
+   "url": "https://www.cnbctv18.com/business/companies/ltm-ltimindtree-growth-acceleration-artificial-intelligence-ai-led-services-fy28-ceo-venu-lambu-cybersecurity-alpha-article-20051184.htm",
+   "at": "2026-12-09T06:21:57Z",
+   "src": "CNBC TV18",
+   "kind": "News"
+  },
+  {
+   "t": "AI model usage by organisations rises as competition helps control costs: OpenRouter",
+   "url": "https://www.devdiscourse.com/article/business/4018699-ai-model-usage-by-organisations-rises-as-competition-helps-control-costs-openrouter",
+   "at": "2026-12-09T06:04:59Z",
+   "src": "Devdiscourse",
+   "kind": "News"
   },
   {
    "t": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
@@ -912,13 +861,6 @@
    "at": "2026-12-09T06:00:00Z",
    "src": "Bangkok Post",
    "kind": "News"
-  },
-  {
-   "t": "Celestica: The Valuation Now Makes Sense (Rating Upgrade)",
-   "url": "https://seekingalpha.com/article/4976111-celestica-the-valuation-now-makes-sense-rating-upgrade",
-   "at": "2026-12-09T05:59:32Z",
-   "src": "Seeking Alpha",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -927,8 +869,8 @@
    "t": "Why are we taking AI executives seriously?",
    "url": "https://news.ycombinator.com/item?id=50822944",
    "link": "",
-   "up": 593,
-   "com": 484,
+   "up": 630,
+   "com": 553,
    "at": "2026-12-09T14:23:33.000Z"
   },
   {
@@ -936,8 +878,8 @@
    "t": "Theta. The first foundation model of neural networks",
    "url": "https://news.ycombinator.com/item?id=50823377",
    "link": "https://weightspacelabs.ai/theta/",
-   "up": 257,
-   "com": 104,
+   "up": 289,
+   "com": 112,
    "at": "2026-12-09T14:59:58.000Z"
   },
   {
@@ -945,8 +887,8 @@
    "t": "Anthropic tries to block Claude from being used to crack security systems",
    "url": "https://news.ycombinator.com/item?id=50825328",
    "link": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-   "up": 50,
-   "com": 29,
+   "up": 74,
+   "com": 51,
    "at": "2026-12-09T17:06:21.000Z"
   },
   {
@@ -954,9 +896,18 @@
    "t": "Anneal – Formal verification for Rust programs in Lean 4",
    "url": "https://news.ycombinator.com/item?id=50818064",
    "link": "https://github.com/google/anneal",
-   "up": 655,
-   "com": 192,
+   "up": 668,
+   "com": 196,
    "at": "2026-12-09T03:30:24.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+   "url": "https://news.ycombinator.com/item?id=50823054",
+   "link": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+   "up": 101,
+   "com": 140,
+   "at": "2026-12-09T14:33:33.000Z"
   },
   {
    "src": "Hacker News",
@@ -964,17 +915,8 @@
    "url": "https://news.ycombinator.com/item?id=50824941",
    "link": "https://www.nature.com/articles/d41586-026-04017-8",
    "up": 38,
-   "com": 41,
+   "com": 43,
    "at": "2026-12-09T16:43:20.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-   "url": "https://news.ycombinator.com/item?id=50823054",
-   "link": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
-   "up": 98,
-   "com": 136,
-   "at": "2026-12-09T14:33:33.000Z"
   }
  ]
 }
