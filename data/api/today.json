@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-10T10:30:56.114Z"
+  "updated": "2026-12-10T11:01:16.828Z"
  },
  "pulse": {
   "trending": 86,
   "accelerating": 0,
   "newModels": 18,
-  "discussions": 42,
-  "stars": 5950
+  "discussions": 44,
+  "stars": 5601
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 17,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,051",
-    "+1,170 in 24h",
+    "★ 4,056",
+    "+1,132 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -41,9 +41,9 @@
    "grow": null,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 1,009",
-    "~1,090 in 24h",
-    "Created 22h ago"
+    "★ 1,036",
+    "~1,094 in 24h",
+    "Created 23h ago"
    ],
    "at": "2026-12-09T12:17:22Z",
    "breakout": null,
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 93,
-   "grow": 32,
+   "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 5,496",
-    "+1,604 in 24h",
+    "★ 5,515",
+    "~1,300 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -75,8 +75,8 @@
    "grow": null,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,976",
-    "~628 in 24h",
+    "★ 1,979",
+    "~625 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -108,8 +108,8 @@
    "grow": 17,
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 1,770",
-    "+419 in 24h",
+    "★ 1,773",
+    "+410 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T10:15:16Z",
@@ -174,7 +174,7 @@
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
    "meta": [
     "★ 1,422",
-    "~420 in 24h",
+    "~417 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T01:16:07Z",
@@ -186,7 +186,7 @@
   {
    "key": "nano banana 3",
    "label": "Nano Banana 3",
-   "n": 3,
+   "n": 4,
    "sources": [
     {
      "src": "Product Hunt",
@@ -199,6 +199,11 @@
      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
     },
     {
+     "src": "YouTube",
+     "t": "Claude Opera 5.6 LEAK? GPT-6.3 Astra Incoming, Nano Banana 3 & Gemini 4 Krypton! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=Ha6MDD5Bl10"
+    },
+    {
      "src": "GitHub",
      "t": "Misakago/langcore-live2d-studio",
      "url": "https://github.com/Misakago/langcore-live2d-studio"
@@ -209,11 +214,33 @@
  ],
  "hype": [
   {
+   "name": "Nano Banana 3",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Google DeepMind blog",
+     "t": "Nano Banana 3 brings precise creative control to your images",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+     "src": "YouTube",
+     "t": "Claude Opera 5.6 LEAK? GPT-6.3 Astra Incoming, Nano Banana 3 & Gemini 4 Krypton! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=Ha6MDD5Bl10"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
    "name": "Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "from": "GitHub",
-   "use": 1604,
-   "useLabel": "+1,604 stars/day",
+   "use": 1300,
+   "useLabel": "~1,300 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -327,10 +354,10 @@
  "github": [
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 5496,
-   "d24": 1604,
-   "est": false,
-   "forks": 504,
+   "stars": 5515,
+   "d24": 1300,
+   "est": true,
+   "forks": 505,
    "contrib": 13,
    "score": 93,
    "cat": "Agents",
@@ -338,10 +365,10 @@
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4051,
-   "d24": 1170,
+   "stars": 4056,
+   "d24": 1132,
    "est": false,
-   "forks": 592,
+   "forks": 593,
    "contrib": null,
    "score": 96,
    "cat": "Tools",
@@ -349,10 +376,10 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 1009,
-   "d24": 1090,
+   "stars": 1036,
+   "d24": 1094,
    "est": true,
-   "forks": 101,
+   "forks": 105,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -360,8 +387,8 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 1976,
-   "d24": 628,
+   "stars": 1979,
+   "d24": 625,
    "est": true,
    "forks": 240,
    "contrib": null,
@@ -372,7 +399,7 @@
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1422,
-   "d24": 420,
+   "d24": 417,
    "est": true,
    "forks": 19,
    "contrib": null,
@@ -382,8 +409,8 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1770,
-   "d24": 419,
+   "stars": 1773,
+   "d24": 410,
    "est": false,
    "forks": 107,
    "contrib": null,
@@ -393,8 +420,8 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 2332,
-   "d24": 364,
+   "stars": 2333,
+   "d24": 363,
    "est": true,
    "forks": 195,
    "contrib": null,
@@ -404,8 +431,8 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1441,
-   "d24": 158,
+   "stars": 1442,
+   "d24": 154,
    "est": false,
    "forks": 138,
    "contrib": null,
@@ -415,8 +442,8 @@
   },
   {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1177,
-   "d24": 71,
+   "stars": 1181,
+   "d24": 77,
    "est": false,
    "forks": 90,
    "contrib": null,
@@ -426,8 +453,8 @@
   },
   {
    "repo": "DimitriFourny/vibeOS",
-   "stars": 982,
-   "d24": 26,
+   "stars": 984,
+   "d24": 29,
    "est": false,
    "forks": 118,
    "contrib": null,
@@ -447,7 +474,7 @@
    "grow": 0,
    "score": 92,
    "cat": "Vision",
-   "likes": 7679
+   "likes": 7693
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -471,7 +498,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 2200
+   "likes": 2204
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -483,7 +510,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1350
+   "likes": 1351
   },
   {
    "name": "Unlimited-SVG",
@@ -494,7 +521,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Vision",
-   "likes": 3019
+   "likes": 3022
   },
   {
    "name": "Ergo",
@@ -505,7 +532,7 @@
    "grow": null,
    "score": 84,
    "cat": "Coding",
-   "likes": 2908
+   "likes": 2909
   }
  ],
  "free": [
@@ -797,6 +824,13 @@
  },
  "headlines": [
   {
+   "t": "10-Q: Nvidia says federal prosecutors in California \"served Nvidia with a grand jury subpoena\" related to \"Megaspeed and related entities\" in December 2025",
+   "url": "https://www.techmeme.com/261210/p10#a261210p10",
+   "at": "2026-12-10T10:46:22.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
    "at": "2026-12-10T09:18:08.000Z",
@@ -874,6 +908,20 @@
    "kind": "Video"
   },
   {
+   "t": "Cyber attacks are escalating: Experts offer survival tips, call for Government leadership - Tech Insider",
+   "url": "https://www.nzherald.co.nz/business/cyber-attacks-are-escalating-experts-offer-survival-tips-call-for-government-leadership-tech-insider/premium/BWC2OAB5C5BFRPGW4VBETRNYPI/",
+   "at": "2026-12-09T22:44:23Z",
+   "src": "The New Zealand Herald",
+   "kind": "News"
+  },
+  {
+   "t": "Adactin Named an OpenAI Select Partner",
+   "url": "https://itwire.com/guest-articles/company-news/adactin-named-an-openai-select-partner",
+   "at": "2026-12-09T22:42:18Z",
+   "src": "iTWire",
+   "kind": "News"
+  },
+  {
    "t": "Amazon trials step-climbing robot delivery dog in Texas",
    "url": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
    "at": "2026-12-09T22:39:12Z",
@@ -881,50 +929,21 @@
    "kind": "News"
   },
   {
-   "t": "Mattel says it isn’t developing AI toys for kids, 18 months after OpenAI deal",
-   "url": "https://www.newsbreak.com/nbc-news-510074/5059009185513-mattel-says-it-isn-t-developing-ai-toys-for-kids-18-months-after-openai-deal",
-   "at": "2026-12-09T22:16:00Z",
-   "src": "NewsBreak",
-   "kind": "News"
-  },
-  {
-   "t": "'Barbie with a body count': Is AI accountable for 'validating' Tumbler Ridge killer?",
-   "url": "https://www.baytoday.ca/national-news/barbie-with-a-body-count-is-ai-accountable-for-validating-tumbler-ridge-killer-13110005",
-   "at": "2026-12-09T22:10:42Z",
-   "src": "BayToday",
-   "kind": "News"
-  },
-  {
-   "t": "Fears over AI's ability to break encryption intensify calls for regulation",
-   "url": "https://foxbaltimore.com/news/nation-world/fears-over-ais-ability-to-break-encryption-intensify-calls-for-regulation-artificial-intelligence-quantum-computing-congress-guardrails-cybersecurity",
-   "at": "2026-12-09T22:05:33Z",
-   "src": "Baltimore News",
-   "kind": "News"
-  },
-  {
-   "t": "Forecast sees strong US economy in 2027 as AI investment growth approaches its peak",
-   "url": "https://phys.org/news/2026-12-strong-economy-ai-investment-growth.html",
-   "at": "2026-12-09T22:00:03Z",
-   "src": "Phys.org",
+   "t": "Court filing says shooter displayed 'threat enhancers'",
+   "url": "https://www.cp24.com/news/canada/2026/12/09/you-racked-up-a-historic-score-is-ai-accountable-for-validating-tumbler-ridge-killer/",
+   "at": "2026-12-09T22:32:33Z",
+   "src": "CP24 Toronto",
    "kind": "News"
   }
  ],
  "discussions": [
   {
-   "src": "DEV",
-   "t": "The 36 Stratagems: Beyond the Final Page",
-   "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
-   "up": 57,
-   "com": 14,
-   "at": "2026-12-10T09:36:13Z"
-  },
-  {
    "src": "Hacker News",
    "t": "A bill to provide for federal oversight of frontier AI [pdf]",
    "url": "https://news.ycombinator.com/item?id=50833479",
    "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "up": 341,
-   "com": 239,
+   "up": 346,
+   "com": 246,
    "at": "2026-12-10T04:24:35.000Z"
   },
   {
@@ -932,17 +951,25 @@
    "t": "Run iOS 27 as an App on Android",
    "url": "https://news.ycombinator.com/item?id=50833569",
    "link": "https://github.com/tiann/iDroid",
-   "up": 284,
-   "com": 103,
+   "up": 299,
+   "com": 113,
    "at": "2026-12-10T04:39:10.000Z"
+  },
+  {
+   "src": "DEV",
+   "t": "The 36 Stratagems: Beyond the Final Page",
+   "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
+   "up": 64,
+   "com": 18,
+   "at": "2026-12-10T09:36:13Z"
   },
   {
    "src": "Hacker News",
    "t": "After Oakland installed classroom air purifiers, kids missed less school",
    "url": "https://news.ycombinator.com/item?id=50828982",
    "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-   "up": 607,
-   "com": 293,
+   "up": 613,
+   "com": 295,
    "at": "2026-12-09T21:16:45.000Z"
   },
   {
@@ -950,8 +977,8 @@
    "t": "Why are we taking AI executives seriously?",
    "url": "https://news.ycombinator.com/item?id=50822944",
    "link": "",
-   "up": 801,
-   "com": 742,
+   "up": 803,
+   "com": 746,
    "at": "2026-12-09T14:23:33.000Z"
   },
   {
@@ -959,8 +986,8 @@
    "t": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
    "url": "https://news.ycombinator.com/item?id=50832741",
    "link": "https://github.com/facebookresearch/universal-brain",
-   "up": 232,
-   "com": 131,
+   "up": 240,
+   "com": 135,
    "at": "2026-12-10T02:39:35.000Z"
   }
  ]
