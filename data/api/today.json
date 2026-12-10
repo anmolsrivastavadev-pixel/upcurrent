@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-10T05:01:02.887Z"
+  "updated": "2026-12-10T05:31:04.208Z"
  },
  "pulse": {
   "trending": 84,
   "accelerating": 1,
   "newModels": 17,
   "discussions": 36,
-  "stars": 5205
+  "stars": 4954
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 12,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 3,872",
-    "+1,498 in 24h",
+    "★ 3,885",
+    "+1,436 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 93,
-   "grow": 21,
+   "grow": 22,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 5,049",
-    "+1,473 in 24h",
+    "★ 5,081",
+    "+1,475 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -58,8 +58,8 @@
    "grow": 20,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,915",
-    "+406 in 24h",
+    "★ 1,918",
+    "+399 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -83,21 +83,21 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
-   "name": "meshmuse",
-   "owner": "liebridunin1973",
+   "name": "fastsh",
+   "owner": "QwinkleTee",
    "src": "gh",
    "cat": "Agents",
    "score": 91,
-   "grow": 51,
-   "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+   "grow": 12,
+   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 1,419",
-    "+698 in 24h",
-    "Created 3 days ago"
+    "★ 1,702",
+    "+467 in 24h",
+    "Created 4 days ago"
    ],
-   "at": "2026-12-07T01:16:07Z",
+   "at": "2026-12-06T10:15:16Z",
    "breakout": null,
-   "url": "https://github.com/liebridunin1973/meshmuse"
+   "url": "https://github.com/QwinkleTee/fastsh"
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -132,21 +132,21 @@
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
   },
   {
-   "name": "fastsh",
-   "owner": "QwinkleTee",
+   "name": "meshmuse",
+   "owner": "liebridunin1973",
    "src": "gh",
    "cat": "Agents",
    "score": 90,
-   "grow": 12,
-   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+   "grow": 51,
+   "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
    "meta": [
-    "★ 1,697",
-    "+480 in 24h",
-    "Created 4 days ago"
+    "★ 1,419",
+    "+678 in 24h",
+    "Created 3 days ago"
    ],
-   "at": "2026-12-06T10:15:16Z",
+   "at": "2026-12-07T01:16:07Z",
    "breakout": null,
-   "url": "https://github.com/QwinkleTee/fastsh"
+   "url": "https://github.com/liebridunin1973/meshmuse"
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -230,11 +230,11 @@
    "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "awesome-claude-trading",
-   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "name": "Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
    "from": "GitHub",
-   "use": 1498,
-   "useLabel": "+1,498 stars/day",
+   "use": 1475,
+   "useLabel": "+1,475 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -347,55 +347,55 @@
  ],
  "github": [
   {
-   "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 3872,
-   "d24": 1498,
-   "est": false,
-   "forks": 564,
-   "contrib": null,
-   "score": 97,
-   "cat": "Tools",
-   "desc": "Curated list of awesome Claude trading resources."
-  },
-  {
    "repo": "HKUDS/Game-Anything",
-   "stars": 5049,
-   "d24": 1473,
+   "stars": 5081,
+   "d24": 1475,
    "est": false,
-   "forks": 470,
+   "forks": 471,
    "contrib": 12,
    "score": 93,
    "cat": "Agents",
    "desc": "Game-Anything: Play Games. Learn Anything"
   },
   {
+   "repo": "RitOnchain/awesome-claude-trading",
+   "stars": 3885,
+   "d24": 1436,
+   "est": false,
+   "forks": 566,
+   "contrib": null,
+   "score": 97,
+   "cat": "Tools",
+   "desc": "Curated list of awesome Claude trading resources."
+  },
+  {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1419,
-   "d24": 698,
+   "d24": 678,
    "est": false,
    "forks": 19,
    "contrib": null,
-   "score": 91,
+   "score": 90,
    "cat": "Agents",
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1697,
-   "d24": 480,
+   "stars": 1702,
+   "d24": 467,
    "est": false,
    "forks": 101,
    "contrib": null,
-   "score": 90,
+   "score": 91,
    "cat": "Agents",
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 1915,
-   "d24": 406,
+   "stars": 1918,
+   "d24": 399,
    "est": false,
-   "forks": 230,
+   "forks": 231,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -403,8 +403,8 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 2292,
-   "d24": 195,
+   "stars": 2294,
+   "d24": 192,
    "est": false,
    "forks": 195,
    "contrib": null,
@@ -415,7 +415,7 @@
   {
    "repo": "EL4CTEO/rust-blender-mcp",
    "stars": 1161,
-   "d24": 182,
+   "d24": 181,
    "est": true,
    "forks": 89,
    "contrib": null,
@@ -424,26 +424,26 @@
    "desc": "Blender MCP, in Rust. 20x faster tool calls."
   },
   {
-   "repo": "DimitriFourny/vibeOS",
-   "stars": 974,
-   "d24": 165,
-   "est": true,
-   "forks": 117,
-   "contrib": null,
-   "score": 74,
-   "cat": "Infrastructure",
-   "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
-  },
-  {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1384,
-   "d24": 108,
+   "stars": 1387,
+   "d24": 110,
    "est": false,
    "forks": 134,
    "contrib": null,
    "score": 81,
    "cat": "Agents",
    "desc": "📚 《从零开始设计智能体》"
+  },
+  {
+   "repo": "DimitriFourny/vibeOS",
+   "stars": 974,
+   "d24": 16,
+   "est": false,
+   "forks": 117,
+   "contrib": null,
+   "score": 74,
+   "cat": "Infrastructure",
+   "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
   }
  ],
  "models": [
@@ -457,7 +457,7 @@
    "grow": null,
    "score": 92,
    "cat": "Vision",
-   "likes": 7595
+   "likes": 7600
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -469,7 +469,7 @@
    "grow": null,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 3053
+   "likes": 3054
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -481,7 +481,7 @@
    "grow": 0,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 1327
+   "likes": 1329
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -493,7 +493,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 2121
+   "likes": 2124
   },
   {
    "name": "Unlimited-SVG",
@@ -504,7 +504,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Vision",
-   "likes": 3001
+   "likes": 3002
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -515,7 +515,7 @@
    "grow": 221,
    "score": 84,
    "cat": "Tools",
-   "likes": 698
+   "likes": 699
   }
  ],
  "free": [
@@ -807,6 +807,13 @@
  },
  "headlines": [
   {
+   "t": "The hotel that wasn’t there: how a terrifying travel nightmare could ruin your holiday",
+   "url": "https://www.theguardian.com/travel/2026/dec/10/hoax-hotel-travel-scam-holiday-travel-scam",
+   "at": "2026-12-10T05:00:19Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Mattel says it has no AI toys in development, amid safety concerns; Mattel announced a collaboration with OpenAI in June 2025 to create AI-powered products",
    "url": "https://www.techmeme.com/261209/p66#a261209p66",
    "at": "2026-12-10T04:55:04.000Z",
@@ -877,13 +884,6 @@
    "kind": "News"
   },
   {
-   "t": "OpenAI details new ChatGPT interventions to help prevent violence-related harm, including in-chat warnings, ending conversations, and restricting account access",
-   "url": "https://www.techmeme.com/261209/p52#a261209p52",
-   "at": "2026-12-10T00:00:59.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Amazon trials step-climbing robot delivery dog in Texas",
    "url": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
    "at": "2026-12-09T22:39:12Z",
@@ -922,11 +922,20 @@
  "discussions": [
   {
    "src": "Hacker News",
+   "t": "US draft law that could restrict publication of open weights AI models [pdf]",
+   "url": "https://news.ycombinator.com/item?id=50833479",
+   "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "up": 71,
+   "com": 19,
+   "at": "2026-12-10T04:24:35.000Z"
+  },
+  {
+   "src": "Hacker News",
    "t": "After Oakland installed classroom air purifiers, kids missed less school",
    "url": "https://news.ycombinator.com/item?id=50828982",
    "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-   "up": 485,
-   "com": 246,
+   "up": 498,
+   "com": 250,
    "at": "2026-12-09T21:16:45.000Z"
   },
   {
@@ -934,43 +943,34 @@
    "t": "Why are we taking AI executives seriously?",
    "url": "https://news.ycombinator.com/item?id=50822944",
    "link": "",
-   "up": 760,
-   "com": 714,
+   "up": 765,
+   "com": 718,
    "at": "2026-12-09T14:23:33.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "US draft law that could restrict publication of open weights AI models [pdf]",
-   "url": "https://news.ycombinator.com/item?id=50833479",
-   "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "up": 39,
-   "com": 5,
-   "at": "2026-12-10T04:24:35.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Theta – A foundation model trained on neural network weights directly",
-   "url": "https://news.ycombinator.com/item?id=50823377",
-   "link": "https://weightspacelabs.ai/theta/",
-   "up": 513,
-   "com": 170,
-   "at": "2026-12-09T14:59:58.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
    "url": "https://news.ycombinator.com/item?id=50832741",
    "link": "https://github.com/facebookresearch/universal-brain",
-   "up": 86,
-   "com": 30,
+   "up": 114,
+   "com": 47,
    "at": "2026-12-10T02:39:35.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Theta – A foundation model trained on neural network weights directly",
+   "url": "https://news.ycombinator.com/item?id=50823377",
+   "link": "https://weightspacelabs.ai/theta/",
+   "up": 518,
+   "com": 173,
+   "at": "2026-12-09T14:59:58.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
    "url": "https://news.ycombinator.com/item?id=50826435",
    "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "up": 377,
+   "up": 385,
    "com": 128,
    "at": "2026-12-09T18:24:12.000Z"
   }
