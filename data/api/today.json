@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-10T07:31:23.499Z"
+  "updated": "2026-12-10T08:01:04.393Z"
  },
  "pulse": {
-  "trending": 84,
+  "trending": 85,
   "accelerating": 0,
   "newModels": 17,
-  "discussions": 37,
-  "stars": 5024
+  "discussions": 39,
+  "stars": 6186
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 96,
-   "grow": 14,
+   "grow": 15,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 3,958",
-    "+1,311 in 24h",
+    "★ 3,991",
+    "+1,326 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -33,16 +33,33 @@
    "url": "https://github.com/RitOnchain/awesome-claude-trading"
   },
   {
+   "name": "langcore-live2d-studio",
+   "owner": "Misakago",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 96,
+   "grow": null,
+   "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+   "meta": [
+    "★ 868",
+    "~1,056 in 24h",
+    "Created 20h ago"
+   ],
+   "at": "2026-12-09T12:17:22Z",
+   "breakout": null,
+   "url": "https://github.com/Misakago/langcore-live2d-studio"
+  },
+  {
    "name": "Game-Anything",
    "owner": "HKUDS",
    "src": "gh",
    "cat": "Agents",
    "score": 93,
-   "grow": 25,
+   "grow": 27,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 5,216",
-    "+1,492 in 24h",
+    "★ 5,294",
+    "+1,556 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -54,12 +71,12 @@
    "owner": "sai2fast",
    "src": "gh",
    "cat": "Agents",
-   "score": 93,
+   "score": 92,
    "grow": null,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,931",
-    "~639 in 24h",
+    "★ 1,943",
+    "~638 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -83,23 +100,6 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
-   "name": "fastsh",
-   "owner": "QwinkleTee",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 91,
-   "grow": 14,
-   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-   "meta": [
-    "★ 1,735",
-    "+455 in 24h",
-    "Created 4 days ago"
-   ],
-   "at": "2026-12-06T10:15:16Z",
-   "breakout": null,
-   "url": "https://github.com/QwinkleTee/fastsh"
-  },
-  {
    "name": "Qwen4-35B-A3B-GGUF",
    "owner": "unsloth",
    "src": "hf",
@@ -116,21 +116,21 @@
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
   },
   {
-   "name": "meshmuse",
-   "owner": "liebridunin1973",
+   "name": "fastsh",
+   "owner": "QwinkleTee",
    "src": "gh",
    "cat": "Agents",
    "score": 90,
-   "grow": 51,
-   "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+   "grow": 15,
+   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 1,419",
-    "+606 in 24h",
-    "Created 3 days ago"
+    "★ 1,752",
+    "+470 in 24h",
+    "Created 4 days ago"
    ],
-   "at": "2026-12-07T01:16:07Z",
+   "at": "2026-12-06T10:15:16Z",
    "breakout": null,
-   "url": "https://github.com/liebridunin1973/meshmuse"
+   "url": "https://github.com/QwinkleTee/fastsh"
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -165,30 +165,55 @@
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
   },
   {
-   "name": "Unlimited-SVG",
-   "owner": "baidu",
-   "src": "hf",
-   "cat": "Vision",
-   "score": 85,
-   "grow": 0,
-   "desc": "Vision on Hugging Face · open source · ♥ 3K",
+   "name": "meshmuse",
+   "owner": "liebridunin1973",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 89,
+   "grow": 51,
+   "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
    "meta": [
-    "33K downloads",
-    "Released 15 days ago"
+    "★ 1,419",
+    "+591 in 24h",
+    "Created 3 days ago"
    ],
-   "at": "2026-11-25T03:40:42.000Z",
+   "at": "2026-12-07T01:16:07Z",
    "breakout": null,
-   "url": "https://huggingface.co/baidu/Unlimited-SVG"
+   "url": "https://github.com/liebridunin1973/meshmuse"
   }
  ],
- "breakouts": [],
+ "breakouts": [
+  {
+   "key": "nano banana 3",
+   "label": "Nano Banana 3",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Product Hunt",
+     "t": "Nano Banana 3",
+     "url": "https://www.producthunt.com/products/nano-banana-3-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+    },
+    {
+     "src": "Google DeepMind blog",
+     "t": "Nano Banana 3 brings precise creative control to your images",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+     "src": "GitHub",
+     "t": "Misakago/langcore-live2d-studio",
+     "url": "https://github.com/Misakago/langcore-live2d-studio"
+    }
+   ],
+   "since": "2026-12-09T15:01:10.587Z"
+  }
+ ],
  "hype": [
   {
    "name": "Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "from": "GitHub",
-   "use": 1492,
-   "useLabel": "+1,492 stars/day",
+   "use": 1556,
+   "useLabel": "+1,556 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -302,10 +327,10 @@
  "github": [
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 5216,
-   "d24": 1492,
+   "stars": 5294,
+   "d24": 1556,
    "est": false,
-   "forks": 481,
+   "forks": 488,
    "contrib": 13,
    "score": 93,
    "cat": "Agents",
@@ -313,89 +338,100 @@
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 3958,
-   "d24": 1311,
+   "stars": 3991,
+   "d24": 1326,
    "est": false,
-   "forks": 580,
+   "forks": 583,
    "contrib": null,
    "score": 96,
    "cat": "Tools",
    "desc": "Curated list of awesome Claude trading resources."
   },
   {
-   "repo": "sai2fast/zword",
-   "stars": 1931,
-   "d24": 639,
+   "repo": "Misakago/langcore-live2d-studio",
+   "stars": 868,
+   "d24": 1056,
    "est": true,
-   "forks": 233,
+   "forks": 88,
    "contrib": null,
-   "score": 93,
+   "score": 96,
+   "cat": "Agents",
+   "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
+  },
+  {
+   "repo": "sai2fast/zword",
+   "stars": 1943,
+   "d24": 638,
+   "est": true,
+   "forks": 236,
+   "contrib": null,
+   "score": 92,
    "cat": "Agents",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
   },
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1419,
-   "d24": 606,
+   "d24": 591,
    "est": false,
    "forks": 19,
    "contrib": null,
-   "score": 90,
+   "score": 89,
    "cat": "Agents",
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1735,
-   "d24": 455,
+   "stars": 1752,
+   "d24": 470,
    "est": false,
-   "forks": 102,
+   "forks": 104,
    "contrib": null,
-   "score": 91,
+   "score": 90,
    "cat": "Agents",
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 2306,
-   "d24": 187,
+   "stars": 2313,
+   "d24": 191,
    "est": false,
    "forks": 195,
    "contrib": null,
-   "score": 83,
+   "score": 82,
    "cat": "Agents",
    "desc": "An Agent Skill for making pixel art games and animations"
   },
   {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1166,
+   "stars": 1170,
    "d24": 179,
    "est": true,
    "forks": 89,
    "contrib": null,
-   "score": 77,
+   "score": 76,
    "cat": "Agents",
    "desc": "Blender MCP, in Rust. 20x faster tool calls."
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1412,
-   "d24": 140,
+   "stars": 1425,
+   "d24": 159,
    "est": false,
-   "forks": 134,
+   "forks": 135,
    "contrib": null,
-   "score": 81,
+   "score": 80,
    "cat": "Agents",
    "desc": "📚 《从零开始设计智能体》"
   },
   {
    "repo": "DimitriFourny/vibeOS",
-   "stars": 975,
-   "d24": 15,
+   "stars": 977,
+   "d24": 20,
    "est": false,
    "forks": 117,
    "contrib": null,
-   "score": 73,
+   "score": 72,
    "cat": "Infrastructure",
    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
   }
@@ -411,7 +447,7 @@
    "grow": 0,
    "score": 92,
    "cat": "Vision",
-   "likes": 7625
+   "likes": 7632
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -423,7 +459,7 @@
    "grow": 0,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 3071
+   "likes": 3078
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -435,7 +471,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 2158
+   "likes": 2162
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -447,7 +483,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1342
+   "likes": 1344
   },
   {
    "name": "Unlimited-SVG",
@@ -458,7 +494,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Vision",
-   "likes": 3013
+   "likes": 3014
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -469,7 +505,7 @@
    "grow": null,
    "score": 84,
    "cat": "Tools",
-   "likes": 706
+   "likes": 710
   }
  ],
  "free": [
@@ -845,6 +881,20 @@
    "kind": "News"
   },
   {
+   "t": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+   "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+   "at": "2026-12-09T19:45:00Z",
+   "src": "WIRED",
+   "kind": "News"
+  },
+  {
+   "t": "White House, FDA, and state officials wrestle with 'puzzle' of health AI oversight",
+   "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/",
+   "at": "2026-12-09T19:41:20Z",
+   "src": "STAT",
+   "kind": "News"
+  },
+  {
    "t": "Abuse of women and girls through tech is increasing, UK attorney general says",
    "url": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
    "at": "2026-12-09T19:30:06Z",
@@ -857,20 +907,6 @@
    "at": "2026-12-09T19:27:37Z",
    "src": "BBC News",
    "kind": "Video"
-  },
-  {
-   "t": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-   "at": "2026-12-09T19:14:53.000Z",
-   "src": "Hugging Face",
-   "kind": "Lab blog"
-  },
-  {
-   "t": "AI helps reduce ambulance response times",
-   "url": "https://medicalxpress.com/news/2026-12-ai-ambulance-response.html",
-   "at": "2026-12-09T19:00:06Z",
-   "src": "Medical Xpress",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -879,8 +915,8 @@
    "t": "US draft law that could restrict publication of open weights AI models [pdf]",
    "url": "https://news.ycombinator.com/item?id=50833479",
    "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "up": 233,
-   "com": 149,
+   "up": 267,
+   "com": 170,
    "at": "2026-12-10T04:24:35.000Z"
   },
   {
@@ -888,8 +924,8 @@
    "t": "After Oakland installed classroom air purifiers, kids missed less school",
    "url": "https://news.ycombinator.com/item?id=50828982",
    "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-   "up": 552,
-   "com": 264,
+   "up": 564,
+   "com": 267,
    "at": "2026-12-09T21:16:45.000Z"
   },
   {
@@ -897,8 +933,8 @@
    "t": "Run iOS 27 as an App on Android",
    "url": "https://news.ycombinator.com/item?id=50833569",
    "link": "https://github.com/tiann/iDroid",
-   "up": 130,
-   "com": 35,
+   "up": 168,
+   "com": 52,
    "at": "2026-12-10T04:39:10.000Z"
   },
   {
@@ -906,8 +942,8 @@
    "t": "Why are we taking AI executives seriously?",
    "url": "https://news.ycombinator.com/item?id=50822944",
    "link": "",
-   "up": 773,
-   "com": 727,
+   "up": 780,
+   "com": 730,
    "at": "2026-12-09T14:23:33.000Z"
   },
   {
@@ -915,8 +951,8 @@
    "t": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
    "url": "https://news.ycombinator.com/item?id=50832741",
    "link": "https://github.com/facebookresearch/universal-brain",
-   "up": 185,
-   "com": 104,
+   "up": 191,
+   "com": 109,
    "at": "2026-12-10T02:39:35.000Z"
   },
   {
@@ -924,7 +960,7 @@
    "t": "Theta – A foundation model trained on neural network weights directly",
    "url": "https://news.ycombinator.com/item?id=50823377",
    "link": "https://weightspacelabs.ai/theta/",
-   "up": 534,
+   "up": 536,
    "com": 176,
    "at": "2026-12-09T14:59:58.000Z"
   }
