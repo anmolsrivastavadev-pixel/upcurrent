@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-10T13:30:57.045Z"
+  "updated": "2026-12-10T14:01:11.078Z"
  },
  "pulse": {
   "trending": 86,
   "accelerating": 2,
   "newModels": 19,
-  "discussions": 49,
-  "stars": 5155
+  "discussions": 48,
+  "stars": 5388
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 19,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,115",
-    "+1,038 in 24h",
+    "★ 4,124",
+    "+1,019 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": null,
+   "grow": 40,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 1,186",
-    "~1,128 in 24h",
+    "★ 1,219",
+    "+1,404 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 5,596",
-    "~1,288 in 24h",
+    "★ 5,615",
+    "~1,286 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -72,11 +72,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": 4,
+   "grow": 5,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,010",
-    "+285 in 24h",
+    "★ 2,014",
+    "+278 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -122,7 +122,7 @@
    "cat": "Infrastructure",
    "score": 90,
    "grow": 16,
-   "desc": "Model on Hugging Face · open source · ♥ 2.2K",
+   "desc": "Model on Hugging Face · open source · ♥ 2.3K",
    "meta": [
     "6.1M downloads",
     "Released 6 days ago"
@@ -156,8 +156,8 @@
    "grow": 18,
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 1,793",
-    "+379 in 24h",
+    "★ 1,796",
+    "+372 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T10:15:16Z",
@@ -174,7 +174,7 @@
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
    "meta": [
     "★ 1,424",
-    "~406 in 24h",
+    "~403 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-07T01:16:07Z",
@@ -209,11 +209,11 @@
  ],
  "hype": [
   {
-   "name": "Game-Anything",
-   "url": "https://github.com/HKUDS/Game-Anything",
+   "name": "langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
    "from": "GitHub",
-   "use": 1288,
-   "useLabel": "~1,288 stars/day",
+   "use": 1404,
+   "useLabel": "+1,404 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -326,33 +326,33 @@
  ],
  "github": [
   {
-   "repo": "HKUDS/Game-Anything",
-   "stars": 5596,
-   "d24": 1288,
-   "est": true,
-   "forks": 516,
-   "contrib": 13,
-   "score": 93,
-   "cat": "Agents",
-   "desc": "Game-Anything: Play Games. Learn Anything"
-  },
-  {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 1186,
-   "d24": 1128,
-   "est": true,
-   "forks": 115,
+   "stars": 1219,
+   "d24": 1404,
+   "est": false,
+   "forks": 121,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
   },
   {
+   "repo": "HKUDS/Game-Anything",
+   "stars": 5615,
+   "d24": 1286,
+   "est": true,
+   "forks": 517,
+   "contrib": 13,
+   "score": 93,
+   "cat": "Agents",
+   "desc": "Game-Anything: Play Games. Learn Anything"
+  },
+  {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4115,
-   "d24": 1038,
+   "stars": 4124,
+   "d24": 1019,
    "est": false,
-   "forks": 603,
+   "forks": 604,
    "contrib": null,
    "score": 96,
    "cat": "Tools",
@@ -361,7 +361,7 @@
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1424,
-   "d24": 406,
+   "d24": 403,
    "est": true,
    "forks": 19,
    "contrib": null,
@@ -371,8 +371,8 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1793,
-   "d24": 379,
+   "stars": 1796,
+   "d24": 372,
    "est": false,
    "forks": 109,
    "contrib": null,
@@ -382,8 +382,8 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 2354,
-   "d24": 361,
+   "stars": 2356,
+   "d24": 360,
    "est": true,
    "forks": 198,
    "contrib": null,
@@ -393,10 +393,10 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2010,
-   "d24": 285,
+   "stars": 2014,
+   "d24": 278,
    "est": false,
-   "forks": 244,
+   "forks": 245,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -404,8 +404,8 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1461,
-   "d24": 158,
+   "stars": 1465,
+   "d24": 159,
    "est": false,
    "forks": 138,
    "contrib": null,
@@ -416,7 +416,7 @@
   {
    "repo": "EL4CTEO/rust-blender-mcp",
    "stars": 1190,
-   "d24": 79,
+   "d24": 76,
    "est": false,
    "forks": 90,
    "contrib": null,
@@ -427,7 +427,7 @@
   {
    "repo": "DimitriFourny/vibeOS",
    "stars": 989,
-   "d24": 33,
+   "d24": 31,
    "est": false,
    "forks": 119,
    "contrib": null,
@@ -447,7 +447,7 @@
    "grow": 16,
    "score": 92,
    "cat": "Vision",
-   "likes": 7726
+   "likes": 7740
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -459,7 +459,7 @@
    "grow": 12,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 3109
+   "likes": 3111
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -471,7 +471,7 @@
    "grow": 16,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 2240
+   "likes": 2252
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -483,7 +483,7 @@
    "grow": 40,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1358
+   "likes": 1359
   },
   {
    "name": "Unlimited-SVG",
@@ -494,7 +494,7 @@
    "grow": null,
    "score": 85,
    "cat": "Vision",
-   "likes": 3027
+   "likes": 3028
   },
   {
    "name": "Ergo",
@@ -505,7 +505,7 @@
    "grow": 13,
    "score": 84,
    "cat": "Coding",
-   "likes": 2912
+   "likes": 2913
   }
  ],
  "free": [
@@ -797,6 +797,20 @@
  },
  "headlines": [
   {
+   "t": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "at": "2026-12-10T13:59:25.000Z",
+   "src": "Google DeepMind",
+   "kind": "Lab blog"
+  },
+  {
+   "t": "Sources: Nvidia B300 server prices on the Chinese black market jumped ~30% to $2.7M in early December, requiring minimum orders of 32 units, after new US curbs",
+   "url": "https://www.techmeme.com/261210/p23#a261210p23",
+   "at": "2026-12-10T13:35:04.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Time names Dario Amodei as its Person of the Year, citing Anthropic's role in AI and $1.5T IPO, and calls him a \"perplexing paradox\" and \"reluctant businessman\"",
    "url": "https://www.techmeme.com/261210/p22#a261210p22",
    "at": "2026-12-10T13:25:01.000Z",
@@ -867,13 +881,6 @@
    "kind": "Lab blog"
   },
   {
-   "t": "Anthropic finds that Claude models can learn some misaligned behaviors from their pretraining data and that standard post-training doesn't reliably remove them",
-   "url": "https://www.techmeme.com/261210/p8#a261210p8",
-   "at": "2026-12-10T07:30:02.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "The hotel that wasn’t there: how a terrifying travel nightmare could ruin your holiday",
    "url": "https://www.theguardian.com/travel/2026/dec/10/hoax-hotel-travel-scam-holiday-travel-scam",
    "at": "2026-12-10T05:00:19Z",
@@ -881,31 +888,24 @@
    "kind": "News"
   },
   {
-   "t": "ChatGPT maker OpenAI reveals water use for chatbot",
-   "url": "https://www.cp24.com/news/world/2026/12/10/openai-reveals-extent-of-chatgpts-water-electricity-consumption/",
-   "at": "2026-12-10T01:20:15Z",
-   "src": "CP24 Toronto",
+   "t": "OpenAI Reveals Extent Of ChatGPT's Water And Electricity Consumption",
+   "url": "https://www.deccanchronicle.com/technology/openai-reveals-extent-of-chatgpts-water-and-electricity-consumption-2012501",
+   "at": "2026-12-10T01:58:01Z",
+   "src": "Deccan Chronicle",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI Reveals How Much Water And Electricity ChatGPT Uses",
+   "url": "https://www.ndtv.com/world-news/openai-reveals-how-much-water-and-electricity-chatgpt-uses-12442509",
+   "at": "2026-12-10T01:57:02Z",
+   "src": "NDTV.com",
    "kind": "News"
   },
   {
    "t": "OpenAI reveals extent of ChatGPT's water, electricity consumption",
-   "url": "https://www.manilatimes.net/2026/12/10/world/americas-emea/openai-reveals-extent-of-chatgpts-water-electricity-consumption/2487315",
-   "at": "2026-12-10T01:17:00Z",
-   "src": "The Manila Times",
-   "kind": "News"
-  },
-  {
-   "t": "Cyberattacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says",
-   "url": "https://www.sfgate.com/business/article/cyberattacks-hit-least-17-states-unemployment-22573561.php",
-   "at": "2026-12-10T01:13:31Z",
-   "src": "SFGATE",
-   "kind": "News"
-  },
-  {
-   "t": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-   "url": "https://www.courant.com/2026/12/09/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
-   "at": "2026-12-10T01:00:55Z",
-   "src": "Hartford Courant",
+   "url": "https://www.bangkokpost.com/life/tech/3369861/openai-reveals-extent-of-chatgpts-water-electricity-consumption",
+   "at": "2026-12-10T01:45:00Z",
+   "src": "Bangkok Post",
    "kind": "News"
   }
  ],
@@ -915,8 +915,8 @@
    "t": "GitHub Sponsors took a $1k fee on a $1k donation",
    "url": "https://news.ycombinator.com/item?id=50837118",
    "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-   "up": 556,
-   "com": 80,
+   "up": 826,
+   "com": 128,
    "at": "2026-12-10T12:11:35.000Z"
   },
   {
@@ -924,35 +924,35 @@
    "t": "Qwen-SVG",
    "url": "https://news.ycombinator.com/item?id=50837516",
    "link": "https://github.com/QwenLM/Qwen-SVG",
-   "up": 69,
-   "com": 13,
+   "up": 110,
+   "com": 21,
    "at": "2026-12-10T12:50:21.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "A bill to provide for federal oversight of frontier AI [pdf]",
-   "url": "https://news.ycombinator.com/item?id=50833479",
-   "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "up": 376,
-   "com": 273,
-   "at": "2026-12-10T04:24:35.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Run iOS 27 as an App on Android",
    "url": "https://news.ycombinator.com/item?id=50833569",
    "link": "https://github.com/tiann/iDroid",
-   "up": 365,
+   "up": 375,
    "com": 132,
    "at": "2026-12-10T04:39:10.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "A bill to provide for federal oversight of frontier AI [pdf]",
+   "url": "https://news.ycombinator.com/item?id=50833479",
+   "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "up": 383,
+   "com": 279,
+   "at": "2026-12-10T04:24:35.000Z"
   },
   {
    "src": "Hacker News",
    "t": "After Oakland installed classroom air purifiers, kids missed less school",
    "url": "https://news.ycombinator.com/item?id=50828982",
    "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-   "up": 651,
-   "com": 309,
+   "up": 664,
+   "com": 315,
    "at": "2026-12-09T21:16:45.000Z"
   },
   {
@@ -960,8 +960,8 @@
    "t": "Why are we taking AI executives seriously?",
    "url": "https://news.ycombinator.com/item?id=50822944",
    "link": "",
-   "up": 814,
-   "com": 749,
+   "up": 816,
+   "com": 750,
    "at": "2026-12-09T14:23:33.000Z"
   }
  ]
