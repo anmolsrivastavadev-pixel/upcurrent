@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-10T22:01:05.108Z"
+  "updated": "2026-12-10T22:30:52.401Z"
  },
  "pulse": {
   "trending": 86,
   "accelerating": 3,
   "newModels": 19,
-  "discussions": 52,
-  "stars": 4577
+  "discussions": 48,
+  "stars": 4259
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,185",
-    "~1,698 in 24h",
+    "★ 4,186",
+    "~1,685 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": 81,
+   "grow": 82,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 1,569",
-    "+1,202 in 24h",
+    "★ 1,577",
+    "+1,174 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -58,8 +58,8 @@
    "grow": 4,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 5,743",
-    "+498 in 24h",
+    "★ 5,753",
+    "+497 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -72,10 +72,10 @@
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": 10,
+   "grow": 11,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,128",
+    "★ 2,134",
     "+311 in 24h",
     "Created 4 days ago"
    ],
@@ -121,7 +121,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 90,
-   "grow": null,
+   "grow": 0,
    "desc": "Model on Hugging Face · open source · ♥ 2.5K",
    "meta": [
     "6.1M downloads",
@@ -153,40 +153,39 @@
    "src": "gh",
    "cat": "Agents",
    "score": 88,
-   "grow": null,
+   "grow": 2,
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 1,854",
-    "~413 in 24h",
-    "Created 4 days ago"
+    "★ 1,857",
+    "+144 in 24h",
+    "Created 5 days ago"
    ],
    "at": "2026-12-06T10:15:16Z",
    "breakout": null,
    "url": "https://github.com/QwinkleTee/fastsh"
   },
   {
-   "name": "meshmuse",
-   "owner": "liebridunin1973",
-   "src": "gh",
-   "cat": "Agents",
+   "name": "cohere-transcribe-2.0",
+   "owner": "CohereLabs",
+   "src": "hf",
+   "cat": "Tools",
    "score": 86,
-   "grow": 1,
-   "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+   "grow": 40,
+   "desc": "Model on Hugging Face · open source · ♥ 760",
    "meta": [
-    "★ 1,429",
-    "+18 in 24h",
-    "Created 4 days ago"
+    "15K downloads",
+    "Released 6 days ago"
    ],
-   "at": "2026-12-07T01:16:07Z",
+   "at": "2026-12-04T16:26:20.000Z",
    "breakout": null,
-   "url": "https://github.com/liebridunin1973/meshmuse"
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
   }
  ],
  "breakouts": [
   {
    "key": "nano banana 3",
    "label": "Nano Banana 3",
-   "n": 3,
+   "n": 4,
    "sources": [
     {
      "src": "Product Hunt",
@@ -199,6 +198,11 @@
      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
     },
     {
+     "src": "YouTube",
+     "t": "Claude Opera 5.6 LEAK? GPT-6.3 Astra Incoming, Nano Banana 3 & Gemini 4 Krypton! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=Ha6MDD5Bl10"
+    },
+    {
      "src": "GitHub",
      "t": "Misakago/langcore-live2d-studio",
      "url": "https://github.com/Misakago/langcore-live2d-studio"
@@ -209,11 +213,33 @@
  ],
  "hype": [
   {
+   "name": "Nano Banana 3",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Google DeepMind blog",
+     "t": "Nano Banana 3 brings precise creative control to your images",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+     "src": "YouTube",
+     "t": "Claude Opera 5.6 LEAK? GPT-6.3 Astra Incoming, Nano Banana 3 & Gemini 4 Krypton! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=Ha6MDD5Bl10"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
    "name": "awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "from": "GitHub",
-   "use": 1698,
-   "useLabel": "~1,698 stars/day",
+   "use": 1685,
+   "useLabel": "~1,685 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -327,8 +353,8 @@
  "github": [
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4185,
-   "d24": 1698,
+   "stars": 4186,
+   "d24": 1685,
    "est": true,
    "forks": 623,
    "contrib": null,
@@ -338,10 +364,10 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 1569,
-   "d24": 1202,
+   "stars": 1577,
+   "d24": 1174,
    "est": false,
-   "forks": 139,
+   "forks": 140,
    "contrib": null,
    "score": 95,
    "cat": "Agents",
@@ -349,32 +375,21 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 5743,
-   "d24": 498,
+   "stars": 5753,
+   "d24": 497,
    "est": false,
-   "forks": 530,
+   "forks": 531,
    "contrib": 13,
    "score": 93,
    "cat": "Agents",
    "desc": "Game-Anything: Play Games. Learn Anything"
   },
   {
-   "repo": "QwinkleTee/fastsh",
-   "stars": 1854,
-   "d24": 413,
-   "est": true,
-   "forks": 110,
-   "contrib": null,
-   "score": 88,
-   "cat": "Agents",
-   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
-  },
-  {
    "repo": "sai2fast/zword",
-   "stars": 2128,
+   "stars": 2134,
    "d24": 311,
    "est": false,
-   "forks": 260,
+   "forks": 261,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -392,9 +407,20 @@
    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
   },
   {
+   "repo": "QwinkleTee/fastsh",
+   "stars": 1857,
+   "d24": 144,
+   "est": false,
+   "forks": 110,
+   "contrib": null,
+   "score": 88,
+   "cat": "Agents",
+   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
+  },
+  {
    "repo": "NVlabs/nanolize",
-   "stars": 846,
-   "d24": 135,
+   "stars": 851,
+   "d24": 136,
    "est": true,
    "forks": 48,
    "contrib": null,
@@ -405,7 +431,7 @@
   {
    "repo": "xikhar/pixelcore",
    "stars": 2386,
-   "d24": 115,
+   "d24": 111,
    "est": false,
    "forks": 198,
    "contrib": null,
@@ -416,7 +442,7 @@
   {
    "repo": "datawhalechina/how-agentic",
    "stars": 1486,
-   "d24": 37,
+   "d24": 34,
    "est": false,
    "forks": 140,
    "contrib": null,
@@ -427,11 +453,11 @@
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1429,
-   "d24": 18,
+   "d24": 17,
    "est": false,
    "forks": 20,
    "contrib": null,
-   "score": 86,
+   "score": 85,
    "cat": "Agents",
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
   }
@@ -447,7 +473,7 @@
    "grow": null,
    "score": 91,
    "cat": "Vision",
-   "likes": 7927
+   "likes": 7940
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -459,7 +485,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 3190
+   "likes": 3197
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -468,10 +494,10 @@
    "lic": "Open source",
    "at": "2026-12-04T06:23:33.000Z",
    "dl": 6120465,
-   "grow": null,
+   "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 2451
+   "likes": 2461
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -483,7 +509,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1407
+   "likes": 1411
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -494,7 +520,7 @@
    "grow": 40,
    "score": 86,
    "cat": "Tools",
-   "likes": 755
+   "likes": 760
   },
   {
    "name": "Unlimited-SVG",
@@ -505,7 +531,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Vision",
-   "likes": 3068
+   "likes": 3069
   }
  ],
  "free": [
@@ -783,6 +809,13 @@
  },
  "headlines": [
   {
+   "t": "Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+",
+   "url": "https://www.techmeme.com/261210/p50#a261210p50",
+   "at": "2026-12-10T22:10:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "AI agent Instinct launches its own app and expands to Android; CEO says it will stay free as costs fall, and its deals could take up to 20%-30% per transaction",
    "url": "https://www.techmeme.com/261210/p49#a261210p49",
    "at": "2026-12-10T20:55:04.000Z",
@@ -886,13 +919,6 @@
    "at": "2026-12-10T15:00:00.000Z",
    "src": "OpenAI",
    "kind": "Lab blog"
-  },
-  {
-   "t": "Honoring human rights defenders",
-   "url": "https://openai.com/index/honoring-human-rights-defenders",
-   "at": "2026-12-10T14:00:00.000Z",
-   "src": "OpenAI",
-   "kind": "Lab blog"
   }
  ],
  "discussions": [
@@ -901,8 +927,8 @@
    "t": "GitHub Sponsors took a $1k fee on a $1k donation",
    "url": "https://news.ycombinator.com/item?id=50837118",
    "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-   "up": 2762,
-   "com": 749,
+   "up": 2786,
+   "com": 761,
    "at": "2026-12-10T12:11:35.000Z"
   },
   {
@@ -910,8 +936,8 @@
    "t": "GitLab Pushes a Prompt Injection to Every Instance",
    "url": "https://news.ycombinator.com/item?id=50843712",
    "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-   "up": 209,
-   "com": 106,
+   "up": 244,
+   "com": 123,
    "at": "2026-12-10T20:13:06.000Z"
   },
   {
@@ -919,8 +945,8 @@
    "t": "Gemini Transcribe 1",
    "url": "https://news.ycombinator.com/item?id=50841026",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "up": 314,
-   "com": 187,
+   "up": 335,
+   "com": 196,
    "at": "2026-12-10T17:17:34.000Z"
   },
   {
@@ -928,7 +954,7 @@
    "t": "Qwen-SVG",
    "url": "https://news.ycombinator.com/item?id=50837516",
    "link": "https://github.com/QwenLM/Qwen-SVG",
-   "up": 569,
+   "up": 581,
    "com": 82,
    "at": "2026-12-10T12:50:21.000Z"
   },
@@ -937,8 +963,8 @@
    "t": "Two House bills target open-weight AI with KYC checks and weight-release bans",
    "url": "https://news.ycombinator.com/item?id=50842509",
    "link": "https://twitter.com/superalesha/status/2130956967006908910",
-   "up": 149,
-   "com": 141,
+   "up": 157,
+   "com": 147,
    "at": "2026-12-10T18:59:11.000Z"
   },
   {
@@ -946,7 +972,7 @@
    "t": "Run iOS 27 as an App on Android",
    "url": "https://news.ycombinator.com/item?id=50833569",
    "link": "https://github.com/tiann/iDroid",
-   "up": 498,
+   "up": 500,
    "com": 174,
    "at": "2026-12-10T04:39:10.000Z"
   }
