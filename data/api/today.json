@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-10T01:00:59.918Z"
+  "updated": "2026-12-10T01:31:07.340Z"
  },
  "pulse": {
-  "trending": 85,
+  "trending": 84,
   "accelerating": 1,
   "newModels": 20,
-  "discussions": 35,
-  "stars": 6173
+  "discussions": 36,
+  "stars": 5826
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 3,666",
-    "~2,307 in 24h",
+    "★ 3,695",
+    "~2,295 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 13,
+   "grow": 14,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 4,717",
-    "+1,275 in 24h",
+    "★ 4,751",
+    "+1,291 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -58,8 +58,8 @@
    "grow": 15,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,826",
-    "+371 in 24h",
+    "★ 1,832",
+    "+369 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -76,7 +76,7 @@
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
    "meta": [
     "★ 1,416",
-    "+916 in 24h",
+    "+880 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T01:16:07Z",
@@ -137,7 +137,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 91,
-   "grow": null,
+   "grow": 0,
    "desc": "Model on Hugging Face · open source · ♥ 1.3K",
    "meta": [
     "1.6M downloads",
@@ -152,11 +152,11 @@
    "owner": "QwinkleTee",
    "src": "gh",
    "cat": "Agents",
-   "score": 89,
+   "score": 90,
    "grow": null,
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 1,602",
+    "★ 1,611",
     "~443 in 24h",
     "Created 4 days ago"
    ],
@@ -233,8 +233,8 @@
    "name": "awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "from": "GitHub",
-   "use": 2307,
-   "useLabel": "~2,307 stars/day",
+   "use": 2295,
+   "useLabel": "~2,295 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -264,6 +264,16 @@
   }
  ],
  "receipts": [
+  {
+   "name": "scrolltide/ai-studio-skill",
+   "url": "https://github.com/scrolltide/ai-studio-skill",
+   "kind": "stars",
+   "first": "2026-12-09T17:01:11.380Z",
+   "firstV": 901,
+   "m": 1000,
+   "at": "2026-12-10T01:31:07.340Z",
+   "lead": 8.498877777777778
+  },
   {
    "name": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
    "url": "https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
@@ -333,25 +343,15 @@
    "m": 5000,
    "at": "2026-12-09T09:01:07.431Z",
    "lead": 345.00130777777775
-  },
-  {
-   "name": "sherwinvishesh/clara",
-   "url": "https://github.com/sherwinvishesh/clara",
-   "kind": "stars",
-   "first": "2026-12-03T00:01:11.402Z",
-   "firstV": 748,
-   "m": 1000,
-   "at": "2026-12-09T08:30:53.452Z",
-   "lead": 152.49501388888888
   }
  ],
  "github": [
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 3666,
-   "d24": 2307,
+   "stars": 3695,
+   "d24": 2295,
    "est": true,
-   "forks": 537,
+   "forks": 541,
    "contrib": null,
    "score": 97,
    "cat": "Tools",
@@ -359,10 +359,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 4717,
-   "d24": 1275,
+   "stars": 4751,
+   "d24": 1291,
    "est": false,
-   "forks": 454,
+   "forks": 455,
    "contrib": 10,
    "score": 94,
    "cat": "Agents",
@@ -371,7 +371,7 @@
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1416,
-   "d24": 916,
+   "d24": 880,
    "est": false,
    "forks": 19,
    "contrib": null,
@@ -381,41 +381,30 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1602,
+   "stars": 1611,
    "d24": 443,
    "est": true,
    "forks": 99,
    "contrib": null,
-   "score": 89,
+   "score": 90,
    "cat": "Agents",
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 1826,
-   "d24": 371,
+   "stars": 1832,
+   "d24": 369,
    "est": false,
-   "forks": 219,
+   "forks": 220,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
   },
   {
-   "repo": "datawhalechina/how-agentic",
-   "stars": 1349,
-   "d24": 242,
-   "est": true,
-   "forks": 127,
-   "contrib": null,
-   "score": 81,
-   "cat": "Agents",
-   "desc": "📚 《从零开始设计智能体》"
-  },
-  {
    "repo": "xikhar/pixelcore",
-   "stars": 2257,
-   "d24": 190,
+   "stars": 2263,
+   "d24": 194,
    "est": false,
    "forks": 192,
    "contrib": null,
@@ -426,7 +415,7 @@
   {
    "repo": "DimitriFourny/vibeOS",
    "stars": 971,
-   "d24": 170,
+   "d24": 169,
    "est": true,
    "forks": 117,
    "contrib": null,
@@ -437,7 +426,7 @@
   {
    "repo": "EL4CTEO/rust-blender-mcp",
    "stars": 1152,
-   "d24": 134,
+   "d24": 130,
    "est": false,
    "forks": 88,
    "contrib": null,
@@ -446,15 +435,15 @@
    "desc": "Blender MCP, in Rust. 20x faster tool calls."
   },
   {
-   "repo": "sarvarbekabdupattoyev/dictator-win",
-   "stars": 821,
-   "d24": 125,
-   "est": true,
-   "forks": 7,
+   "repo": "datawhalechina/how-agentic",
+   "stars": 1354,
+   "d24": 55,
+   "est": false,
+   "forks": 129,
    "contrib": null,
-   "score": 68,
+   "score": 81,
    "cat": "Agents",
-   "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph."
+   "desc": "📚 《从零开始设计智能体》"
   }
  ],
  "models": [
@@ -468,7 +457,7 @@
    "grow": null,
    "score": 92,
    "cat": "Vision",
-   "likes": 7531
+   "likes": 7542
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -480,7 +469,7 @@
    "grow": null,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 3025
+   "likes": 3028
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -492,7 +481,7 @@
    "grow": null,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 2078
+   "likes": 2087
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -501,10 +490,10 @@
    "lic": "Open source",
    "at": "2026-12-05T18:27:15.000Z",
    "dl": 1597387,
-   "grow": null,
+   "grow": 0,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 1303
+   "likes": 1311
   },
   {
    "name": "Unlimited-SVG",
@@ -515,7 +504,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Vision",
-   "likes": 2990
+   "likes": 2992
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -526,7 +515,7 @@
    "grow": 221,
    "score": 84,
    "cat": "Tools",
-   "likes": 680
+   "likes": 684
   }
  ],
  "free": [
@@ -823,6 +812,13 @@
  },
  "headlines": [
   {
+   "t": "10-Q: Nvidia says it is reviewing deliveries of export-controlled chips in Taiwan involving an unidentified customer, and potential fines \"could be material\"",
+   "url": "https://www.techmeme.com/261209/p54#a261209p54",
+   "at": "2026-12-10T01:01:02.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Nscale says it is pausing construction of its Monarch Compute Campus in West Virginia, which will support Anthropic, as it addresses project financing",
    "url": "https://www.techmeme.com/261209/p53#a261209p53",
    "at": "2026-12-10T00:45:02.000Z",
@@ -886,7 +882,7 @@
    "kind": "News"
   },
   {
-   "t": "Apple says ChatGPT was the most downloaded free iPhone app in the US for the second year in a row, followed by Gemini, TikTok, WhatsApp, Google, and Threads",
+   "t": "Apple says ChatGPT was the most downloaded free iPhone app in the US for the second year in a row; WhatsApp was fourth, Threads sixth, and Instagram eighth",
    "url": "https://www.techmeme.com/261209/p45#a261209p45",
    "at": "2026-12-09T21:20:01.000Z",
    "src": "Techmeme",
@@ -926,13 +922,6 @@
    "at": "2026-12-09T18:00:00.000Z",
    "src": "OpenAI",
    "kind": "Lab blog"
-  },
-  {
-   "t": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
-   "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-   "at": "2026-12-09T17:11:36Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -941,8 +930,8 @@
    "t": "After Oakland installed classroom air purifiers, kids missed less school",
    "url": "https://news.ycombinator.com/item?id=50828982",
    "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-   "up": 306,
-   "com": 168,
+   "up": 334,
+   "com": 178,
    "at": "2026-12-09T21:16:45.000Z"
   },
   {
@@ -950,8 +939,8 @@
    "t": "Why are we taking AI executives seriously?",
    "url": "https://news.ycombinator.com/item?id=50822944",
    "link": "",
-   "up": 718,
-   "com": 683,
+   "up": 731,
+   "com": 690,
    "at": "2026-12-09T14:23:33.000Z"
   },
   {
@@ -959,8 +948,8 @@
    "t": "Theta – A foundation model trained on neural network weights directly",
    "url": "https://news.ycombinator.com/item?id=50823377",
    "link": "https://weightspacelabs.ai/theta/",
-   "up": 473,
-   "com": 159,
+   "up": 481,
+   "com": 160,
    "at": "2026-12-09T14:59:58.000Z"
   },
   {
@@ -968,8 +957,8 @@
    "t": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
    "url": "https://news.ycombinator.com/item?id=50826435",
    "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "up": 298,
-   "com": 108,
+   "up": 306,
+   "com": 110,
    "at": "2026-12-09T18:24:12.000Z"
   },
   {
@@ -977,8 +966,8 @@
    "t": "How much water and electricity does AI use?",
    "url": "https://news.ycombinator.com/item?id=50828791",
    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-   "up": 155,
-   "com": 187,
+   "up": 162,
+   "com": 200,
    "at": "2026-12-09T21:02:22.000Z"
   },
   {
@@ -987,7 +976,7 @@
    "url": "https://news.ycombinator.com/item?id=50818064",
    "link": "https://github.com/google/anneal",
    "up": 749,
-   "com": 206,
+   "com": 207,
    "at": "2026-12-09T03:30:24.000Z"
   }
  ]
