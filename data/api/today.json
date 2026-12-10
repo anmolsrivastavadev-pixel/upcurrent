@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-10T14:01:11.078Z"
+  "updated": "2026-12-10T14:30:54.405Z"
  },
  "pulse": {
   "trending": 86,
   "accelerating": 2,
   "newModels": 19,
-  "discussions": 48,
-  "stars": 5388
+  "discussions": 49,
+  "stars": 5364
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 19,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,124",
-    "+1,019 in 24h",
+    "★ 4,131",
+    "+997 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 40,
+   "grow": 44,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 1,219",
-    "+1,404 in 24h",
+    "★ 1,249",
+    "+1,407 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 5,615",
-    "~1,286 in 24h",
+    "★ 5,625",
+    "~1,282 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -75,8 +75,8 @@
    "grow": 5,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,014",
-    "+278 in 24h",
+    "★ 2,022",
+    "+285 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -90,7 +90,7 @@
    "cat": "Vision",
    "score": 92,
    "grow": 16,
-   "desc": "Vision on Hugging Face · open source · ♥ 7.7K",
+   "desc": "Vision on Hugging Face · open source · ♥ 7.8K",
    "meta": [
     "215K downloads",
     "Released 7 days ago"
@@ -153,11 +153,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 89,
-   "grow": 18,
+   "grow": 19,
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 1,796",
-    "+372 in 24h",
+    "★ 1,801",
+    "+368 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T10:15:16Z",
@@ -174,7 +174,7 @@
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
    "meta": [
     "★ 1,424",
-    "~403 in 24h",
+    "~401 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-07T01:16:07Z",
@@ -186,7 +186,7 @@
   {
    "key": "nano banana 3",
    "label": "Nano Banana 3",
-   "n": 3,
+   "n": 4,
    "sources": [
     {
      "src": "Product Hunt",
@@ -199,6 +199,11 @@
      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
     },
     {
+     "src": "YouTube",
+     "t": "Nano Banana 3 Just Changed Claude Web Design Forever",
+     "url": "https://www.youtube.com/watch?v=7DuqiSJj5kA"
+    },
+    {
      "src": "GitHub",
      "t": "Misakago/langcore-live2d-studio",
      "url": "https://github.com/Misakago/langcore-live2d-studio"
@@ -209,11 +214,50 @@
  ],
  "hype": [
   {
+   "name": "Nano Banana 3",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Google DeepMind blog",
+     "t": "Nano Banana 3 brings precise creative control to your images",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+     "src": "YouTube",
+     "t": "Nano Banana 3 Just Changed Claude Web Design Forever",
+     "url": "https://www.youtube.com/watch?v=7DuqiSJj5kA"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
+   "name": "mirage",
+   "url": "https://huggingface.co/Cactus-Compute/mirage",
+   "from": "Hugging Face",
+   "use": 133492,
+   "useLabel": "133K downloads",
+   "usePct": 0.6,
+   "talk": [
+    {
+     "src": "Foreign Policy",
+     "t": "The Dangerous Mirage of AI Dominance",
+     "url": "https://foreignpolicy.com/2026/12/09/artificial-intelligence-ai-mirage-danger-united-states-china/"
+    }
+   ],
+   "buzz": 1,
+   "verdict": "The hype matches real use"
+  },
+  {
    "name": "langcore-live2d-studio",
    "url": "https://github.com/Misakago/langcore-live2d-studio",
    "from": "GitHub",
-   "use": 1404,
-   "useLabel": "+1,404 stars/day",
+   "use": 1407,
+   "useLabel": "+1,407 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -327,8 +371,8 @@
  "github": [
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 1219,
-   "d24": 1404,
+   "stars": 1249,
+   "d24": 1407,
    "est": false,
    "forks": 121,
    "contrib": null,
@@ -338,10 +382,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 5615,
-   "d24": 1286,
+   "stars": 5625,
+   "d24": 1282,
    "est": true,
-   "forks": 517,
+   "forks": 518,
    "contrib": 13,
    "score": 93,
    "cat": "Agents",
@@ -349,10 +393,10 @@
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4124,
-   "d24": 1019,
+   "stars": 4131,
+   "d24": 997,
    "est": false,
-   "forks": 604,
+   "forks": 608,
    "contrib": null,
    "score": 96,
    "cat": "Tools",
@@ -361,7 +405,7 @@
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1424,
-   "d24": 403,
+   "d24": 401,
    "est": true,
    "forks": 19,
    "contrib": null,
@@ -371,10 +415,10 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1796,
-   "d24": 372,
+   "stars": 1801,
+   "d24": 368,
    "est": false,
-   "forks": 109,
+   "forks": 110,
    "contrib": null,
    "score": 89,
    "cat": "Agents",
@@ -382,8 +426,8 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 2356,
-   "d24": 360,
+   "stars": 2360,
+   "d24": 359,
    "est": true,
    "forks": 198,
    "contrib": null,
@@ -393,10 +437,10 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2014,
-   "d24": 278,
+   "stars": 2022,
+   "d24": 285,
    "est": false,
-   "forks": 245,
+   "forks": 247,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -404,8 +448,8 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1465,
-   "d24": 159,
+   "stars": 1469,
+   "d24": 160,
    "est": false,
    "forks": 138,
    "contrib": null,
@@ -415,8 +459,8 @@
   },
   {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1190,
-   "d24": 76,
+   "stars": 1191,
+   "d24": 75,
    "est": false,
    "forks": 90,
    "contrib": null,
@@ -427,7 +471,7 @@
   {
    "repo": "DimitriFourny/vibeOS",
    "stars": 989,
-   "d24": 31,
+   "d24": 30,
    "est": false,
    "forks": 119,
    "contrib": null,
@@ -447,7 +491,7 @@
    "grow": 16,
    "score": 92,
    "cat": "Vision",
-   "likes": 7740
+   "likes": 7754
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -459,7 +503,7 @@
    "grow": 12,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 3111
+   "likes": 3116
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -471,7 +515,7 @@
    "grow": 16,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 2252
+   "likes": 2259
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -483,7 +527,7 @@
    "grow": 40,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1359
+   "likes": 1360
   },
   {
    "name": "Unlimited-SVG",
@@ -494,18 +538,18 @@
    "grow": null,
    "score": 85,
    "cat": "Vision",
-   "likes": 3028
+   "likes": 3030
   },
   {
-   "name": "Ergo",
-   "org": "Amazon-FMR",
-   "lic": "Open weights",
-   "at": "2026-11-23T19:59:25.000Z",
-   "dl": 39690,
-   "grow": 13,
-   "score": 84,
-   "cat": "Coding",
-   "likes": 2913
+   "name": "cohere-transcribe-2.0",
+   "org": "CohereLabs",
+   "lic": "Open source",
+   "at": "2026-12-04T16:26:20.000Z",
+   "dl": 15019,
+   "grow": 40,
+   "score": 85,
+   "cat": "Tools",
+   "likes": 729
   }
  ],
  "free": [
@@ -797,6 +841,20 @@
  },
  "headlines": [
   {
+   "t": "Google Intelligent Eyewear review: good camera, battery life, design, controls, and frames, but app integration needs work and Gemini listening is overeager",
+   "url": "https://www.techmeme.com/261210/p25#a261210p25",
+   "at": "2026-12-10T14:15:46.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "at": "2026-12-10T14:00:00.000Z",
+   "src": "OpenAI",
+   "kind": "Lab blog"
+  },
+  {
    "t": "AlphaFold Kinome: Mapping the internal wiring of the cell",
    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "at": "2026-12-10T13:59:25.000Z",
@@ -867,13 +925,6 @@
    "kind": "News"
   },
   {
-   "t": "10-Q: Nvidia says federal prosecutors in California \"served Nvidia with a grand jury subpoena\" related to \"Megaspeed and related entities\" in December 2025",
-   "url": "https://www.techmeme.com/261210/p10#a261210p10",
-   "at": "2026-12-10T10:46:22.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
    "at": "2026-12-10T09:18:08.000Z",
@@ -888,24 +939,17 @@
    "kind": "News"
   },
   {
-   "t": "OpenAI Reveals Extent Of ChatGPT's Water And Electricity Consumption",
-   "url": "https://www.deccanchronicle.com/technology/openai-reveals-extent-of-chatgpts-water-and-electricity-consumption-2012501",
-   "at": "2026-12-10T01:58:01Z",
-   "src": "Deccan Chronicle",
+   "t": "How much water and electricity does ChatGPT use to answer a query? OpenAI puts a number on it",
+   "url": "https://www.firstpost.com/tech/how-much-water-and-electricity-does-chatgpt-use-to-answer-a-query-openai-puts-a-number-on-it-14065598.html",
+   "at": "2026-12-10T02:24:05Z",
+   "src": "Firstpost",
    "kind": "News"
   },
   {
-   "t": "OpenAI Reveals How Much Water And Electricity ChatGPT Uses",
-   "url": "https://www.ndtv.com/world-news/openai-reveals-how-much-water-and-electricity-chatgpt-uses-12442509",
-   "at": "2026-12-10T01:57:02Z",
-   "src": "NDTV.com",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI reveals extent of ChatGPT's water, electricity consumption",
-   "url": "https://www.bangkokpost.com/life/tech/3369861/openai-reveals-extent-of-chatgpts-water-electricity-consumption",
-   "at": "2026-12-10T01:45:00Z",
-   "src": "Bangkok Post",
+   "t": "AI attacks hit at least 17 states’ unemployment systems, source says",
+   "url": "https://www.wistv.com/2026/12/10/ai-attacks-hit-least-17-states-unemployment-systems-source-says/",
+   "at": "2026-12-10T02:23:19Z",
+   "src": "WIS10",
    "kind": "News"
   }
  ],
@@ -915,8 +959,8 @@
    "t": "GitHub Sponsors took a $1k fee on a $1k donation",
    "url": "https://news.ycombinator.com/item?id=50837118",
    "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-   "up": 826,
-   "com": 128,
+   "up": 1053,
+   "com": 200,
    "at": "2026-12-10T12:11:35.000Z"
   },
   {
@@ -924,8 +968,8 @@
    "t": "Qwen-SVG",
    "url": "https://news.ycombinator.com/item?id=50837516",
    "link": "https://github.com/QwenLM/Qwen-SVG",
-   "up": 110,
-   "com": 21,
+   "up": 145,
+   "com": 31,
    "at": "2026-12-10T12:50:21.000Z"
   },
   {
@@ -933,36 +977,36 @@
    "t": "Run iOS 27 as an App on Android",
    "url": "https://news.ycombinator.com/item?id=50833569",
    "link": "https://github.com/tiann/iDroid",
-   "up": 375,
-   "com": 132,
+   "up": 386,
+   "com": 134,
    "at": "2026-12-10T04:39:10.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "A bill to provide for federal oversight of frontier AI [pdf]",
-   "url": "https://news.ycombinator.com/item?id=50833479",
-   "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "up": 383,
-   "com": 279,
-   "at": "2026-12-10T04:24:35.000Z"
   },
   {
    "src": "Hacker News",
    "t": "After Oakland installed classroom air purifiers, kids missed less school",
    "url": "https://news.ycombinator.com/item?id=50828982",
    "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-   "up": 664,
-   "com": 315,
+   "up": 673,
+   "com": 316,
    "at": "2026-12-09T21:16:45.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Why are we taking AI executives seriously?",
-   "url": "https://news.ycombinator.com/item?id=50822944",
-   "link": "",
-   "up": 816,
-   "com": 750,
-   "at": "2026-12-09T14:23:33.000Z"
+   "t": "A bill to provide for federal oversight of frontier AI [pdf]",
+   "url": "https://news.ycombinator.com/item?id=50833479",
+   "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "up": 388,
+   "com": 281,
+   "at": "2026-12-10T04:24:35.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Theta – A foundation model trained on neural network weights directly",
+   "url": "https://news.ycombinator.com/item?id=50823377",
+   "link": "https://weightspacelabs.ai/theta/",
+   "up": 574,
+   "com": 185,
+   "at": "2026-12-09T14:59:58.000Z"
   }
  ]
 }
