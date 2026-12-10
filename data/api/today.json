@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-10T02:01:07.807Z"
+  "updated": "2026-12-10T02:30:53.607Z"
  },
  "pulse": {
   "trending": 84,
   "accelerating": 1,
   "newModels": 20,
-  "discussions": 35,
-  "stars": 5942
+  "discussions": 34,
+  "stars": 5959
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 3,729",
-    "~2,287 in 24h",
+    "★ 3,758",
+    "~2,276 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 15,
+   "grow": 16,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 4,797",
-    "+1,331 in 24h",
+    "★ 4,835",
+    "+1,352 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -55,33 +55,16 @@
    "src": "gh",
    "cat": "Agents",
    "score": 93,
-   "grow": 16,
+   "grow": 17,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,846",
-    "+378 in 24h",
+    "★ 1,863",
+    "+391 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
    "breakout": null,
    "url": "https://github.com/sai2fast/zword"
-  },
-  {
-   "name": "meshmuse",
-   "owner": "liebridunin1973",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 92,
-   "grow": 51,
-   "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-   "meta": [
-    "★ 1,417",
-    "+850 in 24h",
-    "Created 3 days ago"
-   ],
-   "at": "2026-12-07T01:16:07Z",
-   "breakout": null,
-   "url": "https://github.com/liebridunin1973/meshmuse"
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -98,6 +81,23 @@
    "at": "2026-12-03T02:45:46.000Z",
    "breakout": null,
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "name": "meshmuse",
+   "owner": "liebridunin1973",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 91,
+   "grow": 51,
+   "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+   "meta": [
+    "★ 1,417",
+    "+820 in 24h",
+    "Created 3 days ago"
+   ],
+   "at": "2026-12-07T01:16:07Z",
+   "breakout": null,
+   "url": "https://github.com/liebridunin1973/meshmuse"
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -153,11 +153,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 90,
-   "grow": 8,
+   "grow": 9,
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 1,635",
-    "+472 in 24h",
+    "★ 1,649",
+    "+488 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T10:15:16Z",
@@ -243,8 +243,8 @@
    "name": "awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "from": "GitHub",
-   "use": 2287,
-   "useLabel": "~2,287 stars/day",
+   "use": 2276,
+   "useLabel": "~2,276 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -358,10 +358,10 @@
  "github": [
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 3729,
-   "d24": 2287,
+   "stars": 3758,
+   "d24": 2276,
    "est": true,
-   "forks": 549,
+   "forks": 552,
    "contrib": null,
    "score": 97,
    "cat": "Tools",
@@ -369,8 +369,8 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 4797,
-   "d24": 1331,
+   "stars": 4835,
+   "d24": 1352,
    "est": false,
    "forks": 456,
    "contrib": 10,
@@ -381,20 +381,20 @@
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1417,
-   "d24": 850,
+   "d24": 820,
    "est": false,
    "forks": 19,
    "contrib": null,
-   "score": 92,
+   "score": 91,
    "cat": "Agents",
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1635,
-   "d24": 472,
+   "stars": 1649,
+   "d24": 488,
    "est": false,
-   "forks": 100,
+   "forks": 101,
    "contrib": null,
    "score": 90,
    "cat": "Agents",
@@ -402,10 +402,10 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 1846,
-   "d24": 378,
+   "stars": 1863,
+   "d24": 391,
    "est": false,
-   "forks": 220,
+   "forks": 222,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -413,8 +413,8 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 2270,
-   "d24": 199,
+   "stars": 2276,
+   "d24": 203,
    "est": false,
    "forks": 192,
    "contrib": null,
@@ -424,7 +424,7 @@
   },
   {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1152,
+   "stars": 1155,
    "d24": 184,
    "est": true,
    "forks": 88,
@@ -436,7 +436,7 @@
   {
    "repo": "DimitriFourny/vibeOS",
    "stars": 973,
-   "d24": 169,
+   "d24": 168,
    "est": true,
    "forks": 117,
    "contrib": null,
@@ -446,8 +446,8 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1360,
-   "d24": 72,
+   "stars": 1363,
+   "d24": 77,
    "est": false,
    "forks": 131,
    "contrib": null,
@@ -467,7 +467,7 @@
    "grow": null,
    "score": 92,
    "cat": "Vision",
-   "likes": 7551
+   "likes": 7556
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -479,7 +479,7 @@
    "grow": null,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 3031
+   "likes": 3033
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -491,7 +491,7 @@
    "grow": 0,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 2093
+   "likes": 2097
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -503,7 +503,7 @@
    "grow": 0,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 1313
+   "likes": 1314
   },
   {
    "name": "Unlimited-SVG",
@@ -514,7 +514,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Vision",
-   "likes": 2994
+   "likes": 2996
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -525,7 +525,7 @@
    "grow": 221,
    "score": 84,
    "cat": "Tools",
-   "likes": 686
+   "likes": 688
   }
  ],
  "free": [
@@ -940,8 +940,8 @@
    "t": "After Oakland installed classroom air purifiers, kids missed less school",
    "url": "https://news.ycombinator.com/item?id=50828982",
    "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-   "up": 362,
-   "com": 187,
+   "up": 382,
+   "com": 200,
    "at": "2026-12-09T21:16:45.000Z"
   },
   {
@@ -949,8 +949,8 @@
    "t": "Why are we taking AI executives seriously?",
    "url": "https://news.ycombinator.com/item?id=50822944",
    "link": "",
-   "up": 738,
-   "com": 700,
+   "up": 745,
+   "com": 701,
    "at": "2026-12-09T14:23:33.000Z"
   },
   {
@@ -958,8 +958,8 @@
    "t": "Theta – A foundation model trained on neural network weights directly",
    "url": "https://news.ycombinator.com/item?id=50823377",
    "link": "https://weightspacelabs.ai/theta/",
-   "up": 486,
-   "com": 164,
+   "up": 488,
+   "com": 165,
    "at": "2026-12-09T14:59:58.000Z"
   },
   {
@@ -967,8 +967,8 @@
    "t": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
    "url": "https://news.ycombinator.com/item?id=50826435",
    "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "up": 320,
-   "com": 114,
+   "up": 330,
+   "com": 116,
    "at": "2026-12-09T18:24:12.000Z"
   },
   {
@@ -976,8 +976,8 @@
    "t": "How much water and electricity does AI use?",
    "url": "https://news.ycombinator.com/item?id=50828791",
    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-   "up": 175,
-   "com": 209,
+   "up": 182,
+   "com": 227,
    "at": "2026-12-09T21:02:22.000Z"
   },
   {
@@ -985,7 +985,7 @@
    "t": "Anneal – Formal verification for Rust programs in Lean 4",
    "url": "https://news.ycombinator.com/item?id=50818064",
    "link": "https://github.com/google/anneal",
-   "up": 750,
+   "up": 751,
    "com": 207,
    "at": "2026-12-09T03:30:24.000Z"
   }
