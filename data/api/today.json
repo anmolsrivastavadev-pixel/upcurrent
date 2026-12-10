@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-10T00:30:51.620Z"
+  "updated": "2026-12-10T01:00:59.918Z"
  },
  "pulse": {
   "trending": 85,
   "accelerating": 1,
   "newModels": 20,
-  "discussions": 34,
-  "stars": 6218
+  "discussions": 35,
+  "stars": 6173
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 3,620",
-    "~2,308 in 24h",
+    "★ 3,666",
+    "~2,307 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -41,8 +41,8 @@
    "grow": 13,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 4,689",
-    "+1,272 in 24h",
+    "★ 4,717",
+    "+1,275 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 93,
-   "grow": 14,
+   "grow": 15,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,817",
-    "+369 in 24h",
+    "★ 1,826",
+    "+371 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -76,7 +76,7 @@
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
    "meta": [
     "★ 1,416",
-    "+954 in 24h",
+    "+916 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T01:16:07Z",
@@ -89,7 +89,7 @@
    "src": "hf",
    "cat": "Vision",
    "score": 92,
-   "grow": 19,
+   "grow": null,
    "desc": "Vision on Hugging Face · open source · ♥ 7.5K",
    "meta": [
     "186K downloads",
@@ -105,7 +105,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 91,
-   "grow": 15,
+   "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 3K",
    "meta": [
     "20M downloads",
@@ -156,8 +156,8 @@
    "grow": null,
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 1,585",
-    "~441 in 24h",
+    "★ 1,602",
+    "~443 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T10:15:16Z",
@@ -181,14 +181,60 @@
    "url": "https://huggingface.co/baidu/Unlimited-SVG"
   }
  ],
- "breakouts": [],
+ "breakouts": [
+  {
+   "key": "nano banana 3",
+   "label": "Nano Banana 3",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Product Hunt",
+     "t": "Nano Banana 3",
+     "url": "https://www.producthunt.com/products/nano-banana-3-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+    },
+    {
+     "src": "Google DeepMind blog",
+     "t": "Nano Banana 3 brings precise creative control to your images",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+     "src": "YouTube",
+     "t": "Claude Opera 5.6 LEAK? GPT-6.3 Astra Incoming, Nano Banana 3 & Gemini 4 Krypton! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=Ha6MDD5Bl10"
+    }
+   ],
+   "since": "2026-12-09T15:01:10.587Z"
+  }
+ ],
  "hype": [
+  {
+   "name": "Nano Banana 3",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Google DeepMind blog",
+     "t": "Nano Banana 3 brings precise creative control to your images",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+     "src": "YouTube",
+     "t": "Claude Opera 5.6 LEAK? GPT-6.3 Astra Incoming, Nano Banana 3 & Gemini 4 Krypton! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=Ha6MDD5Bl10"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
   {
    "name": "awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "from": "GitHub",
-   "use": 2308,
-   "useLabel": "~2,308 stars/day",
+   "use": 2307,
+   "useLabel": "~2,307 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -302,10 +348,10 @@
  "github": [
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 3620,
-   "d24": 2308,
+   "stars": 3666,
+   "d24": 2307,
    "est": true,
-   "forks": 532,
+   "forks": 537,
    "contrib": null,
    "score": 97,
    "cat": "Tools",
@@ -313,10 +359,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 4689,
-   "d24": 1272,
+   "stars": 4717,
+   "d24": 1275,
    "est": false,
-   "forks": 453,
+   "forks": 454,
    "contrib": 10,
    "score": 94,
    "cat": "Agents",
@@ -325,7 +371,7 @@
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1416,
-   "d24": 954,
+   "d24": 916,
    "est": false,
    "forks": 19,
    "contrib": null,
@@ -335,10 +381,10 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1585,
-   "d24": 441,
+   "stars": 1602,
+   "d24": 443,
    "est": true,
-   "forks": 97,
+   "forks": 99,
    "contrib": null,
    "score": 89,
    "cat": "Agents",
@@ -346,10 +392,10 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 1817,
-   "d24": 369,
+   "stars": 1826,
+   "d24": 371,
    "est": false,
-   "forks": 217,
+   "forks": 219,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -357,7 +403,7 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1345,
+   "stars": 1349,
    "d24": 242,
    "est": true,
    "forks": 127,
@@ -369,9 +415,9 @@
   {
    "repo": "xikhar/pixelcore",
    "stars": 2257,
-   "d24": 198,
+   "d24": 190,
    "est": false,
-   "forks": 191,
+   "forks": 192,
    "contrib": null,
    "score": 83,
    "cat": "Agents",
@@ -379,10 +425,10 @@
   },
   {
    "repo": "DimitriFourny/vibeOS",
-   "stars": 970,
+   "stars": 971,
    "d24": 170,
    "est": true,
-   "forks": 116,
+   "forks": 117,
    "contrib": null,
    "score": 75,
    "cat": "Infrastructure",
@@ -391,7 +437,7 @@
   {
    "repo": "EL4CTEO/rust-blender-mcp",
    "stars": 1152,
-   "d24": 138,
+   "d24": 134,
    "est": false,
    "forks": 88,
    "contrib": null,
@@ -402,7 +448,7 @@
   {
    "repo": "sarvarbekabdupattoyev/dictator-win",
    "stars": 821,
-   "d24": 126,
+   "d24": 125,
    "est": true,
    "forks": 7,
    "contrib": null,
@@ -419,10 +465,10 @@
    "lic": "Open source",
    "at": "2026-12-03T02:45:46.000Z",
    "dl": 185717,
-   "grow": 19,
+   "grow": null,
    "score": 92,
    "cat": "Vision",
-   "likes": 7521
+   "likes": 7531
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -431,10 +477,10 @@
    "lic": "Open source",
    "at": "2026-12-03T04:11:31.000Z",
    "dl": 19657794,
-   "grow": 15,
+   "grow": null,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 3020
+   "likes": 3025
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -446,7 +492,7 @@
    "grow": null,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 2070
+   "likes": 2078
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -458,7 +504,7 @@
    "grow": null,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 1297
+   "likes": 1303
   },
   {
    "name": "Unlimited-SVG",
@@ -480,7 +526,7 @@
    "grow": 221,
    "score": 84,
    "cat": "Tools",
-   "likes": 674
+   "likes": 680
   }
  ],
  "free": [
@@ -777,6 +823,13 @@
  },
  "headlines": [
   {
+   "t": "Nscale says it is pausing construction of its Monarch Compute Campus in West Virginia, which will support Anthropic, as it addresses project financing",
+   "url": "https://www.techmeme.com/261209/p53#a261209p53",
+   "at": "2026-12-10T00:45:02.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "OpenAI details new ChatGPT interventions to help prevent violence-related harm, including in-chat warnings, ending conversations, and restricting account access",
    "url": "https://www.techmeme.com/261209/p52#a261209p52",
    "at": "2026-12-10T00:00:59.000Z",
@@ -875,13 +928,6 @@
    "kind": "Lab blog"
   },
   {
-   "t": "Brain Co., which helps insurers, real estate firms, governments, and others incorporate AI, raised a $150M Series B led by Kleiner Perkins at a $1B valuation",
-   "url": "https://www.techmeme.com/261209/p38#a261209p38",
-   "at": "2026-12-09T17:30:03.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
    "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
    "at": "2026-12-09T17:11:36Z",
@@ -895,8 +941,8 @@
    "t": "After Oakland installed classroom air purifiers, kids missed less school",
    "url": "https://news.ycombinator.com/item?id=50828982",
    "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-   "up": 271,
-   "com": 144,
+   "up": 306,
+   "com": 168,
    "at": "2026-12-09T21:16:45.000Z"
   },
   {
@@ -904,8 +950,8 @@
    "t": "Why are we taking AI executives seriously?",
    "url": "https://news.ycombinator.com/item?id=50822944",
    "link": "",
-   "up": 710,
-   "com": 675,
+   "up": 718,
+   "com": 683,
    "at": "2026-12-09T14:23:33.000Z"
   },
   {
@@ -913,7 +959,7 @@
    "t": "Theta – A foundation model trained on neural network weights directly",
    "url": "https://news.ycombinator.com/item?id=50823377",
    "link": "https://weightspacelabs.ai/theta/",
-   "up": 467,
+   "up": 473,
    "com": 159,
    "at": "2026-12-09T14:59:58.000Z"
   },
@@ -922,8 +968,8 @@
    "t": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
    "url": "https://news.ycombinator.com/item?id=50826435",
    "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "up": 286,
-   "com": 102,
+   "up": 298,
+   "com": 108,
    "at": "2026-12-09T18:24:12.000Z"
   },
   {
@@ -931,8 +977,8 @@
    "t": "How much water and electricity does AI use?",
    "url": "https://news.ycombinator.com/item?id=50828791",
    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-   "up": 140,
-   "com": 180,
+   "up": 155,
+   "com": 187,
    "at": "2026-12-09T21:02:22.000Z"
   },
   {
@@ -940,7 +986,7 @@
    "t": "Anneal – Formal verification for Rust programs in Lean 4",
    "url": "https://news.ycombinator.com/item?id=50818064",
    "link": "https://github.com/google/anneal",
-   "up": 748,
+   "up": 749,
    "com": 206,
    "at": "2026-12-09T03:30:24.000Z"
   }
