@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-10T08:14:28.659Z"
+  "updated": "2026-12-10T08:31:09.705Z"
  },
  "pulse": {
   "trending": 85,
   "accelerating": 0,
   "newModels": 17,
-  "discussions": 39,
-  "stars": 6057
+  "discussions": 40,
+  "stars": 5898
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 96,
-   "grow": 15,
+   "grow": 16,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 3,995",
-    "+1,305 in 24h",
+    "★ 4,005",
+    "+1,293 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 877",
-    "~1,055 in 24h",
+    "★ 891",
+    "~1,057 in 24h",
     "Created 20h ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -58,8 +58,8 @@
    "grow": 28,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 5,311",
-    "+1,560 in 24h",
+    "★ 5,338",
+    "+1,572 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -75,8 +75,8 @@
    "grow": null,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 1,947",
-    "~638 in 24h",
+    "★ 1,948",
+    "~636 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -100,11 +100,28 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
+   "name": "fastsh",
+   "owner": "QwinkleTee",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 90,
+   "grow": 16,
+   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+   "meta": [
+    "★ 1,756",
+    "+459 in 24h",
+    "Created 4 days ago"
+   ],
+   "at": "2026-12-06T10:15:16Z",
+   "breakout": null,
+   "url": "https://github.com/QwinkleTee/fastsh"
+  },
+  {
    "name": "Qwen4-35B-A3B-GGUF",
    "owner": "unsloth",
    "src": "hf",
    "cat": "Infrastructure",
-   "score": 91,
+   "score": 90,
    "grow": 0,
    "desc": "Model on Hugging Face · open source · ♥ 3.1K",
    "meta": [
@@ -114,23 +131,6 @@
    "at": "2026-12-03T04:11:31.000Z",
    "breakout": null,
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
-  },
-  {
-   "name": "fastsh",
-   "owner": "QwinkleTee",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 90,
-   "grow": 16,
-   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-   "meta": [
-    "★ 1,755",
-    "+467 in 24h",
-    "Created 4 days ago"
-   ],
-   "at": "2026-12-06T10:15:16Z",
-   "breakout": null,
-   "url": "https://github.com/QwinkleTee/fastsh"
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -169,12 +169,12 @@
    "owner": "liebridunin1973",
    "src": "gh",
    "cat": "Agents",
-   "score": 89,
-   "grow": 51,
+   "score": 88,
+   "grow": null,
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
    "meta": [
     "★ 1,419",
-    "+584 in 24h",
+    "~430 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T01:16:07Z",
@@ -212,8 +212,8 @@
    "name": "Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "from": "GitHub",
-   "use": 1560,
-   "useLabel": "+1,560 stars/day",
+   "use": 1572,
+   "useLabel": "+1,572 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -327,10 +327,10 @@
  "github": [
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 5311,
-   "d24": 1560,
+   "stars": 5338,
+   "d24": 1572,
    "est": false,
-   "forks": 488,
+   "forks": 489,
    "contrib": 13,
    "score": 93,
    "cat": "Agents",
@@ -338,10 +338,10 @@
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 3995,
-   "d24": 1305,
+   "stars": 4005,
+   "d24": 1293,
    "est": false,
-   "forks": 584,
+   "forks": 587,
    "contrib": null,
    "score": 96,
    "cat": "Tools",
@@ -349,10 +349,10 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 877,
-   "d24": 1055,
+   "stars": 891,
+   "d24": 1057,
    "est": true,
-   "forks": 91,
+   "forks": 90,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -360,8 +360,8 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 1947,
-   "d24": 638,
+   "stars": 1948,
+   "d24": 636,
    "est": true,
    "forks": 237,
    "contrib": null,
@@ -370,20 +370,9 @@
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
   },
   {
-   "repo": "liebridunin1973/meshmuse",
-   "stars": 1419,
-   "d24": 584,
-   "est": false,
-   "forks": 19,
-   "contrib": null,
-   "score": 89,
-   "cat": "Agents",
-   "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
-  },
-  {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1755,
-   "d24": 467,
+   "stars": 1756,
+   "d24": 459,
    "est": false,
    "forks": 105,
    "contrib": null,
@@ -392,9 +381,20 @@
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
   },
   {
+   "repo": "liebridunin1973/meshmuse",
+   "stars": 1419,
+   "d24": 430,
+   "est": true,
+   "forks": 19,
+   "contrib": null,
+   "score": 88,
+   "cat": "Agents",
+   "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
+  },
+  {
    "repo": "xikhar/pixelcore",
-   "stars": 2314,
-   "d24": 190,
+   "stars": 2319,
+   "d24": 193,
    "est": false,
    "forks": 195,
    "contrib": null,
@@ -404,10 +404,10 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1431,
+   "stars": 1433,
    "d24": 167,
    "est": false,
-   "forks": 135,
+   "forks": 136,
    "contrib": null,
    "score": 80,
    "cat": "Agents",
@@ -415,8 +415,8 @@
   },
   {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1170,
-   "d24": 69,
+   "stars": 1171,
+   "d24": 70,
    "est": false,
    "forks": 89,
    "contrib": null,
@@ -427,7 +427,7 @@
   {
    "repo": "DimitriFourny/vibeOS",
    "stars": 978,
-   "d24": 22,
+   "d24": 21,
    "est": false,
    "forks": 118,
    "contrib": null,
@@ -447,7 +447,7 @@
    "grow": 0,
    "score": 92,
    "cat": "Vision",
-   "likes": 7638
+   "likes": 7647
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -457,9 +457,9 @@
    "at": "2026-12-03T04:11:31.000Z",
    "dl": 19657794,
    "grow": 0,
-   "score": 91,
+   "score": 90,
    "cat": "Infrastructure",
-   "likes": 3083
+   "likes": 3086
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -471,7 +471,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 2167
+   "likes": 2172
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -483,7 +483,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1346
+   "likes": 1348
   },
   {
    "name": "Unlimited-SVG",
@@ -494,7 +494,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Vision",
-   "likes": 3014
+   "likes": 3015
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -505,7 +505,7 @@
    "grow": null,
    "score": 84,
    "cat": "Tools",
-   "likes": 711
+   "likes": 712
   }
  ],
  "free": [
@@ -915,8 +915,8 @@
    "t": "US draft law that could restrict publication of open weights AI models [pdf]",
    "url": "https://news.ycombinator.com/item?id=50833479",
    "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "up": 276,
-   "com": 178,
+   "up": 297,
+   "com": 181,
    "at": "2026-12-10T04:24:35.000Z"
   },
   {
@@ -924,8 +924,8 @@
    "t": "After Oakland installed classroom air purifiers, kids missed less school",
    "url": "https://news.ycombinator.com/item?id=50828982",
    "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-   "up": 572,
-   "com": 269,
+   "up": 577,
+   "com": 271,
    "at": "2026-12-09T21:16:45.000Z"
   },
   {
@@ -933,8 +933,8 @@
    "t": "Run iOS 27 as an App on Android",
    "url": "https://news.ycombinator.com/item?id=50833569",
    "link": "https://github.com/tiann/iDroid",
-   "up": 181,
-   "com": 58,
+   "up": 192,
+   "com": 65,
    "at": "2026-12-10T04:39:10.000Z"
   },
   {
@@ -942,8 +942,8 @@
    "t": "Why are we taking AI executives seriously?",
    "url": "https://news.ycombinator.com/item?id=50822944",
    "link": "",
-   "up": 784,
-   "com": 731,
+   "up": 786,
+   "com": 732,
    "at": "2026-12-09T14:23:33.000Z"
   },
   {
@@ -951,8 +951,8 @@
    "t": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
    "url": "https://news.ycombinator.com/item?id=50832741",
    "link": "https://github.com/facebookresearch/universal-brain",
-   "up": 195,
-   "com": 116,
+   "up": 197,
+   "com": 119,
    "at": "2026-12-10T02:39:35.000Z"
   },
   {
@@ -960,7 +960,7 @@
    "t": "Theta – A foundation model trained on neural network weights directly",
    "url": "https://news.ycombinator.com/item?id=50823377",
    "link": "https://weightspacelabs.ai/theta/",
-   "up": 537,
+   "up": 538,
    "com": 176,
    "at": "2026-12-09T14:59:58.000Z"
   }
