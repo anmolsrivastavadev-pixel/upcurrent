@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-10T16:31:00.757Z"
+  "updated": "2026-12-10T17:01:09.096Z"
  },
  "pulse": {
   "trending": 86,
   "accelerating": 2,
   "newModels": 19,
   "discussions": 47,
-  "stars": 4911
+  "stars": 4872
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 20,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,154",
-    "+917 in 24h",
+    "★ 4,156",
+    "+895 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 60,
+   "grow": 63,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 1,388",
-    "+1,468 in 24h",
+    "★ 1,418",
+    "+1,466 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 5,668",
-    "~1,268 in 24h",
+    "★ 5,676",
+    "~1,264 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -75,8 +75,8 @@
    "grow": 7,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,053",
-    "+302 in 24h",
+    "★ 2,058",
+    "+299 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -96,7 +96,7 @@
     "Released 8 days ago"
    ],
    "at": "2026-12-03T02:45:46.000Z",
-   "breakout": 3,
+   "breakout": null,
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
@@ -156,8 +156,8 @@
    "grow": null,
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
    "meta": [
-    "★ 1,824",
-    "~428 in 24h",
+    "★ 1,828",
+    "~427 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-06T10:15:16Z",
@@ -174,7 +174,7 @@
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
    "meta": [
     "★ 1,425",
-    "+18 in 24h",
+    "+17 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-07T01:16:07Z",
@@ -210,29 +210,6 @@
     }
    ],
    "since": "2026-12-09T15:01:10.587Z"
-  },
-  {
-   "key": "qwen4-35b-a3b",
-   "label": "Qwen4-35B-A3B",
-   "n": 3,
-   "sources": [
-    {
-     "src": "Hugging Face",
-     "t": "Qwen/Qwen4-35B-A3B",
-     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-    },
-    {
-     "src": "Wccftech",
-     "t": "Apple Silicon’s Low Power Mode Is Unmatched For Running Qwen4-35B-A3B; M5 Pro Draws Just 5W But Delivers 60 tok/s, Ideal For Running Local AI For Hours",
-     "url": "https://wccftech.com/apple-silicon-low-power-mode-m5-pro-draws-5w-qwen4-35b-a3b-60-toks/"
-    },
-    {
-     "src": "GitHub",
-     "t": "alesha-pro/llm.asm",
-     "url": "https://github.com/alesha-pro/llm.asm"
-    }
-   ],
-   "since": "2026-12-04T19:30:56.847Z"
   }
  ],
  "hype": [
@@ -281,28 +258,11 @@
    "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "from": "Hugging Face",
-   "use": 214555,
-   "useLabel": "215K downloads",
-   "usePct": 0.6571428571428571,
-   "talk": [
-    {
-     "src": "Wccftech",
-     "t": "Apple Silicon’s Low Power Mode Is Unmatched For Running Qwen4-35B-A3B; M5 Pro Draws Just 5W But Delivers 60 tok/s, Ideal For Running Local AI For Hours",
-     "url": "https://wccftech.com/apple-silicon-low-power-mode-m5-pro-draws-5w-qwen4-35b-a3b-60-toks/"
-    }
-   ],
-   "buzz": 1,
-   "verdict": "The hype matches real use"
-  },
-  {
    "name": "langcore-live2d-studio",
    "url": "https://github.com/Misakago/langcore-live2d-studio",
    "from": "GitHub",
-   "use": 1468,
-   "useLabel": "+1,468 stars/day",
+   "use": 1466,
+   "useLabel": "+1,466 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -416,8 +376,8 @@
  "github": [
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 1388,
-   "d24": 1468,
+   "stars": 1418,
+   "d24": 1466,
    "est": false,
    "forks": 130,
    "contrib": null,
@@ -427,8 +387,8 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 5668,
-   "d24": 1268,
+   "stars": 5676,
+   "d24": 1264,
    "est": true,
    "forks": 524,
    "contrib": 13,
@@ -438,10 +398,10 @@
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4154,
-   "d24": 917,
+   "stars": 4156,
+   "d24": 895,
    "est": false,
-   "forks": 616,
+   "forks": 617,
    "contrib": null,
    "score": 96,
    "cat": "Tools",
@@ -449,8 +409,8 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1824,
-   "d24": 428,
+   "stars": 1828,
+   "d24": 427,
    "est": true,
    "forks": 110,
    "contrib": null,
@@ -460,10 +420,10 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2053,
-   "d24": 302,
+   "stars": 2058,
+   "d24": 299,
    "est": false,
-   "forks": 251,
+   "forks": 252,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -471,8 +431,8 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1480,
-   "d24": 238,
+   "stars": 1481,
+   "d24": 237,
    "est": true,
    "forks": 140,
    "contrib": null,
@@ -482,8 +442,8 @@
   },
   {
    "repo": "xikhar/pixelcore",
-   "stars": 2376,
-   "d24": 171,
+   "stars": 2378,
+   "d24": 166,
    "est": false,
    "forks": 198,
    "contrib": null,
@@ -493,8 +453,8 @@
   },
   {
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1197,
-   "d24": 74,
+   "stars": 1199,
+   "d24": 75,
    "est": false,
    "forks": 90,
    "contrib": null,
@@ -505,7 +465,7 @@
   {
    "repo": "DimitriFourny/vibeOS",
    "stars": 989,
-   "d24": 27,
+   "d24": 26,
    "est": false,
    "forks": 121,
    "contrib": null,
@@ -516,7 +476,7 @@
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1425,
-   "d24": 18,
+   "d24": 17,
    "est": false,
    "forks": 19,
    "contrib": null,
@@ -536,7 +496,7 @@
    "grow": 16,
    "score": 91,
    "cat": "Vision",
-   "likes": 7801
+   "likes": 7819
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -548,7 +508,7 @@
    "grow": 12,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 3132
+   "likes": 3136
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -560,7 +520,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 2316
+   "likes": 2331
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -572,7 +532,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1373
+   "likes": 1380
   },
   {
    "name": "Unlimited-SVG",
@@ -583,7 +543,7 @@
    "grow": null,
    "score": 85,
    "cat": "Vision",
-   "likes": 3040
+   "likes": 3042
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -594,7 +554,7 @@
    "grow": 40,
    "score": 85,
    "cat": "Tools",
-   "likes": 732
+   "likes": 735
   }
  ],
  "free": [
@@ -886,6 +846,20 @@
  },
  "headlines": [
   {
+   "t": "Meta launches a $4.99/month Plus subscription for video editing app Edits, with 200GB of storage and higher AI usage, and a free Cloud tier with 10GB of storage",
+   "url": "https://www.techmeme.com/261210/p34#a261210p34",
+   "at": "2026-12-10T16:50:02.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Jimmy Kimmel on Trump’s failure to curb interest rates: ‘The art of the deal strikes again’",
+   "url": "https://www.theguardian.com/culture/2026/dec/10/jimmy-kimmel-trump-fed-interest-rates",
+   "at": "2026-12-10T16:45:52Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Google launches a 30-day pilot letting AI Ultra subscribers use Gemini 4 models in OpenClaw, OpenCode, and other coding agents, with a separate allowance",
    "url": "https://www.techmeme.com/261210/p30#a261210p30",
    "at": "2026-12-10T15:55:00.000Z",
@@ -977,20 +951,6 @@
    "kind": "News"
   },
   {
-   "t": "Tacit Labs, which aims to enable autonomous \"zero-person biotech\" drug development pipelines using AI agents, raised a $48M Series A led by Sequoia and a16z",
-   "url": "https://www.techmeme.com/261210/p19#a261210p19",
-   "at": "2026-12-10T12:20:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI and Anthropic each commit $100M to anchor the $240M San Francisco Housing Catalyst Fund, aiming to boost construction, as the AI boom fuels a rent surge",
-   "url": "https://www.techmeme.com/261210/p18#a261210p18",
-   "at": "2026-12-10T12:10:00.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
    "at": "2026-12-10T09:18:08.000Z",
@@ -1004,8 +964,8 @@
    "t": "GitHub Sponsors took a $1k fee on a $1k donation",
    "url": "https://news.ycombinator.com/item?id=50837118",
    "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-   "up": 1853,
-   "com": 395,
+   "up": 2036,
+   "com": 446,
    "at": "2026-12-10T12:11:35.000Z"
   },
   {
@@ -1013,35 +973,35 @@
    "t": "Qwen-SVG",
    "url": "https://news.ycombinator.com/item?id=50837516",
    "link": "https://github.com/QwenLM/Qwen-SVG",
-   "up": 311,
-   "com": 52,
+   "up": 351,
+   "com": 55,
    "at": "2026-12-10T12:50:21.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
-   "url": "https://news.ycombinator.com/item?id=50839045",
-   "link": "https://whyileftgoogle.ai/",
-   "up": 66,
-   "com": 103,
-   "at": "2026-12-10T14:57:43.000Z"
   },
   {
    "src": "Hacker News",
    "t": "After Oakland installed classroom air purifiers, kids missed less school",
    "url": "https://news.ycombinator.com/item?id=50828982",
    "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-   "up": 697,
-   "com": 332,
+   "up": 700,
+   "com": 335,
    "at": "2026-12-09T21:16:45.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+   "url": "https://news.ycombinator.com/item?id=50839045",
+   "link": "https://whyileftgoogle.ai/",
+   "up": 72,
+   "com": 115,
+   "at": "2026-12-10T14:57:43.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Run iOS 27 as an App on Android",
    "url": "https://news.ycombinator.com/item?id=50833569",
    "link": "https://github.com/tiann/iDroid",
-   "up": 424,
-   "com": 140,
+   "up": 431,
+   "com": 145,
    "at": "2026-12-10T04:39:10.000Z"
   },
   {
@@ -1049,8 +1009,8 @@
    "t": "A bill to provide for federal oversight of frontier AI [pdf]",
    "url": "https://news.ycombinator.com/item?id=50833479",
    "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "up": 396,
-   "com": 306,
+   "up": 397,
+   "com": 311,
    "at": "2026-12-10T04:24:35.000Z"
   }
  ]
