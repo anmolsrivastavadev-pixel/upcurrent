@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-11T08:01:06.661Z"
+  "updated": "2026-12-11T08:30:53.510Z"
  },
  "pulse": {
   "trending": 86,
   "accelerating": 1,
   "newModels": 14,
-  "discussions": 49,
-  "stars": 8837
+  "discussions": 48,
+  "stars": 8769
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 98,
-   "grow": 199,
+   "grow": 207,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 2,550",
-    "+4,790 in 24h",
+    "★ 2,620",
+    "+4,712 in 24h",
     "Created 16h ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -41,8 +41,8 @@
    "grow": 2,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,253",
-    "+149 in 24h",
+    "★ 4,257",
+    "+151 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,129",
-    "~1,168 in 24h",
+    "★ 2,164",
+    "~1,174 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -75,8 +75,8 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 5,976",
-    "~1,168 in 24h",
+    "★ 5,986",
+    "~1,165 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -108,8 +108,8 @@
    "grow": null,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,309",
-    "~571 in 24h",
+    "★ 2,323",
+    "~572 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -173,8 +173,8 @@
    "grow": 3,
    "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
    "meta": [
-    "★ 3,000",
-    "+271 in 24h",
+    "★ 3,006",
+    "+272 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-05T14:06:06Z",
@@ -188,8 +188,8 @@
    "name": "all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "from": "GitHub",
-   "use": 4790,
-   "useLabel": "+4,790 stars/day",
+   "use": 4712,
+   "useLabel": "+4,712 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -219,6 +219,16 @@
   }
  ],
  "receipts": [
+  {
+   "name": "microsoft/FreeHand",
+   "url": "https://github.com/microsoft/FreeHand",
+   "kind": "stars",
+   "first": "2026-12-03T13:01:11.200Z",
+   "firstV": 768,
+   "m": 10000,
+   "at": "2026-12-11T08:30:53.510Z",
+   "lead": 187.4950861111111
+  },
   {
    "name": "51bodila/all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
@@ -288,34 +298,35 @@
    "m": 10000,
    "at": "2026-12-09T21:01:03.154Z",
    "lead": 65.50358416666667
-  },
-  {
-   "name": "xuliang2024/video-watermark-remover",
-   "url": "https://github.com/xuliang2024/video-watermark-remover",
-   "kind": "stars",
-   "first": "2026-12-08T18:01:14.853Z",
-   "firstV": 892,
-   "m": 1000,
-   "at": "2026-12-09T16:01:16.550Z",
-   "lead": 22.00047138888889
   }
  ],
  "github": [
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 2550,
-   "d24": 4790,
+   "stars": 2620,
+   "d24": 4712,
    "est": false,
-   "forks": 250,
+   "forks": 257,
    "contrib": null,
    "score": 98,
    "cat": "LLMs",
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
   },
   {
+   "repo": "Misakago/langcore-live2d-studio",
+   "stars": 2164,
+   "d24": 1174,
+   "est": true,
+   "forks": 212,
+   "contrib": null,
+   "score": 95,
+   "cat": "Agents",
+   "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
+  },
+  {
    "repo": "HKUDS/Game-Anything",
-   "stars": 5976,
-   "d24": 1168,
+   "stars": 5986,
+   "d24": 1165,
    "est": true,
    "forks": 558,
    "contrib": 13,
@@ -324,22 +335,11 @@
    "desc": "Game-Anything: Play Games. Learn Anything"
   },
   {
-   "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2129,
-   "d24": 1168,
-   "est": true,
-   "forks": 206,
-   "contrib": null,
-   "score": 95,
-   "cat": "Agents",
-   "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
-  },
-  {
    "repo": "sai2fast/zword",
-   "stars": 2309,
-   "d24": 571,
+   "stars": 2323,
+   "d24": 572,
    "est": true,
-   "forks": 278,
+   "forks": 279,
    "contrib": null,
    "score": 90,
    "cat": "Agents",
@@ -348,20 +348,20 @@
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1429,
-   "d24": 334,
+   "d24": 332,
    "est": true,
    "forks": 21,
    "contrib": null,
-   "score": 83,
+   "score": 82,
    "cat": "Agents",
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
   },
   {
    "repo": "Covex-Code/covex-neuron",
-   "stars": 3000,
-   "d24": 271,
+   "stars": 3006,
+   "d24": 272,
    "est": false,
-   "forks": 1517,
+   "forks": 1521,
    "contrib": null,
    "score": 88,
    "cat": "Infrastructure",
@@ -369,8 +369,8 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1924,
-   "d24": 159,
+   "stars": 1928,
+   "d24": 160,
    "est": false,
    "forks": 118,
    "contrib": null,
@@ -380,8 +380,8 @@
   },
   {
    "repo": "NVlabs/nanolize",
-   "stars": 914,
-   "d24": 151,
+   "stars": 918,
+   "d24": 152,
    "est": false,
    "forks": 52,
    "contrib": null,
@@ -391,8 +391,8 @@
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4253,
-   "d24": 149,
+   "stars": 4257,
+   "d24": 151,
    "est": false,
    "forks": 633,
    "contrib": null,
@@ -402,8 +402,8 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1528,
-   "d24": 76,
+   "stars": 1532,
+   "d24": 79,
    "est": false,
    "forks": 149,
    "contrib": null,
@@ -423,7 +423,7 @@
    "grow": 0,
    "score": 91,
    "cat": "Vision",
-   "likes": 8160
+   "likes": 8177
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -435,7 +435,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 3277
+   "likes": 3282
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -447,7 +447,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1492
+   "likes": 1498
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -459,7 +459,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 2680
+   "likes": 2688
   },
   {
    "name": "Unlimited-SVG",
@@ -470,7 +470,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Vision",
-   "likes": 3109
+   "likes": 3110
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -481,7 +481,7 @@
    "grow": null,
    "score": 85,
    "cat": "Tools",
-   "likes": 797
+   "likes": 798
   }
  ],
  "free": [
@@ -793,6 +793,41 @@
    "kind": "News"
   },
   {
+   "t": "ChatGPT will pause accounts for 24 hours when users fixate on violence",
+   "url": "https://thenextweb.com/news/chatgpt-violence-safeguards-24-hour-account-pause-moonshot",
+   "at": "2026-12-10T20:28:14Z",
+   "src": "TNW",
+   "kind": "News"
+  },
+  {
+   "t": "Carney says AI poses existential risk",
+   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/10/carney-says-ai-poses-existential-risk-that-must-be-managed/",
+   "at": "2026-12-10T20:22:23Z",
+   "src": "Bnn Bloomberg",
+   "kind": "News"
+  },
+  {
+   "t": "Publishers try again to hold Amodei personally liable for LibGen torrenting",
+   "url": "https://thenextweb.com/news/amodei-libgen-torrenting-music-publishers-third-amended-complaint",
+   "at": "2026-12-10T20:19:54Z",
+   "src": "TNW",
+   "kind": "News"
+  },
+  {
+   "t": "Carney says AI poses existential risk that must be managed",
+   "url": "https://www.baytoday.ca/national-news/carney-says-ai-poses-existential-risk-that-must-be-managed-13118163",
+   "at": "2026-12-10T20:01:47Z",
+   "src": "BayToday",
+   "kind": "News"
+  },
+  {
+   "t": "Anthropic, OpenAI employees want family compounds with newfound wealth, often with $10-$20M budgets",
+   "url": "https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/",
+   "at": "2026-12-10T20:01:33Z",
+   "src": "Fortune",
+   "kind": "News"
+  },
+  {
    "t": "Study: AI can connect people to much-needed HIV health care",
    "url": "https://medicalxpress.com/news/2026-12-ai-people-hiv-health.html",
    "at": "2026-12-10T20:00:04Z",
@@ -807,38 +842,10 @@
    "kind": "News"
   },
   {
-   "t": "PM Modi touches down in Prague, defence & tech ties high on agenda",
-   "url": "https://www.tribuneindia.com/news/india/pm-modi-touches-down-in-prague-defence-tech-ties-high-on-agenda/",
-   "at": "2026-12-10T19:58:08Z",
-   "src": "The Tribune",
-   "kind": "News"
-  },
-  {
    "t": "Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation, bringing its total funding to $132M+",
    "url": "https://www.techmeme.com/261210/p44#a261210p44",
    "at": "2026-12-10T19:45:02.000Z",
    "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
-   "url": "https://roanoke.com/news/nation-world/business/article_aabe3ac2-b7a9-570e-b05e-9d2d2b81e4f6.html",
-   "at": "2026-12-10T19:30:00Z",
-   "src": "Roanoke Times",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI Hires Investor Relations Staff Ahead of IPO",
-   "url": "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12",
-   "at": "2026-12-10T19:23:11Z",
-   "src": "Business Insider",
-   "kind": "News"
-  },
-  {
-   "t": "Google rolls out Gemini Minis as Google Workspace AI assistants",
-   "url": "https://www.newsbytesapp.com/news/science/google-rolls-out-gemini-minis-as-google-workspace-ai-assistants/tldr",
-   "at": "2026-12-10T19:21:43Z",
-   "src": "NewsBytes",
    "kind": "News"
   },
   {
@@ -854,13 +861,6 @@
    "at": "2026-12-10T17:32:13Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "Accurate, robust transcription for real-world audio",
-   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "at": "2026-12-10T17:06:40.000Z",
-   "src": "Google DeepMind",
-   "kind": "Lab blog"
   }
  ],
  "discussions": [
@@ -869,8 +869,8 @@
    "t": "GitHub Sponsors took a $1k fee on a $1k donation",
    "url": "https://news.ycombinator.com/item?id=50837118",
    "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-   "up": 2999,
-   "com": 830,
+   "up": 3004,
+   "com": 831,
    "at": "2026-12-10T12:11:35.000Z"
   },
   {
@@ -878,8 +878,8 @@
    "t": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
    "url": "https://news.ycombinator.com/item?id=50847856",
    "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "up": 489,
-   "com": 247,
+   "up": 515,
+   "com": 260,
    "at": "2026-12-11T02:39:54.000Z"
   },
   {
@@ -887,8 +887,8 @@
    "t": "Is your son an open source AI hacker?",
    "url": "https://news.ycombinator.com/item?id=50848787",
    "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "up": 269,
-   "com": 46,
+   "up": 308,
+   "com": 57,
    "at": "2026-12-11T05:00:21.000Z"
   },
   {
@@ -896,8 +896,8 @@
    "t": "GitLab pushes a prompt injection to every instance",
    "url": "https://news.ycombinator.com/item?id=50843712",
    "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-   "up": 585,
-   "com": 315,
+   "up": 592,
+   "com": 322,
    "at": "2026-12-10T20:13:06.000Z"
   },
   {
@@ -905,7 +905,7 @@
    "t": "Qwen-SVG",
    "url": "https://news.ycombinator.com/item?id=50837516",
    "link": "https://github.com/QwenLM/Qwen-SVG",
-   "up": 714,
+   "up": 715,
    "com": 102,
    "at": "2026-12-10T12:50:21.000Z"
   },
@@ -914,8 +914,8 @@
    "t": "Gemini Transcribe 1",
    "url": "https://news.ycombinator.com/item?id=50841026",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "up": 497,
-   "com": 263,
+   "up": 503,
+   "com": 266,
    "at": "2026-12-10T17:17:34.000Z"
   }
  ]
