@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-11T13:30:58.820Z"
+  "updated": "2026-12-11T14:01:13.386Z"
  },
  "pulse": {
-  "trending": 86,
+  "trending": 87,
   "accelerating": 5,
   "newModels": 11,
-  "discussions": 40,
-  "stars": 9055
+  "discussions": 43,
+  "stars": 9154
  },
  "rising": [
   {
@@ -21,46 +21,29 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 98,
-   "grow": 306,
+   "grow": 316,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 3,459",
-    "+4,467 in 24h",
-    "Created 21h ago"
+    "★ 3,552",
+    "+4,466 in 24h",
+    "Created 22h ago"
    ],
    "at": "2026-12-10T16:25:28Z",
    "breakout": null,
    "url": "https://github.com/51bodila/all-uncensored-ai"
   },
   {
-   "name": "langcore-live2d-studio",
-   "owner": "Misakago",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 95,
-   "grow": 25,
-   "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-   "meta": [
-    "★ 2,389",
-    "+1,280 in 24h",
-    "Created 2 days ago"
-   ],
-   "at": "2026-12-09T12:17:22Z",
-   "breakout": null,
-   "url": "https://github.com/Misakago/langcore-live2d-studio"
-  },
-  {
    "name": "awesome-free-ai-apis",
    "owner": "RitOnchain",
    "src": "gh",
    "cat": "LLMs",
-   "score": 95,
+   "score": 96,
    "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 1,069",
-    "~1,158 in 24h",
-    "Created 22h ago"
+    "★ 1,163",
+    "~1,232 in 24h",
+    "Created 23h ago"
    ],
    "at": "2026-12-10T15:21:20Z",
    "breakout": null,
@@ -75,13 +58,30 @@
    "grow": 3,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,294",
-    "+158 in 24h",
+    "★ 4,298",
+    "+159 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
    "breakout": null,
    "url": "https://github.com/RitOnchain/awesome-claude-trading"
+  },
+  {
+   "name": "langcore-live2d-studio",
+   "owner": "Misakago",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 94,
+   "grow": 27,
+   "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+   "meta": [
+    "★ 2,416",
+    "+1,280 in 24h",
+    "Created 2 days ago"
+   ],
+   "at": "2026-12-09T12:17:22Z",
+   "breakout": null,
+   "url": "https://github.com/Misakago/langcore-live2d-studio"
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -108,8 +108,8 @@
    "grow": 2,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 6,092",
-    "+520 in 24h",
+    "★ 6,104",
+    "+524 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -125,8 +125,8 @@
    "grow": 10,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,423",
-    "+485 in 24h",
+    "★ 2,432",
+    "+482 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -188,8 +188,8 @@
    "name": "all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "from": "GitHub",
-   "use": 4467,
-   "useLabel": "+4,467 stars/day",
+   "use": 4466,
+   "useLabel": "+4,466 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -212,13 +212,33 @@
    "from": "Hugging Face",
    "use": 7178563,
    "useLabel": "7.2M downloads",
-   "usePct": 0.9714285714285714,
+   "usePct": 0.9722222222222222,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
   }
  ],
  "receipts": [
+  {
+   "name": "clipy-recorder/clipy",
+   "url": "https://github.com/clipy-recorder/clipy",
+   "kind": "stars",
+   "first": "2026-11-29T17:30:52.413Z",
+   "firstV": 963,
+   "m": 2500,
+   "at": "2026-12-11T14:01:13.386Z",
+   "lead": 284.50582583333335
+  },
+  {
+   "name": "dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+   "url": "https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+   "kind": "downloads",
+   "first": "2026-12-06T21:30:52.147Z",
+   "firstV": 167622,
+   "m": 1000000,
+   "at": "2026-12-11T14:01:13.386Z",
+   "lead": 112.50589972222222
+  },
   {
    "name": "xikhar/pixelcore",
    "url": "https://github.com/xikhar/pixelcore",
@@ -278,35 +298,15 @@
    "m": 10000,
    "at": "2026-12-11T12:01:05.712Z",
    "lead": 11.999471111111111
-  },
-  {
-   "name": "microsoft/FreeHand",
-   "url": "https://github.com/microsoft/FreeHand",
-   "kind": "stars",
-   "first": "2026-12-03T13:01:11.200Z",
-   "firstV": 768,
-   "m": 10000,
-   "at": "2026-12-11T08:30:53.510Z",
-   "lead": 187.4950861111111
-  },
-  {
-   "name": "51bodila/all-uncensored-ai",
-   "url": "https://github.com/51bodila/all-uncensored-ai",
-   "kind": "stars",
-   "first": "2026-12-10T23:30:54.785Z",
-   "firstV": 853,
-   "m": 2500,
-   "at": "2026-12-11T08:01:06.661Z",
-   "lead": 8.503298888888889
   }
  ],
  "github": [
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 3459,
-   "d24": 4467,
+   "stars": 3552,
+   "d24": 4466,
    "est": false,
-   "forks": 347,
+   "forks": 353,
    "contrib": null,
    "score": 98,
    "cat": "LLMs",
@@ -314,65 +314,65 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2389,
+   "stars": 2416,
    "d24": 1280,
    "est": false,
-   "forks": 249,
+   "forks": 251,
    "contrib": null,
-   "score": 95,
+   "score": 94,
    "cat": "Agents",
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
   },
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 1069,
-   "d24": 1158,
+   "stars": 1163,
+   "d24": 1232,
    "est": true,
-   "forks": 133,
+   "forks": 145,
    "contrib": null,
-   "score": 95,
+   "score": 96,
    "cat": "LLMs",
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 6092,
-   "d24": 520,
+   "stars": 6104,
+   "d24": 524,
    "est": false,
-   "forks": 565,
+   "forks": 566,
    "contrib": 13,
    "score": 90,
    "cat": "Agents",
    "desc": "Game-Anything: Play Games. Learn Anything"
   },
   {
-   "repo": "sai2fast/zword",
-   "stars": 2423,
-   "d24": 485,
-   "est": false,
-   "forks": 287,
-   "contrib": null,
-   "score": 89,
-   "cat": "Agents",
-   "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
-  },
-  {
    "repo": "Covex-Code/covex-neuron",
-   "stars": 3163,
-   "d24": 465,
+   "stars": 3185,
+   "d24": 487,
    "est": false,
-   "forks": 1600,
+   "forks": 1611,
    "contrib": null,
    "score": 87,
    "cat": "Infrastructure",
    "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM."
   },
   {
+   "repo": "sai2fast/zword",
+   "stars": 2432,
+   "d24": 482,
+   "est": false,
+   "forks": 289,
+   "contrib": null,
+   "score": 89,
+   "cat": "Agents",
+   "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+  },
+  {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1950,
-   "d24": 380,
+   "stars": 1955,
+   "d24": 379,
    "est": true,
-   "forks": 120,
+   "forks": 121,
    "contrib": null,
    "score": 84,
    "cat": "Agents",
@@ -380,8 +380,8 @@
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4294,
-   "d24": 158,
+   "stars": 4298,
+   "d24": 159,
    "est": false,
    "forks": 640,
    "contrib": null,
@@ -391,7 +391,7 @@
   },
   {
    "repo": "NVlabs/nanolize",
-   "stars": 937,
+   "stars": 940,
    "d24": 134,
    "est": false,
    "forks": 55,
@@ -402,8 +402,8 @@
   },
   {
    "repo": "liebridunin1973/meshmuse",
-   "stars": 1432,
-   "d24": 8,
+   "stars": 1433,
+   "d24": 11,
    "est": false,
    "forks": 21,
    "contrib": null,
@@ -423,7 +423,7 @@
    "grow": 14,
    "score": 91,
    "cat": "Vision",
-   "likes": 8281
+   "likes": 8294
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -435,7 +435,7 @@
    "grow": 9,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 3327
+   "likes": 3333
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -447,7 +447,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 2822
+   "likes": 2836
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -459,7 +459,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 1585
+   "likes": 1601
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -482,7 +482,7 @@
    "grow": null,
    "score": 85,
    "cat": "Vision",
-   "likes": 3119
+   "likes": 3120
   }
  ],
  "free": [
@@ -780,17 +780,52 @@
    "kind": "News"
   },
   {
-   "t": "This Tiny AI Beat a 72B Model (Yann LeCun Was Right!)  #ai #llm #jepa",
-   "url": "https://www.youtube.com/watch?v=jPu65suIpQk",
-   "at": "2026-12-11T02:00:07Z",
-   "src": "Better Stack",
-   "kind": "Video"
+   "t": "Banks warn customers against sharing banking credentials with AI apps",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/11/banks-warn-customers-against-sharing-banking-credentials-with-ai-apps",
+   "at": "2026-12-11T02:00:00Z",
+   "src": "The Star",
+   "kind": "News"
+  },
+  {
+   "t": "Shares track Wall Street plunge, Aussie loses key level",
+   "url": "https://www.perthnow.com.au/news/business/shares-track-wall-street-plunge-aussie-loses-key-level-c-23285155",
+   "at": "2026-12-11T01:59:51Z",
+   "src": "PerthNow",
+   "kind": "News"
+  },
+  {
+   "t": "South Korea passes 10-year college exam ban for AI cheating",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/11/south-korea-passes-10-year-college-exam-ban-for-ai-cheating",
+   "at": "2026-12-11T01:57:00Z",
+   "src": "The Star",
+   "kind": "News"
+  },
+  {
+   "t": "Swiss National Bank keeps interest rates at zero despite rising inflation",
+   "url": "https://lenews.ch/2026/12/11/swiss-national-bank-keeps-interest-rates-at-zero-despite-rising-inflation/",
+   "at": "2026-12-11T01:53:40Z",
+   "src": "Le News",
+   "kind": "News"
+  },
+  {
+   "t": "PM to meet with AI tech giants on sidelines of G20",
+   "url": "https://www.perthnow.com.au/news/politics/pm-to-meet-with-ai-tech-giants-on-sidelines-of-g20-c-23285097",
+   "at": "2026-12-11T01:51:43Z",
+   "src": "PerthNow",
+   "kind": "News"
   },
   {
    "t": "Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was \"alarmed about the reckless pace of AI development\" at the company",
    "url": "https://www.techmeme.com/261210/p54#a261210p54",
    "at": "2026-12-11T01:45:01.000Z",
    "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "AI-powered shopping could change how businesses win and keep customers",
+   "url": "https://phys.org/news/2026-12-ai-powered-businesses-customers.html",
+   "at": "2026-12-11T01:40:01Z",
+   "src": "Phys.org",
    "kind": "News"
   },
   {
@@ -815,53 +850,18 @@
    "kind": "News"
   },
   {
-   "t": "Huang vows to tighten control of Nvidia chips to fight smuggling",
-   "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/nvidia-chip-curbs-smuggling/",
-   "at": "2026-12-11T00:58:04Z",
-   "src": "The Japan Times ",
-   "kind": "News"
+   "t": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "at": "2026-12-11T00:00:00.000Z",
+   "src": "Hugging Face",
+   "kind": "Lab blog"
   },
   {
-   "t": "AI scribes are coming to your hospital bedside, raising questions about privacy, accuracy and consent",
-   "url": "https://medicalxpress.com/news/2026-12-ai-scribes-hospital-bedside-privacy.html",
-   "at": "2026-12-11T00:50:01Z",
-   "src": "Medical Xpress",
-   "kind": "News"
-  },
-  {
-   "t": "Inside OpenAI CEO Sam Altman's terrible year",
-   "url": "https://nypost.com/2026/12/10/tech/sam-altmans-terrible-year-beaten-by-ai-rival-struggling-with-funding-and-a-hit-piece-movie/",
-   "at": "2026-12-11T00:47:39Z",
-   "src": "New York Post",
-   "kind": "News"
-  },
-  {
-   "t": "From 1 billion AI images to biryani recipes: What Indians really did on ChatGPT in 2026",
-   "url": "https://www.businesstoday.in/technology/news/story/from-1-billion-ai-images-to-biryani-recipes-what-indians-really-did-on-chatgpt-in-2026-572402-2026-12-10",
-   "at": "2026-12-11T00:45:03Z",
-   "src": "Business Today",
-   "kind": "News"
-  },
-  {
-   "t": "Wall street tumbles 3% amid AI fears and interest hike; Trump blames Fed's 'insane' policy rates",
-   "url": "https://timesofindia.indiatimes.com/business/international-business/wall-street-tumbles-3-amid-ai-fears-and-interest-hike-trump-blames-feds-insane-policy-rates/articleshow/136639432.cms",
-   "at": "2026-12-11T00:43:00Z",
-   "src": "Times of India",
-   "kind": "News"
-  },
-  {
-   "t": "Global Market Today: Asian stocks slide as AI jitters sink tech firms",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-slide-as-ai-jitters-sink-tech-firms/articleshow/136639469.cms",
-   "at": "2026-12-11T00:41:05Z",
-   "src": "The Economic Times",
-   "kind": "News"
-  },
-  {
-   "t": "Will Mass. courts use AI to administer justice? Sounds like ‘science fiction’ to Chief Justice",
-   "url": "https://www.masslive.com/westernmass/2026/12/will-mass-courts-use-ai-to-administer-justice-sounds-like-science-fiction-to-chief-justice.html",
-   "at": "2026-12-11T00:04:11Z",
-   "src": "MassLive",
-   "kind": "News"
+   "t": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "at": "2026-12-11T00:00:00.000Z",
+   "src": "Hugging Face",
+   "kind": "Lab blog"
   }
  ],
  "discussions": [
@@ -870,17 +870,26 @@
    "t": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
    "url": "https://news.ycombinator.com/item?id=50852005",
    "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "up": 192,
-   "com": 66,
+   "up": 388,
+   "com": 176,
    "at": "2026-12-11T12:28:05.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Whoops We All Relied on Microsoft and Got Burned Again",
+   "url": "https://news.ycombinator.com/item?id=50851912",
+   "link": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+   "up": 144,
+   "com": 49,
+   "at": "2026-12-11T12:16:48.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Is your son an open source AI hacker?",
    "url": "https://news.ycombinator.com/item?id=50848787",
    "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "up": 662,
-   "com": 129,
+   "up": 686,
+   "com": 131,
    "at": "2026-12-11T05:00:21.000Z"
   },
   {
@@ -888,26 +897,17 @@
    "t": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
    "url": "https://news.ycombinator.com/item?id=50847856",
    "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "up": 734,
-   "com": 381,
+   "up": 754,
+   "com": 396,
    "at": "2026-12-11T02:39:54.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Whoops We All Relied on Microsoft and Got Burned Again",
-   "url": "https://news.ycombinator.com/item?id=50851912",
-   "link": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-   "up": 76,
-   "com": 17,
-   "at": "2026-12-11T12:16:48.000Z"
   },
   {
    "src": "Hacker News",
    "t": "GitLab pushes a prompt injection to every instance",
    "url": "https://news.ycombinator.com/item?id=50843712",
    "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-   "up": 692,
-   "com": 377,
+   "up": 695,
+   "com": 379,
    "at": "2026-12-10T20:13:06.000Z"
   },
   {
@@ -915,8 +915,8 @@
    "t": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
    "url": "https://news.ycombinator.com/item?id=50847550",
    "link": "https://twitter.com/echinaceous/status/2130878499208724658",
-   "up": 314,
-   "com": 185,
+   "up": 323,
+   "com": 188,
    "at": "2026-12-11T01:58:35.000Z"
   }
  ]
