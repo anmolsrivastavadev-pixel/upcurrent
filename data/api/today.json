@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-11T14:31:11.375Z"
+  "updated": "2026-12-11T15:01:08.343Z"
  },
  "pulse": {
-  "trending": 87,
+  "trending": 88,
   "accelerating": 5,
-  "newModels": 10,
-  "discussions": 41,
-  "stars": 10409
+  "newModels": 11,
+  "discussions": 40,
+  "stars": 10483
  },
  "rising": [
   {
@@ -21,12 +21,12 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 98,
-   "grow": 328,
+   "grow": 339,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 3,648",
-    "+4,471 in 24h",
-    "Created 22h ago"
+    "★ 3,747",
+    "+4,480 in 24h",
+    "Created 23h ago"
    ],
    "at": "2026-12-10T16:25:28Z",
    "breakout": null,
@@ -41,9 +41,9 @@
    "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 1,247",
-    "~1,292 in 24h",
-    "Created 23h ago"
+    "★ 1,350",
+    "~1,369 in 24h",
+    "Created 24h ago"
    ],
    "at": "2026-12-10T15:21:20Z",
    "breakout": null,
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,300",
-    "~1,364 in 24h",
+    "★ 4,307",
+    "~1,358 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -72,32 +72,16 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 28,
+   "grow": 29,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,434",
-    "+1,259 in 24h",
+    "★ 2,455",
+    "+1,248 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
    "breakout": null,
    "url": "https://github.com/Misakago/langcore-live2d-studio"
-  },
-  {
-   "name": "Qwen4-35B-A3B",
-   "owner": "Qwen",
-   "src": "hf",
-   "cat": "Vision",
-   "score": 91,
-   "grow": 14,
-   "desc": "Vision on Hugging Face · open source · ♥ 8.3K",
-   "meta": [
-    "245K downloads",
-    "Released 8 days ago"
-   ],
-   "at": "2026-12-03T02:45:46.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
    "name": "Game-Anything",
@@ -108,8 +92,8 @@
    "grow": 3,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 6,118",
-    "+535 in 24h",
+    "★ 6,128",
+    "+531 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -117,15 +101,31 @@
    "url": "https://github.com/HKUDS/Game-Anything"
   },
   {
+   "name": "Qwen4-35B-A3B",
+   "owner": "Qwen",
+   "src": "hf",
+   "cat": "Vision",
+   "score": 90,
+   "grow": 14,
+   "desc": "Vision on Hugging Face · open source · ♥ 8.3K",
+   "meta": [
+    "245K downloads",
+    "Released 9 days ago"
+   ],
+   "at": "2026-12-03T02:45:46.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
    "name": "zword",
    "owner": "sai2fast",
    "src": "gh",
    "cat": "Agents",
    "score": 89,
-   "grow": 10,
+   "grow": 11,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,437",
+    "★ 2,447",
     "+472 in 24h",
     "Created 4 days ago"
    ],
@@ -188,8 +188,8 @@
    "name": "all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "from": "GitHub",
-   "use": 4471,
-   "useLabel": "+4,471 stars/day",
+   "use": 4480,
+   "useLabel": "+4,480 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -212,7 +212,7 @@
    "from": "Hugging Face",
    "use": 7178563,
    "useLabel": "7.2M downloads",
-   "usePct": 0.9722222222222222,
+   "usePct": 0.972972972972973,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -303,19 +303,30 @@
  "github": [
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 3648,
-   "d24": 4471,
+   "stars": 3747,
+   "d24": 4480,
    "est": false,
-   "forks": 361,
+   "forks": 369,
    "contrib": null,
    "score": 98,
    "cat": "LLMs",
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
   },
   {
+   "repo": "RitOnchain/awesome-free-ai-apis",
+   "stars": 1350,
+   "d24": 1369,
+   "est": true,
+   "forks": 170,
+   "contrib": null,
+   "score": 96,
+   "cat": "LLMs",
+   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
+  },
+  {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4300,
-   "d24": 1364,
+   "stars": 4307,
+   "d24": 1358,
    "est": true,
    "forks": 640,
    "contrib": null,
@@ -324,22 +335,11 @@
    "desc": "Curated list of awesome Claude trading resources."
   },
   {
-   "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 1247,
-   "d24": 1292,
-   "est": true,
-   "forks": 156,
-   "contrib": null,
-   "score": 96,
-   "cat": "LLMs",
-   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
-  },
-  {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2434,
-   "d24": 1259,
+   "stars": 2455,
+   "d24": 1248,
    "est": false,
-   "forks": 254,
+   "forks": 259,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -347,10 +347,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 6118,
-   "d24": 535,
+   "stars": 6128,
+   "d24": 531,
    "est": false,
-   "forks": 568,
+   "forks": 570,
    "contrib": 13,
    "score": 90,
    "cat": "Agents",
@@ -358,10 +358,10 @@
   },
   {
    "repo": "Covex-Code/covex-neuron",
-   "stars": 3201,
-   "d24": 498,
+   "stars": 3219,
+   "d24": 511,
    "est": false,
-   "forks": 1622,
+   "forks": 1635,
    "contrib": null,
    "score": 87,
    "cat": "Infrastructure",
@@ -369,7 +369,7 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2437,
+   "stars": 2447,
    "d24": 472,
    "est": false,
    "forks": 290,
@@ -380,10 +380,10 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1957,
-   "d24": 378,
+   "stars": 1959,
+   "d24": 377,
    "est": true,
-   "forks": 121,
+   "forks": 122,
    "contrib": null,
    "score": 84,
    "cat": "Agents",
@@ -392,7 +392,7 @@
   {
    "repo": "NVlabs/nanolize",
    "stars": 940,
-   "d24": 130,
+   "d24": 127,
    "est": false,
    "forks": 55,
    "contrib": null,
@@ -421,9 +421,9 @@
    "at": "2026-12-03T02:45:46.000Z",
    "dl": 244580,
    "grow": 14,
-   "score": 91,
+   "score": 90,
    "cat": "Vision",
-   "likes": 8309
+   "likes": 8326
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -435,7 +435,7 @@
    "grow": 9,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 3335
+   "likes": 3341
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -447,7 +447,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 2851
+   "likes": 2860
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -459,7 +459,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 1606
+   "likes": 1610
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -471,7 +471,7 @@
    "grow": null,
    "score": 87,
    "cat": "Agents",
-   "likes": 683
+   "likes": 687
   },
   {
    "name": "Unlimited-SVG",
@@ -482,7 +482,7 @@
    "grow": null,
    "score": 85,
    "cat": "Vision",
-   "likes": 3121
+   "likes": 3124
   }
  ],
  "free": [
@@ -752,6 +752,13 @@
  },
  "headlines": [
   {
+   "t": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "at": "2026-12-11T14:59:34.000Z",
+   "src": "Google DeepMind",
+   "kind": "Lab blog"
+  },
+  {
    "t": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber attacks",
    "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
    "at": "2026-12-11T14:00:10Z",
@@ -787,11 +794,46 @@
    "kind": "News"
   },
   {
-   "t": "This Tiny AI Beat a 72B Model (Yann LeCun Was Right!)  #ai #llm #jepa",
-   "url": "https://www.youtube.com/watch?v=jPu65suIpQk",
-   "at": "2026-12-11T02:00:07Z",
-   "src": "Better Stack",
-   "kind": "Video"
+   "t": "Australia says cyber threats 'accelerated' by AI after major hacks",
+   "url": "https://www.bangkokpost.com/world/3370536/australia-says-cyber-threats-accelerated-by-ai-after-major-hacks",
+   "at": "2026-12-11T02:45:00Z",
+   "src": "Bangkok Post",
+   "kind": "News"
+  },
+  {
+   "t": "Dario Amodei says Jensen Huang, Zuckerberg don't grasp that AI is \"more complex and unpredictable technology\"",
+   "url": "https://www.tribuneindia.com/news/business/dario-amodei-says-jensen-huang-zuckerberg-dont-grasp-that-ai-is-more-complex-and-unpredictable-technology/",
+   "at": "2026-12-11T02:42:39Z",
+   "src": "The Tribune",
+   "kind": "News"
+  },
+  {
+   "t": "At least 17 state unemployment systems hit by AI cyberattacks including Maryland",
+   "url": "https://wtop.com/maryland/2026/12/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks-including-maryland/",
+   "at": "2026-12-11T02:40:57Z",
+   "src": "WTOP",
+   "kind": "News"
+  },
+  {
+   "t": "Anthony Albanese sounds alarm amid AI-powered cyber attacks",
+   "url": "https://www.perthnow.com.au/news/technology/anthony-albanese-sounds-alarm-amid-ai-powered-cyber-attacks-c-23285530",
+   "at": "2026-12-11T02:33:09Z",
+   "src": "PerthNow",
+   "kind": "News"
+  },
+  {
+   "t": "Weeks after OpenAI's bugging scandal, Anthropic CEO Dario Amodei breaks silence on spies in AI companies",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/weeks-after-openais-bugging-scandal-anthropic-ceo-dario-amodei-breaks-silence-on-spies-in-ai-companies/articleshow/136640849.cms",
+   "at": "2026-12-11T02:33:00Z",
+   "src": "Times of India",
+   "kind": "News"
+  },
+  {
+   "t": "Is Greg Brockman Ready To Succeed Sam Altman",
+   "url": "https://www.ndtv.com/business-news/openai-ipo-clock-ticking-is-greg-brockman-ready-to-succeed-sam-altman-12447949",
+   "at": "2026-12-11T02:02:20Z",
+   "src": "NDTV.com",
+   "kind": "News"
   },
   {
    "t": "Banks warn customers against sharing banking credentials with AI apps",
@@ -820,48 +862,6 @@
    "at": "2026-12-11T01:53:40Z",
    "src": "Le News",
    "kind": "News"
-  },
-  {
-   "t": "PM to meet with AI tech giants on sidelines of G20",
-   "url": "https://www.perthnow.com.au/news/politics/pm-to-meet-with-ai-tech-giants-on-sidelines-of-g20-c-23285097",
-   "at": "2026-12-11T01:51:43Z",
-   "src": "PerthNow",
-   "kind": "News"
-  },
-  {
-   "t": "Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was \"alarmed about the reckless pace of AI development\" at the company",
-   "url": "https://www.techmeme.com/261210/p54#a261210p54",
-   "at": "2026-12-11T01:45:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "AI-powered shopping could change how businesses win and keep customers",
-   "url": "https://phys.org/news/2026-12-ai-powered-businesses-customers.html",
-   "at": "2026-12-11T01:40:01Z",
-   "src": "Phys.org",
-   "kind": "News"
-  },
-  {
-   "t": "19-year-old American teenager dies of drug overdose after allegedly following ChatGPT's advice on mixing medicines and alcohol; parents sue OpenAI over AI's role in son's death",
-   "url": "https://timesofindia.indiatimes.com/world/us/19-year-old-american-teenager-dies-of-drug-overdose-after-allegedly-following-chatgpts-advice-on-mixing-medicines-and-alcohol-parents-sue-openai-over-ais-role-in-sons-death/articleshow/136616945.cms",
-   "at": "2026-12-11T01:29:00Z",
-   "src": "Times of India",
-   "kind": "News"
-  },
-  {
-   "t": "off intensifies, inflation concerns persist",
-   "url": "https://www.breitbart.com/news/dow-plunges-as-ai-sell-off-intensifies-inflation-concerns-persist/",
-   "at": "2026-12-11T01:16:01Z",
-   "src": "Breitbart News Network",
-   "kind": "News"
-  },
-  {
-   "t": "Quote of the Day by Sam Altman: 'I think it matters whether someone has a good heart'",
-   "url": "https://www.businesstoday.in/latest/world/story/quote-of-the-day-by-sam-altman-i-think-it-matters-whether-someone-has-a-good-heart-572486-2026-12-10",
-   "at": "2026-12-11T01:10:03Z",
-   "src": "Business Today",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -870,8 +870,8 @@
    "t": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
    "url": "https://news.ycombinator.com/item?id=50852005",
    "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "up": 629,
-   "com": 245,
+   "up": 857,
+   "com": 356,
    "at": "2026-12-11T12:28:05.000Z"
   },
   {
@@ -879,8 +879,8 @@
    "t": "Whoops We All Relied on Microsoft and Got Burned Again",
    "url": "https://news.ycombinator.com/item?id=50851912",
    "link": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-   "up": 202,
-   "com": 72,
+   "up": 235,
+   "com": 89,
    "at": "2026-12-11T12:16:48.000Z"
   },
   {
@@ -888,8 +888,8 @@
    "t": "Is your son an open source AI hacker?",
    "url": "https://news.ycombinator.com/item?id=50848787",
    "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "up": 719,
-   "com": 136,
+   "up": 754,
+   "com": 138,
    "at": "2026-12-11T05:00:21.000Z"
   },
   {
@@ -897,8 +897,8 @@
    "t": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
    "url": "https://news.ycombinator.com/item?id=50847856",
    "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "up": 776,
-   "com": 405,
+   "up": 801,
+   "com": 411,
    "at": "2026-12-11T02:39:54.000Z"
   },
   {
@@ -906,18 +906,18 @@
    "t": "GitLab pushes a prompt injection to every instance",
    "url": "https://news.ycombinator.com/item?id=50843712",
    "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-   "up": 702,
-   "com": 383,
+   "up": 709,
+   "com": 384,
    "at": "2026-12-10T20:13:06.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-   "url": "https://news.ycombinator.com/item?id=50847550",
-   "link": "https://twitter.com/echinaceous/status/2130878499208724658",
-   "up": 347,
-   "com": 200,
-   "at": "2026-12-11T01:58:35.000Z"
+   "t": "OpenFace – a permanent archive for open-source AI models",
+   "url": "https://news.ycombinator.com/item?id=50850418",
+   "link": "https://openface.co/",
+   "up": 189,
+   "com": 48,
+   "at": "2026-12-11T08:57:01.000Z"
   }
  ]
 }
