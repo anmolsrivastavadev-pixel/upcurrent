@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-11T12:01:05.712Z"
+  "updated": "2026-12-11T12:30:55.978Z"
  },
  "pulse": {
-  "trending": 85,
+  "trending": 86,
   "accelerating": 3,
   "newModels": 11,
-  "discussions": 41,
-  "stars": 8374
+  "discussions": 40,
+  "stars": 9614
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 98,
-   "grow": 273,
+   "grow": 283,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 3,184",
-    "+4,474 in 24h",
+    "★ 3,268",
+    "+4,458 in 24h",
     "Created 20h ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": 22,
+   "grow": 23,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,336",
-    "+1,366 in 24h",
+    "★ 2,354",
+    "+1,335 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -58,13 +58,30 @@
    "grow": 3,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,284",
-    "+158 in 24h",
+    "★ 4,288",
+    "+159 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
    "breakout": null,
    "url": "https://github.com/RitOnchain/awesome-claude-trading"
+  },
+  {
+   "name": "awesome-free-ai-apis",
+   "owner": "RitOnchain",
+   "src": "gh",
+   "cat": "LLMs",
+   "score": 94,
+   "grow": null,
+   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+   "meta": [
+    "★ 941",
+    "~1,067 in 24h",
+    "Created 21h ago"
+   ],
+   "at": "2026-12-10T15:21:20Z",
+   "breakout": null,
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
   },
   {
    "name": "Game-Anything",
@@ -75,8 +92,8 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 6,064",
-    "~1,148 in 24h",
+    "★ 6,074",
+    "~1,145 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -90,7 +107,7 @@
    "cat": "Vision",
    "score": 91,
    "grow": 14,
-   "desc": "Vision on Hugging Face · open source · ♥ 8.2K",
+   "desc": "Vision on Hugging Face · open source · ♥ 8.3K",
    "meta": [
     "245K downloads",
     "Released 8 days ago"
@@ -104,12 +121,12 @@
    "owner": "sai2fast",
    "src": "gh",
    "cat": "Agents",
-   "score": 90,
-   "grow": 8,
+   "score": 89,
+   "grow": 9,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,393",
-    "+485 in 24h",
+    "★ 2,399",
+    "+475 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -138,7 +155,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 89,
-   "grow": 17,
+   "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 2.8K",
    "meta": [
     "7.2M downloads",
@@ -163,23 +180,6 @@
    "at": "2026-12-05T18:27:15.000Z",
    "breakout": null,
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-  },
-  {
-   "name": "covex-neuron",
-   "owner": "Covex-Code",
-   "src": "gh",
-   "cat": "Infrastructure",
-   "score": 88,
-   "grow": 7,
-   "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-   "meta": [
-    "★ 3,124",
-    "+443 in 24h",
-    "Created 6 days ago"
-   ],
-   "at": "2026-12-05T14:06:06Z",
-   "breakout": null,
-   "url": "https://github.com/Covex-Code/covex-neuron"
   }
  ],
  "breakouts": [],
@@ -188,8 +188,8 @@
    "name": "all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "from": "GitHub",
-   "use": 4474,
-   "useLabel": "+4,474 stars/day",
+   "use": 4458,
+   "useLabel": "+4,458 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -303,10 +303,10 @@
  "github": [
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 3184,
-   "d24": 4474,
+   "stars": 3268,
+   "d24": 4458,
    "est": false,
-   "forks": 317,
+   "forks": 325,
    "contrib": null,
    "score": 98,
    "cat": "LLMs",
@@ -314,10 +314,10 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2336,
-   "d24": 1366,
+   "stars": 2354,
+   "d24": 1335,
    "est": false,
-   "forks": 239,
+   "forks": 242,
    "contrib": null,
    "score": 95,
    "cat": "Agents",
@@ -325,41 +325,63 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 6064,
-   "d24": 1148,
+   "stars": 6074,
+   "d24": 1145,
    "est": true,
-   "forks": 563,
+   "forks": 564,
    "contrib": 13,
    "score": 91,
    "cat": "Agents",
    "desc": "Game-Anything: Play Games. Learn Anything"
   },
   {
+   "repo": "RitOnchain/awesome-free-ai-apis",
+   "stars": 941,
+   "d24": 1067,
+   "est": true,
+   "forks": 123,
+   "contrib": null,
+   "score": 94,
+   "cat": "LLMs",
+   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
+  },
+  {
    "repo": "sai2fast/zword",
-   "stars": 2393,
-   "d24": 485,
+   "stars": 2399,
+   "d24": 475,
    "est": false,
    "forks": 286,
    "contrib": null,
-   "score": 90,
+   "score": 89,
    "cat": "Agents",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
   },
   {
    "repo": "Covex-Code/covex-neuron",
-   "stars": 3124,
-   "d24": 443,
+   "stars": 3134,
+   "d24": 445,
    "est": false,
-   "forks": 1574,
+   "forks": 1582,
    "contrib": null,
-   "score": 88,
+   "score": 87,
    "cat": "Infrastructure",
    "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM."
   },
   {
+   "repo": "QwinkleTee/fastsh",
+   "stars": 1948,
+   "d24": 382,
+   "est": true,
+   "forks": 120,
+   "contrib": null,
+   "score": 84,
+   "cat": "Agents",
+   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
+  },
+  {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4284,
-   "d24": 158,
+   "stars": 4288,
+   "d24": 159,
    "est": false,
    "forks": 637,
    "contrib": null,
@@ -368,31 +390,20 @@
    "desc": "Curated list of awesome Claude trading resources."
   },
   {
-   "repo": "QwinkleTee/fastsh",
-   "stars": 1945,
-   "d24": 152,
-   "est": false,
-   "forks": 120,
-   "contrib": null,
-   "score": 85,
-   "cat": "Agents",
-   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
-  },
-  {
    "repo": "NVlabs/nanolize",
-   "stars": 933,
-   "d24": 141,
+   "stars": 934,
+   "d24": 138,
    "est": false,
    "forks": 55,
    "contrib": null,
-   "score": 69,
+   "score": 68,
    "cat": "Agents",
    "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD"
   },
   {
    "repo": "liebridunin1973/meshmuse",
-   "stars": 1431,
-   "d24": 7,
+   "stars": 1432,
+   "d24": 10,
    "est": false,
    "forks": 21,
    "contrib": null,
@@ -412,7 +423,7 @@
    "grow": 14,
    "score": 91,
    "cat": "Vision",
-   "likes": 8249
+   "likes": 8258
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -424,7 +435,7 @@
    "grow": 9,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 3314
+   "likes": 3317
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -433,10 +444,10 @@
    "lic": "Open source",
    "at": "2026-12-04T06:23:33.000Z",
    "dl": 7178563,
-   "grow": 17,
+   "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 2781
+   "likes": 2795
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -448,7 +459,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 1560
+   "likes": 1569
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -471,7 +482,7 @@
    "grow": null,
    "score": 85,
    "cat": "Vision",
-   "likes": 3116
+   "likes": 3118
   }
  ],
  "free": [
@@ -776,6 +787,13 @@
    "kind": "News"
   },
   {
+   "t": "Will Mass. courts use AI to administer justice? Sounds like ‘science fiction’ to Chief Justice",
+   "url": "https://www.masslive.com/westernmass/2026/12/will-mass-courts-use-ai-to-administer-justice-sounds-like-science-fiction-to-chief-justice.html",
+   "at": "2026-12-11T00:04:11Z",
+   "src": "MassLive",
+   "kind": "News"
+  },
+  {
    "t": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
    "url": "https://huggingface.co/blog/hf-s3ream",
    "at": "2026-12-11T00:00:00.000Z",
@@ -832,13 +850,6 @@
    "kind": "News"
   },
   {
-   "t": "AI company sues Colorado crypto platform over $53 million in frozen bitcoin",
-   "url": "https://www.denverpost.com/2026/12/10/ai-colorado-crypto-bitcoin-lawsuit/",
-   "at": "2026-12-10T22:14:32Z",
-   "src": "The Denver Post",
-   "kind": "News"
-  },
-  {
    "t": "Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+",
    "url": "https://www.techmeme.com/261210/p50#a261210p50",
    "at": "2026-12-10T22:10:00.000Z",
@@ -856,20 +867,11 @@
  "discussions": [
   {
    "src": "Hacker News",
-   "t": "GitHub Sponsors took a $1k fee on a $1k donation",
-   "url": "https://news.ycombinator.com/item?id=50837118",
-   "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-   "up": 3035,
-   "com": 845,
-   "at": "2026-12-10T12:11:35.000Z"
-  },
-  {
-   "src": "Hacker News",
    "t": "Is your son an open source AI hacker?",
    "url": "https://news.ycombinator.com/item?id=50848787",
    "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "up": 545,
-   "com": 111,
+   "up": 585,
+   "com": 117,
    "at": "2026-12-11T05:00:21.000Z"
   },
   {
@@ -877,8 +879,8 @@
    "t": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
    "url": "https://news.ycombinator.com/item?id=50847856",
    "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "up": 665,
-   "com": 339,
+   "up": 686,
+   "com": 357,
    "at": "2026-12-11T02:39:54.000Z"
   },
   {
@@ -886,8 +888,8 @@
    "t": "GitLab pushes a prompt injection to every instance",
    "url": "https://news.ycombinator.com/item?id=50843712",
    "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-   "up": 669,
-   "com": 367,
+   "up": 679,
+   "com": 372,
    "at": "2026-12-10T20:13:06.000Z"
   },
   {
@@ -904,9 +906,18 @@
    "t": "How to Make Real Pixel Art Games with AI",
    "url": "https://news.ycombinator.com/item?id=50849320",
    "link": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-   "up": 167,
-   "com": 81,
+   "up": 173,
+   "com": 84,
    "at": "2026-12-11T06:19:26.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Gemini Transcribe 1",
+   "url": "https://news.ycombinator.com/item?id=50841026",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "up": 534,
+   "com": 281,
+   "at": "2026-12-10T17:17:34.000Z"
   }
  ]
 }
