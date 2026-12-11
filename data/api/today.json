@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-11T02:01:08.804Z"
+  "updated": "2026-12-11T02:30:52.795Z"
  },
  "pulse": {
   "trending": 87,
   "accelerating": 3,
   "newModels": 19,
-  "discussions": 47,
-  "stars": 5787
+  "discussions": 49,
+  "stars": 6010
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 1,391",
-    "~2,782 in 24h",
+    "★ 1,480",
+    "~2,960 in 24h",
     "Created 10h ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -41,8 +41,8 @@
    "grow": 1,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,208",
-    "+125 in 24h",
+    "★ 4,211",
+    "+126 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 100,
+   "grow": 105,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 1,739",
-    "+1,161 in 24h",
+    "★ 1,777",
+    "+1,179 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -75,8 +75,8 @@
    "grow": 6,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 5,834",
-    "+510 in 24h",
+    "★ 5,850",
+    "+519 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -92,8 +92,8 @@
    "grow": 14,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,196",
-    "+331 in 24h",
+    "★ 2,199",
+    "+326 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -173,9 +173,9 @@
    "grow": null,
    "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
    "meta": [
-    "★ 2,921",
-    "~531 in 24h",
-    "Created 5 days ago"
+    "★ 2,924",
+    "~530 in 24h",
+    "Created 6 days ago"
    ],
    "at": "2026-12-05T14:06:06Z",
    "breakout": null,
@@ -186,7 +186,7 @@
   {
    "key": "nano banana 3",
    "label": "Nano Banana 3",
-   "n": 3,
+   "n": 4,
    "sources": [
     {
      "src": "Product Hunt",
@@ -199,6 +199,11 @@
      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
     },
     {
+     "src": "YouTube",
+     "t": "Nano Banana 3 Just Changed Claude Web Design Forever",
+     "url": "https://www.youtube.com/watch?v=7DuqiSJj5kA"
+    },
+    {
      "src": "GitHub",
      "t": "Misakago/langcore-live2d-studio",
      "url": "https://github.com/Misakago/langcore-live2d-studio"
@@ -209,11 +214,33 @@
  ],
  "hype": [
   {
+   "name": "Nano Banana 3",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Google DeepMind blog",
+     "t": "Nano Banana 3 brings precise creative control to your images",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+     "src": "YouTube",
+     "t": "Nano Banana 3 Just Changed Claude Web Design Forever",
+     "url": "https://www.youtube.com/watch?v=7DuqiSJj5kA"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
    "name": "all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "from": "GitHub",
-   "use": 2782,
-   "useLabel": "~2,782 stars/day",
+   "use": 2960,
+   "useLabel": "~2,960 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -327,10 +354,10 @@
  "github": [
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 1391,
-   "d24": 2782,
+   "stars": 1480,
+   "d24": 2960,
    "est": true,
-   "forks": 127,
+   "forks": 135,
    "contrib": null,
    "score": 99,
    "cat": "LLMs",
@@ -338,10 +365,10 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 1739,
-   "d24": 1161,
+   "stars": 1777,
+   "d24": 1179,
    "est": false,
-   "forks": 159,
+   "forks": 164,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -349,8 +376,8 @@
   },
   {
    "repo": "Covex-Code/covex-neuron",
-   "stars": 2921,
-   "d24": 531,
+   "stars": 2924,
+   "d24": 530,
    "est": true,
    "forks": 1477,
    "contrib": null,
@@ -360,8 +387,8 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 5834,
-   "d24": 510,
+   "stars": 5850,
+   "d24": 519,
    "est": false,
    "forks": 538,
    "contrib": 13,
@@ -371,10 +398,10 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2196,
-   "d24": 331,
+   "stars": 2199,
+   "d24": 326,
    "est": false,
-   "forks": 268,
+   "forks": 269,
    "contrib": null,
    "score": 91,
    "cat": "Agents",
@@ -382,10 +409,10 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1878,
-   "d24": 144,
+   "stars": 1884,
+   "d24": 151,
    "est": false,
-   "forks": 113,
+   "forks": 114,
    "contrib": null,
    "score": 85,
    "cat": "Agents",
@@ -393,8 +420,8 @@
   },
   {
    "repo": "NVlabs/nanolize",
-   "stars": 875,
-   "d24": 136,
+   "stars": 880,
+   "d24": 137,
    "est": true,
    "forks": 50,
    "contrib": null,
@@ -404,10 +431,10 @@
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4208,
-   "d24": 125,
+   "stars": 4211,
+   "d24": 126,
    "est": false,
-   "forks": 625,
+   "forks": 627,
    "contrib": null,
    "score": 95,
    "cat": "Tools",
@@ -415,8 +442,8 @@
   },
   {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1496,
-   "d24": 46,
+   "stars": 1503,
+   "d24": 59,
    "est": false,
    "forks": 142,
    "contrib": null,
@@ -427,7 +454,7 @@
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1429,
-   "d24": 14,
+   "d24": 13,
    "est": false,
    "forks": 21,
    "contrib": null,
@@ -437,8 +464,8 @@
   },
   {
    "repo": "DimitriFourny/vibeOS",
-   "stars": 993,
-   "d24": 7,
+   "stars": 994,
+   "d24": 10,
    "est": false,
    "forks": 121,
    "contrib": null,
@@ -458,7 +485,7 @@
    "grow": null,
    "score": 91,
    "cat": "Vision",
-   "likes": 8025
+   "likes": 8037
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -470,7 +497,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 3231
+   "likes": 3235
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -482,7 +509,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 2527
+   "likes": 2536
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -494,7 +521,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1439
+   "likes": 1443
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -505,7 +532,7 @@
    "grow": 40,
    "score": 86,
    "cat": "Tools",
-   "likes": 783
+   "likes": 786
   },
   {
    "name": "Unlimited-SVG",
@@ -516,7 +543,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Vision",
-   "likes": 3089
+   "likes": 3091
   }
  ],
  "free": [
@@ -912,8 +939,8 @@
    "t": "GitHub Sponsors took a $1k fee on a $1k donation",
    "url": "https://news.ycombinator.com/item?id=50837118",
    "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-   "up": 2911,
-   "com": 805,
+   "up": 2915,
+   "com": 809,
    "at": "2026-12-10T12:11:35.000Z"
   },
   {
@@ -921,8 +948,8 @@
    "t": "GitLab pushes a prompt injection to every instance",
    "url": "https://news.ycombinator.com/item?id=50843712",
    "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-   "up": 402,
-   "com": 239,
+   "up": 419,
+   "com": 249,
    "at": "2026-12-10T20:13:06.000Z"
   },
   {
@@ -930,7 +957,7 @@
    "t": "Qwen-SVG",
    "url": "https://news.ycombinator.com/item?id=50837516",
    "link": "https://github.com/QwenLM/Qwen-SVG",
-   "up": 657,
+   "up": 661,
    "com": 91,
    "at": "2026-12-10T12:50:21.000Z"
   },
@@ -939,8 +966,8 @@
    "t": "Gemini Transcribe 1",
    "url": "https://news.ycombinator.com/item?id=50841026",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "up": 417,
-   "com": 239,
+   "up": 422,
+   "com": 242,
    "at": "2026-12-10T17:17:34.000Z"
   },
   {
@@ -948,8 +975,8 @@
    "t": "Two House bills target open-weight AI with KYC checks and weight-release bans",
    "url": "https://news.ycombinator.com/item?id=50842509",
    "link": "https://twitter.com/superalesha/status/2130956967006908910",
-   "up": 177,
-   "com": 160,
+   "up": 178,
+   "com": 163,
    "at": "2026-12-10T18:59:11.000Z"
   },
   {
