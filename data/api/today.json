@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-11T22:30:55.138Z"
+  "updated": "2026-12-11T23:01:05.344Z"
  },
  "pulse": {
   "trending": 87,
-  "accelerating": 5,
+  "accelerating": 6,
   "newModels": 9,
   "discussions": 42,
-  "stars": 8553
+  "stars": 8587
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 4,845",
-    "~3,864 in 24h",
+    "★ 4,873",
+    "~3,823 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 96,
-   "grow": 99,
+   "grow": 101,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 1,875",
-    "+2,242 in 24h",
+    "★ 1,891",
+    "+2,171 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -58,9 +58,9 @@
    "grow": 1,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,346",
-    "+138 in 24h",
-    "Created 3 days ago"
+    "★ 4,347",
+    "+133 in 24h",
+    "Created 4 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
    "breakout": null,
@@ -75,8 +75,8 @@
    "grow": 37,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,608",
-    "+932 in 24h",
+    "★ 2,614",
+    "+914 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -92,8 +92,8 @@
    "grow": 4,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 6,205",
-    "+389 in 24h",
+    "★ 6,209",
+    "+382 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -138,11 +138,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 89,
-   "grow": 13,
+   "grow": null,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,503",
-    "+359 in 24h",
+    "★ 2,505",
+    "~537 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -182,7 +182,31 @@
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   }
  ],
- "breakouts": [],
+ "breakouts": [
+  {
+   "key": "gpt 6.3",
+   "label": "GPT-6.3",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Hacker News",
+     "t": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+     "url": "https://news.ycombinator.com/item?id=50859326"
+    },
+    {
+     "src": "Techmeme",
+     "t": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement",
+     "url": "https://www.techmeme.com/261211/p29#a261211p29"
+    },
+    {
+     "src": "YouTube",
+     "t": "Claude Model 7 + Anthropic RSI, GPT-6.3 Astra TODAY! & Superintelligence by 2028! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=6StKxZGYEDA"
+    }
+   ],
+   "since": "2026-12-11T20:30:55.611Z"
+  }
+ ],
  "hype": [
   {
    "name": "GPT-6.3",
@@ -201,9 +225,14 @@
      "src": "Techmeme",
      "t": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement",
      "url": "https://www.techmeme.com/261211/p29#a261211p29"
+    },
+    {
+     "src": "YouTube",
+     "t": "Claude Model 7 + Anthropic RSI, GPT-6.3 Astra TODAY! & Superintelligence by 2028! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=6StKxZGYEDA"
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "verdict": "Talk only, no public usage numbers"
   },
   {
@@ -232,8 +261,8 @@
    "name": "all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "from": "GitHub",
-   "use": 3864,
-   "useLabel": "~3,864 stars/day",
+   "use": 3823,
+   "useLabel": "~3,823 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -347,10 +376,10 @@
  "github": [
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 4845,
-   "d24": 3864,
+   "stars": 4873,
+   "d24": 3823,
    "est": true,
-   "forks": 479,
+   "forks": 480,
    "contrib": 2,
    "score": 98,
    "cat": "LLMs",
@@ -358,10 +387,10 @@
   },
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 1875,
-   "d24": 2242,
+   "stars": 1891,
+   "d24": 2171,
    "est": false,
-   "forks": 247,
+   "forks": 248,
    "contrib": null,
    "score": 96,
    "cat": "LLMs",
@@ -369,8 +398,8 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2608,
-   "d24": 932,
+   "stars": 2614,
+   "d24": 914,
    "est": false,
    "forks": 277,
    "contrib": null,
@@ -379,9 +408,20 @@
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
   },
   {
+   "repo": "sai2fast/zword",
+   "stars": 2505,
+   "d24": 537,
+   "est": true,
+   "forks": 298,
+   "contrib": null,
+   "score": 89,
+   "cat": "Agents",
+   "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+  },
+  {
    "repo": "Covex-Code/covex-neuron",
    "stars": 3372,
-   "d24": 531,
+   "d24": 529,
    "est": true,
    "forks": 1749,
    "contrib": null,
@@ -391,8 +431,8 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 6205,
-   "d24": 389,
+   "stars": 6209,
+   "d24": 382,
    "est": false,
    "forks": 577,
    "contrib": 13,
@@ -401,20 +441,9 @@
    "desc": "Game-Anything: Play Games. Learn Anything"
   },
   {
-   "repo": "sai2fast/zword",
-   "stars": 2503,
-   "d24": 359,
-   "est": false,
-   "forks": 298,
-   "contrib": null,
-   "score": 89,
-   "cat": "Agents",
-   "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
-  },
-  {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4346,
-   "d24": 138,
+   "stars": 4347,
+   "d24": 133,
    "est": false,
    "forks": 645,
    "contrib": null,
@@ -424,7 +453,7 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1986,
+   "stars": 1988,
    "d24": 91,
    "est": false,
    "forks": 124,
@@ -456,7 +485,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 8514
+   "likes": 8524
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -468,7 +497,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1720
+   "likes": 1729
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -480,7 +509,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 3423
+   "likes": 3431
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -492,7 +521,7 @@
    "grow": 0,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 2984
+   "likes": 2994
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -504,7 +533,7 @@
    "grow": 110,
    "score": 87,
    "cat": "Agents",
-   "likes": 943
+   "likes": 961
   },
   {
    "name": "Ideogram-4.6-dev",
@@ -515,7 +544,7 @@
    "grow": 153,
    "score": 85,
    "cat": "Vision",
-   "likes": 806
+   "likes": 810
   }
  ],
  "free": [
@@ -785,6 +814,20 @@
  },
  "headlines": [
   {
+   "t": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+   "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+   "at": "2026-12-11T22:48:21Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Maryland Governor Wes Moore declares a state of emergency, saying a \"coordinated, AI driven\" cyberattack had caused outages in its unemployment benefits system",
+   "url": "https://www.techmeme.com/261211/p35#a261211p35",
+   "at": "2026-12-11T22:45:02.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing",
    "url": "https://www.techmeme.com/261211/p34#a261211p34",
    "at": "2026-12-11T22:25:02.000Z",
@@ -810,13 +853,6 @@
    "url": "https://www.techmeme.com/261211/p31#a261211p31",
    "at": "2026-12-11T21:25:03.000Z",
    "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-   "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-   "at": "2026-12-11T21:17:05Z",
-   "src": "The Guardian",
    "kind": "News"
   },
   {
@@ -888,13 +924,6 @@
    "at": "2026-12-11T17:23:54Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "10 years: From a landmark paper to one million AI eye screenings",
-   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-   "at": "2026-12-11T17:00:02.000Z",
-   "src": "Google Research",
-   "kind": "Lab blog"
   }
  ],
  "discussions": [
@@ -903,8 +932,8 @@
    "t": "GPT-6.3 Astra",
    "url": "https://news.ycombinator.com/item?id=50857431",
    "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "up": 822,
-   "com": 472,
+   "up": 875,
+   "com": 502,
    "at": "2026-12-11T18:57:48.000Z"
   },
   {
@@ -912,8 +941,8 @@
    "t": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
    "url": "https://news.ycombinator.com/item?id=50852005",
    "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "up": 1690,
-   "com": 835,
+   "up": 1725,
+   "com": 846,
    "at": "2026-12-11T12:28:05.000Z"
   },
   {
@@ -921,8 +950,8 @@
    "t": "Is your son an open source AI hacker?",
    "url": "https://news.ycombinator.com/item?id=50848787",
    "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "up": 1068,
-   "com": 186,
+   "up": 1078,
+   "com": 187,
    "at": "2026-12-11T05:00:21.000Z"
   },
   {
@@ -930,27 +959,27 @@
    "t": "OpenFace – A permanent archive for open-source AI models",
    "url": "https://news.ycombinator.com/item?id=50850418",
    "link": "https://openface.co/",
-   "up": 809,
-   "com": 162,
+   "up": 830,
+   "com": 165,
    "at": "2026-12-11T08:57:01.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-   "url": "https://news.ycombinator.com/item?id=50855390",
-   "link": "https://twitter.com/jcenters/status/2131159012800626885",
-   "up": 274,
-   "com": 222,
-   "at": "2026-12-11T16:36:22.000Z"
   },
   {
    "src": "Hacker News",
    "t": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
    "url": "https://news.ycombinator.com/item?id=50847856",
    "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "up": 911,
-   "com": 470,
+   "up": 917,
+   "com": 474,
    "at": "2026-12-11T02:39:54.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+   "url": "https://news.ycombinator.com/item?id=50859326",
+   "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "up": 81,
+   "com": 27,
+   "at": "2026-12-11T21:12:51.000Z"
   }
  ]
 }
