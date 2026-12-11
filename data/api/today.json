@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-11T05:30:52.214Z"
+  "updated": "2026-12-11T06:01:03.178Z"
  },
  "pulse": {
   "trending": 87,
-  "accelerating": 1,
-  "newModels": 18,
-  "discussions": 48,
-  "stars": 7416
+  "accelerating": 2,
+  "newModels": 16,
+  "discussions": 49,
+  "stars": 8468
  },
  "rising": [
   {
@@ -21,12 +21,12 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 98,
-   "grow": null,
+   "grow": 154,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 2,072",
-    "~3,799 in 24h",
-    "Created 13h ago"
+    "★ 2,164",
+    "+4,839 in 24h",
+    "Created 14h ago"
    ],
    "at": "2026-12-10T16:25:28Z",
    "breakout": null,
@@ -41,8 +41,8 @@
    "grow": 2,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,235",
-    "+144 in 24h",
+    "★ 4,239",
+    "+146 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 1,968",
-    "~1,146 in 24h",
+    "★ 1,998",
+    "~1,149 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -72,11 +72,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": 7,
+   "grow": 8,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 5,915",
-    "+519 in 24h",
+    "★ 5,931",
+    "+526 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -108,7 +108,7 @@
    "grow": null,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,258",
+    "★ 2,270",
     "~573 in 24h",
     "Created 4 days ago"
    ],
@@ -173,8 +173,8 @@
    "grow": null,
    "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
    "meta": [
-    "★ 2,966",
-    "~526 in 24h",
+    "★ 2,973",
+    "~525 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-05T14:06:06Z",
@@ -212,8 +212,8 @@
    "name": "all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "from": "GitHub",
-   "use": 3799,
-   "useLabel": "~3,799 stars/day",
+   "use": 4839,
+   "useLabel": "+4,839 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -327,10 +327,10 @@
  "github": [
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 2072,
-   "d24": 3799,
-   "est": true,
-   "forks": 196,
+   "stars": 2164,
+   "d24": 4839,
+   "est": false,
+   "forks": 205,
    "contrib": null,
    "score": 98,
    "cat": "LLMs",
@@ -338,10 +338,10 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 1968,
-   "d24": 1146,
+   "stars": 1998,
+   "d24": 1149,
    "est": true,
-   "forks": 178,
+   "forks": 186,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -349,41 +349,41 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2258,
+   "stars": 2270,
    "d24": 573,
    "est": true,
-   "forks": 271,
+   "forks": 273,
    "contrib": null,
    "score": 90,
    "cat": "Agents",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
   },
   {
-   "repo": "Covex-Code/covex-neuron",
-   "stars": 2966,
-   "d24": 526,
-   "est": true,
-   "forks": 1498,
-   "contrib": null,
-   "score": 88,
-   "cat": "Infrastructure",
-   "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM."
-  },
-  {
    "repo": "HKUDS/Game-Anything",
-   "stars": 5915,
-   "d24": 519,
+   "stars": 5931,
+   "d24": 526,
    "est": false,
-   "forks": 547,
+   "forks": 548,
    "contrib": 13,
    "score": 92,
    "cat": "Agents",
    "desc": "Game-Anything: Play Games. Learn Anything"
   },
   {
+   "repo": "Covex-Code/covex-neuron",
+   "stars": 2973,
+   "d24": 525,
+   "est": true,
+   "forks": 1504,
+   "contrib": null,
+   "score": 88,
+   "cat": "Infrastructure",
+   "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM."
+  },
+  {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1429,
-   "d24": 342,
+   "d24": 340,
    "est": true,
    "forks": 21,
    "contrib": null,
@@ -393,8 +393,8 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1901,
-   "d24": 148,
+   "stars": 1906,
+   "d24": 151,
    "est": false,
    "forks": 117,
    "contrib": null,
@@ -403,20 +403,9 @@
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
   },
   {
-   "repo": "NVlabs/nanolize",
-   "stars": 897,
-   "d24": 147,
-   "est": false,
-   "forks": 52,
-   "contrib": null,
-   "score": 68,
-   "cat": "Agents",
-   "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD"
-  },
-  {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4235,
-   "d24": 144,
+   "stars": 4239,
+   "d24": 146,
    "est": false,
    "forks": 630,
    "contrib": null,
@@ -425,11 +414,22 @@
    "desc": "Curated list of awesome Claude trading resources."
   },
   {
-   "repo": "datawhalechina/how-agentic",
-   "stars": 1512,
-   "d24": 62,
+   "repo": "NVlabs/nanolize",
+   "stars": 899,
+   "d24": 144,
    "est": false,
-   "forks": 144,
+   "forks": 52,
+   "contrib": null,
+   "score": 68,
+   "cat": "Agents",
+   "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD"
+  },
+  {
+   "repo": "datawhalechina/how-agentic",
+   "stars": 1516,
+   "d24": 66,
+   "est": false,
+   "forks": 146,
    "contrib": null,
    "score": 78,
    "cat": "Agents",
@@ -438,7 +438,7 @@
   {
    "repo": "DimitriFourny/vibeOS",
    "stars": 995,
-   "d24": 10,
+   "d24": 9,
    "est": false,
    "forks": 122,
    "contrib": null,
@@ -458,7 +458,7 @@
    "grow": 0,
    "score": 91,
    "cat": "Vision",
-   "likes": 8104
+   "likes": 8113
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -470,7 +470,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 3254
+   "likes": 3256
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -482,7 +482,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1456
+   "likes": 1461
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -494,7 +494,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 2610
+   "likes": 2622
   },
   {
    "name": "cohere-transcribe-2.0",
@@ -505,7 +505,7 @@
    "grow": null,
    "score": 86,
    "cat": "Tools",
-   "likes": 793
+   "likes": 794
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -517,7 +517,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Agents",
-   "likes": 653
+   "likes": 654
   }
  ],
  "free": [
@@ -836,18 +836,32 @@
    "kind": "News"
   },
   {
-   "t": "Anthropic's Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro, Max, Ultra, and Team subscribers",
-   "url": "https://www.techmeme.com/261210/p42#a261210p42",
-   "at": "2026-12-10T19:20:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "The Open Data Behind Nemotron Models",
    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
    "at": "2026-12-10T19:15:09.000Z",
    "src": "Hugging Face",
    "kind": "Lab blog"
+  },
+  {
+   "t": "AI giants to invest $200M to ease San Fran's housing market",
+   "url": "https://nypost.com/2026/12/10/real-estate/ai-giants-to-invest-200m-to-ease-san-frans-housing-market/",
+   "at": "2026-12-10T17:50:45Z",
+   "src": "New York Post",
+   "kind": "News"
+  },
+  {
+   "t": "IShowSpeed Leaves Chinese Robot in the Dust During Footrace",
+   "url": "https://www.tmz.com/2026/12/10/ishowspeed-races-robot-in-china/",
+   "at": "2026-12-10T17:48:02Z",
+   "src": "TMZ",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI paper reveals ChatGPT's true water footprint",
+   "url": "https://www.foxbusiness.com/technology/openai-reveals-chatgpt-water-electricity-usage-new-report",
+   "at": "2026-12-10T17:32:33Z",
+   "src": "Fox Business",
+   "kind": "News"
   },
   {
    "t": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
@@ -883,20 +897,6 @@
    "at": "2026-12-10T17:08:55Z",
    "src": "NDTV Profit",
    "kind": "News"
-  },
-  {
-   "t": "Accurate, robust transcription for real-world audio",
-   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "at": "2026-12-10T17:06:40.000Z",
-   "src": "Google DeepMind",
-   "kind": "Lab blog"
-  },
-  {
-   "t": "OpenAI and Anthropic put $200M into a fund to build San Francisco homes",
-   "url": "https://thenextweb.com/news/openai-anthropic-san-francisco-housing-catalyst-fund",
-   "at": "2026-12-10T17:05:22Z",
-   "src": "TNW",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -905,8 +905,8 @@
    "t": "GitHub Sponsors took a $1k fee on a $1k donation",
    "url": "https://news.ycombinator.com/item?id=50837118",
    "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-   "up": 2975,
-   "com": 826,
+   "up": 2979,
+   "com": 827,
    "at": "2026-12-10T12:11:35.000Z"
   },
   {
@@ -914,17 +914,26 @@
    "t": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
    "url": "https://news.ycombinator.com/item?id=50847856",
    "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "up": 288,
-   "com": 125,
+   "up": 345,
+   "com": 150,
    "at": "2026-12-11T02:39:54.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Is your son an open source AI hacker?",
+   "url": "https://news.ycombinator.com/item?id=50848787",
+   "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+   "up": 64,
+   "com": 12,
+   "at": "2026-12-11T05:00:21.000Z"
   },
   {
    "src": "Hacker News",
    "t": "GitLab pushes a prompt injection to every instance",
    "url": "https://news.ycombinator.com/item?id=50843712",
    "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-   "up": 524,
-   "com": 293,
+   "up": 540,
+   "com": 298,
    "at": "2026-12-10T20:13:06.000Z"
   },
   {
@@ -932,8 +941,8 @@
    "t": "Qwen-SVG",
    "url": "https://news.ycombinator.com/item?id=50837516",
    "link": "https://github.com/QwenLM/Qwen-SVG",
-   "up": 694,
-   "com": 99,
+   "up": 696,
+   "com": 100,
    "at": "2026-12-10T12:50:21.000Z"
   },
   {
@@ -941,18 +950,9 @@
    "t": "Gemini Transcribe 1",
    "url": "https://news.ycombinator.com/item?id=50841026",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "up": 466,
-   "com": 255,
+   "up": 471,
+   "com": 256,
    "at": "2026-12-10T17:17:34.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Pretraining data can play a large role in misalignment",
-   "url": "https://news.ycombinator.com/item?id=50847451",
-   "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-   "up": 102,
-   "com": 72,
-   "at": "2026-12-11T01:42:06.000Z"
   }
  ]
 }
