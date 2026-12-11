@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-11T10:01:06.199Z"
+  "updated": "2026-12-11T10:31:02.100Z"
  },
  "pulse": {
   "trending": 86,
   "accelerating": 1,
-  "newModels": 13,
+  "newModels": 11,
   "discussions": 43,
-  "stars": 8654
+  "stars": 8879
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 98,
-   "grow": 235,
+   "grow": 242,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 2,861",
-    "+4,588 in 24h",
+    "★ 2,918",
+    "+4,505 in 24h",
     "Created 18h ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -33,38 +33,38 @@
    "url": "https://github.com/51bodila/all-uncensored-ai"
   },
   {
-   "name": "awesome-claude-trading",
-   "owner": "RitOnchain",
-   "src": "gh",
-   "cat": "Tools",
-   "score": 95,
-   "grow": 2,
-   "desc": "Curated list of awesome Claude trading resources.",
-   "meta": [
-    "★ 4,269",
-    "+155 in 24h",
-    "Created 3 days ago"
-   ],
-   "at": "2026-12-08T10:52:45Z",
-   "breakout": null,
-   "url": "https://github.com/RitOnchain/awesome-claude-trading"
-  },
-  {
    "name": "langcore-live2d-studio",
    "owner": "Misakago",
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": null,
+   "grow": 19,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,250",
-    "~1,181 in 24h",
+    "★ 2,276",
+    "+1,468 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
    "breakout": null,
    "url": "https://github.com/Misakago/langcore-live2d-studio"
+  },
+  {
+   "name": "awesome-claude-trading",
+   "owner": "RitOnchain",
+   "src": "gh",
+   "cat": "Tools",
+   "score": 94,
+   "grow": 3,
+   "desc": "Curated list of awesome Claude trading resources.",
+   "meta": [
+    "★ 4,274",
+    "+157 in 24h",
+    "Created 3 days ago"
+   ],
+   "at": "2026-12-08T10:52:45Z",
+   "breakout": null,
+   "url": "https://github.com/RitOnchain/awesome-claude-trading"
   },
   {
    "name": "Game-Anything",
@@ -75,8 +75,8 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 6,022",
-    "~1,158 in 24h",
+    "★ 6,033",
+    "~1,155 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -108,8 +108,8 @@
    "grow": 7,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,359",
-    "+507 in 24h",
+    "★ 2,367",
+    "+499 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -170,11 +170,11 @@
    "src": "gh",
    "cat": "Infrastructure",
    "score": 88,
-   "grow": 4,
+   "grow": 5,
    "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
    "meta": [
-    "★ 3,048",
-    "+339 in 24h",
+    "★ 3,071",
+    "+379 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-05T14:06:06Z",
@@ -188,8 +188,8 @@
    "name": "all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "from": "GitHub",
-   "use": 4588,
-   "useLabel": "+4,588 stars/day",
+   "use": 4505,
+   "useLabel": "+4,505 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -303,10 +303,10 @@
  "github": [
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 2861,
-   "d24": 4588,
+   "stars": 2918,
+   "d24": 4505,
    "est": false,
-   "forks": 279,
+   "forks": 291,
    "contrib": null,
    "score": 98,
    "cat": "LLMs",
@@ -314,10 +314,10 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2250,
-   "d24": 1181,
-   "est": true,
-   "forks": 223,
+   "stars": 2276,
+   "d24": 1468,
+   "est": false,
+   "forks": 230,
    "contrib": null,
    "score": 95,
    "cat": "Agents",
@@ -325,10 +325,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 6022,
-   "d24": 1158,
+   "stars": 6033,
+   "d24": 1155,
    "est": true,
-   "forks": 562,
+   "forks": 563,
    "contrib": 13,
    "score": 91,
    "cat": "Agents",
@@ -336,10 +336,10 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2359,
-   "d24": 507,
+   "stars": 2367,
+   "d24": 499,
    "est": false,
-   "forks": 283,
+   "forks": 285,
    "contrib": null,
    "score": 90,
    "cat": "Agents",
@@ -347,10 +347,10 @@
   },
   {
    "repo": "Covex-Code/covex-neuron",
-   "stars": 3048,
-   "d24": 339,
+   "stars": 3071,
+   "d24": 379,
    "est": false,
-   "forks": 1534,
+   "forks": 1545,
    "contrib": null,
    "score": 88,
    "cat": "Infrastructure",
@@ -359,7 +359,7 @@
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1430,
-   "d24": 328,
+   "d24": 326,
    "est": true,
    "forks": 21,
    "contrib": null,
@@ -369,19 +369,30 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1939,
-   "d24": 161,
+   "stars": 1940,
+   "d24": 158,
    "est": false,
-   "forks": 119,
+   "forks": 120,
    "contrib": null,
    "score": 85,
    "cat": "Agents",
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
   },
   {
+   "repo": "RitOnchain/awesome-claude-trading",
+   "stars": 4274,
+   "d24": 157,
+   "est": false,
+   "forks": 636,
+   "contrib": null,
+   "score": 94,
+   "cat": "Tools",
+   "desc": "Curated list of awesome Claude trading resources."
+  },
+  {
    "repo": "NVlabs/nanolize",
-   "stars": 931,
-   "d24": 159,
+   "stars": 932,
+   "d24": 155,
    "est": false,
    "forks": 54,
    "contrib": null,
@@ -390,20 +401,9 @@
    "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD"
   },
   {
-   "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4269,
-   "d24": 155,
-   "est": false,
-   "forks": 635,
-   "contrib": null,
-   "score": 95,
-   "cat": "Tools",
-   "desc": "Curated list of awesome Claude trading resources."
-  },
-  {
    "repo": "datawhalechina/how-agentic",
-   "stars": 1536,
-   "d24": 78,
+   "stars": 1537,
+   "d24": 77,
    "est": false,
    "forks": 149,
    "contrib": null,
@@ -423,7 +423,7 @@
    "grow": 0,
    "score": 91,
    "cat": "Vision",
-   "likes": 8210
+   "likes": 8224
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -435,7 +435,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 3292
+   "likes": 3297
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -447,7 +447,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 2733
+   "likes": 2747
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -459,7 +459,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 1530
+   "likes": 1539
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -471,7 +471,7 @@
    "grow": null,
    "score": 87,
    "cat": "Agents",
-   "likes": 670
+   "likes": 672
   },
   {
    "name": "Unlimited-SVG",
@@ -482,7 +482,7 @@
    "grow": null,
    "score": 85,
    "cat": "Vision",
-   "likes": 3111
+   "likes": 3113
   }
  ],
  "free": [
@@ -773,6 +773,27 @@
    "kind": "News"
   },
   {
+   "t": "Year Moratorium on Data Centers Nationwide – NaturalNews.com",
+   "url": "https://www.naturalnews.com/2026-12-10-josh-hawley-proposes-moratorium-data-centers-nationwide.html",
+   "at": "2026-12-10T22:30:38Z",
+   "src": "Natural News",
+   "kind": "News"
+  },
+  {
+   "t": "AI company sues Colorado crypto platform over $53 million in frozen bitcoin",
+   "url": "https://www.denverpost.com/2026/12/10/ai-colorado-crypto-bitcoin-lawsuit/",
+   "at": "2026-12-10T22:14:32Z",
+   "src": "The Denver Post",
+   "kind": "News"
+  },
+  {
+   "t": "Why industry still needs the skills of human mathematicians, despite AI",
+   "url": "https://phys.org/news/2026-12-industry-skills-human-mathematicians-ai.html",
+   "at": "2026-12-10T22:10:06Z",
+   "src": "Phys.org",
+   "kind": "News"
+  },
+  {
    "t": "Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+",
    "url": "https://www.techmeme.com/261210/p50#a261210p50",
    "at": "2026-12-10T22:10:00.000Z",
@@ -841,27 +862,6 @@
    "at": "2026-12-10T20:31:00Z",
    "src": "The Economic Times",
    "kind": "News"
-  },
-  {
-   "t": "ChatGPT will pause accounts for 24 hours when users fixate on violence",
-   "url": "https://thenextweb.com/news/chatgpt-violence-safeguards-24-hour-account-pause-moonshot",
-   "at": "2026-12-10T20:28:14Z",
-   "src": "TNW",
-   "kind": "News"
-  },
-  {
-   "t": "Carney says AI poses existential risk",
-   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/10/carney-says-ai-poses-existential-risk-that-must-be-managed/",
-   "at": "2026-12-10T20:22:23Z",
-   "src": "Bnn Bloomberg",
-   "kind": "News"
-  },
-  {
-   "t": "The Open Data Behind Nemotron Models",
-   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "at": "2026-12-10T19:15:09.000Z",
-   "src": "Hugging Face",
-   "kind": "Lab blog"
   }
  ],
  "discussions": [
@@ -870,8 +870,8 @@
    "t": "GitHub Sponsors took a $1k fee on a $1k donation",
    "url": "https://news.ycombinator.com/item?id=50837118",
    "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-   "up": 3020,
-   "com": 840,
+   "up": 3024,
+   "com": 843,
    "at": "2026-12-10T12:11:35.000Z"
   },
   {
@@ -879,8 +879,8 @@
    "t": "Is your son an open source AI hacker?",
    "url": "https://news.ycombinator.com/item?id=50848787",
    "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "up": 426,
-   "com": 89,
+   "up": 461,
+   "com": 97,
    "at": "2026-12-11T05:00:21.000Z"
   },
   {
@@ -888,8 +888,8 @@
    "t": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
    "url": "https://news.ycombinator.com/item?id=50847856",
    "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "up": 589,
-   "com": 297,
+   "up": 605,
+   "com": 304,
    "at": "2026-12-11T02:39:54.000Z"
   },
   {
@@ -897,8 +897,8 @@
    "t": "GitLab pushes a prompt injection to every instance",
    "url": "https://news.ycombinator.com/item?id=50843712",
    "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-   "up": 626,
-   "com": 331,
+   "up": 634,
+   "com": 337,
    "at": "2026-12-10T20:13:06.000Z"
   },
   {
@@ -906,7 +906,7 @@
    "t": "Qwen-SVG",
    "url": "https://news.ycombinator.com/item?id=50837516",
    "link": "https://github.com/QwenLM/Qwen-SVG",
-   "up": 722,
+   "up": 723,
    "com": 102,
    "at": "2026-12-10T12:50:21.000Z"
   },
@@ -915,8 +915,8 @@
    "t": "How to Make Real Pixel Art Games with AI",
    "url": "https://news.ycombinator.com/item?id=50849320",
    "link": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-   "up": 122,
-   "com": 56,
+   "up": 135,
+   "com": 62,
    "at": "2026-12-11T06:19:26.000Z"
   }
  ]
