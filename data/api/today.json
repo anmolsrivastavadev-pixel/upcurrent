@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-11T19:01:06.051Z"
+  "updated": "2026-12-11T19:30:54.323Z"
  },
  "pulse": {
   "trending": 87,
   "accelerating": 7,
-  "newModels": 10,
-  "discussions": 43,
-  "stars": 11641
+  "newModels": 9,
+  "discussions": 44,
+  "stars": 11355
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 98,
-   "grow": 438,
+   "grow": 443,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 4,588",
-    "+4,596 in 24h",
+    "★ 4,630",
+    "+4,532 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 96,
-   "grow": 88,
+   "grow": 90,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 1,770",
-    "+3,060 in 24h",
+    "★ 1,789",
+    "+2,908 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -58,8 +58,8 @@
    "grow": 35,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,568",
-    "+1,091 in 24h",
+    "★ 2,575",
+    "+1,066 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -75,8 +75,8 @@
    "grow": null,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,332",
-    "~1,297 in 24h",
+    "★ 4,333",
+    "~1,290 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -92,8 +92,8 @@
    "grow": 4,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 6,189",
-    "+474 in 24h",
+    "★ 6,194",
+    "+464 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -125,8 +125,8 @@
    "grow": 12,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,483",
-    "+408 in 24h",
+    "★ 2,484",
+    "+397 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -185,11 +185,33 @@
  "breakouts": [],
  "hype": [
   {
+   "name": "GPT-6.3",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "GPT-6.3 Astra",
+     "url": "https://news.ycombinator.com/item?id=50857431"
+    },
+    {
+     "src": "Techmeme",
+     "t": "GPT-6.3 Astra matches 6.2 Astra's API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users",
+     "url": "https://www.techmeme.com/261211/p23#a261211p23"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
    "name": "all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "from": "GitHub",
-   "use": 4596,
-   "useLabel": "+4,596 stars/day",
+   "use": 4532,
+   "useLabel": "+4,532 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -303,10 +325,10 @@
  "github": [
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 4588,
-   "d24": 4596,
+   "stars": 4630,
+   "d24": 4532,
    "est": false,
-   "forks": 452,
+   "forks": 456,
    "contrib": 2,
    "score": 98,
    "cat": "LLMs",
@@ -314,10 +336,10 @@
   },
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 1770,
-   "d24": 3060,
+   "stars": 1789,
+   "d24": 2908,
    "est": false,
-   "forks": 231,
+   "forks": 236,
    "contrib": null,
    "score": 96,
    "cat": "LLMs",
@@ -325,10 +347,10 @@
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4332,
-   "d24": 1297,
+   "stars": 4333,
+   "d24": 1290,
    "est": true,
-   "forks": 643,
+   "forks": 645,
    "contrib": null,
    "score": 93,
    "cat": "Tools",
@@ -336,10 +358,10 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2568,
-   "d24": 1091,
+   "stars": 2575,
+   "d24": 1066,
    "est": false,
-   "forks": 272,
+   "forks": 274,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -347,10 +369,10 @@
   },
   {
    "repo": "Covex-Code/covex-neuron",
-   "stars": 3370,
-   "d24": 599,
+   "stars": 3371,
+   "d24": 584,
    "est": false,
-   "forks": 1747,
+   "forks": 1748,
    "contrib": null,
    "score": 87,
    "cat": "Infrastructure",
@@ -358,10 +380,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 6189,
-   "d24": 474,
+   "stars": 6194,
+   "d24": 464,
    "est": false,
-   "forks": 575,
+   "forks": 576,
    "contrib": 13,
    "score": 90,
    "cat": "Agents",
@@ -369,8 +391,8 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2483,
-   "d24": 408,
+   "stars": 2484,
+   "d24": 397,
    "est": false,
    "forks": 296,
    "contrib": null,
@@ -380,8 +402,8 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 1977,
-   "d24": 107,
+   "stars": 1979,
+   "d24": 106,
    "est": false,
    "forks": 122,
    "contrib": null,
@@ -392,7 +414,7 @@
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1434,
-   "d24": 9,
+   "d24": 8,
    "est": false,
    "forks": 21,
    "contrib": null,
@@ -412,7 +434,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 8439
+   "likes": 8449
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -424,7 +446,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 3381
+   "likes": 3382
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -436,7 +458,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 2931
+   "likes": 2933
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -448,7 +470,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 1678
+   "likes": 1682
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -460,18 +482,18 @@
    "grow": 110,
    "score": 87,
    "cat": "Agents",
-   "likes": 794
+   "likes": 817
   },
   {
-   "name": "cohere-transcribe-2.0",
-   "org": "CohereLabs",
-   "lic": "Open source",
-   "at": "2026-12-04T16:26:20.000Z",
-   "dl": 18559,
-   "grow": 24,
+   "name": "Ideogram-4.6-dev",
+   "org": "ideogram-ai",
+   "lic": "Open weights",
+   "at": "2026-12-01T19:10:20.000Z",
+   "dl": 3749,
+   "grow": 153,
    "score": 85,
-   "cat": "Tools",
-   "likes": 829
+   "cat": "Vision",
+   "likes": 777
   }
  ],
  "free": [
@@ -741,6 +763,34 @@
  },
  "headlines": [
   {
+   "t": "GPT-6.3 Astra matches 6.2 Astra's API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users",
+   "url": "https://www.techmeme.com/261211/p23#a261211p23",
+   "at": "2026-12-11T19:30:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day",
+   "url": "https://www.techmeme.com/261211/p22#a261211p22",
+   "at": "2026-12-11T19:25:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI says GPT-6.3 Astra can natively process audio and video together instead of as still images and transcripts, making video faster and cheaper to analyze",
+   "url": "https://www.techmeme.com/261211/p21#a261211p21",
+   "at": "2026-12-11T19:21:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement",
+   "url": "https://www.techmeme.com/261211/p20#a261211p20",
+   "at": "2026-12-11T19:11:20.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Gavin Newsom signs his fifth AI EO this year on his way out of office, ordering emergency AI shutoff guidance, RSI monitoring metrics, and stronger encryption",
    "url": "https://www.techmeme.com/261211/p19#a261211p19",
    "at": "2026-12-11T18:45:02.000Z",
@@ -811,18 +861,11 @@
    "kind": "News"
   },
   {
-   "t": "Australia says AI is contributing to the wave of cyberattacks hitting the country's banks, government agencies, and more, with authorities struggling to respond",
-   "url": "https://www.techmeme.com/261211/p7#a261211p7",
-   "at": "2026-12-11T11:45:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Sources: Salesforce is in talks to acquire NYC-based Noma Security, which develops a platform to protect enterprise AI systems and agents, for $1.6B to $1.7B",
-   "url": "https://www.techmeme.com/261211/p6#a261211p6",
-   "at": "2026-12-11T11:25:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
+   "t": "Claude AI CRASHED xQc's $10K PC Vibe Coding a Roblox Game (not clickbait)",
+   "url": "https://www.youtube.com/watch?v=hchAxhGURCY",
+   "at": "2026-12-11T13:30:37Z",
+   "src": "xQc",
+   "kind": "Video"
   },
   {
    "t": "AI is about to bestow income inequality we’ve never seen before",
@@ -830,37 +873,25 @@
    "at": "2026-12-11T11:00:04Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "OpenAI’s New GPT-6.2 Astra Cuts Weeks of Molecular Lab Work Into Hours",
-   "url": "https://analyticsindiamag.com/ai-news/openais-gpt-62-astra-cuts-molecular-structure-analysis-from-weeks-to-hours",
-   "at": "2026-12-11T06:55:15Z",
-   "src": "Analytics India Magazine",
-   "kind": "News"
-  },
-  {
-   "t": "Parents sue OpenAI, claim ChatGPT conversations played a role in sons' deaths",
-   "url": "https://www.cnbctv18.com/business/companies/parents-sue-openai-claim-chatgpt-conversations-played-role-son-death-20052751.htm",
-   "at": "2026-12-11T06:52:02Z",
-   "src": "CNBC TV18",
-   "kind": "News"
-  },
-  {
-   "t": "Why is SanDisk stock falling? 5 key factors explained",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/why-is-sandisk-stock-falling-5-key-factors-explained/slideshow/136645884.cms",
-   "at": "2026-12-11T06:47:00Z",
-   "src": "The Economic Times",
-   "kind": "News"
   }
  ],
  "discussions": [
   {
    "src": "Hacker News",
+   "t": "GPT-6.3 Astra",
+   "url": "https://news.ycombinator.com/item?id=50857431",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "up": 257,
+   "com": 115,
+   "at": "2026-12-11T18:57:48.000Z"
+  },
+  {
+   "src": "Hacker News",
    "t": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
    "url": "https://news.ycombinator.com/item?id=50852005",
    "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "up": 1454,
-   "com": 690,
+   "up": 1474,
+   "com": 708,
    "at": "2026-12-11T12:28:05.000Z"
   },
   {
@@ -868,8 +899,8 @@
    "t": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
    "url": "https://news.ycombinator.com/item?id=50855390",
    "link": "https://twitter.com/jcenters/status/2131159012800626885",
-   "up": 208,
-   "com": 159,
+   "up": 230,
+   "com": 171,
    "at": "2026-12-11T16:36:22.000Z"
   },
   {
@@ -877,8 +908,8 @@
    "t": "Is your son an open source AI hacker?",
    "url": "https://news.ycombinator.com/item?id=50848787",
    "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "up": 990,
-   "com": 169,
+   "up": 1006,
+   "com": 174,
    "at": "2026-12-11T05:00:21.000Z"
   },
   {
@@ -886,25 +917,16 @@
    "t": "OpenFace – A permanent archive for open-source AI models",
    "url": "https://news.ycombinator.com/item?id=50850418",
    "link": "https://openface.co/",
-   "up": 658,
-   "com": 133,
+   "up": 684,
+   "com": 141,
    "at": "2026-12-11T08:57:01.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Whoops We All Relied on Microsoft and Got Burned Again",
-   "url": "https://news.ycombinator.com/item?id=50851912",
-   "link": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-   "up": 377,
-   "com": 153,
-   "at": "2026-12-11T12:16:48.000Z"
   },
   {
    "src": "Hacker News",
    "t": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
    "url": "https://news.ycombinator.com/item?id=50847856",
    "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "up": 886,
+   "up": 890,
    "com": 462,
    "at": "2026-12-11T02:39:54.000Z"
   }
