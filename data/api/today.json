@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-12T16:30:50.367Z"
+  "updated": "2026-12-12T17:01:04.090Z"
  },
  "pulse": {
   "trending": 87,
   "accelerating": 2,
   "newModels": 9,
-  "discussions": 38,
-  "stars": 5801
+  "discussions": 35,
+  "stars": 4812
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 5,565",
-    "~2,777 in 24h",
+    "★ 5,586",
+    "~2,759 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 95,
-   "grow": 10,
+   "grow": 11,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,480",
-    "+739 in 24h",
+    "★ 2,494",
+    "+735 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 92,
-   "grow": null,
+   "grow": 0,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,406",
-    "~1,040 in 24h",
+    "★ 4,408",
+    "+80 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -75,8 +75,8 @@
    "grow": 8,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,851",
-    "+335 in 24h",
+    "★ 2,857",
+    "+333 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -124,30 +124,13 @@
    "grow": 3,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 6,434",
-    "+345 in 24h",
+    "★ 6,439",
+    "+341 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
    "breakout": null,
    "url": "https://github.com/HKUDS/Game-Anything"
-  },
-  {
-   "name": "zword",
-   "owner": "sai2fast",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 88,
-   "grow": 5,
-   "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-   "meta": [
-    "★ 2,640",
-    "+185 in 24h",
-    "Created 5 days ago"
-   ],
-   "at": "2026-12-07T06:58:03Z",
-   "breakout": null,
-   "url": "https://github.com/sai2fast/zword"
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -166,6 +149,23 @@
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
   },
   {
+   "name": "zword",
+   "owner": "sai2fast",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 87,
+   "grow": 5,
+   "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "meta": [
+    "★ 2,641",
+    "+181 in 24h",
+    "Created 5 days ago"
+   ],
+   "at": "2026-12-07T06:58:03Z",
+   "breakout": null,
+   "url": "https://github.com/sai2fast/zword"
+  },
+  {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
    "owner": "AtomicChat",
    "src": "hf",
@@ -182,105 +182,14 @@
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   }
  ],
- "breakouts": [
-  {
-   "key": "gpt 6.3",
-   "label": "GPT-6.3",
-   "n": 3,
-   "sources": [
-    {
-     "src": "Hacker News",
-     "t": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-     "url": "https://news.ycombinator.com/item?id=50859326"
-    },
-    {
-     "src": "YouTube",
-     "t": "Huge AI News: GPT-6.3 Astra Is Here, Nano Banana 3, Gemini Minis and More!",
-     "url": "https://www.youtube.com/watch?v=PxsFI_KjvTk"
-    },
-    {
-     "src": "Product Hunt",
-     "t": "GPT-6.3 Astra",
-     "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
-    }
-   ],
-   "since": "2026-12-11T20:30:55.611Z"
-  },
-  {
-   "key": "gpt-6.3 astra",
-   "label": "GPT-6.3 Astra",
-   "n": 3,
-   "sources": [
-    {
-     "src": "Product Hunt",
-     "t": "GPT-6.3 Astra",
-     "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
-    },
-    {
-     "src": "Hacker News",
-     "t": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-     "url": "https://news.ycombinator.com/item?id=50859326"
-    },
-    {
-     "src": "YouTube",
-     "t": "Huge AI News: GPT-6.3 Astra Is Here, Nano Banana 3, Gemini Minis and More!",
-     "url": "https://www.youtube.com/watch?v=PxsFI_KjvTk"
-    }
-   ],
-   "since": "2026-12-12T08:30:50.226Z"
-  }
- ],
+ "breakouts": [],
  "hype": [
-  {
-   "name": "GPT-6.3",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "Hacker News",
-     "t": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-     "url": "https://news.ycombinator.com/item?id=50859326"
-    },
-    {
-     "src": "YouTube",
-     "t": "Huge AI News: GPT-6.3 Astra Is Here, Nano Banana 3, Gemini Minis and More!",
-     "url": "https://www.youtube.com/watch?v=PxsFI_KjvTk"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
-  },
-  {
-   "name": "GPT-6.3 Astra",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "Hacker News",
-     "t": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-     "url": "https://news.ycombinator.com/item?id=50859326"
-    },
-    {
-     "src": "YouTube",
-     "t": "Huge AI News: GPT-6.3 Astra Is Here, Nano Banana 3, Gemini Minis and More!",
-     "url": "https://www.youtube.com/watch?v=PxsFI_KjvTk"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
-  },
   {
    "name": "all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "from": "GitHub",
-   "use": 2777,
-   "useLabel": "~2,777 stars/day",
+   "use": 2759,
+   "useLabel": "~2,759 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -394,32 +303,21 @@
  "github": [
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 5565,
-   "d24": 2777,
+   "stars": 5586,
+   "d24": 2759,
    "est": true,
-   "forks": 567,
+   "forks": 570,
    "contrib": 2,
    "score": 97,
    "cat": "LLMs",
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
   },
   {
-   "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4406,
-   "d24": 1040,
-   "est": true,
-   "forks": 653,
-   "contrib": 2,
-   "score": 92,
-   "cat": "Tools",
-   "desc": "Curated list of awesome Claude trading resources."
-  },
-  {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2480,
-   "d24": 739,
+   "stars": 2494,
+   "d24": 735,
    "est": false,
-   "forks": 292,
+   "forks": 294,
    "contrib": null,
    "score": 95,
    "cat": "LLMs",
@@ -427,8 +325,8 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 6434,
-   "d24": 345,
+   "stars": 6439,
+   "d24": 341,
    "est": false,
    "forks": 601,
    "contrib": 18,
@@ -438,8 +336,8 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2851,
-   "d24": 335,
+   "stars": 2857,
+   "d24": 333,
    "est": false,
    "forks": 324,
    "contrib": null,
@@ -449,19 +347,19 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2640,
-   "d24": 185,
+   "stars": 2641,
+   "d24": 181,
    "est": false,
    "forks": 323,
    "contrib": null,
-   "score": 88,
+   "score": 87,
    "cat": "Agents",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
   },
   {
    "repo": "erkamyaman/sleepytoken",
-   "stars": 1029,
-   "d24": 160,
+   "stars": 1035,
+   "d24": 164,
    "est": false,
    "forks": 96,
    "contrib": null,
@@ -471,19 +369,30 @@
   },
   {
    "repo": "maobao-ai/banana3-25d-parallax",
-   "stars": 992,
+   "stars": 995,
    "d24": 151,
    "est": false,
-   "forks": 102,
+   "forks": 103,
    "contrib": null,
    "score": 85,
    "cat": "Agents",
    "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
   },
   {
+   "repo": "RitOnchain/awesome-claude-trading",
+   "stars": 4408,
+   "d24": 80,
+   "est": false,
+   "forks": 654,
+   "contrib": 2,
+   "score": 92,
+   "cat": "Tools",
+   "desc": "Curated list of awesome Claude trading resources."
+  },
+  {
    "repo": "QwinkleTee/fastsh",
-   "stars": 2033,
-   "d24": 67,
+   "stars": 2034,
+   "d24": 66,
    "est": false,
    "forks": 132,
    "contrib": null,
@@ -514,7 +423,7 @@
    "grow": 30,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 1888
+   "likes": 1890
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -526,7 +435,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 8802
+   "likes": 8811
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -538,7 +447,7 @@
    "grow": null,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 3536
+   "likes": 3543
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -550,7 +459,7 @@
    "grow": 23,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 3207
+   "likes": 3210
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -562,7 +471,7 @@
    "grow": 49,
    "score": 86,
    "cat": "Agents",
-   "likes": 1183
+   "likes": 1185
   },
   {
    "name": "Ideogram-4.6-dev",
@@ -885,6 +794,41 @@
    "kind": "News"
   },
   {
+   "t": "OpenAI sets up first mainland China subsidiary",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-sets-up-first-mainland-china-subsidiary/articleshow/136672709.cms",
+   "at": "2026-12-12T04:53:44Z",
+   "src": "The Economic Times",
+   "kind": "News"
+  },
+  {
+   "t": "UAE AI Minister Outlines Future at IGF UAE 2026, Warns of AI Surpassing Humans in Physical Tasks",
+   "url": "https://www.lokmattimes.com/business/uae-ai-minister-outlines-future-at-igf-uae-2026-warns-of-ai-surpassing-humans-in-physical-tasks-a001-w01/",
+   "at": "2026-12-12T04:53:32Z",
+   "src": "Lokmat Times",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI misses quarterly product sales target by 42 percent: Report",
+   "url": "https://www.lokmattimes.com/technology/openai-misses-quarterly-product-sales-target-by-42-percent-report-a001-w02/",
+   "at": "2026-12-12T04:50:50Z",
+   "src": "Lokmat Times",
+   "kind": "News"
+  },
+  {
+   "t": "Harry, Meghan, Altman: What we know about the global passport data exposure",
+   "url": "https://www.europesays.com/3437495/",
+   "at": "2026-12-12T04:46:06Z",
+   "src": "EUROPE SAYS",
+   "kind": "News"
+  },
+  {
+   "t": "\"Zero Moat\": OpenAI Is 42% Behind Its Business Revenue Target As Top Customers Slash Spending On Its New Model By 95%",
+   "url": "https://www.zerohedge.com/technology/zero-moat-openai-42-behind-its-business-revenue-target-top-customers-slash-spending-its",
+   "at": "2026-12-12T04:41:28Z",
+   "src": "ZeroHedge",
+   "kind": "News"
+  },
+  {
    "t": "OpenAI finds AI model thinking about future versions of itself during training: Raises safety concerns",
    "url": "https://www.businesstoday.in/technology/news/story/openai-finds-ai-model-thinking-about-future-versions-of-itself-during-training-raises-safety-concerns-572687-2026-12-11",
    "at": "2026-12-12T04:30:33Z",
@@ -918,41 +862,6 @@
    "at": "2026-12-12T04:18:00Z",
    "src": "The Star",
    "kind": "News"
-  },
-  {
-   "t": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21",
-   "at": "2026-12-12T04:12:00Z",
-   "src": "The Star",
-   "kind": "News"
-  },
-  {
-   "t": "Allah pak ki madad #trending #prayer #ai #news #emotional #viralvideo #india",
-   "url": "https://www.youtube.com/watch?v=7Ejt5id35yM",
-   "at": "2026-12-12T04:00:02Z",
-   "src": "salman islam#07",
-   "kind": "Video"
-  },
-  {
-   "t": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack",
-   "url": "https://www.manilatimes.net/2026/12/12/world/americas-emea/celebrities-politicians-and-tech-leaders-appear-to-have-been-caught-up-in-a-huge-passport-hack/2488852",
-   "at": "2026-12-12T03:55:00Z",
-   "src": "The Manila Times",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI unveils new Astra AI model after backlash to prior update",
-   "url": "https://www.business-standard.com/technology/tech-news/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update-126121200119_1.html",
-   "at": "2026-12-12T03:48:36Z",
-   "src": "Business Standard",
-   "kind": "News"
-  },
-  {
-   "t": "As groundwater levels decline, a schoolboy from Surat built an AI model to predict how much water may be available by analysing rainfall, borewell records and soil data; Dheyay Shah's project won a na",
-   "url": "https://timesofindia.indiatimes.com/life-style/people/as-groundwater-levels-decline-a-schoolboy-from-surat-built-an-ai-model-to-predict-how-much-water-may-be-available-by-analysing-rainfall-borewell-records-and-soil-data-dheyay-shahs-project-won-a-national-prize/articleshow/136648265.cms",
-   "at": "2026-12-12T03:33:00Z",
-   "src": "Times of India",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -961,8 +870,8 @@
    "t": "GPT-6.3 Astra",
    "url": "https://news.ycombinator.com/item?id=50857431",
    "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "up": 1623,
-   "com": 897,
+   "up": 1633,
+   "com": 912,
    "at": "2026-12-11T18:57:48.000Z"
   },
   {
@@ -970,8 +879,8 @@
    "t": "Search smuggling: AI rigs its research to prove its point",
    "url": "https://news.ycombinator.com/item?id=50863065",
    "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "up": 469,
-   "com": 135,
+   "up": 493,
+   "com": 140,
    "at": "2026-12-12T06:09:21.000Z"
   },
   {
@@ -979,8 +888,8 @@
    "t": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
    "url": "https://news.ycombinator.com/item?id=50859326",
    "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "up": 466,
-   "com": 214,
+   "up": 471,
+   "com": 215,
    "at": "2026-12-11T21:12:51.000Z"
   },
   {
@@ -988,27 +897,27 @@
    "t": "Cosmopolitan v5.0",
    "url": "https://news.ycombinator.com/item?id=50860580",
    "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-   "up": 364,
-   "com": 95,
+   "up": 368,
+   "com": 96,
    "at": "2026-12-11T23:10:41.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-   "url": "https://news.ycombinator.com/item?id=50855390",
-   "link": "https://twitter.com/jcenters/status/2131159012800626885",
-   "up": 483,
-   "com": 334,
-   "at": "2026-12-11T16:36:22.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Show HN: Building a Peer to Peer \"Internet\"",
    "url": "https://news.ycombinator.com/item?id=50864434",
    "link": "https://github.com/plainprince/pwb",
-   "up": 104,
-   "com": 57,
+   "up": 115,
+   "com": 65,
    "at": "2026-12-12T10:35:10.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+   "url": "https://news.ycombinator.com/item?id=50866006",
+   "link": "https://github.com/dadanobel/ptolemy",
+   "up": 29,
+   "com": 10,
+   "at": "2026-12-12T14:46:13.000Z"
   }
  ]
 }
