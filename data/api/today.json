@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-12T09:30:50.731Z"
+  "updated": "2026-12-12T10:01:00.155Z"
  },
  "pulse": {
   "trending": 89,
   "accelerating": 0,
   "newModels": 9,
   "discussions": 39,
-  "stars": 5052
+  "stars": 4315
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 15,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 5,365",
-    "+1,235 in 24h",
+    "★ 5,382",
+    "+1,219 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,263",
-    "~1,288 in 24h",
+    "★ 2,268",
+    "~1,276 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -58,8 +58,8 @@
    "grow": 2,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,383",
-    "+105 in 24h",
+    "★ 4,386",
+    "+106 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -75,8 +75,8 @@
    "grow": 5,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,763",
-    "+362 in 24h",
+    "★ 2,771",
+    "+363 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -89,11 +89,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 90,
-   "grow": null,
+   "grow": 1,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 6,326",
-    "~1,024 in 24h",
+    "★ 6,333",
+    "+318 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -157,8 +157,8 @@
    "grow": 3,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,572",
-    "+153 in 24h",
+    "★ 2,574",
+    "+151 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -174,8 +174,8 @@
    "grow": 3,
    "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
    "meta": [
-    "★ 3,469",
-    "+186 in 24h",
+    "★ 3,474",
+    "+188 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-05T14:06:06Z",
@@ -320,8 +320,8 @@
    "name": "awesome-free-ai-apis",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "from": "GitHub",
-   "use": 1288,
-   "useLabel": "~1,288 stars/day",
+   "use": 1276,
+   "useLabel": "~1,276 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -435,10 +435,10 @@
  "github": [
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2263,
-   "d24": 1288,
+   "stars": 2268,
+   "d24": 1276,
    "est": true,
-   "forks": 274,
+   "forks": 275,
    "contrib": null,
    "score": 96,
    "cat": "LLMs",
@@ -446,32 +446,21 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 5365,
-   "d24": 1235,
+   "stars": 5382,
+   "d24": 1219,
    "est": false,
-   "forks": 537,
+   "forks": 538,
    "contrib": 2,
    "score": 97,
    "cat": "LLMs",
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
   },
   {
-   "repo": "HKUDS/Game-Anything",
-   "stars": 6326,
-   "d24": 1024,
-   "est": true,
-   "forks": 590,
-   "contrib": 13,
-   "score": 90,
-   "cat": "Agents",
-   "desc": "Game-Anything: Play Games. Learn Anything"
-  },
-  {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2763,
-   "d24": 362,
+   "stars": 2771,
+   "d24": 363,
    "est": false,
-   "forks": 309,
+   "forks": 310,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -479,8 +468,8 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 2013,
-   "d24": 337,
+   "stars": 2014,
+   "d24": 336,
    "est": true,
    "forks": 129,
    "contrib": null,
@@ -489,9 +478,31 @@
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
   },
   {
+   "repo": "HKUDS/Game-Anything",
+   "stars": 6333,
+   "d24": 318,
+   "est": false,
+   "forks": 590,
+   "contrib": 13,
+   "score": 90,
+   "cat": "Agents",
+   "desc": "Game-Anything: Play Games. Learn Anything"
+  },
+  {
+   "repo": "Covex-Code/covex-neuron",
+   "stars": 3474,
+   "d24": 188,
+   "est": false,
+   "forks": 1804,
+   "contrib": null,
+   "score": 87,
+   "cat": "Infrastructure",
+   "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM."
+  },
+  {
    "repo": "maobao-ai/banana3-25d-parallax",
-   "stars": 963,
-   "d24": 190,
+   "stars": 965,
+   "d24": 185,
    "est": false,
    "forks": 97,
    "contrib": null,
@@ -500,22 +511,11 @@
    "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
   },
   {
-   "repo": "Covex-Code/covex-neuron",
-   "stars": 3469,
-   "d24": 186,
-   "est": false,
-   "forks": 1802,
-   "contrib": null,
-   "score": 87,
-   "cat": "Infrastructure",
-   "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM."
-  },
-  {
    "repo": "erkamyaman/sleepytoken",
-   "stars": 987,
-   "d24": 172,
+   "stars": 991,
+   "d24": 173,
    "est": false,
-   "forks": 83,
+   "forks": 84,
    "contrib": null,
    "score": 80,
    "cat": "Agents",
@@ -523,10 +523,10 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2572,
-   "d24": 153,
+   "stars": 2574,
+   "d24": 151,
    "est": false,
-   "forks": 317,
+   "forks": 318,
    "contrib": null,
    "score": 88,
    "cat": "Agents",
@@ -534,8 +534,8 @@
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4383,
-   "d24": 105,
+   "stars": 4386,
+   "d24": 106,
    "est": false,
    "forks": 652,
    "contrib": 2,
@@ -566,7 +566,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 8694
+   "likes": 8699
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -578,7 +578,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1822
+   "likes": 1824
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -590,7 +590,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 3501
+   "likes": 3502
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -602,7 +602,7 @@
    "grow": null,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 3143
+   "likes": 3147
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -693,14 +693,6 @@
    "caps": [
     "image/jpeg/image/png/image/webp/image/gif"
    ],
-   "added": false
-  },
-  {
-   "name": "Seaglass Alpha Free",
-   "prov": "OpenCode Zen",
-   "ctx": 1048576,
-   "url": null,
-   "caps": [],
    "added": false
   },
   {
@@ -1013,8 +1005,8 @@
    "t": "GPT-6.3 Astra",
    "url": "https://news.ycombinator.com/item?id=50857431",
    "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "up": 1420,
-   "com": 783,
+   "up": 1438,
+   "com": 791,
    "at": "2026-12-11T18:57:48.000Z"
   },
   {
@@ -1022,7 +1014,7 @@
    "t": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
    "url": "https://news.ycombinator.com/item?id=50852005",
    "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "up": 1979,
+   "up": 1985,
    "com": 959,
    "at": "2026-12-11T12:28:05.000Z"
   },
@@ -1031,8 +1023,8 @@
    "t": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
    "url": "https://news.ycombinator.com/item?id=50859326",
    "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "up": 407,
-   "com": 179,
+   "up": 414,
+   "com": 184,
    "at": "2026-12-11T21:12:51.000Z"
   },
   {
@@ -1040,8 +1032,8 @@
    "t": "Cosmopolitan v5.0",
    "url": "https://news.ycombinator.com/item?id=50860580",
    "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-   "up": 273,
-   "com": 65,
+   "up": 281,
+   "com": 66,
    "at": "2026-12-11T23:10:41.000Z"
   },
   {
@@ -1049,8 +1041,8 @@
    "t": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
    "url": "https://news.ycombinator.com/item?id=50855390",
    "link": "https://twitter.com/jcenters/status/2131159012800626885",
-   "up": 446,
-   "com": 310,
+   "up": 450,
+   "com": 313,
    "at": "2026-12-11T16:36:22.000Z"
   },
   {
@@ -1058,8 +1050,8 @@
    "t": "Search smuggling: AI rigs its research to prove its point",
    "url": "https://news.ycombinator.com/item?id=50863065",
    "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "up": 75,
-   "com": 24,
+   "up": 87,
+   "com": 26,
    "at": "2026-12-12T06:09:21.000Z"
   }
  ]
