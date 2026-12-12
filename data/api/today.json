@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-12T06:01:00.394Z"
+  "updated": "2026-12-12T06:30:49.923Z"
  },
  "pulse": {
   "trending": 89,
   "accelerating": 2,
   "newModels": 10,
   "discussions": 43,
-  "stars": 6377
+  "stars": 6109
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 12,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 5,230",
-    "+1,342 in 24h",
+    "★ 5,249",
+    "+1,322 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 96,
-   "grow": 129,
+   "grow": 130,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,154",
-    "+1,663 in 24h",
+    "★ 2,169",
+    "+1,637 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -58,7 +58,7 @@
    "grow": 2,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,367",
+    "★ 4,369",
     "+104 in 24h",
     "Created 4 days ago"
    ],
@@ -75,8 +75,8 @@
    "grow": null,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,705",
-    "~988 in 24h",
+    "★ 2,711",
+    "~982 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -92,8 +92,8 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 6,275",
-    "~1,040 in 24h",
+    "★ 6,285",
+    "~1,038 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -107,7 +107,7 @@
    "cat": "Vision",
    "score": 90,
    "grow": 0,
-   "desc": "Vision on Hugging Face · open source · ♥ 8.6K",
+   "desc": "Vision on Hugging Face · open source · ♥ 8.7K",
    "meta": [
     "245K downloads",
     "Released 9 days ago"
@@ -126,28 +126,11 @@
    "desc": "Model on Hugging Face · open source · ♥ 1.8K",
    "meta": [
     "2.8M downloads",
-    "Released 6 days ago"
+    "Released 7 days ago"
    ],
    "at": "2026-12-05T18:27:15.000Z",
    "breakout": null,
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-  },
-  {
-   "name": "zword",
-   "owner": "sai2fast",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 89,
-   "grow": 2,
-   "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-   "meta": [
-    "★ 2,546",
-    "+141 in 24h",
-    "Created 5 days ago"
-   ],
-   "at": "2026-12-07T06:58:03Z",
-   "breakout": null,
-   "url": "https://github.com/sai2fast/zword"
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -166,21 +149,38 @@
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
   },
   {
-   "name": "banana3-25d-parallax",
-   "owner": "maobao-ai",
+   "name": "zword",
+   "owner": "sai2fast",
    "src": "gh",
    "cat": "Agents",
-   "score": 87,
-   "grow": null,
-   "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+   "score": 88,
+   "grow": 2,
+   "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 937",
-    "~366 in 24h",
-    "Created 3 days ago"
+    "★ 2,553",
+    "+154 in 24h",
+    "Created 5 days ago"
    ],
-   "at": "2026-12-09T16:31:18Z",
+   "at": "2026-12-07T06:58:03Z",
    "breakout": null,
-   "url": "https://github.com/maobao-ai/banana3-25d-parallax"
+   "url": "https://github.com/sai2fast/zword"
+  },
+  {
+   "name": "covex-neuron",
+   "owner": "Covex-Code",
+   "src": "gh",
+   "cat": "Infrastructure",
+   "score": 87,
+   "grow": 2,
+   "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+   "meta": [
+    "★ 3,429",
+    "+144 in 24h",
+    "Created 7 days ago"
+   ],
+   "at": "2026-12-05T14:06:06Z",
+   "breakout": null,
+   "url": "https://github.com/Covex-Code/covex-neuron"
   }
  ],
  "breakouts": [],
@@ -200,8 +200,30 @@
     },
     {
      "src": "YouTube",
-     "t": "Claude Model 7 + Anthropic RSI, GPT-6.3 Astra TODAY! & Superintelligence by 2028! AI NEWS",
-     "url": "https://www.youtube.com/watch?v=6StKxZGYEDA"
+     "t": "GPT-6.3 Astra TODAY!?, Gemini 4 Gallium, DeepSeek V5 Incoming, & Claude Sonnet 5.6! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=UVO_VXjfPaI"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
+   "name": "Gemini 4",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "Google raises Gemini 4 prices by 25%",
+     "url": "https://news.ycombinator.com/item?id=50858149"
+    },
+    {
+     "src": "YouTube",
+     "t": "GPT-6.3 Astra TODAY!?, Gemini 4 Gallium, DeepSeek V5 Incoming, & Claude Sonnet 5.6! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=UVO_VXjfPaI"
     }
    ],
    "buzz": 2,
@@ -211,8 +233,8 @@
    "name": "awesome-free-ai-apis",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "from": "GitHub",
-   "use": 1663,
-   "useLabel": "+1,663 stars/day",
+   "use": 1637,
+   "useLabel": "+1,637 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -326,8 +348,8 @@
  "github": [
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2154,
-   "d24": 1663,
+   "stars": 2169,
+   "d24": 1637,
    "est": false,
    "forks": 266,
    "contrib": null,
@@ -337,10 +359,10 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 5230,
-   "d24": 1342,
+   "stars": 5249,
+   "d24": 1322,
    "est": false,
-   "forks": 516,
+   "forks": 520,
    "contrib": 2,
    "score": 97,
    "cat": "LLMs",
@@ -348,10 +370,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 6275,
-   "d24": 1040,
+   "stars": 6285,
+   "d24": 1038,
    "est": true,
-   "forks": 583,
+   "forks": 587,
    "contrib": 13,
    "score": 90,
    "cat": "Agents",
@@ -359,30 +381,19 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2705,
-   "d24": 988,
+   "stars": 2711,
+   "d24": 982,
    "est": true,
-   "forks": 296,
+   "forks": 299,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
   },
   {
-   "repo": "maobao-ai/banana3-25d-parallax",
-   "stars": 937,
-   "d24": 366,
-   "est": true,
-   "forks": 88,
-   "contrib": null,
-   "score": 87,
-   "cat": "Agents",
-   "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
-  },
-  {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1435,
-   "d24": 276,
+   "d24": 275,
    "est": true,
    "forks": 22,
    "contrib": null,
@@ -391,10 +402,21 @@
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
   },
   {
+   "repo": "maobao-ai/banana3-25d-parallax",
+   "stars": 942,
+   "d24": 200,
+   "est": false,
+   "forks": 90,
+   "contrib": null,
+   "score": 87,
+   "cat": "Agents",
+   "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
+  },
+  {
    "repo": "erkamyaman/sleepytoken",
-   "stars": 962,
-   "d24": 254,
-   "est": true,
+   "stars": 967,
+   "d24": 177,
+   "est": false,
    "forks": 82,
    "contrib": null,
    "score": 80,
@@ -403,33 +425,33 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2546,
-   "d24": 141,
+   "stars": 2553,
+   "d24": 154,
    "est": false,
-   "forks": 309,
+   "forks": 310,
    "contrib": null,
-   "score": 89,
+   "score": 88,
    "cat": "Agents",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
   },
   {
    "repo": "Covex-Code/covex-neuron",
-   "stars": 3419,
-   "d24": 125,
+   "stars": 3429,
+   "d24": 144,
    "est": false,
-   "forks": 1774,
+   "forks": 1779,
    "contrib": null,
-   "score": 86,
+   "score": 87,
    "cat": "Infrastructure",
    "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM."
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4367,
+   "stars": 4369,
    "d24": 104,
    "est": false,
    "forks": 649,
-   "contrib": null,
+   "contrib": 2,
    "score": 93,
    "cat": "Tools",
    "desc": "Curated list of awesome Claude trading resources."
@@ -437,7 +459,7 @@
   {
    "repo": "QwinkleTee/fastsh",
    "stars": 2005,
-   "d24": 78,
+   "d24": 76,
    "est": false,
    "forks": 125,
    "contrib": null,
@@ -457,7 +479,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 8648
+   "likes": 8653
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -469,7 +491,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1800
+   "likes": 1804
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -481,7 +503,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 3483
+   "likes": 3487
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -493,7 +515,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 3088
+   "likes": 3094
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -516,7 +538,7 @@
    "grow": 153,
    "score": 85,
    "cat": "Vision",
-   "likes": 847
+   "likes": 849
   }
  ],
  "free": [
@@ -786,6 +808,13 @@
  },
  "headlines": [
   {
+   "t": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations",
+   "url": "https://www.techmeme.com/261212/p3#a261212p3",
+   "at": "2026-12-12T06:20:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
    "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
    "at": "2026-12-12T03:13:27Z",
@@ -877,24 +906,17 @@
    "kind": "Video"
   },
   {
+   "t": "Angelina Jolie, Bill Gates, Prince Harry, Sam Altman Among Millions Whose Passport info was Dumped by Hacker",
+   "url": "https://www.breitbart.com/europe/2026/12/11/angelina-jolie-bill-gates-prince-harry-sam-altman-among-millions-whose-passport-info-was-dumped-by-hacker/",
+   "at": "2026-12-11T18:09:53Z",
+   "src": "Breitbart News Network",
+   "kind": "News"
+  },
+  {
    "t": "Chicago Fed Goolsbee warns sticky services inflation may prompt more aggressive rate",
    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/chicago-fed-goolsbee-warns-sticky-services-inflation-may-prompt-more-aggressive-rate-hikes/articleshow/136663746.cms",
    "at": "2026-12-11T17:36:44Z",
    "src": "The Economic Times",
-   "kind": "News"
-  },
-  {
-   "t": "An AI Firm Found Chinese Code In 22 Security-Vetted US Military Software Packages. Now The Air Force Has Restricted Access.",
-   "url": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786",
-   "at": "2026-12-11T17:35:48Z",
-   "src": "International Business Times",
-   "kind": "News"
-  },
-  {
-   "t": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term",
-   "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/",
-   "at": "2026-12-11T17:30:00Z",
-   "src": "Scientific American",
    "kind": "News"
   }
  ],
@@ -904,8 +926,8 @@
    "t": "GPT-6.3 Astra",
    "url": "https://news.ycombinator.com/item?id=50857431",
    "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "up": 1300,
-   "com": 727,
+   "up": 1318,
+   "com": 731,
    "at": "2026-12-11T18:57:48.000Z"
   },
   {
@@ -913,8 +935,8 @@
    "t": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
    "url": "https://news.ycombinator.com/item?id=50852005",
    "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "up": 1920,
-   "com": 924,
+   "up": 1929,
+   "com": 929,
    "at": "2026-12-11T12:28:05.000Z"
   },
   {
@@ -922,7 +944,7 @@
    "t": "OpenFace – A permanent archive for open-source AI models",
    "url": "https://news.ycombinator.com/item?id=50850418",
    "link": "https://openface.co/",
-   "up": 942,
+   "up": 946,
    "com": 182,
    "at": "2026-12-11T08:57:01.000Z"
   },
@@ -931,8 +953,8 @@
    "t": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
    "url": "https://news.ycombinator.com/item?id=50859326",
    "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "up": 353,
-   "com": 150,
+   "up": 364,
+   "com": 152,
    "at": "2026-12-11T21:12:51.000Z"
   },
   {
@@ -940,8 +962,8 @@
    "t": "Cosmopolitan v5.0",
    "url": "https://news.ycombinator.com/item?id=50860580",
    "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-   "up": 219,
-   "com": 47,
+   "up": 229,
+   "com": 49,
    "at": "2026-12-11T23:10:41.000Z"
   },
   {
@@ -949,8 +971,8 @@
    "t": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
    "url": "https://news.ycombinator.com/item?id=50855390",
    "link": "https://twitter.com/jcenters/status/2131159012800626885",
-   "up": 410,
-   "com": 296,
+   "up": 419,
+   "com": 297,
    "at": "2026-12-11T16:36:22.000Z"
   }
  ]
