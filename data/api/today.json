@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-12T12:01:01.909Z"
+  "updated": "2026-12-12T12:31:04.167Z"
  },
  "pulse": {
   "trending": 88,
   "accelerating": 2,
   "newModels": 8,
-  "discussions": 14,
-  "stars": 5178
+  "discussions": 41,
+  "stars": 5141
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 17,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 5,448",
-    "+1,166 in 24h",
+    "★ 5,462",
+    "+1,151 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,318",
-    "~1,246 in 24h",
+    "★ 2,334",
+    "~1,240 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,393",
-    "~1,085 in 24h",
+    "★ 4,395",
+    "~1,080 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -75,8 +75,8 @@
    "grow": 6,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,797",
-    "+353 in 24h",
+    "★ 2,803",
+    "+351 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -92,7 +92,7 @@
    "grow": 2,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 6,362",
+    "★ 6,369",
     "+325 in 24h",
     "Created 6 days ago"
    ],
@@ -157,8 +157,8 @@
    "grow": 4,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,596",
-    "+168 in 24h",
+    "★ 2,599",
+    "+167 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -175,7 +175,7 @@
    "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
    "meta": [
     "★ 3,474",
-    "+163 in 24h",
+    "+158 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-05T14:06:06Z",
@@ -187,8 +187,13 @@
   {
    "key": "gpt 6.3",
    "label": "GPT-6.3",
-   "n": 4,
+   "n": 6,
    "sources": [
+    {
+     "src": "Hacker News",
+     "t": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+     "url": "https://news.ycombinator.com/item?id=50859326"
+    },
     {
      "src": "The Star",
      "t": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
@@ -198,6 +203,11 @@
      "src": "XDA Developers",
      "t": "OpenAI’s GPT-6.3 Astra lets you drop video or audio and have the LLM look over it",
      "url": "https://www.xda-developers.com/openais-gpt-63-astra-lets-you-drop-video-or-audio-and-have-the-llm-look-over-it/"
+    },
+    {
+     "src": "Wccftech",
+     "t": "GPT-6.3 Astra Is Tipped To Land Today With A New ‘Persistent’ Mode That Keeps Codex Agents Working Until The Job Is Done, As OpenAI Turns To China For Its Consumer Device",
+     "url": "https://wccftech.com/gpt-6-3-astra-is-tipped-to-land-today-with-a-new-persistent-mode-that-keeps-codex-agents-working-until-the-job-is-done-as-openai-turns-to-china-for-its-consumer-device/"
     },
     {
      "src": "YouTube",
@@ -215,12 +225,17 @@
   {
    "key": "gpt-6.3 astra",
    "label": "GPT-6.3 Astra",
-   "n": 4,
+   "n": 6,
    "sources": [
     {
      "src": "Product Hunt",
      "t": "GPT-6.3 Astra",
      "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+    },
+    {
+     "src": "Hacker News",
+     "t": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+     "url": "https://news.ycombinator.com/item?id=50859326"
     },
     {
      "src": "The Star",
@@ -231,6 +246,11 @@
      "src": "XDA Developers",
      "t": "OpenAI’s GPT-6.3 Astra lets you drop video or audio and have the LLM look over it",
      "url": "https://www.xda-developers.com/openais-gpt-63-astra-lets-you-drop-video-or-audio-and-have-the-llm-look-over-it/"
+    },
+    {
+     "src": "Wccftech",
+     "t": "GPT-6.3 Astra Is Tipped To Land Today With A New ‘Persistent’ Mode That Keeps Codex Agents Working Until The Job Is Done, As OpenAI Turns To China For Its Consumer Device",
+     "url": "https://wccftech.com/gpt-6-3-astra-is-tipped-to-land-today-with-a-new-persistent-mode-that-keeps-codex-agents-working-until-the-job-is-done-as-openai-turns-to-china-for-its-consumer-device/"
     },
     {
      "src": "YouTube",
@@ -251,6 +271,11 @@
    "usePct": null,
    "talk": [
     {
+     "src": "Hacker News",
+     "t": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+     "url": "https://news.ycombinator.com/item?id=50859326"
+    },
+    {
      "src": "The Star",
      "t": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic"
@@ -261,12 +286,17 @@
      "url": "https://www.xda-developers.com/openais-gpt-63-astra-lets-you-drop-video-or-audio-and-have-the-llm-look-over-it/"
     },
     {
+     "src": "Wccftech",
+     "t": "GPT-6.3 Astra Is Tipped To Land Today With A New ‘Persistent’ Mode That Keeps Codex Agents Working Until The Job Is Done, As OpenAI Turns To China For Its Consumer Device",
+     "url": "https://wccftech.com/gpt-6-3-astra-is-tipped-to-land-today-with-a-new-persistent-mode-that-keeps-codex-agents-working-until-the-job-is-done-as-openai-turns-to-china-for-its-consumer-device/"
+    },
+    {
      "src": "YouTube",
      "t": "Claude Model 7 + Anthropic RSI, GPT-6.3 Astra TODAY! & Superintelligence by 2028! AI NEWS",
      "url": "https://www.youtube.com/watch?v=6StKxZGYEDA"
     }
    ],
-   "buzz": 3,
+   "buzz": 5,
    "verdict": "Talk only, no public usage numbers"
   },
   {
@@ -278,6 +308,11 @@
    "usePct": null,
    "talk": [
     {
+     "src": "Hacker News",
+     "t": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+     "url": "https://news.ycombinator.com/item?id=50859326"
+    },
+    {
      "src": "The Star",
      "t": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic"
@@ -288,20 +323,25 @@
      "url": "https://www.xda-developers.com/openais-gpt-63-astra-lets-you-drop-video-or-audio-and-have-the-llm-look-over-it/"
     },
     {
+     "src": "Wccftech",
+     "t": "GPT-6.3 Astra Is Tipped To Land Today With A New ‘Persistent’ Mode That Keeps Codex Agents Working Until The Job Is Done, As OpenAI Turns To China For Its Consumer Device",
+     "url": "https://wccftech.com/gpt-6-3-astra-is-tipped-to-land-today-with-a-new-persistent-mode-that-keeps-codex-agents-working-until-the-job-is-done-as-openai-turns-to-china-for-its-consumer-device/"
+    },
+    {
      "src": "YouTube",
      "t": "Claude Model 7 + Anthropic RSI, GPT-6.3 Astra TODAY! & Superintelligence by 2028! AI NEWS",
      "url": "https://www.youtube.com/watch?v=6StKxZGYEDA"
     }
    ],
-   "buzz": 3,
+   "buzz": 5,
    "verdict": "Talk only, no public usage numbers"
   },
   {
    "name": "awesome-free-ai-apis",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "from": "GitHub",
-   "use": 1246,
-   "useLabel": "~1,246 stars/day",
+   "use": 1240,
+   "useLabel": "~1,240 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -415,10 +455,10 @@
  "github": [
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2318,
-   "d24": 1246,
+   "stars": 2334,
+   "d24": 1240,
    "est": true,
-   "forks": 277,
+   "forks": 279,
    "contrib": null,
    "score": 96,
    "cat": "LLMs",
@@ -426,10 +466,10 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 5448,
-   "d24": 1166,
+   "stars": 5462,
+   "d24": 1151,
    "est": false,
-   "forks": 551,
+   "forks": 552,
    "contrib": 2,
    "score": 97,
    "cat": "LLMs",
@@ -437,8 +477,8 @@
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4393,
-   "d24": 1085,
+   "stars": 4395,
+   "d24": 1080,
    "est": true,
    "forks": 653,
    "contrib": 2,
@@ -448,10 +488,10 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2797,
-   "d24": 353,
+   "stars": 2803,
+   "d24": 351,
    "est": false,
-   "forks": 313,
+   "forks": 316,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -459,8 +499,8 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 2019,
-   "d24": 332,
+   "stars": 2020,
+   "d24": 331,
    "est": true,
    "forks": 131,
    "contrib": null,
@@ -470,10 +510,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 6362,
+   "stars": 6369,
    "d24": 325,
    "est": false,
-   "forks": 593,
+   "forks": 594,
    "contrib": 13,
    "score": 90,
    "cat": "Agents",
@@ -481,8 +521,8 @@
   },
   {
    "repo": "erkamyaman/sleepytoken",
-   "stars": 1006,
-   "d24": 174,
+   "stars": 1009,
+   "d24": 173,
    "est": false,
    "forks": 85,
    "contrib": null,
@@ -492,10 +532,10 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2596,
-   "d24": 168,
+   "stars": 2599,
+   "d24": 167,
    "est": false,
-   "forks": 319,
+   "forks": 320,
    "contrib": null,
    "score": 88,
    "cat": "Agents",
@@ -503,8 +543,8 @@
   },
   {
    "repo": "maobao-ai/banana3-25d-parallax",
-   "stars": 971,
-   "d24": 166,
+   "stars": 974,
+   "d24": 165,
    "est": false,
    "forks": 98,
    "contrib": null,
@@ -515,9 +555,9 @@
   {
    "repo": "Covex-Code/covex-neuron",
    "stars": 3474,
-   "d24": 163,
+   "d24": 158,
    "est": false,
-   "forks": 1804,
+   "forks": 1805,
    "contrib": null,
    "score": 87,
    "cat": "Infrastructure",
@@ -546,7 +586,7 @@
    "grow": 10,
    "score": 90,
    "cat": "Vision",
-   "likes": 8723
+   "likes": 8729
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -558,7 +598,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1839
+   "likes": 1843
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -570,7 +610,7 @@
    "grow": 9,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 3510
+   "likes": 3515
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -582,7 +622,7 @@
    "grow": null,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 3161
+   "likes": 3165
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -605,7 +645,7 @@
    "grow": null,
    "score": 85,
    "cat": "Vision",
-   "likes": 863
+   "likes": 866
   }
  ],
  "free": [
@@ -875,6 +915,13 @@
  },
  "headlines": [
   {
+   "t": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+   "at": "2026-12-12T12:00:35Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks ",
    "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
    "at": "2026-12-12T11:22:22Z",
@@ -914,6 +961,20 @@
    "url": "https://www.techmeme.com/261211/p40#a261211p40",
    "at": "2026-12-12T01:00:52.000Z",
    "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI confirms it will not reveal its hardware device in 2026 as previously planned.",
+   "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+   "at": "2026-12-12T00:17:29Z",
+   "src": "Fortune",
+   "kind": "News"
+  },
+  {
+   "t": "Cybersecurity AI Agents Need Evidence Checks Beyond Task Scores",
+   "url": "https://www.europesays.com/3437086/",
+   "at": "2026-12-12T00:14:05Z",
+   "src": "EUROPE SAYS",
    "kind": "News"
   },
   {
@@ -964,79 +1025,62 @@
    "at": "2026-12-11T22:56:49Z",
    "src": "XDA Developers",
    "kind": "News"
-  },
-  {
-   "t": "Regional: Kaiser Nurses Plan 2-Day Strike Over 'Unsafe' Artificial Intelligence",
-   "url": "https://www.sfgate.com/news/bayarea/article/regional-kaiser-nurses-plan-2-day-strike-over-22577437.php",
-   "at": "2026-12-11T22:48:02Z",
-   "src": "SFGATE",
-   "kind": "News"
-  },
-  {
-   "t": "time passport applications now available on AI",
-   "url": "https://www.europesays.com/3436936/",
-   "at": "2026-12-11T22:36:08Z",
-   "src": "EUROPE SAYS",
-   "kind": "News"
-  },
-  {
-   "t": "CISA failed to fully test cybersecurity tools, Inspector General says",
-   "url": "https://www.sandiegouniontribune.com/2026/12/11/cybersecurity-ig-report/",
-   "at": "2026-12-11T22:26:34Z",
-   "src": "San Diego Union-Tribune",
-   "kind": "News"
   }
  ],
  "discussions": [
   {
    "src": "Hacker News",
-   "t": "Google raises Gemini 4 prices by 25%",
-   "url": "https://news.ycombinator.com/item?id=50858149",
-   "link": "https://aistudio.google.com/docs/changelog",
-   "up": 38,
-   "com": 8,
-   "at": "2026-12-11T19:42:24.000Z"
+   "t": "GPT-6.3 Astra",
+   "url": "https://news.ycombinator.com/item?id=50857431",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "up": 1513,
+   "com": 826,
+   "at": "2026-12-11T18:57:48.000Z"
   },
   {
-   "src": "DEV",
-   "t": "The Research Colony: Pheromones, Genomes, and Negative Memory",
-   "url": "https://dev.to/necoz/the-research-colony-pheromones-genomes-and-negative-memory-1p2j",
-   "up": 38,
-   "com": 9,
-   "at": "2026-12-11T16:20:24Z"
+   "src": "Hacker News",
+   "t": "Search smuggling: AI rigs its research to prove its point",
+   "url": "https://news.ycombinator.com/item?id=50863065",
+   "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "up": 206,
+   "com": 59,
+   "at": "2026-12-12T06:09:21.000Z"
   },
   {
-   "src": "DEV",
-   "t": "I let an AI agent into my ERP's accounting. It couldn't move money without a human saying yes.",
-   "url": "https://dev.to/elliot_brenya/i-let-an-ai-agent-into-my-erps-accounting-it-couldnt-move-money-without-a-human-saying-yes-38op",
-   "up": 7,
-   "com": 4,
-   "at": "2026-12-12T08:20:31Z"
+   "src": "Hacker News",
+   "t": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "url": "https://news.ycombinator.com/item?id=50859326",
+   "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "up": 432,
+   "com": 198,
+   "at": "2026-12-11T21:12:51.000Z"
   },
   {
-   "src": "Lobsters",
+   "src": "Hacker News",
+   "t": "Cosmopolitan v5.0",
+   "url": "https://news.ycombinator.com/item?id=50860580",
+   "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+   "up": 322,
+   "com": 77,
+   "at": "2026-12-11T23:10:41.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+   "url": "https://news.ycombinator.com/item?id=50855390",
+   "link": "https://twitter.com/jcenters/status/2131159012800626885",
+   "up": 461,
+   "com": 320,
+   "at": "2026-12-11T16:36:22.000Z"
+  },
+  {
+   "src": "Hacker News",
    "t": "A Statement from Cryptography Researchers",
-   "url": "https://lobste.rs/s/qtl2h5/statement_from_cryptography",
-   "link": "https://cryptography-letter.ai/",
-   "up": 32,
-   "com": 2,
-   "at": "2026-12-11T11:05:35.950-06:00"
-  },
-  {
-   "src": "DEV",
-   "t": "Losing a Hackathon Is Cheap: Study the Winners",
-   "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
-   "up": 45,
-   "com": 20,
-   "at": "2026-12-11T08:58:12Z"
-  },
-  {
-   "src": "DEV",
-   "t": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
-   "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
-   "up": 59,
-   "com": 11,
-   "at": "2026-12-10T19:42:55Z"
+   "url": "https://news.ycombinator.com/item?id=50852427",
+   "link": "https://cryptography-letter.ai",
+   "up": 463,
+   "com": 138,
+   "at": "2026-12-11T13:13:34.000Z"
   }
  ]
 }
