@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-12T23:01:06.244Z"
+  "updated": "2026-12-12T23:30:53.807Z"
  },
  "pulse": {
   "trending": 87,
   "accelerating": 1,
   "newModels": 9,
-  "discussions": 33,
-  "stars": 3723
+  "discussions": 32,
+  "stars": 3689
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 97,
-   "grow": 3,
+   "grow": 4,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 5,756",
-    "+705 in 24h",
+    "★ 5,764",
+    "+682 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -41,8 +41,8 @@
    "grow": 13,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,541",
-    "+501 in 24h",
+    "★ 2,543",
+    "+487 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -58,8 +58,8 @@
    "grow": 1,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,433",
-    "+90 in 24h",
+    "★ 4,437",
+    "+94 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -75,8 +75,8 @@
    "grow": null,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,896",
-    "~840 in 24h",
+    "★ 2,897",
+    "~835 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -124,8 +124,8 @@
    "grow": 4,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 6,469",
-    "+273 in 24h",
+    "★ 6,479",
+    "+278 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -157,8 +157,8 @@
    "grow": null,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,662",
-    "~470 in 24h",
+    "★ 2,666",
+    "~469 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -186,12 +186,27 @@
   {
    "key": "gpt 6.3",
    "label": "GPT-6.3",
-   "n": 4,
+   "n": 7,
    "sources": [
     {
-     "src": "Livemint",
-     "t": "OpenAI GPT-6.3 Astra launched: New AI model can analyse videos, build apps and work autonomously for a day",
-     "url": "https://www.livemint.com/ai/openai-gpt-6-3-astra-launched-new-ai-model-can-analyse-videos-build-apps-and-work-autonomously-for-a-day-11797070264896.html"
+     "src": "Times of India",
+     "t": "OpenAI takes on Anthropic and Google with GPT 6.3 Astra, CEO Sam Altman asks for ‘forgiveness’",
+     "url": "https://timesofindia.indiatimes.com/technology/tech-news/openai-takes-on-anthropic-and-google-with-gpt-6-3-astra-ceo-sam-altman-asks-for-forgiveness/articleshow/136679115.cms"
+    },
+    {
+     "src": "Biztoc.com",
+     "t": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+     "url": "https://biztoc.com/x/5270646124daeb35"
+    },
+    {
+     "src": "Google News",
+     "t": "OpenAI launches GPT-6.3 Astra with new ways to understand sound and video - Android Authority",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWEVBZldXbENYOXNvc1ZWNVpiYWdyMDJtREExRXNZVlBTanYxUFpUVUp4RW9ILVNMbERfNDN3d3NSdW5DMHE3aHNqcnR1ci1zby1uUWd2TXlaSFFhbTc5UjYzMEJPdw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAglENcy-aXlE5m-5rYiJeZnwbUS_1czxBytE4G56zTfIN8_TMCbYhdOfumCtUly4qtydUiZUrKnoLEbsvsOHIXxid6HeCP"
+    },
+    {
+     "src": "pymnts.com",
+     "t": "OpenAI Introduces GPT-6.3 Astra That Can Perceive Motion and Sound",
+     "url": "https://www.pymnts.com/news/2026/openai-introduces-gpt-6-3-astra-that-can-perceive-motion-and-sound/"
     },
     {
      "src": "XDA Developers",
@@ -214,7 +229,7 @@
   {
    "key": "gpt-6.3 astra",
    "label": "GPT-6.3 Astra",
-   "n": 4,
+   "n": 6,
    "sources": [
     {
      "src": "Product Hunt",
@@ -222,9 +237,19 @@
      "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
     },
     {
-     "src": "Livemint",
-     "t": "OpenAI GPT-6.3 Astra launched: New AI model can analyse videos, build apps and work autonomously for a day",
-     "url": "https://www.livemint.com/ai/openai-gpt-6-3-astra-launched-new-ai-model-can-analyse-videos-build-apps-and-work-autonomously-for-a-day-11797070264896.html"
+     "src": "Biztoc.com",
+     "t": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+     "url": "https://biztoc.com/x/5270646124daeb35"
+    },
+    {
+     "src": "Google News",
+     "t": "OpenAI launches GPT-6.3 Astra with new ways to understand sound and video - Android Authority",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWEVBZldXbENYOXNvc1ZWNVpiYWdyMDJtREExRXNZVlBTanYxUFpUVUp4RW9ILVNMbERfNDN3d3NSdW5DMHE3aHNqcnR1ci1zby1uUWd2TXlaSFFhbTc5UjYzMEJPdw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAglENcy-aXlE5m-5rYiJeZnwbUS_1czxBytE4G56zTfIN8_TMCbYhdOfumCtUly4qtydUiZUrKnoLEbsvsOHIXxid6HeCP"
+    },
+    {
+     "src": "pymnts.com",
+     "t": "OpenAI Introduces GPT-6.3 Astra That Can Perceive Motion and Sound",
+     "url": "https://www.pymnts.com/news/2026/openai-introduces-gpt-6-3-astra-that-can-perceive-motion-and-sound/"
     },
     {
      "src": "XDA Developers",
@@ -250,9 +275,24 @@
    "usePct": null,
    "talk": [
     {
-     "src": "Livemint",
-     "t": "OpenAI GPT-6.3 Astra launched: New AI model can analyse videos, build apps and work autonomously for a day",
-     "url": "https://www.livemint.com/ai/openai-gpt-6-3-astra-launched-new-ai-model-can-analyse-videos-build-apps-and-work-autonomously-for-a-day-11797070264896.html"
+     "src": "Times of India",
+     "t": "OpenAI takes on Anthropic and Google with GPT 6.3 Astra, CEO Sam Altman asks for ‘forgiveness’",
+     "url": "https://timesofindia.indiatimes.com/technology/tech-news/openai-takes-on-anthropic-and-google-with-gpt-6-3-astra-ceo-sam-altman-asks-for-forgiveness/articleshow/136679115.cms"
+    },
+    {
+     "src": "Biztoc.com",
+     "t": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+     "url": "https://biztoc.com/x/5270646124daeb35"
+    },
+    {
+     "src": "Google News",
+     "t": "OpenAI launches GPT-6.3 Astra with new ways to understand sound and video - Android Authority",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWEVBZldXbENYOXNvc1ZWNVpiYWdyMDJtREExRXNZVlBTanYxUFpUVUp4RW9ILVNMbERfNDN3d3NSdW5DMHE3aHNqcnR1ci1zby1uUWd2TXlaSFFhbTc5UjYzMEJPdw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAglENcy-aXlE5m-5rYiJeZnwbUS_1czxBytE4G56zTfIN8_TMCbYhdOfumCtUly4qtydUiZUrKnoLEbsvsOHIXxid6HeCP"
+    },
+    {
+     "src": "pymnts.com",
+     "t": "OpenAI Introduces GPT-6.3 Astra That Can Perceive Motion and Sound",
+     "url": "https://www.pymnts.com/news/2026/openai-introduces-gpt-6-3-astra-that-can-perceive-motion-and-sound/"
     },
     {
      "src": "XDA Developers",
@@ -265,7 +305,7 @@
      "url": "https://www.youtube.com/watch?v=PxsFI_KjvTk"
     }
    ],
-   "buzz": 3,
+   "buzz": 6,
    "verdict": "Talk only, no public usage numbers"
   },
   {
@@ -277,9 +317,19 @@
    "usePct": null,
    "talk": [
     {
-     "src": "Livemint",
-     "t": "OpenAI GPT-6.3 Astra launched: New AI model can analyse videos, build apps and work autonomously for a day",
-     "url": "https://www.livemint.com/ai/openai-gpt-6-3-astra-launched-new-ai-model-can-analyse-videos-build-apps-and-work-autonomously-for-a-day-11797070264896.html"
+     "src": "Biztoc.com",
+     "t": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+     "url": "https://biztoc.com/x/5270646124daeb35"
+    },
+    {
+     "src": "Google News",
+     "t": "OpenAI launches GPT-6.3 Astra with new ways to understand sound and video - Android Authority",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWEVBZldXbENYOXNvc1ZWNVpiYWdyMDJtREExRXNZVlBTanYxUFpUVUp4RW9ILVNMbERfNDN3d3NSdW5DMHE3aHNqcnR1ci1zby1uUWd2TXlaSFFhbTc5UjYzMEJPdw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAglENcy-aXlE5m-5rYiJeZnwbUS_1czxBytE4G56zTfIN8_TMCbYhdOfumCtUly4qtydUiZUrKnoLEbsvsOHIXxid6HeCP"
+    },
+    {
+     "src": "pymnts.com",
+     "t": "OpenAI Introduces GPT-6.3 Astra That Can Perceive Motion and Sound",
+     "url": "https://www.pymnts.com/news/2026/openai-introduces-gpt-6-3-astra-that-can-perceive-motion-and-sound/"
     },
     {
      "src": "XDA Developers",
@@ -292,15 +342,32 @@
      "url": "https://www.youtube.com/watch?v=PxsFI_KjvTk"
     }
    ],
-   "buzz": 3,
+   "buzz": 5,
    "verdict": "Talk only, no public usage numbers"
+  },
+  {
+   "name": "awesome-free-ai-apis",
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+   "from": "GitHub",
+   "use": 487,
+   "useLabel": "+487 stars/day",
+   "usePct": 0.7777777777777778,
+   "talk": [
+    {
+     "src": "Github.com",
+     "t": "GitHub - RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+     "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    }
+   ],
+   "buzz": 1,
+   "verdict": "The hype matches real use"
   },
   {
    "name": "langcore-live2d-studio",
    "url": "https://github.com/Misakago/langcore-live2d-studio",
    "from": "GitHub",
-   "use": 840,
-   "useLabel": "~840 stars/day",
+   "use": 835,
+   "useLabel": "~835 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -330,6 +397,16 @@
   }
  ],
  "receipts": [
+  {
+   "name": "mrnote-ai/MRNote",
+   "url": "https://github.com/mrnote-ai/MRNote",
+   "kind": "stars",
+   "first": "2026-12-09T09:01:07.431Z",
+   "firstV": 926,
+   "m": 2500,
+   "at": "2026-12-12T23:30:53.807Z",
+   "lead": 86.49621555555555
+  },
   {
    "name": "NVlabs/nanolize",
    "url": "https://github.com/NVlabs/nanolize",
@@ -399,23 +476,13 @@
    "m": 1000,
    "at": "2026-12-12T08:01:04.588Z",
    "lead": 117.50208416666666
-  },
-  {
-   "name": "51bodila/all-uncensored-ai",
-   "url": "https://github.com/51bodila/all-uncensored-ai",
-   "kind": "stars",
-   "first": "2026-12-10T23:30:54.785Z",
-   "firstV": 853,
-   "m": 5000,
-   "at": "2026-12-12T01:30:59.289Z",
-   "lead": 26.00125111111111
   }
  ],
  "github": [
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2896,
-   "d24": 840,
+   "stars": 2897,
+   "d24": 835,
    "est": true,
    "forks": 329,
    "contrib": null,
@@ -425,10 +492,10 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 5756,
-   "d24": 705,
+   "stars": 5764,
+   "d24": 682,
    "est": false,
-   "forks": 588,
+   "forks": 592,
    "contrib": 2,
    "score": 97,
    "cat": "LLMs",
@@ -436,10 +503,10 @@
   },
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2541,
-   "d24": 501,
+   "stars": 2543,
+   "d24": 487,
    "est": false,
-   "forks": 299,
+   "forks": 300,
    "contrib": null,
    "score": 95,
    "cat": "LLMs",
@@ -447,8 +514,8 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2662,
-   "d24": 470,
+   "stars": 2666,
+   "d24": 469,
    "est": true,
    "forks": 331,
    "contrib": null,
@@ -459,7 +526,7 @@
   {
    "repo": "maobao-ai/banana3-25d-parallax",
    "stars": 1011,
-   "d24": 309,
+   "d24": 307,
    "est": true,
    "forks": 103,
    "contrib": null,
@@ -469,8 +536,8 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 6469,
-   "d24": 273,
+   "stars": 6479,
+   "d24": 278,
    "est": false,
    "forks": 608,
    "contrib": 18,
@@ -481,7 +548,7 @@
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1437,
-   "d24": 243,
+   "d24": 242,
    "est": true,
    "forks": 22,
    "contrib": null,
@@ -491,7 +558,7 @@
   },
   {
    "repo": "erkamyaman/sleepytoken",
-   "stars": 1058,
+   "stars": 1063,
    "d24": 235,
    "est": true,
    "forks": 101,
@@ -502,8 +569,8 @@
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4433,
-   "d24": 90,
+   "stars": 4437,
+   "d24": 94,
    "est": false,
    "forks": 657,
    "contrib": 2,
@@ -513,8 +580,8 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 2045,
-   "d24": 57,
+   "stars": 2048,
+   "d24": 60,
    "est": false,
    "forks": 132,
    "contrib": null,
@@ -534,7 +601,7 @@
    "grow": 30,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 1921
+   "likes": 1922
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -546,7 +613,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 8877
+   "likes": 8881
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -558,7 +625,7 @@
    "grow": 0,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 3569
+   "likes": 3576
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -570,7 +637,19 @@
    "grow": 23,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 3233
+   "likes": 3235
+  },
+  {
+   "name": "Nanbeige4.3-3B",
+   "org": "Nanbeige",
+   "size": "3B",
+   "lic": "Open source",
+   "at": "2026-12-08T01:40:01.000Z",
+   "dl": 8899,
+   "grow": 49,
+   "score": 87,
+   "cat": "Agents",
+   "likes": 1194
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -581,18 +660,7 @@
    "grow": null,
    "score": 86,
    "cat": "LLMs",
-   "likes": 422
-  },
-  {
-   "name": "Ideogram-4.6-dev",
-   "org": "ideogram-ai",
-   "lic": "Open weights",
-   "at": "2026-12-01T19:10:20.000Z",
-   "dl": 5285,
-   "grow": 41,
-   "score": 85,
-   "cat": "Vision",
-   "likes": 904
+   "likes": 428
   }
  ],
  "free": [
@@ -911,6 +979,27 @@
    "kind": "News"
   },
   {
+   "t": "Maryland governor declares emergency as AI-linked cyberattacks hit US states",
+   "url": "https://www.newsbytesapp.com/news/science/cyberattacks-trigger-state-of-emergency-in-maryland/story",
+   "at": "2026-12-12T11:27:02Z",
+   "src": "NewsBytes",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI takes on Anthropic and Google with GPT 6.3 Astra, CEO Sam Altman asks for ‘forgiveness’",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/openai-takes-on-anthropic-and-google-with-gpt-6-3-astra-ceo-sam-altman-asks-for-forgiveness/articleshow/136679115.cms",
+   "at": "2026-12-12T11:24:00Z",
+   "src": "Times of India",
+   "kind": "News"
+  },
+  {
+   "t": "old math problems, tranforming research and unsettling young mathematicians",
+   "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-solves-century-old-math-problems-tranforming-research-and-unsettling-young-mathematicians/articleshow/136679012.cms",
+   "at": "2026-12-12T11:23:07Z",
+   "src": "The Economic Times",
+   "kind": "News"
+  },
+  {
    "t": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks ",
    "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
    "at": "2026-12-12T11:22:22Z",
@@ -918,59 +1007,38 @@
    "kind": "News"
   },
   {
-   "t": "In AI’s promised land, California Catholics wrestle with the pope's call to resist",
-   "url": "https://www.latimes.com/business/story/2026-12-12/in-ais-promised-land-california-catholics-wrestle-with-popes-call-to-resist",
-   "at": "2026-12-12T11:00:00Z",
-   "src": "Los Angeles Times",
+   "t": "AI upends mathematics as machines tackle problems once reserved for humans",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans",
+   "at": "2026-12-12T11:16:00Z",
+   "src": "The Star",
    "kind": "News"
   },
   {
-   "t": "OpenAI team meets Telangana CM Reddy, explores investment opportunties",
-   "url": "https://www.thehindubusinessline.com/news/openai-team-meets-telangana-cm-reddy-explores-investment-opportunties/article71807541.ece",
-   "at": "2026-12-12T10:58:53Z",
-   "src": "The Hindu Business Line",
+   "t": "OpenAI discusses AI data center investment with Telangana chief minister",
+   "url": "https://www.newsbytesapp.com/news/business/openai-discusses-ai-data-center-investment-with-telangana-chief-minister/tldr",
+   "at": "2026-12-12T11:14:50Z",
+   "src": "NewsBytes",
    "kind": "News"
   },
   {
-   "t": "Bill Gates claims AI can break Bitcoin's cryptographic algorithm",
-   "url": "https://finbold.com/bill-gates-claims-ai-can-break-bitcoins-cryptographic-algorithm/",
-   "at": "2026-12-12T10:53:22Z",
-   "src": "Finbold",
-   "kind": "News"
-  },
-  {
-   "t": "Huang’s chip controls make Nvidia the world’s gatekeeper for artificial intelligence",
-   "url": "https://theprint.in/world/huangs-chip-controls-make-nvidia-the-worlds-gatekeeper-for-artificial-intelligence/3124760/",
-   "at": "2026-12-12T10:53:21Z",
+   "t": "‘AI Is way ahead of humans, except when it comes to making money’",
+   "url": "https://theprint.in/world/ai-is-way-ahead-of-humans-except-when-it-comes-to-making-money/3124774/",
+   "at": "2026-12-12T11:14:37Z",
    "src": "ThePrint",
    "kind": "News"
   },
   {
-   "t": "Samsung targets 2027 optical engine launch as AI chip connectivity race intensifies",
-   "url": "https://www.tribuneindia.com/news/business/samsung-targets-2027-optical-engine-launch-as-ai-chip-connectivity-race-intensifies/",
-   "at": "2026-12-12T10:38:31Z",
-   "src": "The Tribune",
+   "t": "AI accelerates healthcare shift from drug discovery to early diagnosis",
+   "url": "https://www.nation.com.pk/12-Dec-2026/ai-accelerates-healthcare-shift-drug-discovery-early-diagnosis",
+   "at": "2026-12-12T11:12:11Z",
+   "src": "The Nation",
    "kind": "News"
   },
   {
-   "t": "OpenAI GPT-6.3 Astra launched: New AI model can analyse videos, build apps and work autonomously for a day",
-   "url": "https://www.livemint.com/ai/openai-gpt-6-3-astra-launched-new-ai-model-can-analyse-videos-build-apps-and-work-autonomously-for-a-day-11797070264896.html",
-   "at": "2026-12-12T10:33:48Z",
-   "src": "Livemint",
-   "kind": "News"
-  },
-  {
-   "t": "A drone that can find its own target…",
-   "url": "https://www.cnbctv18.com/technology/a-drone-that-can-find-its-own-target-20053179.htm",
-   "at": "2026-12-12T10:30:57Z",
-   "src": "CNBC TV18",
-   "kind": "News"
-  },
-  {
-   "t": "‘Software is dead’: Zerodha CTO Kailash Nadh on AI's impact on the tech industry",
-   "url": "https://www.cnbctv18.com/technology/software-is-dead-zerodha-cto-kailash-nadh-on-ai-impact-on-the-tech-industry-20053326.htm",
-   "at": "2026-12-12T10:21:25Z",
-   "src": "CNBC TV18",
+   "t": "OpenAI compute CTO Uday Rudraraju meets CM Revanth Reddy, explores AI investments and partnership",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/openai-compute-cto-uday-rudraraju-meets-cm-revanth-reddy-explores-ai-investments-and-partnership/articleshow/136678819.cms",
+   "at": "2026-12-12T11:03:00Z",
+   "src": "Times of India",
    "kind": "News"
   }
  ],
@@ -980,8 +1048,8 @@
    "t": "The abc conjecture [pdf]",
    "url": "https://news.ycombinator.com/item?id=50867875",
    "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "up": 423,
-   "com": 424,
+   "up": 440,
+   "com": 431,
    "at": "2026-12-12T18:11:14.000Z"
   },
   {
@@ -989,8 +1057,8 @@
    "t": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
    "url": "https://news.ycombinator.com/item?id=50869920",
    "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-   "up": 87,
-   "com": 34,
+   "up": 99,
+   "com": 53,
    "at": "2026-12-12T21:35:37.000Z"
   },
   {
@@ -998,8 +1066,8 @@
    "t": "Search smuggling: AI rigs its research to prove its point",
    "url": "https://news.ycombinator.com/item?id=50863065",
    "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "up": 690,
-   "com": 197,
+   "up": 692,
+   "com": 198,
    "at": "2026-12-12T06:09:21.000Z"
   },
   {
@@ -1007,8 +1075,8 @@
    "t": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
    "url": "https://news.ycombinator.com/item?id=50867196",
    "link": "https://github.com/McFredward/TableTop-Beamer",
-   "up": 227,
-   "com": 50,
+   "up": 237,
+   "com": 52,
    "at": "2026-12-12T17:02:50.000Z"
   },
   {
@@ -1016,18 +1084,18 @@
    "t": "Claude Ultra Plan now only 10x Pro",
    "url": "https://news.ycombinator.com/item?id=50869666",
    "link": "https://claude.com/pricing",
-   "up": 49,
-   "com": 52,
+   "up": 53,
+   "com": 57,
    "at": "2026-12-12T21:12:15.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-   "url": "https://news.ycombinator.com/item?id=50869673",
-   "link": "https://100toolkit.com/blog/uvb-76/",
-   "up": 39,
-   "com": 15,
-   "at": "2026-12-12T21:12:56.000Z"
+   "t": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://news.ycombinator.com/item?id=50869544",
+   "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "up": 54,
+   "com": 23,
+   "at": "2026-12-12T21:00:02.000Z"
   }
  ]
 }
