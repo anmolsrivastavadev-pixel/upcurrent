@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-12T07:01:01.474Z"
+  "updated": "2026-12-12T07:30:56.773Z"
  },
  "pulse": {
   "trending": 89,
-  "accelerating": 2,
+  "accelerating": 1,
   "newModels": 9,
-  "discussions": 40,
-  "stars": 6080
+  "discussions": 41,
+  "stars": 5412
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 13,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 5,265",
-    "+1,297 in 24h",
+    "★ 5,289",
+    "+1,290 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 96,
-   "grow": 133,
+   "grow": 135,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,189",
-    "+1,619 in 24h",
+    "★ 2,209",
+    "+1,602 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -58,7 +58,7 @@
    "grow": 2,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,373",
+    "★ 4,375",
     "+106 in 24h",
     "Created 4 days ago"
    ],
@@ -72,11 +72,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": null,
+   "grow": 3,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,715",
-    "~977 in 24h",
+    "★ 2,726",
+    "+336 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -92,8 +92,8 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 6,290",
-    "~1,035 in 24h",
+    "★ 6,297",
+    "~1,033 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -157,8 +157,8 @@
    "grow": 2,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,556",
-    "+153 in 24h",
+    "★ 2,561",
+    "+158 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -174,8 +174,8 @@
    "grow": 2,
    "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
    "meta": [
-    "★ 3,438",
-    "+158 in 24h",
+    "★ 3,444",
+    "+165 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-05T14:06:06Z",
@@ -187,12 +187,17 @@
   {
    "key": "gpt 6.3",
    "label": "GPT-6.3",
-   "n": 4,
+   "n": 5,
    "sources": [
     {
      "src": "Hacker News",
      "t": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
      "url": "https://news.ycombinator.com/item?id=50859326"
+    },
+    {
+     "src": "VentureBeat",
+     "t": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+     "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
     },
     {
      "src": "Fortune",
@@ -228,6 +233,11 @@
      "url": "https://news.ycombinator.com/item?id=50859326"
     },
     {
+     "src": "VentureBeat",
+     "t": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+     "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    },
+    {
      "src": "Fortune",
      "t": "OpenAI launches new flagship model GPT-6.3 Astra",
      "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
@@ -243,7 +253,7 @@
      "url": "https://www.youtube.com/watch?v=UVO_VXjfPaI"
     }
    ],
-   "buzz": 4,
+   "buzz": 5,
    "verdict": "Talk only, no public usage numbers"
   },
   {
@@ -272,8 +282,8 @@
    "name": "awesome-free-ai-apis",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "from": "GitHub",
-   "use": 1619,
-   "useLabel": "+1,619 stars/day",
+   "use": 1602,
+   "useLabel": "+1,602 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -387,10 +397,10 @@
  "github": [
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2189,
-   "d24": 1619,
+   "stars": 2209,
+   "d24": 1602,
    "est": false,
-   "forks": 268,
+   "forks": 270,
    "contrib": null,
    "score": 96,
    "cat": "LLMs",
@@ -398,10 +408,10 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 5265,
-   "d24": 1297,
+   "stars": 5289,
+   "d24": 1290,
    "est": false,
-   "forks": 521,
+   "forks": 524,
    "contrib": 2,
    "score": 97,
    "cat": "LLMs",
@@ -409,10 +419,10 @@
   },
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 6290,
-   "d24": 1035,
+   "stars": 6297,
+   "d24": 1033,
    "est": true,
-   "forks": 588,
+   "forks": 589,
    "contrib": 13,
    "score": 90,
    "cat": "Agents",
@@ -420,10 +430,10 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2715,
-   "d24": 977,
-   "est": true,
-   "forks": 302,
+   "stars": 2726,
+   "d24": 336,
+   "est": false,
+   "forks": 303,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -432,7 +442,7 @@
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1435,
-   "d24": 274,
+   "d24": 273,
    "est": true,
    "forks": 22,
    "contrib": null,
@@ -442,10 +452,10 @@
   },
   {
    "repo": "maobao-ai/banana3-25d-parallax",
-   "stars": 947,
-   "d24": 202,
+   "stars": 949,
+   "d24": 195,
    "est": false,
-   "forks": 92,
+   "forks": 94,
    "contrib": null,
    "score": 86,
    "cat": "Agents",
@@ -453,8 +463,8 @@
   },
   {
    "repo": "erkamyaman/sleepytoken",
-   "stars": 972,
-   "d24": 182,
+   "stars": 975,
+   "d24": 179,
    "est": false,
    "forks": 82,
    "contrib": null,
@@ -464,10 +474,10 @@
   },
   {
    "repo": "Covex-Code/covex-neuron",
-   "stars": 3438,
-   "d24": 158,
+   "stars": 3444,
+   "d24": 165,
    "est": false,
-   "forks": 1782,
+   "forks": 1788,
    "contrib": null,
    "score": 87,
    "cat": "Infrastructure",
@@ -475,10 +485,10 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2556,
-   "d24": 153,
+   "stars": 2561,
+   "d24": 158,
    "est": false,
-   "forks": 312,
+   "forks": 313,
    "contrib": null,
    "score": 88,
    "cat": "Agents",
@@ -486,7 +496,7 @@
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4373,
+   "stars": 4375,
    "d24": 106,
    "est": false,
    "forks": 649,
@@ -498,7 +508,7 @@
   {
    "repo": "QwinkleTee/fastsh",
    "stars": 2007,
-   "d24": 77,
+   "d24": 75,
    "est": false,
    "forks": 127,
    "contrib": null,
@@ -518,7 +528,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 8664
+   "likes": 8671
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -530,7 +540,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1807
+   "likes": 1811
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -542,7 +552,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 3488
+   "likes": 3490
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -554,7 +564,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 3104
+   "likes": 3115
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -574,7 +584,7 @@
    "lic": "Open weights",
    "at": "2026-12-01T19:10:20.000Z",
    "dl": 3749,
-   "grow": 153,
+   "grow": null,
    "score": 85,
    "cat": "Vision",
    "likes": 853
@@ -847,6 +857,13 @@
  },
  "headlines": [
   {
+   "t": "Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock",
+   "url": "https://www.techmeme.com/261212/p8#a261212p8",
+   "at": "2026-12-12T07:15:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations",
    "url": "https://www.techmeme.com/261212/p3#a261212p3",
    "at": "2026-12-12T06:20:01.000Z",
@@ -896,17 +913,31 @@
    "kind": "Video"
   },
   {
-   "t": "Maryland Governor Wes Moore declares a state of emergency, saying a \"coordinated, AI driven\" cyberattack had caused outages in its unemployment benefits system",
-   "url": "https://www.techmeme.com/261211/p35#a261211p35",
-   "at": "2026-12-11T22:45:02.000Z",
-   "src": "Techmeme",
+   "t": "6.3 Astra: What’s new",
+   "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+   "at": "2026-12-11T19:07:39Z",
+   "src": "9to5Mac",
    "kind": "News"
   },
   {
-   "t": "Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing",
-   "url": "https://www.techmeme.com/261211/p34#a261211p34",
-   "at": "2026-12-11T22:25:02.000Z",
-   "src": "Techmeme",
+   "t": "Anthropic CEO Dario Amodei Uses '60 Minutes' Interview to Argue All AI Companies Should Be Combined",
+   "url": "https://www.breitbart.com/tech/2026/12/11/anthropic-ceo-dario-amodei-uses-60-minutes-interview-to-argue-all-ai-companies-should-be-combined/",
+   "at": "2026-12-11T19:04:20Z",
+   "src": "Breitbart News Network",
+   "kind": "News"
+  },
+  {
+   "t": "Anthropic CEO Dario Amodei Uses '60 Minutes' Interview to Trash Fellow Tech Leaders",
+   "url": "https://www.breitbart.com/politics/2026/12/11/anthropic-ceo-dario-amodei-uses-60-minutes-interview-to-argue-all-ai-companies-should-be-combined/",
+   "at": "2026-12-11T19:04:20Z",
+   "src": "Breitbart News Network",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+   "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+   "at": "2026-12-11T19:04:15Z",
+   "src": "VentureBeat",
    "kind": "News"
   },
   {
@@ -936,27 +967,6 @@
    "at": "2026-12-11T18:58:44Z",
    "src": "The Economic Times",
    "kind": "News"
-  },
-  {
-   "t": "Poorer nations lagging as early AI lifts productivity: OECD report",
-   "url": "https://www.thenews.com.pk/latest/1427341-poorer-nations-lagging-as-early-ai-lifts-productivity-oecd-report",
-   "at": "2026-12-11T18:57:00Z",
-   "src": "The News International",
-   "kind": "News"
-  },
-  {
-   "t": "Andrew Garfield talks about playing OpenAI CEO in 'Artificial'",
-   "url": "https://www.thenews.com.pk/latest/1427342-andrew-garfield-talks-about-playing-sam-altman-in-artificial",
-   "at": "2026-12-11T18:43:00Z",
-   "src": "The News International",
-   "kind": "News"
-  },
-  {
-   "t": "This Happened While We Were Distracted By AI News..",
-   "url": "https://www.youtube.com/watch?v=flV3-o_aCkA",
-   "at": "2026-12-11T18:26:43Z",
-   "src": "Low Level",
-   "kind": "Video"
   }
  ],
  "discussions": [
@@ -965,8 +975,8 @@
    "t": "GPT-6.3 Astra",
    "url": "https://news.ycombinator.com/item?id=50857431",
    "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "up": 1332,
-   "com": 743,
+   "up": 1353,
+   "com": 747,
    "at": "2026-12-11T18:57:48.000Z"
   },
   {
@@ -974,8 +984,8 @@
    "t": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
    "url": "https://news.ycombinator.com/item?id=50852005",
    "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "up": 1939,
-   "com": 933,
+   "up": 1948,
+   "com": 939,
    "at": "2026-12-11T12:28:05.000Z"
   },
   {
@@ -992,8 +1002,8 @@
    "t": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
    "url": "https://news.ycombinator.com/item?id=50859326",
    "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "up": 371,
-   "com": 162,
+   "up": 378,
+   "com": 168,
    "at": "2026-12-11T21:12:51.000Z"
   },
   {
@@ -1001,8 +1011,8 @@
    "t": "Cosmopolitan v5.0",
    "url": "https://news.ycombinator.com/item?id=50860580",
    "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-   "up": 240,
-   "com": 50,
+   "up": 245,
+   "com": 53,
    "at": "2026-12-11T23:10:41.000Z"
   },
   {
@@ -1010,8 +1020,8 @@
    "t": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
    "url": "https://news.ycombinator.com/item?id=50855390",
    "link": "https://twitter.com/jcenters/status/2131159012800626885",
-   "up": 428,
-   "com": 301,
+   "up": 435,
+   "com": 302,
    "at": "2026-12-11T16:36:22.000Z"
   }
  ]
