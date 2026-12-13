@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-13T05:01:01.977Z"
+  "updated": "2026-12-13T05:30:51.018Z"
  },
  "pulse": {
-  "trending": 87,
+  "trending": 86,
   "accelerating": 0,
   "newModels": 9,
   "discussions": 39,
-  "stars": 3429
+  "stars": 2494
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 6,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 5,883",
-    "+610 in 24h",
+    "★ 5,894",
+    "+607 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,572",
-    "~1,001 in 24h",
+    "★ 2,576",
+    "~995 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -58,8 +58,8 @@
    "grow": 2,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,463",
-    "+100 in 24h",
+    "★ 4,466",
+    "+101 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -75,30 +75,13 @@
    "grow": 2,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,948",
-    "+189 in 24h",
+    "★ 2,955",
+    "+198 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
    "breakout": null,
    "url": "https://github.com/Misakago/langcore-live2d-studio"
-  },
-  {
-   "name": "Game-Anything",
-   "owner": "HKUDS",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 90,
-   "grow": null,
-   "desc": "Game-Anything: Play Games. Learn Anything",
-   "meta": [
-    "★ 6,601",
-    "~944 in 24h",
-    "Created 7 days ago"
-   ],
-   "at": "2026-12-06T05:12:35Z",
-   "breakout": null,
-   "url": "https://github.com/HKUDS/Game-Anything"
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -107,7 +90,7 @@
    "cat": "Vision",
    "score": 90,
    "grow": 0,
-   "desc": "Vision on Hugging Face · open source · ♥ 8.9K",
+   "desc": "Vision on Hugging Face · open source · ♥ 9K",
    "meta": [
     "269K downloads",
     "Released 10 days ago"
@@ -157,8 +140,8 @@
    "grow": 2,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,691",
-    "+101 in 24h",
+    "★ 2,696",
+    "+107 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -180,6 +163,22 @@
    "at": "2026-12-04T06:23:33.000Z",
    "breakout": null,
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+  },
+  {
+   "name": "Nanbeige4.3-3B",
+   "owner": "Nanbeige",
+   "src": "hf",
+   "cat": "Agents",
+   "score": 86,
+   "grow": null,
+   "desc": "Model on Hugging Face · open source · ♥ 1.2K",
+   "meta": [
+    "8.9K downloads",
+    "Released 5 days ago"
+   ],
+   "at": "2026-12-08T01:40:01.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
   }
  ],
  "breakouts": [
@@ -319,8 +318,8 @@
    "name": "awesome-free-ai-apis",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "from": "GitHub",
-   "use": 1001,
-   "useLabel": "~1,001 stars/day",
+   "use": 995,
+   "useLabel": "~995 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -434,32 +433,21 @@
  "github": [
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2572,
-   "d24": 1001,
+   "stars": 2576,
+   "d24": 995,
    "est": true,
-   "forks": 304,
+   "forks": 306,
    "contrib": null,
    "score": 95,
    "cat": "LLMs",
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
   },
   {
-   "repo": "HKUDS/Game-Anything",
-   "stars": 6601,
-   "d24": 944,
-   "est": true,
-   "forks": 623,
-   "contrib": 18,
-   "score": 90,
-   "cat": "Agents",
-   "desc": "Game-Anything: Play Games. Learn Anything"
-  },
-  {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 5883,
-   "d24": 610,
+   "stars": 5894,
+   "d24": 607,
    "est": false,
-   "forks": 605,
+   "forks": 606,
    "contrib": 2,
    "score": 96,
    "cat": "LLMs",
@@ -467,8 +455,8 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 2069,
-   "d24": 305,
+   "stars": 2070,
+   "d24": 304,
    "est": true,
    "forks": 134,
    "contrib": null,
@@ -478,8 +466,8 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2948,
-   "d24": 189,
+   "stars": 2955,
+   "d24": 198,
    "est": false,
    "forks": 334,
    "contrib": null,
@@ -489,8 +477,8 @@
   },
   {
    "repo": "erkamyaman/sleepytoken",
-   "stars": 1095,
-   "d24": 116,
+   "stars": 1097,
+   "d24": 115,
    "est": false,
    "forks": 105,
    "contrib": null,
@@ -500,10 +488,10 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2691,
-   "d24": 101,
+   "stars": 2696,
+   "d24": 107,
    "est": false,
-   "forks": 335,
+   "forks": 336,
    "contrib": null,
    "score": 87,
    "cat": "Agents",
@@ -511,10 +499,10 @@
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4463,
-   "d24": 100,
+   "stars": 4466,
+   "d24": 101,
    "est": false,
-   "forks": 658,
+   "forks": 659,
    "contrib": 2,
    "score": 91,
    "cat": "Tools",
@@ -522,19 +510,19 @@
   },
   {
    "repo": "maobao-ai/banana3-25d-parallax",
-   "stars": 1024,
-   "d24": 56,
+   "stars": 1027,
+   "d24": 61,
    "est": false,
    "forks": 104,
    "contrib": null,
-   "score": 83,
+   "score": 82,
    "cat": "Agents",
    "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
   },
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1438,
-   "d24": 7,
+   "d24": 6,
    "est": false,
    "forks": 22,
    "contrib": null,
@@ -554,7 +542,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 8949
+   "likes": 8957
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -566,7 +554,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1952
+   "likes": 1955
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -578,7 +566,7 @@
    "grow": 0,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 3613
+   "likes": 3618
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -590,7 +578,7 @@
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 3279
+   "likes": 3280
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -602,7 +590,7 @@
    "grow": null,
    "score": 86,
    "cat": "Agents",
-   "likes": 1203
+   "likes": 1204
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -613,7 +601,7 @@
    "grow": 0,
    "score": 86,
    "cat": "LLMs",
-   "likes": 460
+   "likes": 463
   }
  ],
  "free": [
@@ -911,6 +899,41 @@
    "kind": "News"
   },
   {
+   "t": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "at": "2026-12-12T17:27:55Z",
+   "src": "TechCrunch",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI’s new water and power numbers are missing the big picture",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "at": "2026-12-12T17:24:57Z",
+   "src": "The Verge",
+   "kind": "News"
+  },
+  {
+   "t": "AI drives US job cuts as Microsoft offers buyouts",
+   "url": "https://www.newsbytesapp.com/news/business/ai-drives-us-job-cuts-as-microsoft-offers-buyouts/tldr",
+   "at": "2026-12-12T17:19:52Z",
+   "src": "NewsBytes",
+   "kind": "News"
+  },
+  {
+   "t": "AI does not diminish importance of human judgment, but places even greater premium on qualities: CJI",
+   "url": "https://theprint.in/india/ai-does-not-diminish-importance-of-human-judgment-but-places-even-greater-premium-on-qualities-cji/3125047/",
+   "at": "2026-12-12T17:15:58Z",
+   "src": "ThePrint",
+   "kind": "News"
+  },
+  {
+   "t": "DeepSeek Reportedly Aiming for Bigger Valuation Amid Planned Shanghai IPO",
+   "url": "https://www.naturalnews.com/2026-12-12-deepseek-reportedly-aiming-bigger-valuation-shanghai-ipo.html",
+   "at": "2026-12-12T17:10:33Z",
+   "src": "Natural News",
+   "kind": "News"
+  },
+  {
    "t": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work",
    "url": "https://www.techmeme.com/261212/p15#a261212p15",
    "at": "2026-12-12T17:05:01.000Z",
@@ -958,41 +981,6 @@
    "at": "2026-12-12T16:26:34Z",
    "src": "The Tribune",
    "kind": "News"
-  },
-  {
-   "t": "European airlines say data from over half a million customers has been compromised",
-   "url": "https://www.adn.com/nation-world/2026/12/12/european-airlines-say-data-from-over-half-a-million-customers-has-been-compromised/",
-   "at": "2026-12-12T16:06:11Z",
-   "src": "Anchorage Daily News",
-   "kind": "News"
-  },
-  {
-   "t": "AI security can no longer move at human speed",
-   "url": "https://www.manilatimes.net/2026/12/13/business/sunday-business-it/ai-security-can-no-longer-move-at-human-speed/2488886",
-   "at": "2026-12-12T16:06:00Z",
-   "src": "The Manila Times",
-   "kind": "News"
-  },
-  {
-   "t": "Who tells the worker what AI will change?",
-   "url": "https://www.manilatimes.net/2026/12/13/business/sunday-business-it/who-tells-the-worker-what-ai-will-change/2488884",
-   "at": "2026-12-12T16:04:00Z",
-   "src": "The Manila Times",
-   "kind": "News"
-  },
-  {
-   "t": "Open software is shaping the next phase of AI",
-   "url": "https://www.manilatimes.net/2026/12/13/business/sunday-business-it/open-software-is-shaping-the-next-phase-of-ai/2488883",
-   "at": "2026-12-12T16:03:00Z",
-   "src": "The Manila Times",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI sets up first China subsidiary",
-   "url": "https://www.manilatimes.net/2026/12/13/business/openai-sets-up-first-china-subsidiary/2488906",
-   "at": "2026-12-12T16:02:00Z",
-   "src": "The Manila Times",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -1001,8 +989,8 @@
    "t": "The abc conjecture [pdf]",
    "url": "https://news.ycombinator.com/item?id=50867875",
    "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "up": 516,
-   "com": 491,
+   "up": 521,
+   "com": 495,
    "at": "2026-12-12T18:11:14.000Z"
   },
   {
@@ -1010,8 +998,8 @@
    "t": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
    "url": "https://news.ycombinator.com/item?id=50870672",
    "link": "https://math.mit.edu/~drew/erh/",
-   "up": 261,
-   "com": 142,
+   "up": 276,
+   "com": 146,
    "at": "2026-12-12T22:48:46.000Z"
   },
   {
@@ -1028,8 +1016,8 @@
    "t": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
    "url": "https://news.ycombinator.com/item?id=50867196",
    "link": "https://github.com/McFredward/TableTop-Beamer",
-   "up": 310,
-   "com": 61,
+   "up": 315,
+   "com": 62,
    "at": "2026-12-12T17:02:50.000Z"
   },
   {
@@ -1037,7 +1025,7 @@
    "t": "OpenAI reportedly sees major revenue slowdown",
    "url": "https://news.ycombinator.com/item?id=50869544",
    "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-   "up": 149,
+   "up": 150,
    "com": 139,
    "at": "2026-12-12T21:00:02.000Z"
   },
@@ -1046,7 +1034,7 @@
    "t": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
    "url": "https://news.ycombinator.com/item?id=50869920",
    "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-   "up": 114,
+   "up": 115,
    "com": 73,
    "at": "2026-12-12T21:35:37.000Z"
   }
