@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-13T04:31:02.082Z"
+  "updated": "2026-12-13T05:01:01.977Z"
  },
  "pulse": {
-  "trending": 88,
+  "trending": 87,
   "accelerating": 0,
   "newModels": 9,
   "discussions": 39,
-  "stars": 3245
+  "stars": 3429
  },
  "rising": [
   {
@@ -21,10 +21,10 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 96,
-   "grow": 5,
+   "grow": 6,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 5,870",
+    "★ 5,883",
     "+610 in 24h",
     "Created 3 days ago"
    ],
@@ -38,50 +38,16 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 95,
-   "grow": 14,
+   "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,568",
-    "+393 in 24h",
+    "★ 2,572",
+    "~1,001 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
    "breakout": null,
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
-  },
-  {
-   "name": "awesome-chatgpt-trading",
-   "owner": "51bodila",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 93,
-   "grow": null,
-   "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-   "meta": [
-    "★ 888",
-    "~688 in 24h",
-    "Created yesterday"
-   ],
-   "at": "2026-12-11T21:31:11Z",
-   "breakout": null,
-   "url": "https://github.com/51bodila/awesome-chatgpt-trading"
-  },
-  {
-   "name": "langcore-live2d-studio",
-   "owner": "Misakago",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 92,
-   "grow": 2,
-   "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-   "meta": [
-    "★ 2,939",
-    "+171 in 24h",
-    "Created 4 days ago"
-   ],
-   "at": "2026-12-09T12:17:22Z",
-   "breakout": null,
-   "url": "https://github.com/Misakago/langcore-live2d-studio"
   },
   {
    "name": "awesome-claude-trading",
@@ -92,13 +58,30 @@
    "grow": 2,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,458",
-    "+96 in 24h",
+    "★ 4,463",
+    "+100 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
    "breakout": null,
    "url": "https://github.com/RitOnchain/awesome-claude-trading"
+  },
+  {
+   "name": "langcore-live2d-studio",
+   "owner": "Misakago",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 91,
+   "grow": 2,
+   "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+   "meta": [
+    "★ 2,948",
+    "+189 in 24h",
+    "Created 4 days ago"
+   ],
+   "at": "2026-12-09T12:17:22Z",
+   "breakout": null,
+   "url": "https://github.com/Misakago/langcore-live2d-studio"
   },
   {
    "name": "Game-Anything",
@@ -109,8 +92,8 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 6,592",
-    "~946 in 24h",
+    "★ 6,601",
+    "~944 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -130,7 +113,7 @@
     "Released 10 days ago"
    ],
    "at": "2026-12-03T02:45:46.000Z",
-   "breakout": null,
+   "breakout": 3,
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
@@ -140,7 +123,7 @@
    "cat": "Infrastructure",
    "score": 90,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 1.9K",
+   "desc": "Model on Hugging Face · open source · ♥ 2K",
    "meta": [
     "3.6M downloads",
     "Released 7 days ago"
@@ -170,24 +153,40 @@
    "owner": "sai2fast",
    "src": "gh",
    "cat": "Agents",
-   "score": 86,
+   "score": 87,
    "grow": 2,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,689",
+    "★ 2,691",
     "+101 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
    "breakout": null,
    "url": "https://github.com/sai2fast/zword"
+  },
+  {
+   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+   "owner": "AtomicChat",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 86,
+   "grow": null,
+   "desc": "Model on Hugging Face · open source · ♥ 3.3K",
+   "meta": [
+    "8.8M downloads",
+    "Released 9 days ago"
+   ],
+   "at": "2026-12-04T06:23:33.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   }
  ],
  "breakouts": [
   {
    "key": "gpt 6.3",
    "label": "GPT-6.3",
-   "n": 4,
+   "n": 3,
    "sources": [
     {
      "src": "Wccftech",
@@ -203,19 +202,37 @@
      "src": "Product Hunt",
      "t": "GPT-6.3 Astra",
      "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
-    },
-    {
-     "src": "GitHub",
-     "t": "51bodila/awesome-chatgpt-trading",
-     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
     }
    ],
    "since": "2026-12-11T20:30:55.611Z"
   },
   {
+   "key": "qwen4-35b-a3b",
+   "label": "Qwen4-35B-A3B",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Hugging Face",
+     "t": "Qwen/Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+     "src": "Wccftech",
+     "t": "A 12-Year-Old HTC One M8 Stuck In An Android 5 Bootloop Was Revived By Qwen4-35B-A3B; Local LLM Bypassed Firmware Guardrails To Restore Wi-Fi Connectivity",
+     "url": "https://wccftech.com/htc-one-m8-android-5-bootloop-revived-qwen4-35b-a3b/"
+    },
+    {
+     "src": "GitHub",
+     "t": "alesha-pro/llm.asm",
+     "url": "https://github.com/alesha-pro/llm.asm"
+    }
+   ],
+   "since": "2026-12-04T19:30:56.847Z"
+  },
+  {
    "key": "gpt-6.3 astra",
    "label": "GPT-6.3 Astra",
-   "n": 4,
+   "n": 3,
    "sources": [
     {
      "src": "Product Hunt",
@@ -231,11 +248,6 @@
      "src": "YouTube",
      "t": "Huge AI News: GPT-6.3 Astra Is Here, Nano Banana 3, Gemini Minis and More!",
      "url": "https://www.youtube.com/watch?v=PxsFI_KjvTk"
-    },
-    {
-     "src": "GitHub",
-     "t": "51bodila/awesome-chatgpt-trading",
-     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
     }
    ],
    "since": "2026-12-12T08:30:50.226Z"
@@ -287,11 +299,28 @@
    "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "Game-Anything",
-   "url": "https://github.com/HKUDS/Game-Anything",
+   "name": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "from": "Hugging Face",
+   "use": 269386,
+   "useLabel": "269K downloads",
+   "usePct": 0.6944444444444444,
+   "talk": [
+    {
+     "src": "Wccftech",
+     "t": "A 12-Year-Old HTC One M8 Stuck In An Android 5 Bootloop Was Revived By Qwen4-35B-A3B; Local LLM Bypassed Firmware Guardrails To Restore Wi-Fi Connectivity",
+     "url": "https://wccftech.com/htc-one-m8-android-5-bootloop-revived-qwen4-35b-a3b/"
+    }
+   ],
+   "buzz": 1,
+   "verdict": "The hype matches real use"
+  },
+  {
+   "name": "awesome-free-ai-apis",
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "from": "GitHub",
-   "use": 946,
-   "useLabel": "~946 stars/day",
+   "use": 1001,
+   "useLabel": "~1,001 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -404,112 +433,101 @@
  ],
  "github": [
   {
-   "repo": "HKUDS/Game-Anything",
-   "stars": 6592,
-   "d24": 946,
-   "est": true,
-   "forks": 622,
-   "contrib": 18,
-   "score": 90,
-   "cat": "Agents",
-   "desc": "Game-Anything: Play Games. Learn Anything"
-  },
-  {
-   "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 888,
-   "d24": 688,
-   "est": true,
-   "forks": 93,
-   "contrib": null,
-   "score": 93,
-   "cat": "Agents",
-   "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
-  },
-  {
-   "repo": "51bodila/all-uncensored-ai",
-   "stars": 5870,
-   "d24": 610,
-   "est": false,
-   "forks": 602,
-   "contrib": 2,
-   "score": 96,
-   "cat": "LLMs",
-   "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
-  },
-  {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2568,
-   "d24": 393,
-   "est": false,
-   "forks": 302,
+   "stars": 2572,
+   "d24": 1001,
+   "est": true,
+   "forks": 304,
    "contrib": null,
    "score": 95,
    "cat": "LLMs",
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
   },
   {
+   "repo": "HKUDS/Game-Anything",
+   "stars": 6601,
+   "d24": 944,
+   "est": true,
+   "forks": 623,
+   "contrib": 18,
+   "score": 90,
+   "cat": "Agents",
+   "desc": "Game-Anything: Play Games. Learn Anything"
+  },
+  {
+   "repo": "51bodila/all-uncensored-ai",
+   "stars": 5883,
+   "d24": 610,
+   "est": false,
+   "forks": 605,
+   "contrib": 2,
+   "score": 96,
+   "cat": "LLMs",
+   "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
+  },
+  {
+   "repo": "QwinkleTee/fastsh",
+   "stars": 2069,
+   "d24": 305,
+   "est": true,
+   "forks": 134,
+   "contrib": null,
+   "score": 81,
+   "cat": "Agents",
+   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
+  },
+  {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2939,
-   "d24": 171,
+   "stars": 2948,
+   "d24": 189,
    "est": false,
    "forks": 334,
    "contrib": null,
-   "score": 92,
+   "score": 91,
    "cat": "Agents",
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
   },
   {
    "repo": "erkamyaman/sleepytoken",
-   "stars": 1092,
-   "d24": 114,
+   "stars": 1095,
+   "d24": 116,
    "est": false,
    "forks": 105,
    "contrib": null,
-   "score": 77,
+   "score": 78,
    "cat": "Agents",
    "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2689,
+   "stars": 2691,
    "d24": 101,
    "est": false,
    "forks": 335,
    "contrib": null,
-   "score": 86,
+   "score": 87,
    "cat": "Agents",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4458,
-   "d24": 96,
+   "stars": 4463,
+   "d24": 100,
    "est": false,
-   "forks": 657,
+   "forks": 658,
    "contrib": 2,
    "score": 91,
    "cat": "Tools",
    "desc": "Curated list of awesome Claude trading resources."
   },
   {
-   "repo": "QwinkleTee/fastsh",
-   "stars": 2067,
-   "d24": 68,
-   "est": false,
-   "forks": 134,
-   "contrib": null,
-   "score": 80,
-   "cat": "Agents",
-   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
-  },
-  {
    "repo": "maobao-ai/banana3-25d-parallax",
-   "stars": 1021,
-   "d24": 51,
+   "stars": 1024,
+   "d24": 56,
    "est": false,
-   "forks": 103,
+   "forks": 104,
    "contrib": null,
-   "score": 82,
+   "score": 83,
    "cat": "Agents",
    "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
   },
@@ -520,7 +538,7 @@
    "est": false,
    "forks": 22,
    "contrib": null,
-   "score": 77,
+   "score": 78,
    "cat": "Agents",
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
   }
@@ -536,7 +554,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 8943
+   "likes": 8949
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -548,7 +566,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1950
+   "likes": 1952
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -569,10 +587,10 @@
    "lic": "Open source",
    "at": "2026-12-04T06:23:33.000Z",
    "dl": 8804525,
-   "grow": 23,
+   "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 3274
+   "likes": 3279
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -584,7 +602,7 @@
    "grow": null,
    "score": 86,
    "cat": "Agents",
-   "likes": 1202
+   "likes": 1203
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -595,7 +613,7 @@
    "grow": 0,
    "score": 86,
    "cat": "LLMs",
-   "likes": 457
+   "likes": 460
   }
  ],
  "free": [
@@ -907,6 +925,27 @@
    "kind": "News"
   },
   {
+   "t": "3 famous math problems AI still can’t crack",
+   "url": "https://www.thenews.com.pk/latest/1427417-3-famous-math-problems-ai-still-can-t-crack",
+   "at": "2026-12-12T16:57:00Z",
+   "src": "The News International",
+   "kind": "News"
+  },
+  {
+   "t": "Alice Huang ran Megaspeed-linked Chinese firm after departure",
+   "url": "https://www.cp24.com/news/world/2026/12/12/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-for-months-after-her-official-departure-it-didnt-end-well/",
+   "at": "2026-12-12T16:49:49Z",
+   "src": "CP24 Toronto",
+   "kind": "News"
+  },
+  {
+   "t": "A 12-Year-Old HTC One M8 Stuck In An Android 5 Bootloop Was Revived By Qwen4-35B-A3B; Local LLM Bypassed Firmware Guardrails To Restore Wi-Fi Connectivity",
+   "url": "https://wccftech.com/htc-one-m8-android-5-bootloop-revived-qwen4-35b-a3b/",
+   "at": "2026-12-12T16:38:47Z",
+   "src": "Wccftech",
+   "kind": "News"
+  },
+  {
    "t": "OpenAI's GPT-6.3 Astra Helps Build Stunning Cyberpunk 2077-Like Game Demo In Just 12 Hours Using Unreal Engine 5",
    "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/",
    "at": "2026-12-12T16:27:52Z",
@@ -949,30 +988,9 @@
    "kind": "News"
   },
   {
-   "t": "Cyberlite, Microsoft offer free AI safety lessons for schools",
-   "url": "https://www.manilatimes.net/2026/12/13/business/sunday-business-it/cyberlite-microsoft-offer-free-ai-safety-lessons-for-schools/2488882",
-   "at": "2026-12-12T16:02:00Z",
-   "src": "The Manila Times",
-   "kind": "News"
-  },
-  {
    "t": "OpenAI sets up first China subsidiary",
    "url": "https://www.manilatimes.net/2026/12/13/business/openai-sets-up-first-china-subsidiary/2488906",
    "at": "2026-12-12T16:02:00Z",
-   "src": "The Manila Times",
-   "kind": "News"
-  },
-  {
-   "t": "Kiran Mani exits OpenAI less than six months after joining as APAC head",
-   "url": "https://www.moneycontrol.com/news/business/kiran-mani-exits-openai-less-than-six-months-after-joining-as-apac-head-14102437.html",
-   "at": "2026-12-12T16:01:10Z",
-   "src": "Moneycontrol",
-   "kind": "News"
-  },
-  {
-   "t": "AI transformation lags adoption, study finds",
-   "url": "https://www.manilatimes.net/2026/12/13/business/sunday-business-it/ai-transformation-lags-adoption-study-finds/2488881",
-   "at": "2026-12-12T16:01:00Z",
    "src": "The Manila Times",
    "kind": "News"
   }
@@ -983,8 +1001,8 @@
    "t": "The abc conjecture [pdf]",
    "url": "https://news.ycombinator.com/item?id=50867875",
    "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "up": 511,
-   "com": 490,
+   "up": 516,
+   "com": 491,
    "at": "2026-12-12T18:11:14.000Z"
   },
   {
@@ -992,8 +1010,8 @@
    "t": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
    "url": "https://news.ycombinator.com/item?id=50870672",
    "link": "https://math.mit.edu/~drew/erh/",
-   "up": 245,
-   "com": 139,
+   "up": 261,
+   "com": 142,
    "at": "2026-12-12T22:48:46.000Z"
   },
   {
@@ -1001,7 +1019,7 @@
    "t": "Search smuggling: AI rigs its research to prove its point",
    "url": "https://news.ycombinator.com/item?id=50863065",
    "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "up": 713,
+   "up": 715,
    "com": 200,
    "at": "2026-12-12T06:09:21.000Z"
   },
@@ -1010,8 +1028,8 @@
    "t": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
    "url": "https://news.ycombinator.com/item?id=50867196",
    "link": "https://github.com/McFredward/TableTop-Beamer",
-   "up": 305,
-   "com": 59,
+   "up": 310,
+   "com": 61,
    "at": "2026-12-12T17:02:50.000Z"
   },
   {
@@ -1019,8 +1037,8 @@
    "t": "OpenAI reportedly sees major revenue slowdown",
    "url": "https://news.ycombinator.com/item?id=50869544",
    "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-   "up": 147,
-   "com": 135,
+   "up": 149,
+   "com": 139,
    "at": "2026-12-12T21:00:02.000Z"
   },
   {
@@ -1029,7 +1047,7 @@
    "url": "https://news.ycombinator.com/item?id=50869920",
    "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
    "up": 114,
-   "com": 72,
+   "com": 73,
    "at": "2026-12-12T21:35:37.000Z"
   }
  ]
