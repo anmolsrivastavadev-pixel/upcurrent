@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-13T04:01:01.969Z"
+  "updated": "2026-12-13T04:31:02.082Z"
  },
  "pulse": {
-  "trending": 87,
+  "trending": 88,
   "accelerating": 0,
   "newModels": 9,
-  "discussions": 34,
-  "stars": 2527
+  "discussions": 39,
+  "stars": 3245
  },
  "rising": [
   {
@@ -20,13 +20,13 @@
    "owner": "51bodila",
    "src": "gh",
    "cat": "LLMs",
-   "score": 97,
+   "score": 96,
    "grow": 5,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 5,853",
-    "+601 in 24h",
-    "Created 2 days ago"
+    "★ 5,870",
+    "+610 in 24h",
+    "Created 3 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
    "breakout": null,
@@ -41,8 +41,8 @@
    "grow": 14,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,566",
-    "+400 in 24h",
+    "★ 2,568",
+    "+393 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -50,16 +50,33 @@
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
   },
   {
+   "name": "awesome-chatgpt-trading",
+   "owner": "51bodila",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 93,
+   "grow": null,
+   "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+   "meta": [
+    "★ 888",
+    "~688 in 24h",
+    "Created yesterday"
+   ],
+   "at": "2026-12-11T21:31:11Z",
+   "breakout": null,
+   "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+  },
+  {
    "name": "langcore-live2d-studio",
    "owner": "Misakago",
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": 1,
+   "grow": 2,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,930",
-    "+151 in 24h",
+    "★ 2,939",
+    "+171 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -75,8 +92,8 @@
    "grow": 2,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,454",
-    "+93 in 24h",
+    "★ 4,458",
+    "+96 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -92,8 +109,8 @@
    "grow": null,
    "desc": "Game-Anything: Play Games. Learn Anything",
    "meta": [
-    "★ 6,580",
-    "~947 in 24h",
+    "★ 6,592",
+    "~946 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-06T05:12:35Z",
@@ -122,7 +139,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 90,
-   "grow": 30,
+   "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 1.9K",
    "meta": [
     "3.6M downloads",
@@ -153,45 +170,29 @@
    "owner": "sai2fast",
    "src": "gh",
    "cat": "Agents",
-   "score": 87,
-   "grow": 1,
+   "score": 86,
+   "grow": 2,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,687",
+    "★ 2,689",
     "+101 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
    "breakout": null,
    "url": "https://github.com/sai2fast/zword"
-  },
-  {
-   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-   "owner": "AtomicChat",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 86,
-   "grow": 23,
-   "desc": "Model on Hugging Face · open source · ♥ 3.3K",
-   "meta": [
-    "8.8M downloads",
-    "Released 9 days ago"
-   ],
-   "at": "2026-12-04T06:23:33.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   }
  ],
  "breakouts": [
   {
    "key": "gpt 6.3",
    "label": "GPT-6.3",
-   "n": 3,
+   "n": 4,
    "sources": [
     {
-     "src": "Biztoc.com",
-     "t": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
-     "url": "https://biztoc.com/x/4e3abc8ca9bd8928"
+     "src": "Wccftech",
+     "t": "OpenAI's GPT-6.3 Astra Helps Build Stunning Cyberpunk 2077-Like Game Demo In Just 12 Hours Using Unreal Engine 5",
+     "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/"
     },
     {
      "src": "YouTube",
@@ -202,6 +203,11 @@
      "src": "Product Hunt",
      "t": "GPT-6.3 Astra",
      "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+    },
+    {
+     "src": "GitHub",
+     "t": "51bodila/awesome-chatgpt-trading",
+     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
     }
    ],
    "since": "2026-12-11T20:30:55.611Z"
@@ -209,7 +215,7 @@
   {
    "key": "gpt-6.3 astra",
    "label": "GPT-6.3 Astra",
-   "n": 3,
+   "n": 4,
    "sources": [
     {
      "src": "Product Hunt",
@@ -217,14 +223,19 @@
      "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
     },
     {
-     "src": "Biztoc.com",
-     "t": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
-     "url": "https://biztoc.com/x/4e3abc8ca9bd8928"
+     "src": "Wccftech",
+     "t": "OpenAI's GPT-6.3 Astra Helps Build Stunning Cyberpunk 2077-Like Game Demo In Just 12 Hours Using Unreal Engine 5",
+     "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/"
     },
     {
      "src": "YouTube",
      "t": "Huge AI News: GPT-6.3 Astra Is Here, Nano Banana 3, Gemini Minis and More!",
      "url": "https://www.youtube.com/watch?v=PxsFI_KjvTk"
+    },
+    {
+     "src": "GitHub",
+     "t": "51bodila/awesome-chatgpt-trading",
+     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
     }
    ],
    "since": "2026-12-12T08:30:50.226Z"
@@ -240,9 +251,9 @@
    "usePct": null,
    "talk": [
     {
-     "src": "Biztoc.com",
-     "t": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
-     "url": "https://biztoc.com/x/4e3abc8ca9bd8928"
+     "src": "Wccftech",
+     "t": "OpenAI's GPT-6.3 Astra Helps Build Stunning Cyberpunk 2077-Like Game Demo In Just 12 Hours Using Unreal Engine 5",
+     "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/"
     },
     {
      "src": "YouTube",
@@ -262,9 +273,9 @@
    "usePct": null,
    "talk": [
     {
-     "src": "Biztoc.com",
-     "t": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
-     "url": "https://biztoc.com/x/4e3abc8ca9bd8928"
+     "src": "Wccftech",
+     "t": "OpenAI's GPT-6.3 Astra Helps Build Stunning Cyberpunk 2077-Like Game Demo In Just 12 Hours Using Unreal Engine 5",
+     "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/"
     },
     {
      "src": "YouTube",
@@ -279,8 +290,8 @@
    "name": "Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "from": "GitHub",
-   "use": 947,
-   "useLabel": "~947 stars/day",
+   "use": 946,
+   "useLabel": "~946 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -394,30 +405,41 @@
  "github": [
   {
    "repo": "HKUDS/Game-Anything",
-   "stars": 6580,
-   "d24": 947,
+   "stars": 6592,
+   "d24": 946,
    "est": true,
-   "forks": 620,
+   "forks": 622,
    "contrib": 18,
    "score": 90,
    "cat": "Agents",
    "desc": "Game-Anything: Play Games. Learn Anything"
   },
   {
+   "repo": "51bodila/awesome-chatgpt-trading",
+   "stars": 888,
+   "d24": 688,
+   "est": true,
+   "forks": 93,
+   "contrib": null,
+   "score": 93,
+   "cat": "Agents",
+   "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
+  },
+  {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 5853,
-   "d24": 601,
+   "stars": 5870,
+   "d24": 610,
    "est": false,
-   "forks": 601,
+   "forks": 602,
    "contrib": 2,
-   "score": 97,
+   "score": 96,
    "cat": "LLMs",
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
   },
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2566,
-   "d24": 400,
+   "stars": 2568,
+   "d24": 393,
    "est": false,
    "forks": 302,
    "contrib": null,
@@ -427,10 +449,10 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2930,
-   "d24": 151,
+   "stars": 2939,
+   "d24": 171,
    "est": false,
-   "forks": 333,
+   "forks": 334,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -438,30 +460,30 @@
   },
   {
    "repo": "erkamyaman/sleepytoken",
-   "stars": 1088,
-   "d24": 109,
+   "stars": 1092,
+   "d24": 114,
    "est": false,
    "forks": 105,
    "contrib": null,
-   "score": 78,
+   "score": 77,
    "cat": "Agents",
    "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2687,
+   "stars": 2689,
    "d24": 101,
    "est": false,
    "forks": 335,
    "contrib": null,
-   "score": 87,
+   "score": 86,
    "cat": "Agents",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4454,
-   "d24": 93,
+   "stars": 4458,
+   "d24": 96,
    "est": false,
    "forks": 657,
    "contrib": 2,
@@ -471,34 +493,34 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 2064,
-   "d24": 66,
+   "stars": 2067,
+   "d24": 68,
    "est": false,
-   "forks": 133,
+   "forks": 134,
    "contrib": null,
-   "score": 81,
+   "score": 80,
    "cat": "Agents",
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
   },
   {
    "repo": "maobao-ai/banana3-25d-parallax",
-   "stars": 1020,
+   "stars": 1021,
    "d24": 51,
    "est": false,
-   "forks": 104,
+   "forks": 103,
    "contrib": null,
-   "score": 83,
+   "score": 82,
    "cat": "Agents",
    "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
   },
   {
    "repo": "liebridunin1973/meshmuse",
    "stars": 1438,
-   "d24": 8,
+   "d24": 7,
    "est": false,
    "forks": 22,
    "contrib": null,
-   "score": 78,
+   "score": 77,
    "cat": "Agents",
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
   }
@@ -514,7 +536,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 8937
+   "likes": 8943
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -523,10 +545,10 @@
    "lic": "Open source",
    "at": "2026-12-05T18:27:15.000Z",
    "dl": 3618347,
-   "grow": 30,
+   "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1947
+   "likes": 1950
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -538,7 +560,7 @@
    "grow": 0,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 3609
+   "likes": 3613
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -550,7 +572,7 @@
    "grow": 23,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 3273
+   "likes": 3274
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -562,7 +584,7 @@
    "grow": null,
    "score": 86,
    "cat": "Agents",
-   "likes": 1200
+   "likes": 1202
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -573,7 +595,7 @@
    "grow": 0,
    "score": 86,
    "cat": "LLMs",
-   "likes": 456
+   "likes": 457
   }
  ],
  "free": [
@@ -843,6 +865,13 @@
  },
  "headlines": [
   {
+   "t": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
+   "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+   "at": "2026-12-13T03:46:04Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access",
    "url": "https://www.techmeme.com/261212/p21#a261212p21",
    "at": "2026-12-13T03:10:01.000Z",
@@ -878,80 +907,73 @@
    "kind": "News"
   },
   {
-   "t": "AI transformation lags adoption, study finds",
-   "url": "https://www.manilatimes.net/2026/12/13/business/sunday-business-it/ai-transformation-lags-adoption-study-finds/2488881",
-   "at": "2026-12-12T16:01:00Z",
-   "src": "The Manila Times",
+   "t": "OpenAI's GPT-6.3 Astra Helps Build Stunning Cyberpunk 2077-Like Game Demo In Just 12 Hours Using Unreal Engine 5",
+   "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/",
+   "at": "2026-12-12T16:27:52Z",
+   "src": "Wccftech",
    "kind": "News"
   },
   {
-   "t": "Huang’s new chip controls turn Nvidia into world’s AI gatekeeper",
-   "url": "https://www.courant.com/2026/12/12/huangs-new-chip-controls-turn-nvidia-into-worlds-ai-gatekeeper/",
-   "at": "2026-12-12T16:00:17Z",
-   "src": "Hartford Courant",
-   "kind": "News"
-  },
-  {
-   "t": "JioStar signs 16 sponsors, including Google Search, OpenAI, Uber and Tata Capital, for Sri Lanka’s tour of India - List",
-   "url": "https://www.livemint.com/sports/cricket-news/jiostar-signs-16-sponsors-including-google-search-openai-uber-and-tata-capital-for-sri-lanka-s-tour-of-india-list-11797088798868.html",
-   "at": "2026-12-12T15:59:27Z",
-   "src": "Livemint",
-   "kind": "News"
-  },
-  {
-   "t": "AI upends mathematics as machines tackle problems once reserved for humans",
-   "url": "https://www.cp24.com/news/world/2026/12/12/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans/",
-   "at": "2026-12-12T15:56:33Z",
-   "src": "CP24 Toronto",
-   "kind": "News"
-  },
-  {
-   "t": "Reading vital for ethical tech: Maha CM at Pune Book Festival",
-   "url": "https://www.lokmattimes.com/technology/reading-vital-for-ethical-tech-maha-cm-at-pune-book-festival-a001-w02-1/",
-   "at": "2026-12-12T15:37:38Z",
-   "src": "Lokmat Times",
-   "kind": "News"
-  },
-  {
-   "t": "AI can’t diminish importance of human lawyer, says CJI Surya Kant",
-   "url": "https://www.tribuneindia.com/news/india/ai-cant-diminish-importance-of-human-lawyer-says-cji-surya-kant/",
-   "at": "2026-12-12T15:15:29Z",
+   "t": "old blind murder case, two friends arrested",
+   "url": "https://www.tribuneindia.com/news/haryana/ai-helps-hisar-police-crack-3-month-old-blind-murder-case-two-friends-arrested/",
+   "at": "2026-12-12T16:26:34Z",
    "src": "The Tribune",
    "kind": "News"
   },
   {
-   "t": "Governments risk losing public trust by lagging behind AI regulation, warns Barack Obama",
-   "url": "https://www.lokmattimes.com/technology/governments-risk-losing-public-trust-by-lagging-behind-ai-regulation-warns-barack-obama-a001-w02/",
-   "at": "2026-12-12T15:10:36Z",
-   "src": "Lokmat Times",
+   "t": "European airlines say data from over half a million customers has been compromised",
+   "url": "https://www.adn.com/nation-world/2026/12/12/european-airlines-say-data-from-over-half-a-million-customers-has-been-compromised/",
+   "at": "2026-12-12T16:06:11Z",
+   "src": "Anchorage Daily News",
    "kind": "News"
   },
   {
-   "t": "Barack Obama warns governments lag behind rapidly changing AI technology",
-   "url": "https://www.lokmattimes.com/international/barack-obama-warns-governments-lag-behind-rapidly-changing-ai-technology-a001-w02/",
-   "at": "2026-12-12T15:10:36Z",
-   "src": "Lokmat Times",
+   "t": "AI security can no longer move at human speed",
+   "url": "https://www.manilatimes.net/2026/12/13/business/sunday-business-it/ai-security-can-no-longer-move-at-human-speed/2488886",
+   "at": "2026-12-12T16:06:00Z",
+   "src": "The Manila Times",
    "kind": "News"
   },
   {
-   "t": "OpenAI loses APAC head Kiran Mani within six months of joining",
-   "url": "https://timesofindia.indiatimes.com/business/india-business/openai-loses-apac-head-kiran-mani-within-six-months-of-joining/articleshow/136683681.cms",
-   "at": "2026-12-12T15:03:00Z",
-   "src": "Times of India",
+   "t": "Who tells the worker what AI will change?",
+   "url": "https://www.manilatimes.net/2026/12/13/business/sunday-business-it/who-tells-the-worker-what-ai-will-change/2488884",
+   "at": "2026-12-12T16:04:00Z",
+   "src": "The Manila Times",
    "kind": "News"
   },
   {
-   "t": "The most useful thing my local LLM does is read my Home Assistant logbook",
-   "url": "https://www.xda-developers.com/the-most-useful-thing-my-local-llm-does-is-read-my-home-assistant-logbook/",
-   "at": "2026-12-12T15:00:20Z",
-   "src": "XDA Developers",
+   "t": "Open software is shaping the next phase of AI",
+   "url": "https://www.manilatimes.net/2026/12/13/business/sunday-business-it/open-software-is-shaping-the-next-phase-of-ai/2488883",
+   "at": "2026-12-12T16:03:00Z",
+   "src": "The Manila Times",
    "kind": "News"
   },
   {
-   "t": "Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments",
-   "url": "https://www.techmeme.com/261212/p12#a261212p12",
-   "at": "2026-12-12T14:55:47.000Z",
-   "src": "Techmeme",
+   "t": "Cyberlite, Microsoft offer free AI safety lessons for schools",
+   "url": "https://www.manilatimes.net/2026/12/13/business/sunday-business-it/cyberlite-microsoft-offer-free-ai-safety-lessons-for-schools/2488882",
+   "at": "2026-12-12T16:02:00Z",
+   "src": "The Manila Times",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI sets up first China subsidiary",
+   "url": "https://www.manilatimes.net/2026/12/13/business/openai-sets-up-first-china-subsidiary/2488906",
+   "at": "2026-12-12T16:02:00Z",
+   "src": "The Manila Times",
+   "kind": "News"
+  },
+  {
+   "t": "Kiran Mani exits OpenAI less than six months after joining as APAC head",
+   "url": "https://www.moneycontrol.com/news/business/kiran-mani-exits-openai-less-than-six-months-after-joining-as-apac-head-14102437.html",
+   "at": "2026-12-12T16:01:10Z",
+   "src": "Moneycontrol",
+   "kind": "News"
+  },
+  {
+   "t": "AI transformation lags adoption, study finds",
+   "url": "https://www.manilatimes.net/2026/12/13/business/sunday-business-it/ai-transformation-lags-adoption-study-finds/2488881",
+   "at": "2026-12-12T16:01:00Z",
+   "src": "The Manila Times",
    "kind": "News"
   }
  ],
@@ -961,8 +983,8 @@
    "t": "The abc conjecture [pdf]",
    "url": "https://news.ycombinator.com/item?id=50867875",
    "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "up": 507,
-   "com": 483,
+   "up": 511,
+   "com": 490,
    "at": "2026-12-12T18:11:14.000Z"
   },
   {
@@ -970,16 +992,25 @@
    "t": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
    "url": "https://news.ycombinator.com/item?id=50870672",
    "link": "https://math.mit.edu/~drew/erh/",
-   "up": 230,
-   "com": 133,
+   "up": 245,
+   "com": 139,
    "at": "2026-12-12T22:48:46.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Search smuggling: AI rigs its research to prove its point",
+   "url": "https://news.ycombinator.com/item?id=50863065",
+   "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "up": 713,
+   "com": 200,
+   "at": "2026-12-12T06:09:21.000Z"
   },
   {
    "src": "Hacker News",
    "t": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
    "url": "https://news.ycombinator.com/item?id=50867196",
    "link": "https://github.com/McFredward/TableTop-Beamer",
-   "up": 298,
+   "up": 305,
    "com": 59,
    "at": "2026-12-12T17:02:50.000Z"
   },
@@ -988,8 +1019,8 @@
    "t": "OpenAI reportedly sees major revenue slowdown",
    "url": "https://news.ycombinator.com/item?id=50869544",
    "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-   "up": 145,
-   "com": 128,
+   "up": 147,
+   "com": 135,
    "at": "2026-12-12T21:00:02.000Z"
   },
   {
@@ -997,18 +1028,9 @@
    "t": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
    "url": "https://news.ycombinator.com/item?id=50869920",
    "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-   "up": 113,
-   "com": 70,
+   "up": 114,
+   "com": 72,
    "at": "2026-12-12T21:35:37.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Show HN: Building a peer to peer \"internet\"",
-   "url": "https://news.ycombinator.com/item?id=50864434",
-   "link": "https://github.com/plainprince/pwb",
-   "up": 222,
-   "com": 130,
-   "at": "2026-12-12T10:35:10.000Z"
   }
  ]
 }
