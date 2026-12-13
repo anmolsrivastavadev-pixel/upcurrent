@@ -1729,6 +1729,14 @@ const MODEL_KEYWORDS = {
     q: "What is Inkling 2 Mini?",
     variants: /^Inkling-2-Mini.*gguf/i,
   },
+  // Facts checked 4 Dec 2026 (Qwen model card via Unsloth, Unsloth file table).
+  "Qwen/Qwen4-35B-A3B": {
+    title: "Qwen4-35B-A3B: Download GGUF & Run It Locally (Qwen 4)",
+    h1: "Qwen4-35B-A3B: Qwen's Open Vision Model",
+    description: "Qwen4-35B-A3B is Qwen's open source vision model: 35B parameters, about 3B active per token. Where to download it and the GGUF versions to run it locally.",
+    q: "What is Qwen4-35B-A3B?",
+    variants: /^Qwen4-35B-A3B.*gguf/i,
+  },
 };
 // Removed repos that people still search for: keep the page indexed and point them somewhere real.
 // Offer facts hand-checked on gemini.google/students, 27 November 2026; re-check after 31 Dec 2026.
@@ -1738,6 +1746,8 @@ const MERGE_INTO = {
   "unsloth-inkling-2-mini-gguf": "thinkingmachines-inkling-2-mini",
   "atomicchat-inkling-2-mini-uncensored-gguf": "thinkingmachines-inkling-2-mini",
   "comfy-org-minimax-h3-image": "minimaxai-minimax-h3-image",
+  "unsloth-qwen4-35b-a3b-gguf": "qwen-qwen4-35b-a3b",
+  "ista-daslab-qwen4-35b-a3b-gsq-rco-gguf": "qwen-qwen4-35b-a3b",
 };
 const NOINDEX_SLUGS = new Set(["duwqijlk-muse-protocol"]); // sign-up/invite-code abuse tooling
 const GONE_GUIDE = {
