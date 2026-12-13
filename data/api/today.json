@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-13T05:30:51.018Z"
+  "updated": "2026-12-13T06:01:09.969Z"
  },
  "pulse": {
-  "trending": 86,
+  "trending": 87,
   "accelerating": 0,
   "newModels": 9,
-  "discussions": 39,
-  "stars": 2494
+  "discussions": 40,
+  "stars": 3180
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 6,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 5,894",
-    "+607 in 24h",
+    "★ 5,908",
+    "+610 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -41,13 +41,30 @@
    "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,576",
-    "~995 in 24h",
+    "★ 2,582",
+    "~989 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
    "breakout": null,
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+  },
+  {
+   "name": "awesome-chatgpt-trading",
+   "owner": "51bodila",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 93,
+   "grow": null,
+   "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+   "meta": [
+    "★ 899",
+    "~664 in 24h",
+    "Created yesterday"
+   ],
+   "at": "2026-12-11T21:31:11Z",
+   "breakout": null,
+   "url": "https://github.com/51bodila/awesome-chatgpt-trading"
   },
   {
    "name": "awesome-claude-trading",
@@ -58,8 +75,8 @@
    "grow": 2,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,466",
-    "+101 in 24h",
+    "★ 4,467",
+    "+100 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -72,11 +89,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 91,
-   "grow": 2,
+   "grow": 3,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,955",
-    "+198 in 24h",
+    "★ 2,965",
+    "+214 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -136,12 +153,12 @@
    "owner": "sai2fast",
    "src": "gh",
    "cat": "Agents",
-   "score": 87,
+   "score": 86,
    "grow": 2,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,696",
-    "+107 in 24h",
+    "★ 2,702",
+    "+116 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -163,29 +180,13 @@
    "at": "2026-12-04T06:23:33.000Z",
    "breakout": null,
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
-  },
-  {
-   "name": "Nanbeige4.3-3B",
-   "owner": "Nanbeige",
-   "src": "hf",
-   "cat": "Agents",
-   "score": 86,
-   "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 1.2K",
-   "meta": [
-    "8.9K downloads",
-    "Released 5 days ago"
-   ],
-   "at": "2026-12-08T01:40:01.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
   }
  ],
  "breakouts": [
   {
    "key": "gpt 6.3",
    "label": "GPT-6.3",
-   "n": 3,
+   "n": 6,
    "sources": [
     {
      "src": "Wccftech",
@@ -193,17 +194,65 @@
      "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/"
     },
     {
+     "src": "BusinessLine",
+     "t": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+     "url": "https://www.thehindubusinessline.com/info-tech/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic/article71806855.ece"
+    },
+    {
+     "src": "36kr.com",
+     "t": "OpenAI时隔24天发布GPT-6.3，奥特曼为上一代模型致歉",
+     "url": "https://36kr.com/newsflashes/4108754519312129?f=rss"
+    },
+    {
      "src": "YouTube",
-     "t": "Huge AI News: GPT-6.3 Astra Is Here, Nano Banana 3, Gemini Minis and More!",
-     "url": "https://www.youtube.com/watch?v=PxsFI_KjvTk"
+     "t": "GPT-6.3 Astra TODAY!?, Gemini 4 Gallium, DeepSeek V5 Incoming, & Claude Sonnet 5.6! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=UVO_VXjfPaI"
     },
     {
      "src": "Product Hunt",
      "t": "GPT-6.3 Astra",
      "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+    },
+    {
+     "src": "GitHub",
+     "t": "51bodila/awesome-chatgpt-trading",
+     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
     }
    ],
    "since": "2026-12-11T20:30:55.611Z"
+  },
+  {
+   "key": "gpt-6.3 astra",
+   "label": "GPT-6.3 Astra",
+   "n": 5,
+   "sources": [
+    {
+     "src": "Product Hunt",
+     "t": "GPT-6.3 Astra",
+     "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+    },
+    {
+     "src": "Wccftech",
+     "t": "OpenAI's GPT-6.3 Astra Helps Build Stunning Cyberpunk 2077-Like Game Demo In Just 12 Hours Using Unreal Engine 5",
+     "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/"
+    },
+    {
+     "src": "BusinessLine",
+     "t": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+     "url": "https://www.thehindubusinessline.com/info-tech/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic/article71806855.ece"
+    },
+    {
+     "src": "YouTube",
+     "t": "GPT-6.3 Astra TODAY!?, Gemini 4 Gallium, DeepSeek V5 Incoming, & Claude Sonnet 5.6! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=UVO_VXjfPaI"
+    },
+    {
+     "src": "GitHub",
+     "t": "51bodila/awesome-chatgpt-trading",
+     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+   ],
+   "since": "2026-12-12T08:30:50.226Z"
   },
   {
    "key": "qwen4-35b-a3b",
@@ -227,29 +276,6 @@
     }
    ],
    "since": "2026-12-04T19:30:56.847Z"
-  },
-  {
-   "key": "gpt-6.3 astra",
-   "label": "GPT-6.3 Astra",
-   "n": 3,
-   "sources": [
-    {
-     "src": "Product Hunt",
-     "t": "GPT-6.3 Astra",
-     "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
-    },
-    {
-     "src": "Wccftech",
-     "t": "OpenAI's GPT-6.3 Astra Helps Build Stunning Cyberpunk 2077-Like Game Demo In Just 12 Hours Using Unreal Engine 5",
-     "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/"
-    },
-    {
-     "src": "YouTube",
-     "t": "Huge AI News: GPT-6.3 Astra Is Here, Nano Banana 3, Gemini Minis and More!",
-     "url": "https://www.youtube.com/watch?v=PxsFI_KjvTk"
-    }
-   ],
-   "since": "2026-12-12T08:30:50.226Z"
   }
  ],
  "hype": [
@@ -267,12 +293,22 @@
      "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/"
     },
     {
+     "src": "BusinessLine",
+     "t": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+     "url": "https://www.thehindubusinessline.com/info-tech/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic/article71806855.ece"
+    },
+    {
+     "src": "36kr.com",
+     "t": "OpenAI时隔24天发布GPT-6.3，奥特曼为上一代模型致歉",
+     "url": "https://36kr.com/newsflashes/4108754519312129?f=rss"
+    },
+    {
      "src": "YouTube",
-     "t": "Huge AI News: GPT-6.3 Astra Is Here, Nano Banana 3, Gemini Minis and More!",
-     "url": "https://www.youtube.com/watch?v=PxsFI_KjvTk"
+     "t": "GPT-6.3 Astra TODAY!?, Gemini 4 Gallium, DeepSeek V5 Incoming, & Claude Sonnet 5.6! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=UVO_VXjfPaI"
     }
    ],
-   "buzz": 2,
+   "buzz": 4,
    "verdict": "Talk only, no public usage numbers"
   },
   {
@@ -289,12 +325,17 @@
      "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/"
     },
     {
+     "src": "BusinessLine",
+     "t": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+     "url": "https://www.thehindubusinessline.com/info-tech/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic/article71806855.ece"
+    },
+    {
      "src": "YouTube",
-     "t": "Huge AI News: GPT-6.3 Astra Is Here, Nano Banana 3, Gemini Minis and More!",
-     "url": "https://www.youtube.com/watch?v=PxsFI_KjvTk"
+     "t": "GPT-6.3 Astra TODAY!?, Gemini 4 Gallium, DeepSeek V5 Incoming, & Claude Sonnet 5.6! AI NEWS",
+     "url": "https://www.youtube.com/watch?v=UVO_VXjfPaI"
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "verdict": "Talk only, no public usage numbers"
   },
   {
@@ -318,8 +359,8 @@
    "name": "awesome-free-ai-apis",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "from": "GitHub",
-   "use": 995,
-   "useLabel": "~995 stars/day",
+   "use": 989,
+   "useLabel": "~989 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -433,21 +474,32 @@
  "github": [
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2576,
-   "d24": 995,
+   "stars": 2582,
+   "d24": 989,
    "est": true,
-   "forks": 306,
+   "forks": 308,
    "contrib": null,
    "score": 95,
    "cat": "LLMs",
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
   },
   {
+   "repo": "51bodila/awesome-chatgpt-trading",
+   "stars": 899,
+   "d24": 664,
+   "est": true,
+   "forks": 98,
+   "contrib": null,
+   "score": 93,
+   "cat": "Agents",
+   "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
+  },
+  {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 5894,
-   "d24": 607,
+   "stars": 5908,
+   "d24": 610,
    "est": false,
-   "forks": 606,
+   "forks": 607,
    "contrib": 2,
    "score": 96,
    "cat": "LLMs",
@@ -455,54 +507,54 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 2070,
+   "stars": 2073,
    "d24": 304,
    "est": true,
-   "forks": 134,
+   "forks": 135,
    "contrib": null,
-   "score": 81,
+   "score": 80,
    "cat": "Agents",
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2955,
-   "d24": 198,
+   "stars": 2965,
+   "d24": 214,
    "est": false,
-   "forks": 334,
+   "forks": 335,
    "contrib": null,
    "score": 91,
    "cat": "Agents",
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
   },
   {
-   "repo": "erkamyaman/sleepytoken",
-   "stars": 1097,
-   "d24": 115,
-   "est": false,
-   "forks": 105,
-   "contrib": null,
-   "score": 78,
-   "cat": "Agents",
-   "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
-  },
-  {
    "repo": "sai2fast/zword",
-   "stars": 2696,
-   "d24": 107,
+   "stars": 2702,
+   "d24": 116,
    "est": false,
-   "forks": 336,
+   "forks": 338,
    "contrib": null,
-   "score": 87,
+   "score": 86,
    "cat": "Agents",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
   },
   {
-   "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4466,
-   "d24": 101,
+   "repo": "erkamyaman/sleepytoken",
+   "stars": 1098,
+   "d24": 111,
    "est": false,
-   "forks": 659,
+   "forks": 105,
+   "contrib": null,
+   "score": 77,
+   "cat": "Agents",
+   "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
+  },
+  {
+   "repo": "RitOnchain/awesome-claude-trading",
+   "stars": 4467,
+   "d24": 100,
+   "est": false,
+   "forks": 660,
    "contrib": 2,
    "score": 91,
    "cat": "Tools",
@@ -510,8 +562,8 @@
   },
   {
    "repo": "maobao-ai/banana3-25d-parallax",
-   "stars": 1027,
-   "d24": 61,
+   "stars": 1030,
+   "d24": 66,
    "est": false,
    "forks": 104,
    "contrib": null,
@@ -526,7 +578,7 @@
    "est": false,
    "forks": 22,
    "contrib": null,
-   "score": 78,
+   "score": 77,
    "cat": "Agents",
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
   }
@@ -542,7 +594,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 8957
+   "likes": 8962
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -554,7 +606,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1955
+   "likes": 1957
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -578,7 +630,7 @@
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 3280
+   "likes": 3286
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -590,7 +642,7 @@
    "grow": null,
    "score": 86,
    "cat": "Agents",
-   "likes": 1204
+   "likes": 1207
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -601,7 +653,7 @@
    "grow": 0,
    "score": 86,
    "cat": "LLMs",
-   "likes": 463
+   "likes": 466
   }
  ],
  "free": [
@@ -989,7 +1041,7 @@
    "t": "The abc conjecture [pdf]",
    "url": "https://news.ycombinator.com/item?id=50867875",
    "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "up": 521,
+   "up": 527,
    "com": 495,
    "at": "2026-12-12T18:11:14.000Z"
   },
@@ -998,8 +1050,8 @@
    "t": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
    "url": "https://news.ycombinator.com/item?id=50870672",
    "link": "https://math.mit.edu/~drew/erh/",
-   "up": 276,
-   "com": 146,
+   "up": 291,
+   "com": 151,
    "at": "2026-12-12T22:48:46.000Z"
   },
   {
@@ -1016,27 +1068,27 @@
    "t": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
    "url": "https://news.ycombinator.com/item?id=50867196",
    "link": "https://github.com/McFredward/TableTop-Beamer",
-   "up": 315,
+   "up": 317,
    "com": 62,
    "at": "2026-12-12T17:02:50.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+   "url": "https://news.ycombinator.com/item?id=50872883",
+   "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+   "up": 27,
+   "com": 2,
+   "at": "2026-12-13T04:34:55.000Z"
   },
   {
    "src": "Hacker News",
    "t": "OpenAI reportedly sees major revenue slowdown",
    "url": "https://news.ycombinator.com/item?id=50869544",
    "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-   "up": 150,
-   "com": 139,
+   "up": 155,
+   "com": 140,
    "at": "2026-12-12T21:00:02.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-   "url": "https://news.ycombinator.com/item?id=50869920",
-   "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-   "up": 115,
-   "com": 73,
-   "at": "2026-12-12T21:35:37.000Z"
   }
  ]
 }
