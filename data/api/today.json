@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-13T07:01:06.154Z"
+  "updated": "2026-12-13T07:30:57.918Z"
  },
  "pulse": {
   "trending": 87,
   "accelerating": 0,
-  "newModels": 9,
+  "newModels": 10,
   "discussions": 41,
-  "stars": 3986
+  "stars": 3967
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 7,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 5,934",
-    "+611 in 24h",
+    "★ 5,943",
+    "+605 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,594",
-    "~978 in 24h",
+    "★ 2,602",
+    "~973 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
    "meta": [
-    "★ 907",
-    "~650 in 24h",
+    "★ 912",
+    "~644 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-11T21:31:11Z",
@@ -76,7 +76,7 @@
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
     "★ 4,470",
-    "~924 in 24h",
+    "~920 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -92,8 +92,8 @@
    "grow": 3,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,974",
-    "+215 in 24h",
+    "★ 2,981",
+    "+221 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -157,8 +157,8 @@
    "grow": 2,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,710",
-    "+122 in 24h",
+    "★ 2,711",
+    "+119 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -232,11 +232,28 @@
  ],
  "hype": [
   {
+   "name": "clef-2",
+   "url": "https://huggingface.co/Cloudflare/clef-2",
+   "from": "Hugging Face",
+   "use": 200,
+   "useLabel": "200 downloads",
+   "usePct": 0.027777777777777776,
+   "talk": [
+    {
+     "src": "Cloudflare.com",
+     "t": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
+     "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+    }
+   ],
+   "buzz": 1,
+   "verdict": "More talk than use"
+  },
+  {
    "name": "awesome-free-ai-apis",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "from": "GitHub",
-   "use": 978,
-   "useLabel": "~978 stars/day",
+   "use": 973,
+   "useLabel": "~973 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -350,10 +367,10 @@
  "github": [
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2594,
-   "d24": 978,
+   "stars": 2602,
+   "d24": 973,
    "est": true,
-   "forks": 310,
+   "forks": 311,
    "contrib": null,
    "score": 95,
    "cat": "LLMs",
@@ -362,7 +379,7 @@
   {
    "repo": "RitOnchain/awesome-claude-trading",
    "stars": 4470,
-   "d24": 924,
+   "d24": 920,
    "est": true,
    "forks": 661,
    "contrib": 2,
@@ -372,8 +389,8 @@
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 907,
-   "d24": 650,
+   "stars": 912,
+   "d24": 644,
    "est": true,
    "forks": 102,
    "contrib": null,
@@ -383,10 +400,10 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 5934,
-   "d24": 611,
+   "stars": 5943,
+   "d24": 605,
    "est": false,
-   "forks": 611,
+   "forks": 612,
    "contrib": 2,
    "score": 96,
    "cat": "LLMs",
@@ -394,8 +411,8 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 2075,
-   "d24": 302,
+   "stars": 2076,
+   "d24": 301,
    "est": true,
    "forks": 135,
    "contrib": null,
@@ -405,10 +422,10 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2974,
-   "d24": 215,
+   "stars": 2981,
+   "d24": 221,
    "est": false,
-   "forks": 335,
+   "forks": 336,
    "contrib": null,
    "score": 91,
    "cat": "Agents",
@@ -416,8 +433,8 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2710,
-   "d24": 122,
+   "stars": 2711,
+   "d24": 119,
    "est": false,
    "forks": 340,
    "contrib": null,
@@ -427,8 +444,8 @@
   },
   {
    "repo": "erkamyaman/sleepytoken",
-   "stars": 1102,
-   "d24": 110,
+   "stars": 1105,
+   "d24": 111,
    "est": false,
    "forks": 105,
    "contrib": null,
@@ -438,8 +455,8 @@
   },
   {
    "repo": "maobao-ai/banana3-25d-parallax",
-   "stars": 1034,
-   "d24": 69,
+   "stars": 1035,
+   "d24": 68,
    "est": false,
    "forks": 105,
    "contrib": null,
@@ -470,7 +487,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 8973
+   "likes": 8997
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -482,7 +499,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1959
+   "likes": 1961
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -494,7 +511,7 @@
    "grow": 0,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 3619
+   "likes": 3622
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -506,7 +523,7 @@
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 3294
+   "likes": 3302
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -518,7 +535,7 @@
    "grow": null,
    "score": 86,
    "cat": "Agents",
-   "likes": 1208
+   "likes": 1209
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -529,7 +546,7 @@
    "grow": 0,
    "score": 86,
    "cat": "LLMs",
-   "likes": 467
+   "likes": 475
   }
  ],
  "free": [
@@ -799,6 +816,13 @@
  },
  "headlines": [
   {
+   "t": "A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running",
+   "url": "https://www.techmeme.com/261213/p10#a261213p10",
+   "at": "2026-12-13T07:00:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A",
    "url": "https://www.techmeme.com/261213/p9#a261213p9",
    "at": "2026-12-13T06:55:02.000Z",
@@ -845,6 +869,13 @@
    "url": "https://www.techmeme.com/261212/p21#a261212p21",
    "at": "2026-12-13T03:10:01.000Z",
    "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Maryland Governor Declares State of Emergency After Cyber Attacks",
+   "url": "https://www.thegatewaypundit.com/2026/12/maryland-governor-declares-state-emergency-after-cyber-attacks/",
+   "at": "2026-12-12T19:20:50Z",
+   "src": "The Gateway Pundit",
    "kind": "News"
   },
   {
@@ -895,20 +926,6 @@
    "at": "2026-12-12T17:24:57Z",
    "src": "The Verge",
    "kind": "News"
-  },
-  {
-   "t": "AI drives US job cuts as Microsoft offers buyouts",
-   "url": "https://www.newsbytesapp.com/news/business/ai-drives-us-job-cuts-as-microsoft-offers-buyouts/tldr",
-   "at": "2026-12-12T17:19:52Z",
-   "src": "NewsBytes",
-   "kind": "News"
-  },
-  {
-   "t": "AI does not diminish importance of human judgment, but places even greater premium on qualities: CJI",
-   "url": "https://theprint.in/india/ai-does-not-diminish-importance-of-human-judgment-but-places-even-greater-premium-on-qualities-cji/3125047/",
-   "at": "2026-12-12T17:15:58Z",
-   "src": "ThePrint",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -917,8 +934,8 @@
    "t": "The abc conjecture [pdf]",
    "url": "https://news.ycombinator.com/item?id=50867875",
    "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "up": 537,
-   "com": 500,
+   "up": 538,
+   "com": 503,
    "at": "2026-12-12T18:11:14.000Z"
   },
   {
@@ -926,8 +943,8 @@
    "t": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
    "url": "https://news.ycombinator.com/item?id=50870672",
    "link": "https://math.mit.edu/~drew/erh/",
-   "up": 310,
-   "com": 170,
+   "up": 320,
+   "com": 171,
    "at": "2026-12-12T22:48:46.000Z"
   },
   {
@@ -935,8 +952,8 @@
    "t": "Memory safe C and C++, checked at compile time",
    "url": "https://news.ycombinator.com/item?id=50873078",
    "link": "https://safe-c-project.github.io/",
-   "up": 45,
-   "com": 8,
+   "up": 58,
+   "com": 17,
    "at": "2026-12-13T05:21:47.000Z"
   },
   {
@@ -944,7 +961,7 @@
    "t": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
    "url": "https://news.ycombinator.com/item?id=50867196",
    "link": "https://github.com/McFredward/TableTop-Beamer",
-   "up": 323,
+   "up": 326,
    "com": 62,
    "at": "2026-12-12T17:02:50.000Z"
   },
@@ -953,8 +970,8 @@
    "t": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
    "url": "https://news.ycombinator.com/item?id=50872883",
    "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-   "up": 41,
-   "com": 2,
+   "up": 50,
+   "com": 3,
    "at": "2026-12-13T04:34:55.000Z"
   },
   {
@@ -962,7 +979,7 @@
    "t": "OpenAI reportedly sees major revenue slowdown",
    "url": "https://news.ycombinator.com/item?id=50869544",
    "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-   "up": 156,
+   "up": 160,
    "com": 143,
    "at": "2026-12-12T21:00:02.000Z"
   }
