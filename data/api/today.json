@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-13T07:30:57.918Z"
+  "updated": "2026-12-13T08:01:03.764Z"
  },
  "pulse": {
   "trending": 87,
   "accelerating": 0,
   "newModels": 10,
-  "discussions": 41,
-  "stars": 3967
+  "discussions": 42,
+  "stars": 3969
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 7,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 5,943",
-    "+605 in 24h",
+    "★ 5,960",
+    "+611 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,602",
-    "~973 in 24h",
+    "★ 2,611",
+    "~969 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
    "meta": [
-    "★ 912",
-    "~644 in 24h",
+    "★ 920",
+    "~640 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-11T21:31:11Z",
@@ -75,8 +75,8 @@
    "grow": null,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,470",
-    "~920 in 24h",
+    "★ 4,474",
+    "~917 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -92,8 +92,8 @@
    "grow": 3,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 2,981",
-    "+221 in 24h",
+    "★ 2,987",
+    "+224 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -157,8 +157,8 @@
    "grow": 2,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,711",
-    "+119 in 24h",
+    "★ 2,715",
+    "+122 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-07T06:58:03Z",
@@ -182,78 +182,14 @@
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   }
  ],
- "breakouts": [
-  {
-   "key": "gpt 6.3",
-   "label": "GPT-6.3",
-   "n": 3,
-   "sources": [
-    {
-     "src": "YouTube",
-     "t": "GPT-6.3 Astra TODAY!?, Gemini 4 Gallium, DeepSeek V5 Incoming, & Claude Sonnet 5.6! AI NEWS",
-     "url": "https://www.youtube.com/watch?v=UVO_VXjfPaI"
-    },
-    {
-     "src": "Product Hunt",
-     "t": "GPT-6.3 Astra",
-     "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
-    },
-    {
-     "src": "GitHub",
-     "t": "51bodila/awesome-chatgpt-trading",
-     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
-    }
-   ],
-   "since": "2026-12-11T20:30:55.611Z"
-  },
-  {
-   "key": "gpt-6.3 astra",
-   "label": "GPT-6.3 Astra",
-   "n": 3,
-   "sources": [
-    {
-     "src": "Product Hunt",
-     "t": "GPT-6.3 Astra",
-     "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
-    },
-    {
-     "src": "YouTube",
-     "t": "GPT-6.3 Astra TODAY!?, Gemini 4 Gallium, DeepSeek V5 Incoming, & Claude Sonnet 5.6! AI NEWS",
-     "url": "https://www.youtube.com/watch?v=UVO_VXjfPaI"
-    },
-    {
-     "src": "GitHub",
-     "t": "51bodila/awesome-chatgpt-trading",
-     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
-    }
-   ],
-   "since": "2026-12-12T08:30:50.226Z"
-  }
- ],
+ "breakouts": [],
  "hype": [
-  {
-   "name": "clef-2",
-   "url": "https://huggingface.co/Cloudflare/clef-2",
-   "from": "Hugging Face",
-   "use": 200,
-   "useLabel": "200 downloads",
-   "usePct": 0.027777777777777776,
-   "talk": [
-    {
-     "src": "Cloudflare.com",
-     "t": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
-     "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
-    }
-   ],
-   "buzz": 1,
-   "verdict": "More talk than use"
-  },
   {
    "name": "awesome-free-ai-apis",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "from": "GitHub",
-   "use": 973,
-   "useLabel": "~973 stars/day",
+   "use": 969,
+   "useLabel": "~969 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -283,6 +219,16 @@
   }
  ],
  "receipts": [
+  {
+   "name": "infinitary-labs/infinitary-apps",
+   "url": "https://github.com/infinitary-labs/infinitary-apps",
+   "kind": "stars",
+   "first": "2026-12-06T00:29:55.652Z",
+   "firstV": 758,
+   "m": 1000,
+   "at": "2026-12-13T08:01:03.764Z",
+   "lead": 175.51892
+  },
   {
    "name": "mrnote-ai/MRNote",
    "url": "https://github.com/mrnote-ai/MRNote",
@@ -352,25 +298,15 @@
    "m": 1000,
    "at": "2026-12-12T11:01:01.670Z",
    "lead": 10.998868333333334
-  },
-  {
-   "name": "DimitriFourny/vibeOS",
-   "url": "https://github.com/DimitriFourny/vibeOS",
-   "kind": "stars",
-   "first": "2026-12-07T10:30:57.085Z",
-   "firstV": 812,
-   "m": 1000,
-   "at": "2026-12-12T08:01:04.588Z",
-   "lead": 117.50208416666666
   }
  ],
  "github": [
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2602,
-   "d24": 973,
+   "stars": 2611,
+   "d24": 969,
    "est": true,
-   "forks": 311,
+   "forks": 313,
    "contrib": null,
    "score": 95,
    "cat": "LLMs",
@@ -378,8 +314,8 @@
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4470,
-   "d24": 920,
+   "stars": 4474,
+   "d24": 917,
    "est": true,
    "forks": 661,
    "contrib": 2,
@@ -389,10 +325,10 @@
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 912,
-   "d24": 644,
+   "stars": 920,
+   "d24": 640,
    "est": true,
-   "forks": 102,
+   "forks": 104,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -400,8 +336,8 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 5943,
-   "d24": 605,
+   "stars": 5960,
+   "d24": 611,
    "est": false,
    "forks": 612,
    "contrib": 2,
@@ -411,7 +347,7 @@
   },
   {
    "repo": "QwinkleTee/fastsh",
-   "stars": 2076,
+   "stars": 2080,
    "d24": 301,
    "est": true,
    "forks": 135,
@@ -422,10 +358,10 @@
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 2981,
-   "d24": 221,
+   "stars": 2987,
+   "d24": 224,
    "est": false,
-   "forks": 336,
+   "forks": 337,
    "contrib": null,
    "score": 91,
    "cat": "Agents",
@@ -433,8 +369,8 @@
   },
   {
    "repo": "sai2fast/zword",
-   "stars": 2711,
-   "d24": 119,
+   "stars": 2715,
+   "d24": 122,
    "est": false,
    "forks": 340,
    "contrib": null,
@@ -444,8 +380,8 @@
   },
   {
    "repo": "erkamyaman/sleepytoken",
-   "stars": 1105,
-   "d24": 111,
+   "stars": 1109,
+   "d24": 115,
    "est": false,
    "forks": 105,
    "contrib": null,
@@ -456,9 +392,9 @@
   {
    "repo": "maobao-ai/banana3-25d-parallax",
    "stars": 1035,
-   "d24": 68,
+   "d24": 65,
    "est": false,
-   "forks": 105,
+   "forks": 106,
    "contrib": null,
    "score": 82,
    "cat": "Agents",
@@ -471,7 +407,7 @@
    "est": false,
    "forks": 22,
    "contrib": null,
-   "score": 77,
+   "score": 76,
    "cat": "Agents",
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
   }
@@ -487,7 +423,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 8997
+   "likes": 9004
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -499,7 +435,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1961
+   "likes": 1964
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -511,7 +447,7 @@
    "grow": 0,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 3622
+   "likes": 3626
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -523,7 +459,7 @@
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 3302
+   "likes": 3303
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -532,10 +468,10 @@
    "lic": "Open source",
    "at": "2026-12-08T01:40:01.000Z",
    "dl": 8899,
-   "grow": null,
+   "grow": 0,
    "score": 86,
    "cat": "Agents",
-   "likes": 1209
+   "likes": 1212
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -546,7 +482,7 @@
    "grow": 0,
    "score": 86,
    "cat": "LLMs",
-   "likes": 475
+   "likes": 476
   }
  ],
  "free": [
@@ -934,8 +870,8 @@
    "t": "The abc conjecture [pdf]",
    "url": "https://news.ycombinator.com/item?id=50867875",
    "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "up": 538,
-   "com": 503,
+   "up": 542,
+   "com": 512,
    "at": "2026-12-12T18:11:14.000Z"
   },
   {
@@ -943,8 +879,8 @@
    "t": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
    "url": "https://news.ycombinator.com/item?id=50870672",
    "link": "https://math.mit.edu/~drew/erh/",
-   "up": 320,
-   "com": 171,
+   "up": 333,
+   "com": 175,
    "at": "2026-12-12T22:48:46.000Z"
   },
   {
@@ -952,8 +888,8 @@
    "t": "Memory safe C and C++, checked at compile time",
    "url": "https://news.ycombinator.com/item?id=50873078",
    "link": "https://safe-c-project.github.io/",
-   "up": 58,
-   "com": 17,
+   "up": 81,
+   "com": 24,
    "at": "2026-12-13T05:21:47.000Z"
   },
   {
@@ -961,8 +897,8 @@
    "t": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
    "url": "https://news.ycombinator.com/item?id=50867196",
    "link": "https://github.com/McFredward/TableTop-Beamer",
-   "up": 326,
-   "com": 62,
+   "up": 329,
+   "com": 64,
    "at": "2026-12-12T17:02:50.000Z"
   },
   {
@@ -970,7 +906,7 @@
    "t": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
    "url": "https://news.ycombinator.com/item?id=50872883",
    "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-   "up": 50,
+   "up": 57,
    "com": 3,
    "at": "2026-12-13T04:34:55.000Z"
   },
