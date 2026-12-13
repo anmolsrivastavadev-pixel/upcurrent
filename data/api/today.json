@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-13T10:01:03.460Z"
+  "updated": "2026-12-13T10:30:53.584Z"
  },
  "pulse": {
-  "trending": 87,
+  "trending": 86,
   "accelerating": 0,
   "newModels": 10,
-  "discussions": 44,
-  "stars": 3442
+  "discussions": 45,
+  "stars": 3135
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 8,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 5,990",
-    "+583 in 24h",
+    "★ 5,999",
+    "+579 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,636",
-    "~949 in 24h",
+    "★ 2,640",
+    "~943 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -54,12 +54,12 @@
    "owner": "51bodila",
    "src": "gh",
    "cat": "Agents",
-   "score": 93,
+   "score": 92,
    "grow": 6,
    "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
    "meta": [
-    "★ 931",
-    "+181 in 24h",
+    "★ 935",
+    "+182 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-11T21:31:11Z",
@@ -75,8 +75,8 @@
    "grow": null,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,482",
-    "~903 in 24h",
+    "★ 4,484",
+    "~900 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -92,8 +92,8 @@
    "grow": 4,
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
    "meta": [
-    "★ 3,010",
-    "+232 in 24h",
+    "★ 3,014",
+    "+231 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-09T12:17:22Z",
@@ -157,7 +157,7 @@
    "grow": 3,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "meta": [
-    "★ 2,721",
+    "★ 2,723",
     "+115 in 24h",
     "Created 6 days ago"
    ],
@@ -182,14 +182,61 @@
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   }
  ],
- "breakouts": [],
+ "breakouts": [
+  {
+   "key": "gpt 6.3",
+   "label": "GPT-6.3",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Golem.de",
+     "t": "GPT-6.3 Astra: Astra hört zu und denkt länger nach",
+     "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fgpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html&referer=https%3A%2F%2Ft.co%2Ffe538752f4"
+    },
+    {
+     "src": "Product Hunt",
+     "t": "GPT-6.3 Astra",
+     "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+    },
+    {
+     "src": "GitHub",
+     "t": "51bodila/awesome-chatgpt-trading",
+     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+   ],
+   "since": "2026-12-11T20:30:55.611Z"
+  },
+  {
+   "key": "gpt-6.3 astra",
+   "label": "GPT-6.3 Astra",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Product Hunt",
+     "t": "GPT-6.3 Astra",
+     "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+    },
+    {
+     "src": "Golem.de",
+     "t": "GPT-6.3 Astra: Astra hört zu und denkt länger nach",
+     "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fgpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html&referer=https%3A%2F%2Ft.co%2Ffe538752f4"
+    },
+    {
+     "src": "GitHub",
+     "t": "51bodila/awesome-chatgpt-trading",
+     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+   ],
+   "since": "2026-12-12T08:30:50.226Z"
+  }
+ ],
  "hype": [
   {
    "name": "awesome-free-ai-apis",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "from": "GitHub",
-   "use": 949,
-   "useLabel": "~949 stars/day",
+   "use": 943,
+   "useLabel": "~943 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -303,10 +350,10 @@
  "github": [
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2636,
-   "d24": 949,
+   "stars": 2640,
+   "d24": 943,
    "est": true,
-   "forks": 316,
+   "forks": 317,
    "contrib": null,
    "score": 95,
    "cat": "LLMs",
@@ -314,8 +361,8 @@
   },
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4482,
-   "d24": 903,
+   "stars": 4484,
+   "d24": 900,
    "est": true,
    "forks": 664,
    "contrib": 2,
@@ -325,30 +372,19 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 5990,
-   "d24": 583,
+   "stars": 5999,
+   "d24": 579,
    "est": false,
-   "forks": 613,
+   "forks": 616,
    "contrib": 2,
    "score": 96,
    "cat": "LLMs",
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
   },
   {
-   "repo": "QwinkleTee/fastsh",
-   "stars": 2087,
-   "d24": 299,
-   "est": true,
-   "forks": 135,
-   "contrib": null,
-   "score": 80,
-   "cat": "Agents",
-   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
-  },
-  {
    "repo": "Misakago/langcore-live2d-studio",
-   "stars": 3010,
-   "d24": 232,
+   "stars": 3014,
+   "d24": 231,
    "est": false,
    "forks": 339,
    "contrib": null,
@@ -358,18 +394,29 @@
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 931,
-   "d24": 181,
+   "stars": 935,
+   "d24": 182,
    "est": false,
    "forks": 104,
    "contrib": null,
-   "score": 93,
+   "score": 92,
    "cat": "Agents",
    "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
   },
   {
+   "repo": "erkamyaman/sleepytoken",
+   "stars": 1123,
+   "d24": 118,
+   "est": false,
+   "forks": 106,
+   "contrib": null,
+   "score": 77,
+   "cat": "Agents",
+   "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
+  },
+  {
    "repo": "sai2fast/zword",
-   "stars": 2721,
+   "stars": 2723,
    "d24": 115,
    "est": false,
    "forks": 340,
@@ -379,20 +426,9 @@
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
   },
   {
-   "repo": "erkamyaman/sleepytoken",
-   "stars": 1117,
-   "d24": 112,
-   "est": false,
-   "forks": 106,
-   "contrib": null,
-   "score": 77,
-   "cat": "Agents",
-   "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
-  },
-  {
    "repo": "maobao-ai/banana3-25d-parallax",
-   "stars": 1040,
-   "d24": 64,
+   "stars": 1041,
+   "d24": 63,
    "est": false,
    "forks": 108,
    "contrib": null,
@@ -407,7 +443,7 @@
    "est": false,
    "forks": 23,
    "contrib": null,
-   "score": 76,
+   "score": 75,
    "cat": "Agents",
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
   }
@@ -423,7 +459,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 9027
+   "likes": 9033
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -435,7 +471,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1971
+   "likes": 1973
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -447,7 +483,7 @@
    "grow": null,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 3642
+   "likes": 3649
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -459,7 +495,7 @@
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 3326
+   "likes": 3331
   },
   {
    "name": "Nanbeige4.3-3B",
@@ -471,18 +507,18 @@
    "grow": 0,
    "score": 86,
    "cat": "Agents",
-   "likes": 1218
+   "likes": 1219
   },
   {
-   "name": "ACE-Music-V1-Flash",
-   "org": "ACE-Music",
+   "name": "Ideogram-4.6-dev",
+   "org": "ideogram-ai",
    "lic": "Open weights",
-   "at": "2026-12-11T04:24:00.000Z",
-   "dl": 1251,
+   "at": "2026-12-01T19:10:20.000Z",
+   "dl": 5285,
    "grow": 0,
-   "score": 86,
-   "cat": "LLMs",
-   "likes": 489
+   "score": 85,
+   "cat": "Vision",
+   "likes": 943
   }
  ],
  "free": [
@@ -740,15 +776,7 @@
  ],
  "freeChanges": {
   "since": "2026-10-01T17:48:04.617Z",
-  "events": [
-   {
-    "type": "removed",
-    "name": "Seaglass Alpha Free",
-    "prov": "OpenCode Zen",
-    "url": null,
-    "at": "2026-12-12T10:30:50.584Z"
-   }
-  ]
+  "events": []
  },
  "headlines": [
   {
@@ -815,6 +843,13 @@
    "kind": "News"
   },
   {
+   "t": "Russia is scaling up drones using AI to identify targets in Ukraine, but experts warn the system can mistake landmarks and put civilians at greater risk in densely populated urban areas",
+   "url": "https://timesofindia.indiatimes.com/world/rest-of-world/russia-is-scaling-up-drones-using-ai-to-identify-targets-in-ukraine-but-experts-warn-the-system-can-mistake-landmarks-and-put-civilians-at-greater-risk-in-densely-populated-urban-areas/articleshow/136674332.cms",
+   "at": "2026-12-12T22:25:00Z",
+   "src": "Times of India",
+   "kind": "News"
+  },
+  {
    "t": "Ukrainian military become first in the world to conduct series of AI-assisted ground operations",
    "url": "https://www.ukrinform.net/rubric-ato/4194456-ukrainian-military-become-first-in-the-world-to-conduct-series-of-aiassisted-ground-operations.html",
    "at": "2026-12-12T21:27:00Z",
@@ -855,13 +890,6 @@
    "at": "2026-12-12T18:21:30Z",
    "src": "NewsBytes",
    "kind": "News"
-  },
-  {
-   "t": "AI could put $12 trillion in economic value up for grabs by 2035: Report",
-   "url": "https://timesofindia.indiatimes.com/business/india-business/ai-could-put-12-trillion-in-economic-value-up-for-grabs-by-2035-report/articleshow/136687669.cms",
-   "at": "2026-12-12T18:17:00Z",
-   "src": "Times of India",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -870,8 +898,8 @@
    "t": "The abc conjecture [pdf]",
    "url": "https://news.ycombinator.com/item?id=50867875",
    "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "up": 558,
-   "com": 523,
+   "up": 560,
+   "com": 524,
    "at": "2026-12-12T18:11:14.000Z"
   },
   {
@@ -879,8 +907,8 @@
    "t": "Memory safe C and C++, checked at compile time",
    "url": "https://news.ycombinator.com/item?id=50873078",
    "link": "https://safe-c-project.github.io/",
-   "up": 137,
-   "com": 64,
+   "up": 153,
+   "com": 71,
    "at": "2026-12-13T05:21:47.000Z"
   },
   {
@@ -888,8 +916,8 @@
    "t": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
    "url": "https://news.ycombinator.com/item?id=50867196",
    "link": "https://github.com/McFredward/TableTop-Beamer",
-   "up": 341,
-   "com": 70,
+   "up": 344,
+   "com": 71,
    "at": "2026-12-12T17:02:50.000Z"
   },
   {
@@ -897,7 +925,7 @@
    "t": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
    "url": "https://news.ycombinator.com/item?id=50872883",
    "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-   "up": 93,
+   "up": 98,
    "com": 7,
    "at": "2026-12-13T04:34:55.000Z"
   },
@@ -906,8 +934,8 @@
    "t": "OpenAI reportedly sees major revenue slowdown",
    "url": "https://news.ycombinator.com/item?id=50869544",
    "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-   "up": 171,
-   "com": 150,
+   "up": 176,
+   "com": 151,
    "at": "2026-12-12T21:00:02.000Z"
   },
   {
