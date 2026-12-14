@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-14T23:24:33.267Z"
+  "updated": "2026-12-14T23:30:58.220Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 1,
   "newModels": 10,
   "discussions": 61,
-  "stars": 2161
+  "stars": 2792
  },
  "rising": [
   {
@@ -41,7 +41,7 @@
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
     "★ 6,632",
-    "+364 in 24h",
+    "+362 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -58,7 +58,7 @@
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
     "★ 2,848",
-    "~657 in 24h",
+    "~656 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -71,11 +71,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 90,
-   "grow": 1,
+   "grow": null,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
     "★ 4,583",
-    "+74 in 24h",
+    "~702 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -246,11 +246,11 @@
    "verdict": "More talk than use"
   },
   {
-   "name": "awesome-free-ai-apis",
-   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+   "name": "awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "from": "GitHub",
-   "use": 657,
-   "useLabel": "~657 stars/day",
+   "use": 702,
+   "useLabel": "~702 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -363,9 +363,20 @@
  ],
  "github": [
   {
+   "repo": "RitOnchain/awesome-claude-trading",
+   "stars": 4583,
+   "d24": 702,
+   "est": true,
+   "forks": 679,
+   "contrib": 2,
+   "score": 90,
+   "cat": "Tools",
+   "desc": "Curated list of awesome Claude trading resources."
+  },
+  {
    "repo": "RitOnchain/awesome-free-ai-apis",
    "stars": 2848,
-   "d24": 657,
+   "d24": 656,
    "est": true,
    "forks": 343,
    "contrib": null,
@@ -375,8 +386,8 @@
   },
   {
    "repo": "erkamyaman/sleepytoken",
-   "stars": 1562,
-   "d24": 393,
+   "stars": 1563,
+   "d24": 391,
    "est": false,
    "forks": 151,
    "contrib": null,
@@ -387,7 +398,7 @@
   {
    "repo": "51bodila/all-uncensored-ai",
    "stars": 6632,
-   "d24": 364,
+   "d24": 362,
    "est": false,
    "forks": 678,
    "contrib": 2,
@@ -400,7 +411,7 @@
    "stars": 1060,
    "d24": 344,
    "est": true,
-   "forks": 124,
+   "forks": 126,
    "contrib": null,
    "score": 87,
    "cat": "Agents",
@@ -409,7 +420,7 @@
   {
    "repo": "mikutyan4/P-Accept",
    "stars": 1079,
-   "d24": 253,
+   "d24": 252,
    "est": false,
    "forks": 73,
    "contrib": null,
@@ -419,25 +430,14 @@
   },
   {
    "repo": "maobao-ai/banana3-25d-parallax",
-   "stars": 1162,
-   "d24": 76,
+   "stars": 1166,
+   "d24": 85,
    "est": false,
    "forks": 121,
    "contrib": null,
    "score": 78,
    "cat": "Agents",
    "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
-  },
-  {
-   "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4583,
-   "d24": 74,
-   "est": false,
-   "forks": 679,
-   "contrib": 2,
-   "score": 90,
-   "cat": "Tools",
-   "desc": "Curated list of awesome Claude trading resources."
   }
  ],
  "models": [
@@ -450,7 +450,7 @@
    "grow": null,
    "score": 95,
    "cat": "Vision",
-   "likes": 1913
+   "likes": 1918
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -509,7 +509,7 @@
    "grow": null,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2161
+   "likes": 2162
   }
  ],
  "free": [
@@ -926,8 +926,8 @@
    "t": "Skydive",
    "url": "https://news.ycombinator.com/item?id=50895017",
    "link": "https://openai.com/index/meet-skydive/",
-   "up": 865,
-   "com": 815,
+   "up": 873,
+   "com": 827,
    "at": "2026-12-14T19:02:44.000Z"
   },
   {
@@ -935,8 +935,8 @@
    "t": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
    "url": "https://news.ycombinator.com/item?id=50888574",
    "link": "https://tadhglewis.dev/github-sponsors-not-paid/",
-   "up": 1635,
-   "com": 256,
+   "up": 1636,
+   "com": 257,
    "at": "2026-12-14T11:52:31.000Z"
   },
   {
@@ -944,8 +944,8 @@
    "t": "Gemini Agent",
    "url": "https://news.ycombinator.com/item?id=50893169",
    "link": "https://gemini.google/overview/agent/",
-   "up": 356,
-   "com": 189,
+   "up": 358,
+   "com": 191,
    "at": "2026-12-14T17:12:31.000Z"
   },
   {
@@ -953,8 +953,8 @@
    "t": "Ask HN: How do you deal with AI anxiety?",
    "url": "https://news.ycombinator.com/item?id=50890747",
    "link": "",
-   "up": 486,
-   "com": 610,
+   "up": 488,
+   "com": 612,
    "at": "2026-12-14T14:50:12.000Z"
   },
   {
@@ -962,8 +962,8 @@
    "t": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
    "url": "https://news.ycombinator.com/item?id=50896804",
    "link": "https://github.com/ds-kimi/keytremor",
-   "up": 112,
-   "com": 38,
+   "up": 117,
+   "com": 40,
    "at": "2026-12-14T20:43:21.000Z"
   },
   {
@@ -971,8 +971,8 @@
    "t": "I cut GTA Online loading times by 70% (2021)",
    "url": "https://news.ycombinator.com/item?id=50893962",
    "link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-   "up": 221,
-   "com": 85,
+   "up": 225,
+   "com": 92,
    "at": "2026-12-14T18:00:33.000Z"
   }
  ]
