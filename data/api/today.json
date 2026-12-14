@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-14T09:01:06.712Z"
+  "updated": "2026-12-14T09:31:01.980Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 0,
   "newModels": 11,
-  "discussions": 29,
-  "stars": 3129
+  "discussions": 27,
+  "stars": 2464
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 6,419",
-    "~1,739 in 24h",
+    "★ 6,434",
+    "~1,733 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -41,8 +41,8 @@
    "grow": 2,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,785",
-    "+173 in 24h",
+    "★ 2,790",
+    "+177 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 91,
-   "grow": null,
+   "grow": 0,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,540",
-    "~767 in 24h",
+    "★ 4,541",
+    "+76 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -71,12 +71,12 @@
    "owner": "51bodila",
    "src": "gh",
    "cat": "Agents",
-   "score": 91,
-   "grow": 2,
+   "score": 90,
+   "grow": 3,
    "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
    "meta": [
-    "★ 1,011",
-    "+58 in 24h",
+    "★ 1,018",
+    "+72 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-11T21:31:11Z",
@@ -100,27 +100,11 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
-   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "owner": "ISTA-DASLab",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 89,
-   "grow": 0,
-   "desc": "Model on Hugging Face · open source · ♥ 2.1K",
-   "meta": [
-    "4.1M downloads",
-    "Released 9 days ago"
-   ],
-   "at": "2026-12-05T18:27:15.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-  },
-  {
    "name": "Qwen4-35B-A3B-GGUF",
    "owner": "unsloth",
    "src": "hf",
    "cat": "Infrastructure",
-   "score": 87,
+   "score": 89,
    "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 3.8K",
    "meta": [
@@ -132,13 +116,29 @@
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
   },
   {
+   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "owner": "ISTA-DASLab",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 88,
+   "grow": 0,
+   "desc": "Model on Hugging Face · open source · ♥ 2.1K",
+   "meta": [
+    "4.1M downloads",
+    "Released 9 days ago"
+   ],
+   "at": "2026-12-05T18:27:15.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  },
+  {
    "name": "ACE-Music-V1-Flash",
    "owner": "ACE-Music",
    "src": "hf",
    "cat": "LLMs",
    "score": 87,
    "grow": 0,
-   "desc": "Model on Hugging Face · open weights · ♥ 642",
+   "desc": "Model on Hugging Face · open weights · ♥ 645",
    "meta": [
     "3.4K downloads",
     "Released 3 days ago"
@@ -183,28 +183,11 @@
  "breakouts": [],
  "hype": [
   {
-   "name": "ACE-Music-V1-Flash",
-   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-   "from": "Hugging Face",
-   "use": 3428,
-   "useLabel": "3.4K downloads",
-   "usePct": 0.2,
-   "talk": [
-    {
-     "src": "Hacker News",
-     "t": "Ace Music V1 Flash: Local open weight text to song",
-     "url": "https://news.ycombinator.com/item?id=50874344"
-    }
-   ],
-   "buzz": 1,
-   "verdict": "More talk than use"
-  },
-  {
    "name": "all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "from": "GitHub",
-   "use": 1739,
-   "useLabel": "~1,739 stars/day",
+   "use": 1733,
+   "useLabel": "~1,733 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -318,32 +301,21 @@
  "github": [
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 6419,
-   "d24": 1739,
+   "stars": 6434,
+   "d24": 1733,
    "est": true,
-   "forks": 656,
+   "forks": 658,
    "contrib": 2,
    "score": 95,
    "cat": "LLMs",
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
   },
   {
-   "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4540,
-   "d24": 767,
-   "est": true,
-   "forks": 676,
-   "contrib": 2,
-   "score": 91,
-   "cat": "Tools",
-   "desc": "Curated list of awesome Claude trading resources."
-  },
-  {
    "repo": "erkamyaman/sleepytoken",
-   "stars": 1295,
-   "d24": 174,
+   "stars": 1306,
+   "d24": 185,
    "est": false,
-   "forks": 126,
+   "forks": 128,
    "contrib": null,
    "score": 77,
    "cat": "Agents",
@@ -351,8 +323,8 @@
   },
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2785,
-   "d24": 173,
+   "stars": 2790,
+   "d24": 177,
    "est": false,
    "forks": 336,
    "contrib": null,
@@ -362,8 +334,8 @@
   },
   {
    "repo": "mikutyan4/P-Accept",
-   "stars": 927,
-   "d24": 154,
+   "stars": 949,
+   "d24": 157,
    "est": true,
    "forks": 60,
    "contrib": null,
@@ -372,8 +344,30 @@
    "desc": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill."
   },
   {
+   "repo": "RitOnchain/awesome-claude-trading",
+   "stars": 4541,
+   "d24": 76,
+   "est": false,
+   "forks": 676,
+   "contrib": 2,
+   "score": 91,
+   "cat": "Tools",
+   "desc": "Curated list of awesome Claude trading resources."
+  },
+  {
+   "repo": "51bodila/awesome-chatgpt-trading",
+   "stars": 1018,
+   "d24": 72,
+   "est": false,
+   "forks": 119,
+   "contrib": null,
+   "score": 90,
+   "cat": "Agents",
+   "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
+  },
+  {
    "repo": "maobao-ai/banana3-25d-parallax",
-   "stars": 1119,
+   "stars": 1120,
    "d24": 64,
    "est": false,
    "forks": 116,
@@ -381,17 +375,6 @@
    "score": 81,
    "cat": "Agents",
    "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
-  },
-  {
-   "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 1011,
-   "d24": 58,
-   "est": false,
-   "forks": 119,
-   "contrib": null,
-   "score": 91,
-   "cat": "Agents",
-   "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
   }
  ],
  "models": [
@@ -405,19 +388,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 9402
-  },
-  {
-   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "org": "ISTA-DASLab",
-   "size": "35B",
-   "lic": "Open source",
-   "at": "2026-12-05T18:27:15.000Z",
-   "dl": 4099129,
-   "grow": 0,
-   "score": 89,
-   "cat": "Infrastructure",
-   "likes": 2119
+   "likes": 9409
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -427,9 +398,21 @@
    "at": "2026-12-03T04:11:31.000Z",
    "dl": 28462711,
    "grow": null,
-   "score": 87,
+   "score": 89,
    "cat": "Infrastructure",
-   "likes": 3800
+   "likes": 3802
+  },
+  {
+   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "org": "ISTA-DASLab",
+   "size": "35B",
+   "lic": "Open source",
+   "at": "2026-12-05T18:27:15.000Z",
+   "dl": 4099129,
+   "grow": 0,
+   "score": 88,
+   "cat": "Infrastructure",
+   "likes": 2121
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -440,7 +423,7 @@
    "grow": 0,
    "score": 87,
    "cat": "LLMs",
-   "likes": 642
+   "likes": 645
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -452,7 +435,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 3516
+   "likes": 3521
   },
   {
    "name": "Ideogram-4.6-dev",
@@ -463,7 +446,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Vision",
-   "likes": 1033
+   "likes": 1036
   }
  ],
  "free": [
@@ -725,6 +708,13 @@
  },
  "headlines": [
   {
+   "t": "A look at how police use Revelen's AI to trace shell casings in minutes; Revelen says experts verify matches, but critics warn of \"rubber stamping\" results",
+   "url": "https://www.techmeme.com/261214/p11#a261214p11",
+   "at": "2026-12-14T09:25:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Inside a week of upheaval in math: Anthropic settles the invariant subspace problem, an anonymous 4.5M-line Lean proof resolves singularities, and more",
    "url": "https://www.techmeme.com/261214/p9#a261214p9",
    "at": "2026-12-14T08:49:03.000Z",
@@ -774,20 +764,6 @@
    "kind": "News"
   },
   {
-   "t": "Tapstitch, which is building an AI-powered fashion-on-demand platform, raised a $42M Series A, and says it surpassed $150M in annualized revenue",
-   "url": "https://www.techmeme.com/261213/p27#a261213p27",
-   "at": "2026-12-14T04:00:14.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its internal Model 7 was hard to assess",
-   "url": "https://www.techmeme.com/261213/p26#a261213p26",
-   "at": "2026-12-14T03:35:03.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
    "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
    "at": "2026-12-14T00:49:41Z",
@@ -800,6 +776,13 @@
    "at": "2026-12-14T00:10:20Z",
    "src": "Simply sreesuu",
    "kind": "Video"
+  },
+  {
+   "t": "Trump is expected to push Xi on detained US scholars, as US arrests Chinese scientists",
+   "url": "https://www.bostonglobe.com/2026/12/13/world/trump-is-expected-push-xi-detained-us-scholars-us-arrests-chinese-scientists/",
+   "at": "2026-12-13T21:06:33Z",
+   "src": "The Boston Globe",
+   "kind": "News"
   },
   {
    "t": "Burnham arrives in Miami to push for global AI agreement as UK prepares to take over G20",
@@ -843,8 +826,8 @@
    "t": "Young viewers are losing interest in AI-made content",
    "url": "https://news.ycombinator.com/item?id=50883914",
    "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-   "up": 485,
-   "com": 577,
+   "up": 495,
+   "com": 591,
    "at": "2026-12-14T01:37:28.000Z"
   },
   {
@@ -852,8 +835,8 @@
    "t": "I’m leaving Canonical and planning to support open source software in Namibia",
    "url": "https://news.ycombinator.com/item?id=50882876",
    "link": "https://vurt.org/articles/leaving-canonical/",
-   "up": 376,
-   "com": 87,
+   "up": 395,
+   "com": 93,
    "at": "2026-12-13T23:31:19.000Z"
   },
   {
@@ -861,7 +844,7 @@
    "t": "AI is writing the equivalent of the public internet every 15 days",
    "url": "https://news.ycombinator.com/item?id=50879862",
    "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-   "up": 407,
+   "up": 409,
    "com": 259,
    "at": "2026-12-13T19:06:06.000Z"
   },
@@ -870,7 +853,7 @@
    "t": "Deterministic BitTorrent Infohashes for Open-Weight Models",
    "url": "https://news.ycombinator.com/item?id=50876782",
    "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-   "up": 294,
+   "up": 299,
    "com": 42,
    "at": "2026-12-13T14:26:20.000Z"
   },
@@ -879,8 +862,8 @@
    "t": "Native macOS on OnePlus Pad 2 Pro",
    "url": "https://news.ycombinator.com/item?id=50881180",
    "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-   "up": 182,
-   "com": 76,
+   "up": 190,
+   "com": 81,
    "at": "2026-12-13T21:00:41.000Z"
   },
   {
@@ -889,7 +872,7 @@
    "url": "https://news.ycombinator.com/item?id=50879674",
    "link": "https://www.air.security/blog-posts/ai-hulud",
    "up": 98,
-   "com": 63,
+   "com": 64,
    "at": "2026-12-13T18:47:49.000Z"
   }
  ]
