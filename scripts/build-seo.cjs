@@ -201,7 +201,8 @@ ${sec("news", "AI headlines", list(news, h => `<li><span class="t">${link(h.url,
     { "@context": "https://schema.org", "@type": "Article", headline: `What was rising in AI on ${shortDate(day)}`, description, url, mainEntityOfPage: url, datePublished: `${day}T00:00:00Z`, dateModified: d.about?.updated || `${day}T23:59:59Z`, image: SITE + "og.png", inLanguage: "en", author: { "@type": "Organization", name: "Upcurrent", url: SITE }, publisher: { "@type": "Organization", name: "Upcurrent", url: SITE, logo: { "@type": "ImageObject", url: SITE + "icon-512.png" } }, isAccessibleForFree: true },
     breadcrumb([["Upcurrent", SITE], ["Daily archive", SITE + "daily/"], [shortDate(day), url]])
   ];
-  return page({ title, description, canonical: url, body, ld });
+  // 14 Dec 2026: daily pages stay for readers but are noindexed; weekly/monthly pages carry the archive for search.
+  return page({ title, description, canonical: url, body, ld, noindex: true });
 }
 
 function archivePage(days, data) {
@@ -1749,7 +1750,12 @@ const MERGE_INTO = {
   "unsloth-qwen4-35b-a3b-gguf": "qwen-qwen4-35b-a3b",
   "ista-daslab-qwen4-35b-a3b-gsq-rco-gguf": "qwen-qwen4-35b-a3b",
 };
-const NOINDEX_SLUGS = new Set(["duwqijlk-muse-protocol"]); // sign-up/invite-code abuse tooling
+const NOINDEX_SLUGS = new Set([
+  "duwqijlk-muse-protocol", // sign-up/invite-code abuse tooling
+  // 14 Dec 2026: repos from random-name accounts that look like spam or malware lures.
+  "bookwjitchieni1986-blender-ai-mcp-addon", "hitkeeen-blender-ai-mcp-addon", "rddmwmddr-android-ad-cleaner",
+  "rehan-remade-universal-modder", "losalossantos-aurelio-finance", "gary23w-f-ck-data-brokers",
+]);
 const GONE_GUIDE = {
   "worldonlyu/Google_AI_Pro_2Year_ZeroCost_Auto": {
     title: "Google AI Pro 2 Year Zero Cost GitHub: Removed (Free Ways)",
@@ -1991,7 +1997,7 @@ ${qa.slice(1).map(([q, a]) => `<section><h2>${esc(q)}</h2><p>${esc(a)}</p></sect
     { loc: SITE + "data.html", lastmod: latest, changefreq: "weekly", priority: "0.6" },
     { loc: SITE + "alerts/", lastmod: latest, changefreq: "daily", priority: "0.6" },
     { loc: SITE + "feeds/", lastmod: latest, changefreq: "daily", priority: "0.5" },
-    ...days.map(day => ({ loc: `${SITE}daily/${day}.html`, lastmod: data[day].about?.updated || day, changefreq: day === days[days.length - 1] ? "hourly" : "monthly", priority: "0.7" }))
+    // daily/YYYY-MM-DD.html pages are noindexed (see dailyPage), so they stay out of the sitemap.
   ];
   // Google only trusts <lastmod> if it's accurate, so a page keeps its old date until its content changes.
   // page-dates.json is published with the site (not committed) and read back from the live copy next run.
