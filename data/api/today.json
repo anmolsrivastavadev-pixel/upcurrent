@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-14T21:01:08.713Z"
+  "updated": "2026-12-14T21:30:55.770Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 1,
   "newModels": 10,
-  "discussions": 58,
-  "stars": 1782
+  "discussions": 59,
+  "stars": 2276
  },
  "rising": [
   {
@@ -40,8 +40,8 @@
    "grow": 3,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 6,622",
-    "+415 in 24h",
+    "★ 6,624",
+    "+402 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -54,11 +54,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 92,
-   "grow": 4,
+   "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,839",
-    "+133 in 24h",
+    "★ 2,841",
+    "~667 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -75,7 +75,7 @@
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
     "★ 4,579",
-    "+78 in 24h",
+    "+76 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -107,8 +107,8 @@
    "grow": null,
    "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
    "meta": [
-    "★ 1,048",
-    "~352 in 24h",
+    "★ 1,051",
+    "~350 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-11T21:31:11Z",
@@ -121,7 +121,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 87,
-   "grow": 11,
+   "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 3.6K",
    "meta": [
     "11M downloads",
@@ -138,7 +138,7 @@
    "cat": "Infrastructure",
    "score": 86,
    "grow": 7,
-   "desc": "Model on Hugging Face · open source · ♥ 3.8K",
+   "desc": "Model on Hugging Face · open source · ♥ 3.9K",
    "meta": [
     "30M downloads",
     "Released 12 days ago"
@@ -154,7 +154,7 @@
    "cat": "LLMs",
    "score": 86,
    "grow": 57,
-   "desc": "Model on Hugging Face · open weights · ♥ 697",
+   "desc": "Model on Hugging Face · open weights · ♥ 701",
    "meta": [
     "5.4K downloads",
     "Released 4 days ago"
@@ -184,12 +184,17 @@
   {
    "key": "gpt 6.3",
    "label": "GPT-6.3",
-   "n": 3,
+   "n": 4,
    "sources": [
     {
      "src": "Mastodon",
      "t": "KI-Update kompakt: GPT-6.3 Astra, Nano Banana 3, Claude Duet, Telekom Das „KI-Update“ liefert drei mal pro Woche eine Zusammenfassung der wichtigsten KI-Entw…",
      "url": "https://social.heise.de/@heiseonline/117785037622195536"
+    },
+    {
+     "src": "The Hindu",
+     "t": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+     "url": "https://www.thehindu.com/sci-tech/technology/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic/article71812680.ece"
     },
     {
      "src": "YouTube",
@@ -220,12 +225,17 @@
      "url": "https://social.heise.de/@heiseonline/117785037622195536"
     },
     {
+     "src": "The Hindu",
+     "t": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+     "url": "https://www.thehindu.com/sci-tech/technology/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic/article71812680.ece"
+    },
+    {
      "src": "YouTube",
      "t": "GPT-6.3 Astra Can Create Entire 3D Games! 🤯",
      "url": "https://www.youtube.com/watch?v=7LHKvoWTEs0"
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "verdict": "Talk only, no public usage numbers"
   },
   {
@@ -246,11 +256,11 @@
    "verdict": "More talk than use"
   },
   {
-   "name": "sleepytoken",
-   "url": "https://github.com/erkamyaman/sleepytoken",
+   "name": "awesome-free-ai-apis",
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "from": "GitHub",
-   "use": 447,
-   "useLabel": "+447 stars/day",
+   "use": 667,
+   "useLabel": "~667 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -363,9 +373,20 @@
  ],
  "github": [
   {
+   "repo": "RitOnchain/awesome-free-ai-apis",
+   "stars": 2841,
+   "d24": 667,
+   "est": true,
+   "forks": 343,
+   "contrib": null,
+   "score": 92,
+   "cat": "LLMs",
+   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
+  },
+  {
    "repo": "erkamyaman/sleepytoken",
-   "stars": 1541,
-   "d24": 447,
+   "stars": 1543,
+   "d24": 427,
    "est": false,
    "forks": 147,
    "contrib": null,
@@ -375,10 +396,10 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 6622,
-   "d24": 415,
+   "stars": 6624,
+   "d24": 402,
    "est": false,
-   "forks": 677,
+   "forks": 678,
    "contrib": 2,
    "score": 94,
    "cat": "LLMs",
@@ -386,8 +407,8 @@
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 1048,
-   "d24": 352,
+   "stars": 1051,
+   "d24": 350,
    "est": true,
    "forks": 123,
    "contrib": null,
@@ -397,8 +418,8 @@
   },
   {
    "repo": "mikutyan4/P-Accept",
-   "stars": 1074,
-   "d24": 294,
+   "stars": 1076,
+   "d24": 286,
    "est": false,
    "forks": 73,
    "contrib": null,
@@ -407,22 +428,11 @@
    "desc": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill."
   },
   {
-   "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2839,
-   "d24": 133,
-   "est": false,
-   "forks": 343,
-   "contrib": null,
-   "score": 92,
-   "cat": "LLMs",
-   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
-  },
-  {
    "repo": "RitOnchain/awesome-claude-trading",
    "stars": 4579,
-   "d24": 78,
+   "d24": 76,
    "est": false,
-   "forks": 678,
+   "forks": 679,
    "contrib": 2,
    "score": 90,
    "cat": "Tools",
@@ -430,10 +440,10 @@
   },
   {
    "repo": "maobao-ai/banana3-25d-parallax",
-   "stars": 1150,
-   "d24": 63,
+   "stars": 1153,
+   "d24": 68,
    "est": false,
-   "forks": 119,
+   "forks": 120,
    "contrib": null,
    "score": 79,
    "cat": "Agents",
@@ -450,7 +460,7 @@
    "grow": null,
    "score": 95,
    "cat": "Vision",
-   "likes": 1763
+   "likes": 1798
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -462,7 +472,7 @@
    "grow": 8,
    "score": 90,
    "cat": "Vision",
-   "likes": 9553
+   "likes": 9566
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -471,10 +481,10 @@
    "lic": "Open source",
    "at": "2026-12-04T06:23:33.000Z",
    "dl": 11152849,
-   "grow": 11,
+   "grow": null,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 3582
+   "likes": 3586
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -486,7 +496,7 @@
    "grow": 7,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 3848
+   "likes": 3853
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -497,7 +507,7 @@
    "grow": 57,
    "score": 86,
    "cat": "LLMs",
-   "likes": 697
+   "likes": 701
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -509,7 +519,7 @@
    "grow": null,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2146
+   "likes": 2149
   }
  ],
  "free": [
@@ -885,13 +895,6 @@
    "kind": "News"
   },
   {
-   "t": "Perplexity CEO Aravind Srinivas says the AI search startup closed a round \"with substantial backing\" from Nvidia at a $35B valuation, up from $20B in August",
-   "url": "https://www.techmeme.com/261214/p33#a261214p33",
-   "at": "2026-12-14T17:20:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "What Should Companies Invest in When AI Models Keep Getting Better?",
    "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
    "at": "2026-12-14T17:00:57.000Z",
@@ -918,6 +921,13 @@
    "at": "2026-12-14T11:00:21Z",
    "src": "The Guardian",
    "kind": "News"
+  },
+  {
+   "t": "What does OpenAI say about its new model as calls grow to slow AI development?",
+   "url": "https://www.euronews.com/2026/12/14/what-does-openai-say-about-its-new-model-as-calls-grow-to-slow-ai-development",
+   "at": "2026-12-14T09:26:06Z",
+   "src": "Euronews",
+   "kind": "News"
   }
  ],
  "discussions": [
@@ -926,8 +936,8 @@
    "t": "Skydive",
    "url": "https://news.ycombinator.com/item?id=50895017",
    "link": "https://openai.com/index/meet-skydive/",
-   "up": 531,
-   "com": 476,
+   "up": 607,
+   "com": 579,
    "at": "2026-12-14T19:02:44.000Z"
   },
   {
@@ -935,8 +945,8 @@
    "t": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
    "url": "https://news.ycombinator.com/item?id=50888574",
    "link": "https://tadhglewis.dev/github-sponsors-not-paid/",
-   "up": 1545,
-   "com": 236,
+   "up": 1566,
+   "com": 239,
    "at": "2026-12-14T11:52:31.000Z"
   },
   {
@@ -944,8 +954,8 @@
    "t": "Ask HN: How do you deal with AI anxiety?",
    "url": "https://news.ycombinator.com/item?id=50890747",
    "link": "",
-   "up": 443,
-   "com": 549,
+   "up": 461,
+   "com": 582,
    "at": "2026-12-14T14:50:12.000Z"
   },
   {
@@ -953,8 +963,8 @@
    "t": "Gemini Agent",
    "url": "https://news.ycombinator.com/item?id=50893169",
    "link": "https://gemini.google/overview/agent/",
-   "up": 245,
-   "com": 128,
+   "up": 272,
+   "com": 140,
    "at": "2026-12-14T17:12:31.000Z"
   },
   {
@@ -962,8 +972,8 @@
    "t": "I cut GTA Online loading times by 70% (2021)",
    "url": "https://news.ycombinator.com/item?id=50893962",
    "link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-   "up": 141,
-   "com": 47,
+   "up": 162,
+   "com": 57,
    "at": "2026-12-14T18:00:33.000Z"
   },
   {
@@ -971,8 +981,8 @@
    "t": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
    "url": "https://news.ycombinator.com/item?id=50888073",
    "link": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-   "up": 429,
-   "com": 182,
+   "up": 437,
+   "com": 184,
    "at": "2026-12-14T10:40:24.000Z"
   }
  ]
