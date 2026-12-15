@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-15T14:30:55.822Z"
+  "updated": "2026-12-15T15:01:10.103Z"
  },
  "pulse": {
   "trending": 81,
   "accelerating": 0,
-  "newModels": 9,
-  "discussions": 50,
-  "stars": 5486
+  "newModels": 10,
+  "discussions": 48,
+  "stars": 5652
  },
  "rising": [
   {
@@ -24,9 +24,9 @@
    "grow": null,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 2,849",
-    "~4,730 in 24h",
-    "Created 14h ago"
+    "★ 3,114",
+    "~4,996 in 24h",
+    "Created 15h ago"
    ],
    "at": "2026-12-15T00:03:35Z",
    "breakout": null,
@@ -57,8 +57,8 @@
    "grow": 3,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 6,889",
-    "+450 in 24h",
+    "★ 6,904",
+    "+463 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -74,8 +74,8 @@
    "grow": 3,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,920",
-    "+112 in 24h",
+    "★ 2,926",
+    "+117 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -92,7 +92,7 @@
    "desc": "Vision on Hugging Face · open source · ♥ 9.8K",
    "meta": [
     "332K downloads",
-    "Released 12 days ago"
+    "Released 13 days ago"
    ],
    "at": "2026-12-03T02:45:46.000Z",
    "breakout": null,
@@ -103,7 +103,7 @@
    "owner": "AtomicChat",
    "src": "hf",
    "cat": "Infrastructure",
-   "score": 87,
+   "score": 88,
    "grow": 9,
    "desc": "Model on Hugging Face · open source · ♥ 3.8K",
    "meta": [
@@ -121,7 +121,7 @@
    "cat": "LLMs",
    "score": 87,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 810",
+   "desc": "Model on Hugging Face · open weights · ♥ 812",
    "meta": [
     "6.7K downloads",
     "Released 4 days ago"
@@ -183,7 +183,7 @@
   {
    "key": "gpt 6.3",
    "label": "GPT-6.3",
-   "n": 4,
+   "n": 3,
    "sources": [
     {
      "src": "Hacker News",
@@ -194,11 +194,6 @@
      "src": "Mastodon",
      "t": "KI-Update kompakt: GPT-6.3 Astra, Nano Banana 3, Claude Duet, Telekom Das „KI-Update“ liefert drei mal pro Woche eine Zusammenfassung der wichtigsten KI-Entw…",
      "url": "https://social.heise.de/@heiseonline/117785037622195536"
-    },
-    {
-     "src": "YouTube",
-     "t": "Riesiges Update: Claude Duet, GPT-6.3 Astra, Claude AppStore & Nano Banana 3 | KI-NEWS",
-     "url": "https://www.youtube.com/watch?v=Lfg51vZ-Wjg"
     },
     {
      "src": "GitHub",
@@ -227,22 +222,17 @@
      "src": "Mastodon",
      "t": "KI-Update kompakt: GPT-6.3 Astra, Nano Banana 3, Claude Duet, Telekom Das „KI-Update“ liefert drei mal pro Woche eine Zusammenfassung der wichtigsten KI-Entw…",
      "url": "https://social.heise.de/@heiseonline/117785037622195536"
-    },
-    {
-     "src": "YouTube",
-     "t": "Riesiges Update: Claude Duet, GPT-6.3 Astra, Claude AppStore & Nano Banana 3 | KI-NEWS",
-     "url": "https://www.youtube.com/watch?v=Lfg51vZ-Wjg"
     }
    ],
-   "buzz": 3,
+   "buzz": 2,
    "verdict": "Talk only, no public usage numbers"
   },
   {
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 4730,
-   "useLabel": "~4,730 stars/day",
+   "use": 4996,
+   "useLabel": "~4,996 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -265,13 +255,33 @@
    "from": "Hugging Face",
    "use": 12116254,
    "useLabel": "12M downloads",
-   "usePct": 0.9714285714285714,
+   "usePct": 0.9722222222222222,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
   }
  ],
  "receipts": [
+  {
+   "name": "sarvarbekabdupattoyev/dictator-win",
+   "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+   "kind": "stars",
+   "first": "2026-12-05T00:30:50.447Z",
+   "firstV": 751,
+   "m": 1000,
+   "at": "2026-12-15T15:01:10.103Z",
+   "lead": 254.50546
+  },
+  {
+   "name": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+   "url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+   "kind": "downloads",
+   "first": "2026-12-15T01:30:59.170Z",
+   "firstV": 75347,
+   "m": 100000,
+   "at": "2026-12-15T15:01:10.103Z",
+   "lead": 13.503036944444444
+  },
   {
    "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -331,35 +341,15 @@
    "m": 1000,
    "at": "2026-12-14T04:30:55.942Z",
    "lead": 24.999436666666668
-  },
-  {
-   "name": "juansebsol/re-pixel",
-   "url": "https://github.com/juansebsol/re-pixel",
-   "kind": "stars",
-   "first": "2026-12-13T02:30:50.921Z",
-   "firstV": 878,
-   "m": 1000,
-   "at": "2026-12-13T22:01:09.871Z",
-   "lead": 19.505263888888887
-  },
-  {
-   "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "kind": "downloads",
-   "first": "2026-12-04T18:59:15.849Z",
-   "firstV": 0,
-   "m": 10000000,
-   "at": "2026-12-13T11:30:51.003Z",
-   "lead": 208.52643166666667
   }
  ],
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 2849,
-   "d24": 4730,
+   "stars": 3114,
+   "d24": 4996,
    "est": true,
-   "forks": 512,
+   "forks": 552,
    "contrib": null,
    "score": 98,
    "cat": "Agents",
@@ -367,30 +357,19 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 6889,
-   "d24": 450,
+   "stars": 6904,
+   "d24": 463,
    "est": false,
-   "forks": 711,
+   "forks": 712,
    "contrib": 2,
    "score": 93,
    "cat": "LLMs",
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
   },
   {
-   "repo": "ShintoKosei/Opusetta",
-   "stars": 973,
-   "d24": 116,
-   "est": false,
-   "forks": 83,
-   "contrib": null,
-   "score": 83,
-   "cat": "Tools",
-   "desc": "LSPosed (API 102) Device Region & Environment Guard Module for Android"
-  },
-  {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2920,
-   "d24": 112,
+   "stars": 2926,
+   "d24": 117,
    "est": false,
    "forks": 353,
    "contrib": null,
@@ -401,7 +380,7 @@
   {
    "repo": "51bodila/awesome-chatgpt-trading",
    "stars": 1102,
-   "d24": 78,
+   "d24": 76,
    "est": false,
    "forks": 132,
    "contrib": null,
@@ -420,7 +399,7 @@
    "grow": null,
    "score": 96,
    "cat": "Vision",
-   "likes": 2618
+   "likes": 2633
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -432,7 +411,7 @@
    "grow": 6,
    "score": 89,
    "cat": "Vision",
-   "likes": 9807
+   "likes": 9815
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -442,9 +421,9 @@
    "at": "2026-12-04T06:23:33.000Z",
    "dl": 12116254,
    "grow": 9,
-   "score": 87,
+   "score": 88,
    "cat": "Infrastructure",
-   "likes": 3750
+   "likes": 3752
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -455,7 +434,7 @@
    "grow": null,
    "score": 87,
    "cat": "LLMs",
-   "likes": 810
+   "likes": 812
   },
   {
    "name": "Ideogram-4.6-dev",
@@ -466,7 +445,7 @@
    "grow": 9,
    "score": 86,
    "cat": "Vision",
-   "likes": 1162
+   "likes": 1163
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -478,7 +457,7 @@
    "grow": 6,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2226
+   "likes": 2228
   }
  ],
  "free": [
@@ -777,6 +756,27 @@
  },
  "headlines": [
   {
+   "t": "Donald Trump speaks at G20 signing ceremony after saying he does not like or respect some of his fellow leaders – US politics live",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+   "at": "2026-12-15T15:00:58Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+   "at": "2026-12-15T15:00:22Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "A draft G20 communique refers to AI as \"Super Intelligence\" in the text; a footnote says it adopted the terminology \"out of respect for the US presidency\"",
+   "url": "https://www.techmeme.com/261215/p28#a261215p28",
+   "at": "2026-12-15T14:55:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments",
    "url": "https://www.techmeme.com/261215/p27#a261215p27",
    "at": "2026-12-15T14:25:09.000Z",
@@ -784,24 +784,10 @@
    "kind": "News"
   },
   {
-   "t": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders – US politics live",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-   "at": "2026-12-15T14:24:32Z",
-   "src": "The Guardian",
-   "kind": "News"
-  },
-  {
    "t": "Auckland-founded Halter, which makes AI cow collars for remote herding, raised a $255M Series F co-led by Iconiq, DST, and Blackbird at a $5.3B valuation",
    "url": "https://www.techmeme.com/261215/p26#a261215p26",
    "at": "2026-12-15T14:15:01.000Z",
    "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-   "at": "2026-12-15T14:01:00Z",
-   "src": "The Guardian",
    "kind": "News"
   },
   {
@@ -880,13 +866,6 @@
    "at": "2026-12-15T11:25:01.000Z",
    "src": "Techmeme",
    "kind": "News"
-  },
-  {
-   "t": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
-   "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
-   "at": "2026-12-15T11:11:55Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -895,8 +874,8 @@
    "t": "Skydive",
    "url": "https://news.ycombinator.com/item?id=50895017",
    "link": "https://openai.com/index/meet-skydive/",
-   "up": 1540,
-   "com": 1311,
+   "up": 1553,
+   "com": 1327,
    "at": "2026-12-14T19:02:44.000Z"
   },
   {
@@ -904,8 +883,8 @@
    "t": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
    "url": "https://news.ycombinator.com/item?id=50899404",
    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "up": 753,
-   "com": 344,
+   "up": 769,
+   "com": 355,
    "at": "2026-12-15T00:41:50.000Z"
   },
   {
@@ -913,36 +892,36 @@
    "t": "Gemini Agent",
    "url": "https://news.ycombinator.com/item?id=50893169",
    "link": "https://gemini.google/overview/agent/",
-   "up": 583,
-   "com": 286,
+   "up": 588,
+   "com": 289,
    "at": "2026-12-14T17:12:31.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Ask HN: How do you deal with AI anxiety?",
-   "url": "https://news.ycombinator.com/item?id=50890747",
-   "link": "",
-   "up": 645,
-   "com": 722,
-   "at": "2026-12-14T14:50:12.000Z"
   },
   {
    "src": "Hacker News",
    "t": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
    "url": "https://news.ycombinator.com/item?id=50896804",
    "link": "https://github.com/ds-kimi/keytremor",
-   "up": 391,
-   "com": 129,
+   "up": 405,
+   "com": 133,
    "at": "2026-12-14T20:43:21.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "The rich world's sexual recession is getting worse",
-   "url": "https://news.ycombinator.com/item?id=50903761",
-   "link": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
-   "up": 49,
-   "com": 98,
-   "at": "2026-12-15T12:03:46.000Z"
+   "t": "I got hacked and now treat local security with more care",
+   "url": "https://news.ycombinator.com/item?id=50895210",
+   "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+   "up": 371,
+   "com": 163,
+   "at": "2026-12-14T19:14:50.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "I cut GTA Online loading times by 70% (2021)",
+   "url": "https://news.ycombinator.com/item?id=50893962",
+   "link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+   "up": 379,
+   "com": 163,
+   "at": "2026-12-14T18:00:33.000Z"
   }
  ]
 }
