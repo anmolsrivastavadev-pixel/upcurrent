@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-14T23:30:58.220Z"
+  "updated": "2026-12-15T00:01:14.688Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 1,
-  "newModels": 10,
-  "discussions": 61,
-  "stars": 2792
+  "newModels": 9,
+  "discussions": 58,
+  "stars": 2766
  },
  "rising": [
   {
@@ -40,8 +40,8 @@
    "grow": 4,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 6,632",
-    "+362 in 24h",
+    "★ 6,636",
+    "+356 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -57,8 +57,8 @@
    "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,848",
-    "~656 in 24h",
+    "★ 2,849",
+    "~653 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -74,8 +74,8 @@
    "grow": null,
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
-    "★ 4,583",
-    "~702 in 24h",
+    "★ 4,584",
+    "~700 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -107,8 +107,8 @@
    "grow": null,
    "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
    "meta": [
-    "★ 1,060",
-    "~344 in 24h",
+    "★ 1,064",
+    "~343 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-11T21:31:11Z",
@@ -132,22 +132,6 @@
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   },
   {
-   "name": "ACE-Music-V1-Flash",
-   "owner": "ACE-Music",
-   "src": "hf",
-   "cat": "LLMs",
-   "score": 87,
-   "grow": 57,
-   "desc": "Model on Hugging Face · open weights · ♥ 720",
-   "meta": [
-    "5.4K downloads",
-    "Released 4 days ago"
-   ],
-   "at": "2026-12-11T04:24:00.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
-  },
-  {
    "name": "Qwen4-35B-A3B-GGUF",
    "owner": "unsloth",
    "src": "hf",
@@ -162,6 +146,22 @@
    "at": "2026-12-03T04:11:31.000Z",
    "breakout": null,
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "name": "ACE-Music-V1-Flash",
+   "owner": "ACE-Music",
+   "src": "hf",
+   "cat": "LLMs",
+   "score": 86,
+   "grow": 57,
+   "desc": "Model on Hugging Face · open weights · ♥ 722",
+   "meta": [
+    "5.4K downloads",
+    "Released 4 days ago"
+   ],
+   "at": "2026-12-11T04:24:00.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -249,8 +249,8 @@
    "name": "awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "from": "GitHub",
-   "use": 702,
-   "useLabel": "~702 stars/day",
+   "use": 700,
+   "useLabel": "~700 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -364,8 +364,8 @@
  "github": [
   {
    "repo": "RitOnchain/awesome-claude-trading",
-   "stars": 4583,
-   "d24": 702,
+   "stars": 4584,
+   "d24": 700,
    "est": true,
    "forks": 679,
    "contrib": 2,
@@ -375,8 +375,8 @@
   },
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2848,
-   "d24": 656,
+   "stars": 2849,
+   "d24": 653,
    "est": true,
    "forks": 343,
    "contrib": null,
@@ -386,19 +386,19 @@
   },
   {
    "repo": "erkamyaman/sleepytoken",
-   "stars": 1563,
-   "d24": 391,
+   "stars": 1567,
+   "d24": 382,
    "est": false,
-   "forks": 151,
+   "forks": 153,
    "contrib": null,
-   "score": 80,
+   "score": 79,
    "cat": "Agents",
    "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 6632,
-   "d24": 362,
+   "stars": 6636,
+   "d24": 356,
    "est": false,
    "forks": 678,
    "contrib": 2,
@@ -408,10 +408,10 @@
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 1060,
-   "d24": 344,
+   "stars": 1064,
+   "d24": 343,
    "est": true,
-   "forks": 126,
+   "forks": 128,
    "contrib": null,
    "score": 87,
    "cat": "Agents",
@@ -420,7 +420,7 @@
   {
    "repo": "mikutyan4/P-Accept",
    "stars": 1079,
-   "d24": 252,
+   "d24": 243,
    "est": false,
    "forks": 73,
    "contrib": null,
@@ -430,8 +430,8 @@
   },
   {
    "repo": "maobao-ai/banana3-25d-parallax",
-   "stars": 1166,
-   "d24": 85,
+   "stars": 1170,
+   "d24": 89,
    "est": false,
    "forks": 121,
    "contrib": null,
@@ -450,7 +450,7 @@
    "grow": null,
    "score": 95,
    "cat": "Vision",
-   "likes": 1918
+   "likes": 1936
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -462,7 +462,7 @@
    "grow": 8,
    "score": 90,
    "cat": "Vision",
-   "likes": 9589
+   "likes": 9594
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -474,18 +474,7 @@
    "grow": null,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 3607
-  },
-  {
-   "name": "ACE-Music-V1-Flash",
-   "org": "ACE-Music",
-   "lic": "Open weights",
-   "at": "2026-12-11T04:24:00.000Z",
-   "dl": 5367,
-   "grow": 57,
-   "score": 87,
-   "cat": "LLMs",
-   "likes": 720
+   "likes": 3610
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -500,6 +489,17 @@
    "likes": 3871
   },
   {
+   "name": "ACE-Music-V1-Flash",
+   "org": "ACE-Music",
+   "lic": "Open weights",
+   "at": "2026-12-11T04:24:00.000Z",
+   "dl": 5367,
+   "grow": 57,
+   "score": 86,
+   "cat": "LLMs",
+   "likes": 722
+  },
+  {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "org": "ISTA-DASLab",
    "size": "35B",
@@ -509,7 +509,7 @@
    "grow": null,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2162
+   "likes": 2165
   }
  ],
  "free": [
@@ -808,6 +808,13 @@
  },
  "headlines": [
   {
+   "t": "Sources: in a first, Anthropic agreed to subsidize financing for a data center, covering interest costs above an 8.6% yield on a $5.25B TeraWulf junk bond",
+   "url": "https://www.techmeme.com/261214/p53#a261214p53",
+   "at": "2026-12-14T23:50:14.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Cloudflare, in its first agreement dedicating hardware to one customer, signs a seven-year, $8.6B+ deal with an unnamed US AI lab, including $7.9B for CPU infra",
    "url": "https://www.techmeme.com/261214/p52#a261214p52",
    "at": "2026-12-14T23:01:12.000Z",
@@ -878,13 +885,6 @@
    "kind": "News"
   },
   {
-   "t": "Anthropic says users can now ask Claude to build custom widgets for their iPhone, iPad, or Android home screens, available in beta on Pro, Max, and Ultra plans",
-   "url": "https://www.techmeme.com/261214/p38#a261214p38",
-   "at": "2026-12-14T18:10:00.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Meet Skydive",
    "url": "https://openai.com/index/meet-skydive",
    "at": "2026-12-14T18:00:00.000Z",
@@ -926,8 +926,8 @@
    "t": "Skydive",
    "url": "https://news.ycombinator.com/item?id=50895017",
    "link": "https://openai.com/index/meet-skydive/",
-   "up": 873,
-   "com": 827,
+   "up": 918,
+   "com": 863,
    "at": "2026-12-14T19:02:44.000Z"
   },
   {
@@ -935,8 +935,8 @@
    "t": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
    "url": "https://news.ycombinator.com/item?id=50888574",
    "link": "https://tadhglewis.dev/github-sponsors-not-paid/",
-   "up": 1636,
-   "com": 257,
+   "up": 1643,
+   "com": 258,
    "at": "2026-12-14T11:52:31.000Z"
   },
   {
@@ -944,8 +944,8 @@
    "t": "Gemini Agent",
    "url": "https://news.ycombinator.com/item?id=50893169",
    "link": "https://gemini.google/overview/agent/",
-   "up": 358,
-   "com": 191,
+   "up": 367,
+   "com": 198,
    "at": "2026-12-14T17:12:31.000Z"
   },
   {
@@ -953,8 +953,8 @@
    "t": "Ask HN: How do you deal with AI anxiety?",
    "url": "https://news.ycombinator.com/item?id=50890747",
    "link": "",
-   "up": 488,
-   "com": 612,
+   "up": 494,
+   "com": 618,
    "at": "2026-12-14T14:50:12.000Z"
   },
   {
@@ -962,8 +962,8 @@
    "t": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
    "url": "https://news.ycombinator.com/item?id=50896804",
    "link": "https://github.com/ds-kimi/keytremor",
-   "up": 117,
-   "com": 40,
+   "up": 133,
+   "com": 48,
    "at": "2026-12-14T20:43:21.000Z"
   },
   {
@@ -971,8 +971,8 @@
    "t": "I cut GTA Online loading times by 70% (2021)",
    "url": "https://news.ycombinator.com/item?id=50893962",
    "link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-   "up": 225,
-   "com": 92,
+   "up": 234,
+   "com": 98,
    "at": "2026-12-14T18:00:33.000Z"
   }
  ]
