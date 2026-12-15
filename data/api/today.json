@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-15T13:31:01.103Z"
+  "updated": "2026-12-15T14:01:11.276Z"
  },
  "pulse": {
   "trending": 81,
   "accelerating": 0,
   "newModels": 9,
-  "discussions": 58,
-  "stars": 5054
+  "discussions": 43,
+  "stars": 5242
  },
  "rising": [
   {
@@ -24,9 +24,9 @@
    "grow": null,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 2,402",
-    "~4,284 in 24h",
-    "Created 13h ago"
+    "★ 2,604",
+    "~4,477 in 24h",
+    "Created 14h ago"
    ],
    "at": "2026-12-15T00:03:35Z",
    "breakout": null,
@@ -54,11 +54,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 93,
-   "grow": 2,
+   "grow": 3,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 6,875",
-    "+463 in 24h",
+    "★ 6,883",
+    "+459 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -74,8 +74,8 @@
    "grow": 3,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,913",
-    "+108 in 24h",
+    "★ 2,916",
+    "+109 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -121,7 +121,7 @@
    "cat": "LLMs",
    "score": 87,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 805",
+   "desc": "Model on Hugging Face · open weights · ♥ 807",
    "meta": [
     "6.7K downloads",
     "Released 4 days ago"
@@ -131,44 +131,11 @@
    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
   },
   {
-   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "owner": "ISTA-DASLab",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 86,
-   "grow": 6,
-   "desc": "Model on Hugging Face · open source · ♥ 2.2K",
-   "meta": [
-    "4.8M downloads",
-    "Released 10 days ago"
-   ],
-   "at": "2026-12-05T18:27:15.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-  },
-  {
-   "name": "awesome-chatgpt-trading",
-   "owner": "51bodila",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 85,
-   "grow": 6,
-   "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-   "meta": [
-    "★ 1,098",
-    "+77 in 24h",
-    "Created 4 days ago"
-   ],
-   "at": "2026-12-11T21:31:11Z",
-   "breakout": null,
-   "url": "https://github.com/51bodila/awesome-chatgpt-trading"
-  },
-  {
    "name": "Ideogram-4.6-dev",
    "owner": "ideogram-ai",
    "src": "hf",
    "cat": "Vision",
-   "score": 85,
+   "score": 86,
    "grow": 9,
    "desc": "Vision on Hugging Face · open weights · ♥ 1.2K",
    "meta": [
@@ -178,89 +145,48 @@
    "at": "2026-12-01T19:10:20.000Z",
    "breakout": null,
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
-  }
- ],
- "breakouts": [
+  },
   {
-   "key": "gpt 6.3",
-   "label": "GPT-6.3",
-   "n": 4,
-   "sources": [
-    {
-     "src": "Hacker News",
-     "t": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-     "url": "https://news.ycombinator.com/item?id=50899404"
-    },
-    {
-     "src": "Mastodon",
-     "t": "KI-Update kompakt: GPT-6.3 Astra, Nano Banana 3, Claude Duet, Telekom Das „KI-Update“ liefert drei mal pro Woche eine Zusammenfassung der wichtigsten KI-Entw…",
-     "url": "https://social.heise.de/@heiseonline/117785037622195536"
-    },
-    {
-     "src": "YouTube",
-     "t": "GPT-6.3 Astra Can Create Entire 3D Games! 🤯",
-     "url": "https://www.youtube.com/watch?v=7LHKvoWTEs0"
-    },
-    {
-     "src": "GitHub",
-     "t": "51bodila/awesome-chatgpt-trading",
-     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
-    }
+   "name": "Qwen4-35B-A3B-GGUF",
+   "owner": "unsloth",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 85,
+   "grow": 5,
+   "desc": "Model on Hugging Face · open source · ♥ 3.9K",
+   "meta": [
+    "32M downloads",
+    "Released 12 days ago"
    ],
-   "since": "2026-12-11T20:30:55.611Z"
+   "at": "2026-12-03T04:11:31.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "name": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+   "owner": "Paper",
+   "src": "paper",
+   "url": "https://huggingface.co/papers/2612.21728",
+   "cat": "Research",
+   "score": 85,
+   "grow": null,
+   "desc": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation.",
+   "meta": [
+    "▲ 42 upvotes",
+    "Hugging Face Papers"
+   ],
+   "at": "2026-12-13T19:00:00.000Z",
+   "breakout": null
   }
  ],
+ "breakouts": [],
  "hype": [
-  {
-   "name": "GPT-6.3",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "Hacker News",
-     "t": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-     "url": "https://news.ycombinator.com/item?id=50899404"
-    },
-    {
-     "src": "Mastodon",
-     "t": "KI-Update kompakt: GPT-6.3 Astra, Nano Banana 3, Claude Duet, Telekom Das „KI-Update“ liefert drei mal pro Woche eine Zusammenfassung der wichtigsten KI-Entw…",
-     "url": "https://social.heise.de/@heiseonline/117785037622195536"
-    },
-    {
-     "src": "YouTube",
-     "t": "GPT-6.3 Astra Can Create Entire 3D Games! 🤯",
-     "url": "https://www.youtube.com/watch?v=7LHKvoWTEs0"
-    }
-   ],
-   "buzz": 3,
-   "verdict": "Talk only, no public usage numbers"
-  },
-  {
-   "name": "DeepSeek-V4.1-Flash-1214",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "from": "Hugging Face",
-   "use": 22018,
-   "useLabel": "22K downloads",
-   "usePct": 0.34285714285714286,
-   "talk": [
-    {
-     "src": "Hacker News",
-     "t": "DeepSeek v4.1 Flash 1214 after an hour of use",
-     "url": "https://news.ycombinator.com/item?id=50890044"
-    }
-   ],
-   "buzz": 1,
-   "verdict": "More talk than use"
-  },
   {
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 4284,
-   "useLabel": "~4,284 stars/day",
+   "use": 4477,
+   "useLabel": "~4,477 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -374,10 +300,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 2402,
-   "d24": 4284,
+   "stars": 2604,
+   "d24": 4477,
    "est": true,
-   "forks": 419,
+   "forks": 460,
    "contrib": null,
    "score": 98,
    "cat": "Agents",
@@ -385,10 +311,10 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 6875,
-   "d24": 463,
+   "stars": 6883,
+   "d24": 459,
    "est": false,
-   "forks": 707,
+   "forks": 709,
    "contrib": 2,
    "score": 93,
    "cat": "LLMs",
@@ -396,8 +322,8 @@
   },
   {
    "repo": "ShintoKosei/Opusetta",
-   "stars": 970,
-   "d24": 122,
+   "stars": 972,
+   "d24": 120,
    "est": false,
    "forks": 83,
    "contrib": null,
@@ -407,10 +333,10 @@
   },
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2913,
-   "d24": 108,
+   "stars": 2916,
+   "d24": 109,
    "est": false,
-   "forks": 351,
+   "forks": 352,
    "contrib": null,
    "score": 90,
    "cat": "LLMs",
@@ -418,12 +344,12 @@
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 1098,
+   "stars": 1099,
    "d24": 77,
    "est": false,
    "forks": 132,
    "contrib": null,
-   "score": 85,
+   "score": 84,
    "cat": "Agents",
    "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
   }
@@ -438,7 +364,7 @@
    "grow": null,
    "score": 96,
    "cat": "Vision",
-   "likes": 2588
+   "likes": 2605
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -450,7 +376,7 @@
    "grow": 6,
    "score": 89,
    "cat": "Vision",
-   "likes": 9792
+   "likes": 9803
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -462,7 +388,7 @@
    "grow": 9,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 3743
+   "likes": 3744
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -473,19 +399,7 @@
    "grow": null,
    "score": 87,
    "cat": "LLMs",
-   "likes": 805
-  },
-  {
-   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "org": "ISTA-DASLab",
-   "size": "35B",
-   "lic": "Open source",
-   "at": "2026-12-05T18:27:15.000Z",
-   "dl": 4766974,
-   "grow": 6,
-   "score": 86,
-   "cat": "Infrastructure",
-   "likes": 2226
+   "likes": 807
   },
   {
    "name": "Ideogram-4.6-dev",
@@ -494,9 +408,21 @@
    "at": "2026-12-01T19:10:20.000Z",
    "dl": 7989,
    "grow": 9,
-   "score": 85,
+   "score": 86,
    "cat": "Vision",
    "likes": 1161
+  },
+  {
+   "name": "Qwen4-35B-A3B-GGUF",
+   "org": "unsloth",
+   "size": "35B",
+   "lic": "Open source",
+   "at": "2026-12-03T04:11:31.000Z",
+   "dl": 31858394,
+   "grow": 5,
+   "score": 85,
+   "cat": "Infrastructure",
+   "likes": 3948
   }
  ],
  "free": [
@@ -795,17 +721,31 @@
  },
  "headlines": [
   {
-   "t": "All Purpose, a multi-agent orchestration startup founded in August by NEA partner Andrew Schoen, raised $180M; sources say its Series A is at a $1B+ valuation",
-   "url": "https://www.techmeme.com/261215/p24#a261215p24",
-   "at": "2026-12-15T13:30:01.000Z",
+   "t": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine – UK politics live",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+   "at": "2026-12-15T14:01:00Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Global crime groups are targeting AI chips and crypto hardware via US cargo theft, often in transit; in November 2025, $3.8M of Supermicro servers disappeared",
+   "url": "https://www.techmeme.com/261215/p25#a261215p25",
+   "at": "2026-12-15T13:50:00.000Z",
    "src": "Techmeme",
    "kind": "News"
   },
   {
-   "t": "No 10 insists UK remains in favour of Ukraine joining Nato after Badenoch jibe – UK politics live",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-   "at": "2026-12-15T13:26:21Z",
+   "t": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders – US politics live",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+   "at": "2026-12-15T13:49:02Z",
    "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "All Purpose, a multi-agent orchestration startup founded in August by NEA partner Andrew Schoen, raised $180M; sources say its Series A is at a $1B+ valuation",
+   "url": "https://www.techmeme.com/261215/p24#a261215p24",
+   "at": "2026-12-15T13:30:01.000Z",
+   "src": "Techmeme",
    "kind": "News"
   },
   {
@@ -826,13 +766,6 @@
    "t": "Cyber-attacks are on the rise: how are you adapting?",
    "url": "https://www.theguardian.com/technology/2026/dec/15/cyber-attacks-are-on-the-rise-how-are-you-adapting",
    "at": "2026-12-15T12:55:37Z",
-   "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders – US politics live",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-   "at": "2026-12-15T12:50:07Z",
    "src": "The Guardian",
    "kind": "News"
   },
@@ -898,50 +831,16 @@
    "at": "2026-12-15T09:00:16Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "Burnham plans to embed AI across UK public services and economy",
-   "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
-   "at": "2026-12-15T07:33:37Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
   {
    "src": "Hacker News",
-   "t": "Skydive",
-   "url": "https://news.ycombinator.com/item?id=50895017",
-   "link": "https://openai.com/index/meet-skydive/",
-   "up": 1512,
-   "com": 1276,
-   "at": "2026-12-14T19:02:44.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "url": "https://news.ycombinator.com/item?id=50899404",
-   "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "up": 723,
-   "com": 327,
-   "at": "2026-12-15T00:41:50.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "The rich world's sexual recession is getting worse",
-   "url": "https://news.ycombinator.com/item?id=50903761",
-   "link": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
-   "up": 47,
-   "com": 82,
-   "at": "2026-12-15T12:03:46.000Z"
-  },
-  {
-   "src": "Hacker News",
    "t": "Gemini Agent",
    "url": "https://news.ycombinator.com/item?id=50893169",
    "link": "https://gemini.google/overview/agent/",
-   "up": 574,
-   "com": 274,
+   "up": 580,
+   "com": 283,
    "at": "2026-12-14T17:12:31.000Z"
   },
   {
@@ -949,18 +848,43 @@
    "t": "Ask HN: How do you deal with AI anxiety?",
    "url": "https://news.ycombinator.com/item?id=50890747",
    "link": "",
-   "up": 640,
+   "up": 642,
    "com": 720,
    "at": "2026-12-14T14:50:12.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-   "url": "https://news.ycombinator.com/item?id=50896804",
-   "link": "https://github.com/ds-kimi/keytremor",
-   "up": 377,
-   "com": 120,
-   "at": "2026-12-14T20:43:21.000Z"
+   "t": "Wait till AI turns its attention to papers in the humanities and social sciences",
+   "url": "https://news.ycombinator.com/item?id=50894420",
+   "link": "https://twitter.com/paulg/status/2132515722815316160",
+   "up": 242,
+   "com": 351,
+   "at": "2026-12-14T18:25:33.000Z"
+  },
+  {
+   "src": "DEV",
+   "t": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
+   "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
+   "up": 11,
+   "com": 6,
+   "at": "2026-12-15T13:09:15Z"
+  },
+  {
+   "src": "DEV",
+   "t": "The Third Cup: My AI Fixed the Test by Skipping It",
+   "url": "https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5",
+   "up": 36,
+   "com": 16,
+   "at": "2026-12-15T10:40:00Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Show HN: Grad – open-source post-training stack for developers",
+   "url": "https://news.ycombinator.com/item?id=50893397",
+   "link": "https://github.com/gradiated/grad",
+   "up": 206,
+   "com": 24,
+   "at": "2026-12-14T17:25:06.000Z"
   }
  ]
 }
