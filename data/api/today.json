@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-15T17:02:31.473Z"
+  "updated": "2026-12-15T17:30:58.632Z"
  },
  "pulse": {
   "trending": 81,
   "accelerating": 1,
   "newModels": 11,
-  "discussions": 45,
-  "stars": 11062
+  "discussions": 42,
+  "stars": 11470
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 98,
-   "grow": 272,
+   "grow": 289,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 4,082",
-    "+10,206 in 24h",
+    "★ 4,268",
+    "+10,156 in 24h",
     "Created 17h ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -57,8 +57,8 @@
    "grow": 3,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 6,940",
-    "+457 in 24h",
+    "★ 6,945",
+    "+449 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -71,11 +71,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 89,
-   "grow": 3,
+   "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
     "★ 2,930",
-    "+109 in 24h",
+    "~576 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -104,7 +104,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 88,
-   "grow": 9,
+   "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 3.8K",
    "meta": [
     "12M downloads",
@@ -121,7 +121,7 @@
    "cat": "LLMs",
    "score": 87,
    "grow": 26,
-   "desc": "Model on Hugging Face · open weights · ♥ 817",
+   "desc": "Model on Hugging Face · open weights · ♥ 820",
    "meta": [
     "6.7K downloads",
     "Released 5 days ago"
@@ -163,19 +163,20 @@
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
   },
   {
-   "name": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
-   "owner": "Paper",
-   "src": "paper",
-   "url": "https://huggingface.co/papers/2612.18082",
-   "cat": "Research",
+   "name": "PixVerse V7",
+   "owner": "Product Hunt",
+   "src": "ph",
+   "url": "https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29",
+   "cat": "Vision",
    "score": 85,
    "grow": null,
-   "desc": "While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypothesize emerge from scaling the number of agents, environments, and evolution.",
+   "desc": "A flagship AI video model for fast, precise production",
    "meta": [
-    "▲ 34 upvotes",
-    "Hugging Face Papers"
+    "▲ 381 votes",
+    "58 comments",
+    "Launched yesterday"
    ],
-   "at": "2026-12-10T19:00:00.000Z",
+   "at": "2026-12-14T08:01:00Z",
    "breakout": null
   }
  ],
@@ -241,8 +242,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 10206,
-   "useLabel": "+10,206 stars/day",
+   "use": 10156,
+   "useLabel": "+10,156 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -356,19 +357,30 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 4082,
-   "d24": 10206,
+   "stars": 4268,
+   "d24": 10156,
    "est": false,
-   "forks": 713,
+   "forks": 754,
    "contrib": null,
    "score": 98,
    "cat": "Agents",
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
   },
   {
+   "repo": "RitOnchain/awesome-free-ai-apis",
+   "stars": 2930,
+   "d24": 576,
+   "est": true,
+   "forks": 356,
+   "contrib": null,
+   "score": 89,
+   "cat": "LLMs",
+   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
+  },
+  {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 6940,
-   "d24": 457,
+   "stars": 6945,
+   "d24": 449,
    "est": false,
    "forks": 713,
    "contrib": 2,
@@ -378,25 +390,14 @@
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 1106,
-   "d24": 290,
+   "stars": 1108,
+   "d24": 289,
    "est": true,
    "forks": 134,
    "contrib": null,
    "score": 84,
    "cat": "Agents",
    "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
-  },
-  {
-   "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2930,
-   "d24": 109,
-   "est": false,
-   "forks": 356,
-   "contrib": null,
-   "score": 89,
-   "cat": "LLMs",
-   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
   }
  ],
  "models": [
@@ -409,7 +410,7 @@
    "grow": null,
    "score": 96,
    "cat": "Vision",
-   "likes": 2683
+   "likes": 2694
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -421,7 +422,7 @@
    "grow": 6,
    "score": 89,
    "cat": "Vision",
-   "likes": 9838
+   "likes": 9843
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -430,10 +431,10 @@
    "lic": "Open source",
    "at": "2026-12-04T06:23:33.000Z",
    "dl": 12116254,
-   "grow": 9,
+   "grow": null,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 3768
+   "likes": 3772
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -444,7 +445,7 @@
    "grow": 26,
    "score": 87,
    "cat": "LLMs",
-   "likes": 817
+   "likes": 820
   },
   {
    "name": "Ideogram-4.6-dev",
@@ -455,7 +456,7 @@
    "grow": null,
    "score": 86,
    "cat": "Vision",
-   "likes": 1170
+   "likes": 1171
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -467,7 +468,7 @@
    "grow": null,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2233
+   "likes": 2234
   }
  ],
  "free": [
@@ -766,17 +767,31 @@
  },
  "headlines": [
   {
-   "t": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-   "at": "2026-12-15T16:56:12Z",
+   "t": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+   "at": "2026-12-15T17:28:59Z",
    "src": "The Guardian",
    "kind": "News"
   },
   {
-   "t": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-   "at": "2026-12-15T16:47:50Z",
+   "t": "Nvidia releases Nemotron 3.5 Decision, an open 8.5B-parameter decision model built on Mistral with a 128K context window and fast and accurate modes",
+   "url": "https://www.techmeme.com/261215/p34#a261215p34",
+   "at": "2026-12-15T17:25:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+   "at": "2026-12-15T17:22:10Z",
    "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "AI interpretability startup Goodfire raised $200M led by NEA at a $2.1B post-money valuation and says it plans to spend $10M+ to reverse-engineer a Qwen model",
+   "url": "https://www.techmeme.com/261215/p33#a261215p33",
+   "at": "2026-12-15T17:15:01.000Z",
+   "src": "Techmeme",
    "kind": "News"
   },
   {
@@ -862,20 +877,6 @@
    "at": "2026-12-15T13:00:57.000Z",
    "src": "Techmeme",
    "kind": "News"
-  },
-  {
-   "t": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
-   "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
-   "at": "2026-12-15T13:00:09Z",
-   "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "Cyber-attacks are on the rise: how are you adapting?",
-   "url": "https://www.theguardian.com/technology/2026/dec/15/cyber-attacks-are-on-the-rise-how-are-you-adapting",
-   "at": "2026-12-15T12:55:37Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -884,8 +885,8 @@
    "t": "Researcher releases iOS zero-day after no response from Apple",
    "url": "https://news.ycombinator.com/item?id=50906571",
    "link": "https://github.com/lostfnm/hotd0g",
-   "up": 345,
-   "com": 106,
+   "up": 497,
+   "com": 178,
    "at": "2026-12-15T16:03:32.000Z"
   },
   {
@@ -893,8 +894,8 @@
    "t": "Skydive",
    "url": "https://news.ycombinator.com/item?id=50895017",
    "link": "https://openai.com/index/meet-skydive/",
-   "up": 1608,
-   "com": 1375,
+   "up": 1620,
+   "com": 1385,
    "at": "2026-12-14T19:02:44.000Z"
   },
   {
@@ -902,8 +903,8 @@
    "t": "Ask HN: How do I stop getting dumber",
    "url": "https://news.ycombinator.com/item?id=50906074",
    "link": "",
-   "up": 101,
-   "com": 115,
+   "up": 148,
+   "com": 143,
    "at": "2026-12-15T15:26:14.000Z"
   },
   {
@@ -911,27 +912,27 @@
    "t": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
    "url": "https://news.ycombinator.com/item?id=50899404",
    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "up": 822,
-   "com": 388,
+   "up": 834,
+   "com": 397,
    "at": "2026-12-15T00:41:50.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "ChatGPT: Chat, Work and Codex now share usage limits",
+   "url": "https://news.ycombinator.com/item?id=50906936",
+   "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "up": 28,
+   "com": 8,
+   "at": "2026-12-15T16:30:49.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Perplexity: The Browser in the Agent API",
    "url": "https://news.ycombinator.com/item?id=50905922",
    "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-   "up": 48,
-   "com": 22,
+   "up": 54,
+   "com": 25,
    "at": "2026-12-15T15:13:59.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Gemini Agent",
-   "url": "https://news.ycombinator.com/item?id=50893169",
-   "link": "https://gemini.google/overview/agent/",
-   "up": 604,
-   "com": 300,
-   "at": "2026-12-14T17:12:31.000Z"
   }
  ]
 }
