@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-15T01:01:14.369Z"
+  "updated": "2026-12-15T01:30:59.170Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 1,
-  "newModels": 9,
-  "discussions": 62,
-  "stars": 2739
+  "newModels": 10,
+  "discussions": 65,
+  "stars": 2731
  },
  "rising": [
   {
@@ -40,7 +40,7 @@
    "grow": 4,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 6,647",
+    "★ 6,654",
     "+350 in 24h",
     "Created 4 days ago"
    ],
@@ -57,8 +57,8 @@
    "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,853",
-    "~648 in 24h",
+    "★ 2,859",
+    "~646 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -75,7 +75,7 @@
    "desc": "Curated list of awesome Claude trading resources.",
    "meta": [
     "★ 4,587",
-    "~696 in 24h",
+    "~694 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-08T10:52:45Z",
@@ -108,7 +108,7 @@
    "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
    "meta": [
     "★ 1,067",
-    "~339 in 24h",
+    "~337 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-11T21:31:11Z",
@@ -138,7 +138,7 @@
    "cat": "LLMs",
    "score": 87,
    "grow": 57,
-   "desc": "Model on Hugging Face · open weights · ♥ 732",
+   "desc": "Model on Hugging Face · open weights · ♥ 737",
    "meta": [
     "5.4K downloads",
     "Released 4 days ago"
@@ -148,27 +148,11 @@
    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
   },
   {
-   "name": "Qwen4-35B-A3B-GGUF",
-   "owner": "unsloth",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 86,
-   "grow": 7,
-   "desc": "Model on Hugging Face · open source · ♥ 3.9K",
-   "meta": [
-    "30M downloads",
-    "Released 12 days ago"
-   ],
-   "at": "2026-12-03T04:11:31.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
-  },
-  {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "owner": "ISTA-DASLab",
    "src": "hf",
    "cat": "Infrastructure",
-   "score": 85,
+   "score": 86,
    "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 2.2K",
    "meta": [
@@ -178,14 +162,35 @@
    "at": "2026-12-05T18:27:15.000Z",
    "breakout": null,
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  },
+  {
+   "name": "Qwen4-35B-A3B-GGUF",
+   "owner": "unsloth",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 85,
+   "grow": 7,
+   "desc": "Model on Hugging Face · open source · ♥ 3.9K",
+   "meta": [
+    "30M downloads",
+    "Released 12 days ago"
+   ],
+   "at": "2026-12-03T04:11:31.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
   }
  ],
  "breakouts": [
   {
    "key": "gpt 6.3",
    "label": "GPT-6.3",
-   "n": 3,
+   "n": 4,
    "sources": [
+    {
+     "src": "Hacker News",
+     "t": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+     "url": "https://news.ycombinator.com/item?id=50899404"
+    },
     {
      "src": "Mastodon",
      "t": "KI-Update kompakt: GPT-6.3 Astra, Nano Banana 3, Claude Duet, Telekom Das „KI-Update“ liefert drei mal pro Woche eine Zusammenfassung der wichtigsten KI-Entw…",
@@ -215,6 +220,11 @@
    "usePct": null,
    "talk": [
     {
+     "src": "Hacker News",
+     "t": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+     "url": "https://news.ycombinator.com/item?id=50899404"
+    },
+    {
      "src": "Mastodon",
      "t": "KI-Update kompakt: GPT-6.3 Astra, Nano Banana 3, Claude Duet, Telekom Das „KI-Update“ liefert drei mal pro Woche eine Zusammenfassung der wichtigsten KI-Entw…",
      "url": "https://social.heise.de/@heiseonline/117785037622195536"
@@ -225,7 +235,7 @@
      "url": "https://www.youtube.com/watch?v=Lfg51vZ-Wjg"
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "verdict": "Talk only, no public usage numbers"
   },
   {
@@ -249,8 +259,8 @@
    "name": "awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "from": "GitHub",
-   "use": 696,
-   "useLabel": "~696 stars/day",
+   "use": 694,
+   "useLabel": "~694 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -365,7 +375,7 @@
   {
    "repo": "RitOnchain/awesome-claude-trading",
    "stars": 4587,
-   "d24": 696,
+   "d24": 694,
    "est": true,
    "forks": 678,
    "contrib": 2,
@@ -375,8 +385,8 @@
   },
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2853,
-   "d24": 648,
+   "stars": 2859,
+   "d24": 646,
    "est": true,
    "forks": 343,
    "contrib": null,
@@ -386,8 +396,8 @@
   },
   {
    "repo": "erkamyaman/sleepytoken",
-   "stars": 1573,
-   "d24": 362,
+   "stars": 1577,
+   "d24": 355,
    "est": false,
    "forks": 154,
    "contrib": null,
@@ -397,10 +407,10 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 6647,
+   "stars": 6654,
    "d24": 350,
    "est": false,
-   "forks": 680,
+   "forks": 681,
    "contrib": 2,
    "score": 94,
    "cat": "LLMs",
@@ -409,7 +419,7 @@
   {
    "repo": "51bodila/awesome-chatgpt-trading",
    "stars": 1067,
-   "d24": 339,
+   "d24": 337,
    "est": true,
    "forks": 128,
    "contrib": null,
@@ -419,7 +429,7 @@
   },
   {
    "repo": "mikutyan4/P-Accept",
-   "stars": 1083,
+   "stars": 1088,
    "d24": 234,
    "est": false,
    "forks": 74,
@@ -430,8 +440,8 @@
   },
   {
    "repo": "maobao-ai/banana3-25d-parallax",
-   "stars": 1184,
-   "d24": 110,
+   "stars": 1189,
+   "d24": 115,
    "est": false,
    "forks": 121,
    "contrib": null,
@@ -450,7 +460,7 @@
    "grow": null,
    "score": 95,
    "cat": "Vision",
-   "likes": 1983
+   "likes": 2024
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -462,7 +472,7 @@
    "grow": 8,
    "score": 90,
    "cat": "Vision",
-   "likes": 9615
+   "likes": 9622
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -474,7 +484,7 @@
    "grow": null,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 3622
+   "likes": 3631
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -485,19 +495,7 @@
    "grow": 57,
    "score": 87,
    "cat": "LLMs",
-   "likes": 732
-  },
-  {
-   "name": "Qwen4-35B-A3B-GGUF",
-   "org": "unsloth",
-   "size": "35B",
-   "lic": "Open source",
-   "at": "2026-12-03T04:11:31.000Z",
-   "dl": 30442817,
-   "grow": 7,
-   "score": 86,
-   "cat": "Infrastructure",
-   "likes": 3885
+   "likes": 737
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -507,9 +505,21 @@
    "at": "2026-12-05T18:27:15.000Z",
    "dl": 4500767,
    "grow": null,
+   "score": 86,
+   "cat": "Infrastructure",
+   "likes": 2176
+  },
+  {
+   "name": "Qwen4-35B-A3B-GGUF",
+   "org": "unsloth",
+   "size": "35B",
+   "lic": "Open source",
+   "at": "2026-12-03T04:11:31.000Z",
+   "dl": 30442817,
+   "grow": 7,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2171
+   "likes": 3887
   }
  ],
  "free": [
@@ -913,10 +923,10 @@
    "kind": "Video"
   },
   {
-   "t": "American scientist Michael Jordan and father of AI Yann LeCun are very angry with Sam Altman and Dario Amodei; say: We have been around for 40 years together; and these two came and grabbed everything",
-   "url": "https://timesofindia.indiatimes.com/technology/tech-news/american-scientist-michael-jordan-and-father-of-ai-yann-lecun-are-very-angry-with-sam-altman-and-dario-amodei-say-we-have-been-around-for-40-years-together-and-these-two-came-and-grabbed-everything-and-then-went-on-to-destroy-/articleshow/136729198.cms",
-   "at": "2026-12-14T12:59:00Z",
-   "src": "Times of India",
+   "t": "Fact Check: Netanyahu dragged out of Knesset? Eisenkot chanting Allahu Akbar? These are AI videos",
+   "url": "https://www.indiatoday.in/fact-check/story/netanyahu-ai-video-fact-check-knesset-removal-eisenkot-allahu-akbar-chant-fake-3061096-2026-12-14",
+   "at": "2026-12-14T13:29:09Z",
+   "src": "India Today",
    "kind": "News"
   }
  ],
@@ -926,8 +936,8 @@
    "t": "Skydive",
    "url": "https://news.ycombinator.com/item?id=50895017",
    "link": "https://openai.com/index/meet-skydive/",
-   "up": 991,
-   "com": 942,
+   "up": 1030,
+   "com": 963,
    "at": "2026-12-14T19:02:44.000Z"
   },
   {
@@ -935,8 +945,8 @@
    "t": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
    "url": "https://news.ycombinator.com/item?id=50888574",
    "link": "https://tadhglewis.dev/github-sponsors-not-paid/",
-   "up": 1657,
-   "com": 259,
+   "up": 1662,
+   "com": 261,
    "at": "2026-12-14T11:52:31.000Z"
   },
   {
@@ -944,8 +954,8 @@
    "t": "Gemini Agent",
    "url": "https://news.ycombinator.com/item?id=50893169",
    "link": "https://gemini.google/overview/agent/",
-   "up": 393,
-   "com": 204,
+   "up": 405,
+   "com": 208,
    "at": "2026-12-14T17:12:31.000Z"
   },
   {
@@ -953,8 +963,8 @@
    "t": "Ask HN: How do you deal with AI anxiety?",
    "url": "https://news.ycombinator.com/item?id=50890747",
    "link": "",
-   "up": 508,
-   "com": 637,
+   "up": 518,
+   "com": 644,
    "at": "2026-12-14T14:50:12.000Z"
   },
   {
@@ -962,8 +972,8 @@
    "t": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
    "url": "https://news.ycombinator.com/item?id=50896804",
    "link": "https://github.com/ds-kimi/keytremor",
-   "up": 156,
-   "com": 56,
+   "up": 173,
+   "com": 57,
    "at": "2026-12-14T20:43:21.000Z"
   },
   {
@@ -971,8 +981,8 @@
    "t": "I cut GTA Online loading times by 70% (2021)",
    "url": "https://news.ycombinator.com/item?id=50893962",
    "link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-   "up": 251,
-   "com": 102,
+   "up": 263,
+   "com": 106,
    "at": "2026-12-14T18:00:33.000Z"
   }
  ]
