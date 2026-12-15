@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-15T19:30:56.659Z"
+  "updated": "2026-12-15T20:01:07.774Z"
  },
  "pulse": {
   "trending": 81,
   "accelerating": 1,
   "newModels": 11,
-  "discussions": 41,
-  "stars": 11355
+  "discussions": 36,
+  "stars": 11307
  },
  "rising": [
   {
@@ -21,12 +21,12 @@
    "src": "gh",
    "cat": "Agents",
    "score": 98,
-   "grow": 364,
+   "grow": 382,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 5,086",
-    "+10,085 in 24h",
-    "Created 19h ago"
+    "★ 5,281",
+    "+10,046 in 24h",
+    "Created 20h ago"
    ],
    "at": "2026-12-15T00:03:35Z",
    "breakout": null,
@@ -57,8 +57,8 @@
    "grow": 4,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 6,964",
-    "+419 in 24h",
+    "★ 6,970",
+    "+414 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -74,8 +74,8 @@
    "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 2,934",
-    "~567 in 24h",
+    "★ 2,935",
+    "~565 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -121,7 +121,7 @@
    "cat": "LLMs",
    "score": 87,
    "grow": 26,
-   "desc": "Model on Hugging Face · open weights · ♥ 830",
+   "desc": "Model on Hugging Face · open weights · ♥ 834",
    "meta": [
     "6.7K downloads",
     "Released 5 days ago"
@@ -163,20 +163,19 @@
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
   },
   {
-   "name": "PixVerse V7",
-   "owner": "Product Hunt",
-   "src": "ph",
-   "url": "https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29",
-   "cat": "Vision",
+   "name": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+   "owner": "Paper",
+   "src": "paper",
+   "url": "https://huggingface.co/papers/2612.22942",
+   "cat": "Research",
    "score": 85,
    "grow": null,
-   "desc": "A flagship AI video model for fast, precise production",
+   "desc": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy.",
    "meta": [
-    "▲ 382 votes",
-    "58 comments",
-    "Launched yesterday"
+    "▲ 26 upvotes",
+    "Hugging Face Papers"
    ],
-   "at": "2026-12-14T08:01:00Z",
+   "at": "2026-12-13T19:00:00.000Z",
    "breakout": null
   }
  ],
@@ -232,8 +231,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 10085,
-   "useLabel": "+10,085 stars/day",
+   "use": 10046,
+   "useLabel": "+10,046 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -347,10 +346,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 5086,
-   "d24": 10085,
+   "stars": 5281,
+   "d24": 10046,
    "est": false,
-   "forks": 898,
+   "forks": 931,
    "contrib": 12,
    "score": 98,
    "cat": "Agents",
@@ -358,8 +357,8 @@
   },
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2934,
-   "d24": 567,
+   "stars": 2935,
+   "d24": 565,
    "est": true,
    "forks": 356,
    "contrib": null,
@@ -369,8 +368,8 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 6964,
-   "d24": 419,
+   "stars": 6970,
+   "d24": 414,
    "est": false,
    "forks": 715,
    "contrib": 2,
@@ -381,7 +380,7 @@
   {
    "repo": "51bodila/awesome-chatgpt-trading",
    "stars": 1112,
-   "d24": 284,
+   "d24": 282,
    "est": true,
    "forks": 134,
    "contrib": null,
@@ -400,7 +399,7 @@
    "grow": null,
    "score": 96,
    "cat": "Vision",
-   "likes": 2738
+   "likes": 2749
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -412,7 +411,7 @@
    "grow": 6,
    "score": 89,
    "cat": "Vision",
-   "likes": 9865
+   "likes": 9869
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -424,7 +423,7 @@
    "grow": null,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 3789
+   "likes": 3793
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -435,7 +434,7 @@
    "grow": 26,
    "score": 87,
    "cat": "LLMs",
-   "likes": 830
+   "likes": 834
   },
   {
    "name": "Ideogram-4.6-dev",
@@ -446,7 +445,7 @@
    "grow": null,
    "score": 86,
    "cat": "Vision",
-   "likes": 1176
+   "likes": 1178
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -458,7 +457,7 @@
    "grow": null,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2241
+   "likes": 2246
   }
  ],
  "free": [
@@ -889,20 +888,20 @@
  "discussions": [
   {
    "src": "Hacker News",
-   "t": "Researcher releases iOS zero-day after no response from Apple",
-   "url": "https://news.ycombinator.com/item?id=50906571",
-   "link": "https://github.com/lostfnm/hotd0g",
-   "up": 987,
-   "com": 463,
-   "at": "2026-12-15T16:03:32.000Z"
+   "t": "OpenPilot 1.0",
+   "url": "https://news.ycombinator.com/item?id=50909348",
+   "link": "https://blog.comma.ai/openpilot1.0/",
+   "up": 102,
+   "com": 25,
+   "at": "2026-12-15T19:14:36.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Ask HN: How do I stop getting dumber",
    "url": "https://news.ycombinator.com/item?id=50906074",
    "link": "",
-   "up": 325,
-   "com": 262,
+   "up": 361,
+   "com": 277,
    "at": "2026-12-15T15:26:14.000Z"
   },
   {
@@ -910,26 +909,17 @@
    "t": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
    "url": "https://news.ycombinator.com/item?id=50899404",
    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "up": 879,
-   "com": 409,
+   "up": 882,
+   "com": 410,
    "at": "2026-12-15T00:41:50.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Fibmalloc, the new fastest general-purpose memory allocator",
-   "url": "https://news.ycombinator.com/item?id=50907779",
-   "link": "https://github.com/rfgplk/fibmalloc",
-   "up": 71,
-   "com": 19,
-   "at": "2026-12-15T17:26:23.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Go Contributions in the LLM Era",
    "url": "https://news.ycombinator.com/item?id=50905666",
    "link": "https://go.dev/blog/llm-era",
-   "up": 152,
-   "com": 28,
+   "up": 175,
+   "com": 37,
    "at": "2026-12-15T14:53:47.000Z"
   },
   {
@@ -937,9 +927,18 @@
    "t": "ChatGPT: Chat, Work and Codex now share usage limits",
    "url": "https://news.ycombinator.com/item?id=50906936",
    "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "up": 88,
-   "com": 64,
+   "up": 98,
+   "com": 68,
    "at": "2026-12-15T16:30:49.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "url": "https://news.ycombinator.com/item?id=50906767",
+   "link": "https://jo3-l.dev/posts/chonky-sdk/",
+   "up": 102,
+   "com": 38,
+   "at": "2026-12-15T16:19:24.000Z"
   }
  ]
 }
