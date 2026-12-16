@@ -98,7 +98,7 @@ const STABLE_SINCE = {
   "promote/launch-platforms/": "2026-11-22", "github-trending-api/": "2026-11-22"
 };
 
-function page({ title, description, canonical, body, ld, ogType = "article", up = "../", noindex = false, h1 = null }) {
+function page({ title, description, canonical, body, ld, ogType = "article", up = "../", noindex = false, h1 = null, css = "", signup = true }) {
   // On-page rules: title under 60 characters (drop the brand suffix when it would push it over),
   // and the single H1 mirrors the title.
   const bare = title.replace(/\s*\|\s*Upcurrent.*$/, "");
@@ -135,17 +135,17 @@ function page({ title, description, canonical, body, ld, ogType = "article", up 
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Schibsted+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=optional" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Schibsted+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=optional"></noscript>
 <link rel="stylesheet" href="${up}tokens.css">
-<style>${CSS}</style>
+<style>${CSS}${css}</style>
 ${ld.map(ldJson).join("\n")}
 </head><body>
 <header><div class="wrap"><a class="logo notranslate" translate="no" href="${up}">Upcurrent</a><span style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><span id="langPick"></span><a href="${up}tools/">Tools</a><a href="${up}free-ai-models/">Free models</a><a href="${up}what-is/">Explained</a><a href="${up}daily/">Daily archive</a><a href="${up}">Live dashboard</a></span></div></header>
 <main class="wrap">
 ${body}
-<section class="cta" id="signup"><h2>Get this in your inbox at 7am</h2>${nlProof()}<p>One free email each morning with the AI repos, models and stories that are picking up speed, including new free models. Your own time zone, no spam.</p>
+${signup ? `<section class="cta" id="signup"><h2>Get this in your inbox at 7am</h2>${nlProof()}<p>One free email each morning with the AI repos, models and stories that are picking up speed, including new free models. Your own time zone, no spam.</p>
 <form class="nl" action="https://buttondown.com/api/emails/embed-subscribe/anmolsrivastavadev" method="post" target="_blank"><input type="email" name="email" required placeholder="you@example.com" aria-label="Email address" autocomplete="email"><input type="hidden" name="metadata__timezone" value="Europe/London"><button type="submit">Get the 7am email</button><div class="ok" hidden>Almost done: open the email we just sent and click Confirm. Not there in a minute? Check Promotions or Spam.</div></form>
-<p>Free · one email a day · unsubscribe in one click · <a href="${up}email.html">See today's email</a></p></section>
+<p>Free · one email a day · unsubscribe in one click · <a href="${up}email.html">See today's email</a></p></section>` : ""}
 </main>
-<footer><div class="wrap">Upcurrent tracks what is rising in AI every 30 minutes, from GitHub, Hugging Face, arXiv, Hacker News, AI lab blogs, news sites and model providers. Numbers are as recorded at the time. <a href="${up}data.html">Open data (CC BY 4.0)</a> · <a href="${up}tools/">Free AI tools</a> · ${GUIDES.map(g => `<a href="${up}${g.slug}/">${esc(g.short)}</a>`).join(" · ")} · <a href="${up}what-is/">New AI projects explained</a> · <a href="${up}reports/">Weekly reports</a> · <a href="${up}about/">About</a> · <a href="${up}faq/">FAQ</a> · <a href="${up}llm-api-pricing/">LLM API pricing</a> · <a href="${up}llm-api/">LLM API guide</a> · <a href="${up}advertise/">Advertise</a> · <a href="${up}privacy/">Privacy</a> · <a href="${up}terms/">Terms</a><p><a href="https://fazier.com/launches/upcurrent.dev" target="_blank" rel="noopener"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" width="120" height="51" loading="lazy" alt="Fazier badge" /></a></p></div></footer>
+<footer><div class="wrap">Upcurrent tracks what is rising in AI every 30 minutes, from GitHub, Hugging Face, arXiv, Hacker News, AI lab blogs, news sites and model providers. Numbers are as recorded at the time. <a href="${up}data.html">Open data (CC BY 4.0)</a> · <a href="${up}tools/">Free AI tools</a> · ${GUIDES.map(g => `<a href="${up}${g.slug}/">${esc(g.short)}</a>`).join(" · ")} · <a href="${up}what-is/">New AI projects explained</a> · <a href="${up}reports/">Weekly reports</a> · <a href="${up}about/">About</a> · <a href="${up}services/">Work with me: websites &amp; AI automation</a> · <a href="${up}faq/">FAQ</a> · <a href="${up}llm-api-pricing/">LLM API pricing</a> · <a href="${up}llm-api/">LLM API guide</a> · <a href="${up}advertise/">Advertise</a> · <a href="${up}privacy/">Privacy</a> · <a href="${up}terms/">Terms</a><p><a href="https://fazier.com/launches/upcurrent.dev" target="_blank" rel="noopener"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" width="120" height="51" loading="lazy" alt="Fazier badge" /></a></p></div></footer>
 <script>try{var z=Intl.DateTimeFormat().resolvedOptions().timeZone;if(z)document.querySelectorAll('input[name="metadata__timezone"]').forEach(function(i){i.value=z})}catch(e){}function ucFix(v){var m=/^([^@\\s]+)@([^@\\s]+)$/.exec(v.trim());if(!m)return null;var d=m[2].toLowerCase(),fix={"gmial.com":"gmail.com","gmai.com":"gmail.com","gamil.com":"gmail.com","gmail.co":"gmail.com","gmail.con":"gmail.com","gnail.com":"gmail.com","gmal.com":"gmail.com","hotmial.com":"hotmail.com","hotmai.com":"hotmail.com","hotmail.co":"hotmail.com","outlok.com":"outlook.com","outloo.com":"outlook.com","yaho.com":"yahoo.com","yahooo.com":"yahoo.com","yahoo.co":"yahoo.com","icloud.co":"icloud.com","iclod.com":"icloud.com"}[d];return fix?m[1]+"@"+fix:null}function ucTypo(f){var i=f.querySelector('input[type=email]');if(!i)return;var h=document.createElement("div");h.className="typo";h.hidden=true;i.insertAdjacentElement("afterend",h);i.addEventListener("blur",function(){var s=ucFix(i.value);if(!s){h.hidden=true;return}h.innerHTML="";h.append("Did you mean ");var b=document.createElement("button");b.type="button";b.textContent=s;b.onclick=function(){i.value=s;h.hidden=true;i.focus()};h.append(b,"?");h.hidden=false})}document.querySelectorAll("form.nl").forEach(function(f){ucTypo(f);f.addEventListener("submit",function(){try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:"subscribe",title:"Subscribed ("+(f.dataset.where||"guide page")+")",event:true})}catch(e){}var ok=f.querySelector(".ok");if(ok)setTimeout(function(){ok.hidden=false;f.reset()},100)})})</script>
 <script src="${up}translate.js"></script>
 <script data-goatcounter="https://upcurrent.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -1983,6 +1983,8 @@ ${qa.slice(1).map(([q, a]) => `<section><h2>${esc(q)}</h2><p>${esc(a)}</p></sect
   for (const [file, svg] of Object.entries(CHART_FILES)) { fs.mkdirSync(path.dirname(path.join(ROOT, file)), { recursive: true }); fs.writeFileSync(path.join(ROOT, file), svg); }
   fs.mkdirSync(path.join(ROOT, "about"), { recursive: true });
   fs.writeFileSync(path.join(ROOT, "about", "index.html"), aboutPage(days, data, explained.length));
+  fs.mkdirSync(path.join(ROOT, "services"), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, "services", "index.html"), require("./services-page.cjs")({ page, SITE, breadcrumb }));
   console.log(`Wrote ${explained.length} explainer pages`);
 
   const latest = days.length ? data[days[days.length - 1]].about?.updated : new Date().toISOString();
@@ -1991,6 +1993,7 @@ ${qa.slice(1).map(([q, a]) => `<section><h2>${esc(q)}</h2><p>${esc(a)}</p></sect
     { loc: SITE + "daily/", lastmod: latest, changefreq: "daily", priority: "0.8" },
     ...Object.keys(guides).map(slug => ({ loc: `${SITE}${slug}/`, lastmod: latest, changefreq: "hourly", priority: "0.9" })),
     { loc: SITE + "about/", lastmod: latest, changefreq: "monthly", priority: "0.5" },
+    { loc: SITE + "services/", lastmod: latest, changefreq: "monthly", priority: "0.5" },
     ...(explained.length ? [{ loc: SITE + "what-is/", lastmod: latest, changefreq: "daily", priority: "0.8" }] : []),
     ...explained.filter(it => (!repoFacts(it)?.gone || GONE_GUIDE[`${it.owner}/${it.name}`]) && !MERGE_INTO[it.slug] && !NOINDEX_SLUGS.has(it.slug)).map(it => ({ loc: `${SITE}what-is/${it.slug}/`, lastmod: data[it.hist[it.hist.length - 1].day].about?.updated || latest, changefreq: "daily", priority: "0.7" })),
     { loc: SITE + "email.html", lastmod: latest, changefreq: "daily", priority: "0.6" },
