@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-16T16:30:56.932Z"
+  "updated": "2026-12-16T17:01:29.573Z"
  },
  "pulse": {
-  "trending": 83,
+  "trending": 84,
   "accelerating": 3,
   "newModels": 11,
-  "discussions": 47,
-  "stars": 15613
+  "discussions": 50,
+  "stars": 15479
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 97,
-   "grow": 57,
+   "grow": 60,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 15,863",
-    "+13,867 in 24h",
+    "★ 16,091",
+    "+13,716 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -57,8 +57,8 @@
    "grow": 2,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 7,114",
-    "+164 in 24h",
+    "★ 7,115",
+    "+160 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -74,8 +74,8 @@
    "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 3,029",
-    "~501 in 24h",
+    "★ 3,030",
+    "~499 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -103,7 +103,7 @@
    "owner": "ideogram-ai",
    "src": "hf",
    "cat": "Vision",
-   "score": 87,
+   "score": 88,
    "grow": null,
    "desc": "Vision on Hugging Face · open weights · ♥ 1.3K",
    "meta": [
@@ -179,14 +179,60 @@
    "breakout": null
   }
  ],
- "breakouts": [],
+ "breakouts": [
+  {
+   "key": "gpt 6.3",
+   "label": "GPT-6.3",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Hacker News",
+     "t": "GPT 6.3 Astra can reconstruct shredded documents",
+     "url": "https://news.ycombinator.com/item?id=50910824"
+    },
+    {
+     "src": "NDTV Profit",
+     "t": "Can GPT-6.3 Astra Guess Your Phone Password? Viral X Video Sparks Buzz",
+     "url": "https://www.ndtvprofit.com/technology/can-gpt-6-3-astra-guess-your-phone-password-viral-x-video-sparks-buzz-12470703"
+    },
+    {
+     "src": "GitHub",
+     "t": "51bodila/awesome-chatgpt-trading",
+     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+   ],
+   "since": "2026-12-11T20:30:55.611Z"
+  }
+ ],
  "hype": [
+  {
+   "name": "GPT-6.3",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "GPT 6.3 Astra can reconstruct shredded documents",
+     "url": "https://news.ycombinator.com/item?id=50910824"
+    },
+    {
+     "src": "NDTV Profit",
+     "t": "Can GPT-6.3 Astra Guess Your Phone Password? Viral X Video Sparks Buzz",
+     "url": "https://www.ndtvprofit.com/technology/can-gpt-6-3-astra-guess-your-phone-password-viral-x-video-sparks-buzz-12470703"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
   {
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 13867,
-   "useLabel": "+13,867 stars/day",
+   "use": 13716,
+   "useLabel": "+13,716 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -209,13 +255,23 @@
    "from": "Hugging Face",
    "use": 13017502,
    "useLabel": "13M downloads",
-   "usePct": 0.9714285714285714,
+   "usePct": 0.9722222222222222,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
   }
  ],
  "receipts": [
+  {
+   "name": "doorlessai/explainer-video",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "kind": "stars",
+   "first": "2026-12-15T07:01:07.315Z",
+   "firstV": 965,
+   "m": 2500,
+   "at": "2026-12-16T17:01:29.573Z",
+   "lead": 34.00618277777778
+  },
   {
    "name": "zhenbai123/GPT-code-video-skills",
    "url": "https://github.com/zhenbai123/GPT-code-video-skills",
@@ -285,25 +341,15 @@
    "m": 10000,
    "at": "2026-12-16T06:31:01.439Z",
    "lead": 20.496514444444443
-  },
-  {
-   "name": "sarvarbekabdupattoyev/dictator-win",
-   "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-   "kind": "stars",
-   "first": "2026-12-05T00:30:50.447Z",
-   "firstV": 751,
-   "m": 1000,
-   "at": "2026-12-15T15:01:10.103Z",
-   "lead": 254.50546
   }
  ],
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 15863,
-   "d24": 13867,
+   "stars": 16091,
+   "d24": 13716,
    "est": false,
-   "forks": 2798,
+   "forks": 2851,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
@@ -311,8 +357,8 @@
   },
   {
    "repo": "future-agi/omega",
-   "stars": 1264,
-   "d24": 674,
+   "stars": 1292,
+   "d24": 702,
    "est": false,
    "forks": 46,
    "contrib": null,
@@ -322,8 +368,8 @@
   },
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 3029,
-   "d24": 501,
+   "stars": 3030,
+   "d24": 499,
    "est": true,
    "forks": 362,
    "contrib": null,
@@ -334,9 +380,9 @@
   {
    "repo": "51bodila/awesome-chatgpt-trading",
    "stars": 1143,
-   "d24": 239,
+   "d24": 237,
    "est": true,
-   "forks": 137,
+   "forks": 138,
    "contrib": null,
    "score": 80,
    "cat": "Agents",
@@ -344,10 +390,10 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 7114,
-   "d24": 164,
+   "stars": 7115,
+   "d24": 160,
    "est": false,
-   "forks": 734,
+   "forks": 735,
    "contrib": 2,
    "score": 91,
    "cat": "LLMs",
@@ -356,7 +402,7 @@
   {
    "repo": "zhenbai123/GPT-code-video-skills",
    "stars": 1001,
-   "d24": 102,
+   "d24": 99,
    "est": false,
    "forks": 126,
    "contrib": null,
@@ -366,7 +412,7 @@
   },
   {
    "repo": "ShintoKosei/Opusetta",
-   "stars": 1025,
+   "stars": 1026,
    "d24": 66,
    "est": false,
    "forks": 91,
@@ -386,7 +432,7 @@
    "grow": 102,
    "score": 95,
    "cat": "Vision",
-   "likes": 3132
+   "likes": 3137
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -398,7 +444,7 @@
    "grow": 7,
    "score": 89,
    "cat": "Vision",
-   "likes": 10081
+   "likes": 10085
   },
   {
    "name": "Ideogram-4.6-dev",
@@ -407,7 +453,7 @@
    "at": "2026-12-01T19:10:20.000Z",
    "dl": 8624,
    "grow": null,
-   "score": 87,
+   "score": 88,
    "cat": "Vision",
    "likes": 1264
   },
@@ -432,7 +478,7 @@
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 3953
+   "likes": 3954
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -444,7 +490,7 @@
    "grow": null,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2322
+   "likes": 2323
   }
  ],
  "free": [
@@ -758,6 +804,20 @@
  },
  "headlines": [
   {
+   "t": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026",
+   "url": "https://www.techmeme.com/261216/p53#a261216p53",
+   "at": "2026-12-16T16:45:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Anthropic and Arm announce they have been co-developing the Model Hardware Standard, which gives AI agents a way to operate physical equipment safely",
+   "url": "https://www.techmeme.com/261216/p52#a261216p52",
+   "at": "2026-12-16T16:35:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date",
    "url": "https://www.techmeme.com/261216/p51#a261216p51",
    "at": "2026-12-16T16:30:01.000Z",
@@ -828,13 +888,6 @@
    "kind": "News"
   },
   {
-   "t": "Adobe adds a toggle to turn off all generative AI features in Photoshop and Lightroom on web and desktop, after an NYT warning to freelance photographers",
-   "url": "https://www.techmeme.com/261216/p38#a261216p38",
-   "at": "2026-12-16T14:30:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Hugging Face Memo Series",
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
    "at": "2026-12-16T12:20:44.000Z",
@@ -861,32 +914,16 @@
    "at": "2026-12-16T06:02:47Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-   "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-   "at": "2026-12-16T05:06:20Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
   {
    "src": "Hacker News",
-   "t": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-   "url": "https://news.ycombinator.com/item?id=50917761",
-   "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "up": 540,
-   "com": 324,
-   "at": "2026-12-16T11:02:32.000Z"
-  },
-  {
-   "src": "Hacker News",
    "t": "Gemini Titanium",
    "url": "https://news.ycombinator.com/item?id=50921547",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "up": 85,
-   "com": 24,
+   "up": 177,
+   "com": 82,
    "at": "2026-12-16T16:03:28.000Z"
   },
   {
@@ -894,17 +931,26 @@
    "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "url": "https://news.ycombinator.com/item?id=50921426",
    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "up": 70,
-   "com": 10,
+   "up": 147,
+   "com": 39,
    "at": "2026-12-16T15:54:59.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Opensky – The best open-source alternative to OpenAI Skydive",
+   "t": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "url": "https://news.ycombinator.com/item?id=50917761",
+   "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "up": 541,
+   "com": 325,
+   "at": "2026-12-16T11:02:32.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Opensky – Open-source alternative to OpenAI Skydive",
    "url": "https://news.ycombinator.com/item?id=50920909",
    "link": "https://github.com/saadkamal/opensky",
-   "up": 83,
-   "com": 28,
+   "up": 114,
+   "com": 38,
    "at": "2026-12-16T15:19:06.000Z"
   },
   {
@@ -912,8 +958,8 @@
    "t": "We call upon Congress to protect open source and open-weight A.I.",
    "url": "https://news.ycombinator.com/item?id=50913048",
    "link": "https://openintelligence.foundation/protect-open-models/",
-   "up": 1078,
-   "com": 346,
+   "up": 1090,
+   "com": 354,
    "at": "2026-12-16T00:36:57.000Z"
   },
   {
@@ -921,8 +967,8 @@
    "t": "OpenPilot 1.0",
    "url": "https://news.ycombinator.com/item?id=50909348",
    "link": "https://blog.comma.ai/openpilot1.0/",
-   "up": 1035,
-   "com": 374,
+   "up": 1047,
+   "com": 385,
    "at": "2026-12-15T19:14:36.000Z"
   }
  ]
