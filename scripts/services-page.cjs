@@ -18,14 +18,25 @@ module.exports = function servicesPage({ page, SITE, breadcrumb }) {
 .steps li{padding:4px 0 4px 6px}
 .steps li::marker{font:600 var(--text-md) var(--font-mono);color:var(--up-text)}
 .founding{margin:18px 0 0;border-left:3px solid var(--warm);padding:2px 0 2px 16px}
-@media(max-width:720px){.work{grid-template-columns:1fr}.services{grid-template-columns:1fr}.services svg{float:left;margin:0 14px 0 0}.services h2{min-height:28px;display:flex;align-items:center}.services p{clear:both}}
+@media(max-width:720px){.work{grid-template-columns:1fr}.ba{gap:10px}.services{grid-template-columns:1fr}.services svg{float:left;margin:0 14px 0 0}.services h2{min-height:28px;display:flex;align-items:center}.services p{clear:both}}
 .work-intro{color:var(--muted)}
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,280px));gap:18px;margin-top:14px}
+.ba figure{margin:0}
+.ba img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:var(--radius-lg)}
+.ba figcaption{font-size:var(--text-md);color:var(--muted);margin-top:8px}
+.work-shot{display:block;margin:-18px -18px 14px}
+.work-shot img{display:block;width:100%;height:auto;border-radius:var(--radius-lg) var(--radius-lg) 0 0;border-bottom:1px solid var(--line)}
+.background{margin-top:18px;border-left:3px solid var(--line);padding:2px 0 2px 16px}
+.background h3{font-size:var(--text-md);text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:0 0 6px}
+.background p{margin:0 0 6px;color:var(--muted)}
 .work{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
+.work article{overflow:hidden}
 .work article{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);padding:18px;display:flex;flex-direction:column}
 .work-tag{font:600 var(--text-sm,12px) var(--font-mono);color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}
 .work h3{font-size:var(--text-lg);margin:0 0 8px}
 .work p{font-size:var(--text-md);color:var(--muted);margin:0 0 10px}
-.work .for-you{margin:auto 0 0;padding-top:10px;border-top:1px solid var(--line);color:inherit}`;
+.work .for-you{margin:auto 0 0;padding-top:10px;border-top:1px solid var(--line);color:inherit}
+@media(max-width:720px){.work{grid-template-columns:1fr}}`;
 
   const body = `<section>
 <div class="eyebrow">Services</div>
@@ -51,45 +62,49 @@ module.exports = function servicesPage({ page, SITE, breadcrumb }) {
   </section>
 </div>
 <section>
+<h2>What a refresh looks like</h2>
+<p class="work-intro">An example for a made-up local bakery, as seen on a phone.</p>
+<div class="ba">
+  <figure><img src="/img/work/bakery-before.webp" width="480" height="690" loading="lazy" alt="An old bakery website that is tiny and hard to read on a phone"><figcaption><strong>Before:</strong> tiny on a phone, and cake orders mean phoning the shop.</figcaption></figure>
+  <figure><img src="/img/work/bakery-after.webp" width="480" height="690" loading="lazy" alt="A modern bakery website with an Order a cake button, opening hours and reviews"><figcaption><strong>After:</strong> customers order online, see if you’re open and read your reviews.</figcaption></figure>
+</div>
+</section>
+<section>
 <h2>Things I’ve built</h2>
-<p class="work-intro">These are my own projects. Each one does a job by itself, and each shows a skill I can use for your business.</p>
 <div class="work">
   <article>
+    <a class="work-shot" href="/"><img src="/img/work/upcurrent.webp" width="960" height="600" loading="lazy" alt="Upcurrent dashboard showing what is rising in AI today"></a>
     <div class="work-tag">Live website · Automation</div>
     <h3><a href="/">Upcurrent</a></h3>
-    <p>This site. Every 30 minutes it collects data from more than 12 sources, including GitHub, Hugging Face and AI lab blogs, ranks what’s rising and publishes it. Nobody has to press a button.</p>
-    <p class="for-you"><strong>For you:</strong> the same kind of automation can pull your orders, bookings or reviews into one place and keep it up to date.</p>
+    <p>A website that updates itself every 30 minutes from more than 12 sources.</p>
+    <p class="for-you"><strong>For you:</strong> automations that keep your orders, bookings or reviews up to date in one place.</p>
   </article>
   <article>
+    <a class="work-shot" href="https://satchel.upcurrent.dev/"><img src="/img/work/satchel.webp" width="960" height="600" loading="lazy" alt="Satchel homepage: every tool for your PDFs"></a>
     <div class="work-tag">Live website · Tools</div>
     <h3><a href="https://satchel.upcurrent.dev/">Satchel</a></h3>
-    <p>Over 1,000 free tools for everyday jobs, made for students and workers in the UK. They run in the browser, so files are never uploaded.</p>
-    <p class="for-you"><strong>For you:</strong> fast pages that work well on phones and keep your customers’ details private.</p>
+    <p>Over 1,500 free tools that run in the browser, so files are never uploaded.</p>
+    <p class="for-you"><strong>For you:</strong> fast pages that work well on phones and keep customers’ details private.</p>
   </article>
   <article>
-    <div class="work-tag">Web app · AI research</div>
+    <a class="work-shot" href="https://rift-fawn.vercel.app/"><img src="/img/work/rift.webp" width="960" height="600" loading="lazy" alt="Rift homepage: find business ideas hidden in real customer problems"></a>
+    <div class="work-tag">Web app · AI</div>
     <h3><a href="https://rift-fawn.vercel.app/">Rift</a></h3>
-    <p>Market research that starts from real complaints. It searches seven sources for problems people keep mentioning, groups them with AI and scores each idea from 0 to 100. Every idea links back to the posts behind it.</p>
-    <p class="for-you"><strong>For you:</strong> I can read through your reviews and enquiries the same way and show you what customers ask for most.</p>
+    <p>Finds what customers keep complaining about online.</p>
+    <p class="for-you"><strong>For you:</strong> I can go through your reviews and enquiries and show what customers ask for most.</p>
   </article>
   <article>
+    <a class="work-shot" href="https://github.com/anmolsrivastavadev-pixel/meatproxy"><img src="/img/work/meatproxy.webp" width="960" height="600" loading="lazy" alt="meatproxy command bar listening to the phrase Open Calculator"></a>
     <div class="work-tag">Mac app · AI agent</div>
     <h3><a href="https://github.com/anmolsrivastavadev-pixel/meatproxy">meatproxy</a></h3>
-    <p>A command bar for controlling a Mac by voice or keyboard. It opens apps, sets timers and finds text on screen, or hands a longer task to an AI that clicks and types through it. It’s an early preview.</p>
-    <p class="for-you"><strong>For you:</strong> AI that carries out real tasks on a computer, like copying details between systems, not just a chat box.</p>
+    <p>Control a Mac by voice, or let AI click and type through a task.</p>
+    <p class="for-you"><strong>For you:</strong> AI that does real jobs, like copying details between systems, not just chat.</p>
   </article>
-  <article>
-    <div class="work-tag">Hackathon · Team lead</div>
-    <h3><a href="https://github.com/anmolsrivastavadev-pixel/plzdiagram">plzdiagram</a></h3>
-    <p>I lead a team of five in the Teens In AI hackathon. An AI describes a diagram, then our software checks it for mistakes, lays it out and draws it. I designed its catalogue of parts and sign off each milestone.</p>
-    <p class="for-you"><strong>For you:</strong> anything the AI produces is checked before anyone sees it. I build your automations with the same care.</p>
-  </article>
-  <article>
-    <div class="work-tag">AI research · Part-time role</div>
-    <h3><a href="https://zenodo.org/records/24785215">Mindral research</a></h3>
-    <p>Since November 2026 I’ve worked part-time as a research scientist at Mindral, an international AI research team. I co-authored <a href="https://zenodo.org/records/24785215">a published preprint</a> on how AI models decide when to use tools, and I now lead a workstream on how small models learn.</p>
-    <p class="for-you"><strong>For you:</strong> I know where AI models go wrong, so the assistants I build for you are tested before you rely on them.</p>
-  </article>
+</div>
+<div class="background">
+  <h3>Background</h3>
+  <p><a href="https://github.com/anmolsrivastavadev-pixel/plzdiagram">plzdiagram</a>: I lead a team of five in the Teens In AI hackathon, building software that checks AI-made diagrams for mistakes.</p>
+  <p><a href="https://zenodo.org/records/24785215">Mindral research</a>: part-time AI research scientist since November 2026, and co-author of a published preprint on how AI models decide when to use tools.</p>
 </div>
 </section>
 <section>
