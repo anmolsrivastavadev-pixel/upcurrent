@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-16T21:31:03.712Z"
+  "updated": "2026-12-16T22:01:07.709Z"
  },
  "pulse": {
   "trending": 84,
   "accelerating": 3,
-  "newModels": 11,
-  "discussions": 49,
-  "stars": 14363
+  "newModels": 10,
+  "discussions": 47,
+  "stars": 14549
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 97,
-   "grow": 75,
+   "grow": 76,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 17,671",
-    "+12,135 in 24h",
+    "★ 17,761",
+    "+11,883 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -49,6 +49,23 @@
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
+   "name": "DeskDive",
+   "owner": "lymvista",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 94,
+   "grow": null,
+   "desc": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "meta": [
+    "★ 1,028",
+    "~681 in 24h",
+    "Created 2 days ago"
+   ],
+   "at": "2026-12-15T09:45:49Z",
+   "breakout": null,
+   "url": "https://github.com/lymvista/DeskDive"
+  },
+  {
    "name": "all-uncensored-ai",
    "owner": "51bodila",
    "src": "gh",
@@ -57,8 +74,8 @@
    "grow": null,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 7,150",
-    "~1,151 in 24h",
+    "★ 7,155",
+    "~1,148 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -82,23 +99,6 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
-   "name": "awesome-free-ai-apis",
-   "owner": "RitOnchain",
-   "src": "gh",
-   "cat": "LLMs",
-   "score": 88,
-   "grow": 1,
-   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-   "meta": [
-    "★ 3,040",
-    "+54 in 24h",
-    "Created 6 days ago"
-   ],
-   "at": "2026-12-10T15:21:20Z",
-   "breakout": null,
-   "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
-  },
-  {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
    "owner": "AtomicChat",
    "src": "hf",
@@ -115,13 +115,30 @@
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   },
   {
+   "name": "awesome-free-ai-apis",
+   "owner": "RitOnchain",
+   "src": "gh",
+   "cat": "LLMs",
+   "score": 87,
+   "grow": 1,
+   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+   "meta": [
+    "★ 3,040",
+    "+51 in 24h",
+    "Created 6 days ago"
+   ],
+   "at": "2026-12-10T15:21:20Z",
+   "breakout": null,
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+  },
+  {
    "name": "ACE-Music-V1-Flash",
    "owner": "ACE-Music",
    "src": "hf",
    "cat": "LLMs",
    "score": 87,
    "grow": 16,
-   "desc": "Model on Hugging Face · open weights · ♥ 953",
+   "desc": "Model on Hugging Face · open weights · ♥ 957",
    "meta": [
     "7.8K downloads",
     "Released 6 days ago"
@@ -161,49 +178,9 @@
    "at": "2026-12-01T19:10:20.000Z",
    "breakout": null,
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
-  },
-  {
-   "name": "Finding scientific opportunities for artificial intelligence",
-   "owner": "Paper",
-   "src": "paper",
-   "url": "https://huggingface.co/papers/2612.23625",
-   "cat": "Research",
-   "score": 85,
-   "grow": null,
-   "desc": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging.",
-   "meta": [
-    "▲ 20 upvotes",
-    "Hugging Face Papers"
-   ],
-   "at": "2026-12-14T19:00:00.000Z",
-   "breakout": null
   }
  ],
- "breakouts": [
-  {
-   "key": "google-ai",
-   "label": "google-ai",
-   "n": 3,
-   "sources": [
-    {
-     "src": "GitHub",
-     "t": "hoangsvit/google-ai",
-     "url": "https://github.com/hoangsvit/google-ai"
-    },
-    {
-     "src": "The Guardian",
-     "t": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-     "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
-    },
-    {
-     "src": "The Verge",
-     "t": "The New York Times reaches AI licensing deal with Google",
-     "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
-    }
-   ],
-   "since": "2026-12-16T21:01:07.817Z"
-  }
- ],
+ "breakouts": [],
  "hype": [
   {
    "name": "Gemini 4",
@@ -231,8 +208,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 12135,
-   "useLabel": "+12,135 stars/day",
+   "use": 11883,
+   "useLabel": "+11,883 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -346,10 +323,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 17671,
-   "d24": 12135,
+   "stars": 17761,
+   "d24": 11883,
    "est": false,
-   "forks": 3169,
+   "forks": 3187,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
@@ -357,8 +334,8 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 7150,
-   "d24": 1151,
+   "stars": 7155,
+   "d24": 1148,
    "est": true,
    "forks": 739,
    "contrib": 2,
@@ -368,8 +345,8 @@
   },
   {
    "repo": "future-agi/omega",
-   "stars": 1442,
-   "d24": 729,
+   "stars": 1448,
+   "d24": 716,
    "est": false,
    "forks": 52,
    "contrib": null,
@@ -378,46 +355,46 @@
    "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
   },
   {
-   "repo": "zhenbai123/GPT-code-video-skills",
-   "stars": 1008,
-   "d24": 221,
+   "repo": "lymvista/DeskDive",
+   "stars": 1028,
+   "d24": 681,
    "est": true,
-   "forks": 129,
+   "forks": 113,
    "contrib": null,
-   "score": 79,
+   "score": 94,
    "cat": "Agents",
-   "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"
+   "desc": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
   },
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
    "stars": 3040,
-   "d24": 54,
+   "d24": 51,
    "est": false,
    "forks": 364,
    "contrib": null,
-   "score": 88,
+   "score": 87,
    "cat": "LLMs",
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
   },
   {
    "repo": "ShintoKosei/Opusetta",
    "stars": 1027,
-   "d24": 52,
+   "d24": 50,
    "est": false,
    "forks": 92,
    "contrib": null,
-   "score": 77,
+   "score": 76,
    "cat": "Tools",
    "desc": "LSPosed (API 102) Device Region & Environment Guard Module for Android"
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
    "stars": 1149,
-   "d24": 21,
+   "d24": 20,
    "est": false,
    "forks": 138,
    "contrib": null,
-   "score": 80,
+   "score": 79,
    "cat": "Agents",
    "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
   }
@@ -432,7 +409,7 @@
    "grow": 102,
    "score": 95,
    "cat": "Vision",
-   "likes": 3207
+   "likes": 3222
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -444,7 +421,7 @@
    "grow": null,
    "score": 89,
    "cat": "Vision",
-   "likes": 10138
+   "likes": 10146
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -456,7 +433,7 @@
    "grow": 0,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 4000
+   "likes": 4004
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -467,7 +444,7 @@
    "grow": 16,
    "score": 87,
    "cat": "LLMs",
-   "likes": 953
+   "likes": 957
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -479,7 +456,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 2350
+   "likes": 2354
   },
   {
    "name": "Ideogram-4.6-dev",
@@ -490,7 +467,7 @@
    "grow": 8,
    "score": 85,
    "cat": "Vision",
-   "likes": 1288
+   "likes": 1289
   }
  ],
  "free": [
@@ -797,6 +774,20 @@
  },
  "headlines": [
   {
+   "t": "Building planetary resilience against disease outbreaks",
+   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+   "at": "2026-12-16T21:50:44.000Z",
+   "src": "Google Research",
+   "kind": "Lab blog"
+  },
+  {
+   "t": "Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029",
+   "url": "https://www.techmeme.com/261216/p66#a261216p66",
+   "at": "2026-12-16T21:45:02.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet",
    "url": "https://www.techmeme.com/261216/p64#a261216p64",
    "at": "2026-12-16T21:15:03.000Z",
@@ -893,20 +884,6 @@
    "at": "2026-12-16T17:10:16.000Z",
    "src": "Techmeme",
    "kind": "News"
-  },
-  {
-   "t": "They were laid off in the AI boom. But they’re still betting on tech",
-   "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
-   "at": "2026-12-16T17:00:49Z",
-   "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in August",
-   "url": "https://www.techmeme.com/261216/p53#a261216p53",
-   "at": "2026-12-16T16:45:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -915,8 +892,8 @@
    "t": "Gemini Titanium",
    "url": "https://news.ycombinator.com/item?id=50921547",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "up": 561,
-   "com": 265,
+   "up": 577,
+   "com": 276,
    "at": "2026-12-16T16:03:28.000Z"
   },
   {
@@ -924,8 +901,8 @@
    "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "url": "https://news.ycombinator.com/item?id=50921426",
    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "up": 479,
-   "com": 198,
+   "up": 492,
+   "com": 204,
    "at": "2026-12-16T15:54:59.000Z"
   },
   {
@@ -933,8 +910,8 @@
    "t": "Gemini Live 1 and Gemini Live Duplex 1",
    "url": "https://news.ycombinator.com/item?id=50925298",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "up": 99,
-   "com": 35,
+   "up": 128,
+   "com": 43,
    "at": "2026-12-16T20:07:25.000Z"
   },
   {
@@ -942,8 +919,8 @@
    "t": "Allstate has been attacked almost continuously by AI tools",
    "url": "https://news.ycombinator.com/item?id=50921788",
    "link": "https://www.allstate.com/serviceupdate",
-   "up": 338,
-   "com": 259,
+   "up": 346,
+   "com": 278,
    "at": "2026-12-16T16:22:03.000Z"
   },
   {
@@ -951,8 +928,8 @@
    "t": "We call upon Congress to protect open source and open-weight A.I.",
    "url": "https://news.ycombinator.com/item?id=50913048",
    "link": "https://openintelligence.foundation/protect-open-models/",
-   "up": 1143,
-   "com": 388,
+   "up": 1146,
+   "com": 389,
    "at": "2026-12-16T00:36:57.000Z"
   },
   {
@@ -960,7 +937,7 @@
    "t": "Opensky – Open-source alternative to OpenAI Skydive",
    "url": "https://news.ycombinator.com/item?id=50920909",
    "link": "https://github.com/saadkamal/opensky",
-   "up": 332,
+   "up": 347,
    "com": 95,
    "at": "2026-12-16T15:19:06.000Z"
   }
