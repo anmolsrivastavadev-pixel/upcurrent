@@ -2,7 +2,7 @@
 module.exports = function servicesPage({ page, SITE, breadcrumb }) {
   const url = SITE + "services/";
   const title = "Websites and AI automation for small businesses";
-  const description = "I’m Anmol, the person behind Upcurrent. I build websites, booking forms and AI assistants for small businesses. Start with a free mockup.";
+  const description = "I’m Anmol, the person behind Upcurrent. I build websites, booking forms and AI automations for small businesses. See what I’ve built, then start with a free mockup.";
   const email = "mailto:anmol@upcurrent.dev?subject=Project%20enquiry";
   const css = `
 .service-contact{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin-top:20px;color:var(--muted);font-size:var(--text-md)}
@@ -18,7 +18,14 @@ module.exports = function servicesPage({ page, SITE, breadcrumb }) {
 .steps li{padding:4px 0 4px 6px}
 .steps li::marker{font:600 var(--text-md) var(--font-mono);color:var(--up-text)}
 .founding{margin:18px 0 0;border-left:3px solid var(--warm);padding:2px 0 2px 16px}
-@media(max-width:720px){.services{grid-template-columns:1fr}.services svg{float:left;margin:0 14px 0 0}.services h2{min-height:28px;display:flex;align-items:center}.services p{clear:both}}`;
+@media(max-width:720px){.work{grid-template-columns:1fr}.services{grid-template-columns:1fr}.services svg{float:left;margin:0 14px 0 0}.services h2{min-height:28px;display:flex;align-items:center}.services p{clear:both}}
+.work-intro{color:var(--muted)}
+.work{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
+.work article{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);padding:18px;display:flex;flex-direction:column}
+.work-tag{font:600 var(--text-sm,12px) var(--font-mono);color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}
+.work h3{font-size:var(--text-lg);margin:0 0 8px}
+.work p{font-size:var(--text-md);color:var(--muted);margin:0 0 10px}
+.work .for-you{margin:auto 0 0;padding-top:10px;border-top:1px solid var(--line);color:inherit}`;
 
   const body = `<section>
 <div class="eyebrow">Services</div>
@@ -44,6 +51,48 @@ module.exports = function servicesPage({ page, SITE, breadcrumb }) {
   </section>
 </div>
 <section>
+<h2>Things I’ve built</h2>
+<p class="work-intro">These are my own projects. Each one does a job by itself, and each shows a skill I can use for your business.</p>
+<div class="work">
+  <article>
+    <div class="work-tag">Live website · Automation</div>
+    <h3><a href="/">Upcurrent</a></h3>
+    <p>This site. Every 30 minutes it collects data from more than 12 sources, including GitHub, Hugging Face and AI lab blogs, ranks what’s rising and publishes it. Nobody has to press a button.</p>
+    <p class="for-you"><strong>For you:</strong> the same kind of automation can pull your orders, bookings or reviews into one place and keep it up to date.</p>
+  </article>
+  <article>
+    <div class="work-tag">Live website · Tools</div>
+    <h3><a href="https://satchel.upcurrent.dev/">Satchel</a></h3>
+    <p>Over 1,000 free tools for everyday jobs, made for students and workers in the UK. They run in the browser, so files are never uploaded.</p>
+    <p class="for-you"><strong>For you:</strong> fast pages that work well on phones and keep your customers’ details private.</p>
+  </article>
+  <article>
+    <div class="work-tag">Web app · AI research</div>
+    <h3><a href="https://rift-fawn.vercel.app/">Rift</a></h3>
+    <p>Market research that starts from real complaints. It searches seven sources for problems people keep mentioning, groups them with AI and scores each idea from 0 to 100. Every idea links back to the posts behind it.</p>
+    <p class="for-you"><strong>For you:</strong> I can read through your reviews and enquiries the same way and show you what customers ask for most.</p>
+  </article>
+  <article>
+    <div class="work-tag">Mac app · AI agent</div>
+    <h3><a href="https://github.com/anmolsrivastavadev-pixel/meatproxy">meatproxy</a></h3>
+    <p>A command bar for controlling a Mac by voice or keyboard. It opens apps, sets timers and finds text on screen, or hands a longer task to an AI that clicks and types through it. It’s an early preview.</p>
+    <p class="for-you"><strong>For you:</strong> AI that carries out real tasks on a computer, like copying details between systems, not just a chat box.</p>
+  </article>
+  <article>
+    <div class="work-tag">Hackathon · Team lead</div>
+    <h3><a href="https://github.com/anmolsrivastavadev-pixel/plzdiagram">plzdiagram</a></h3>
+    <p>I lead a team of five in the Teens In AI hackathon. An AI describes a diagram, then our software checks it for mistakes, lays it out and draws it. I designed its catalogue of parts and sign off each milestone.</p>
+    <p class="for-you"><strong>For you:</strong> anything the AI produces is checked before anyone sees it. I build your automations with the same care.</p>
+  </article>
+  <article>
+    <div class="work-tag">AI research · Part-time role</div>
+    <h3>Mindral research</h3>
+    <p>Since November 2026 I’ve worked part-time as a research scientist at Mindral, an international AI research team. I co-authored a public preprint on how AI models decide when to use tools, and I now lead a workstream on how small models learn.</p>
+    <p class="for-you"><strong>For you:</strong> I know where AI models go wrong, so the assistants I build for you are tested before you rely on them.</p>
+  </article>
+</div>
+</section>
+<section>
 <h2>How it works</h2>
 <ol class="steps">
   <li>Tell me what’s slowing you down in a short email or call.</li>
@@ -51,11 +100,6 @@ module.exports = function servicesPage({ page, SITE, breadcrumb }) {
   <li>If you like it, we’ll agree on a <strong>fixed price</strong> before I start building.</li>
 </ol>
 <p class="founding">I’m taking on my first 3 client projects at a reduced founding rate, in exchange for honest feedback and a testimonial.</p>
-</section>
-<section>
-<h2>Things I’ve built</h2>
-<p>I built <a href="/">Upcurrent</a> to track what’s rising in AI. It collects data from GitHub, Hugging Face and other sources and updates automatically every 30 minutes. I also built an <a href="/llm-api-pricing/calculator/">LLM API cost calculator</a> to compare the cost of running different models.</p>
-<!-- Add more projects here. -->
 </section>
 <section>
 <h2>Have a project in mind?</h2>
