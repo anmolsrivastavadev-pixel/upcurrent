@@ -18,17 +18,10 @@ module.exports = function servicesPage({ page, SITE, breadcrumb }) {
 .steps li{padding:4px 0 4px 6px}
 .steps li::marker{font:600 var(--text-md) var(--font-mono);color:var(--up-text)}
 .founding{margin:18px 0 0;border-left:3px solid var(--warm);padding:2px 0 2px 16px}
-@media(max-width:720px){.work{grid-template-columns:1fr}.ba{gap:10px}.services{grid-template-columns:1fr}.services svg{float:left;margin:0 14px 0 0}.services h2{min-height:28px;display:flex;align-items:center}.services p{clear:both}}
+@media(max-width:720px){.work{grid-template-columns:1fr}.services{grid-template-columns:1fr}.services svg{float:left;margin:0 14px 0 0}.services h2{min-height:28px;display:flex;align-items:center}.services p{clear:both}}
 .work-intro{color:var(--muted)}
-.ba{display:grid;grid-template-columns:repeat(2,minmax(0,280px));gap:18px;margin-top:14px}
-.ba figure{margin:0}
-.ba img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:var(--radius-lg)}
-.ba figcaption{font-size:var(--text-md);color:var(--muted);margin-top:8px}
 .work-shot{display:block;margin:-18px -18px 14px}
 .work-shot img{display:block;width:100%;height:auto;border-radius:var(--radius-lg) var(--radius-lg) 0 0;border-bottom:1px solid var(--line)}
-.background{margin-top:18px;border-left:3px solid var(--line);padding:2px 0 2px 16px}
-.background h3{font-size:var(--text-md);text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:0 0 6px}
-.background p{margin:0 0 6px;color:var(--muted)}
 .work{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
 .work article{overflow:hidden}
 .work article{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);padding:18px;display:flex;flex-direction:column}
@@ -61,14 +54,6 @@ module.exports = function servicesPage({ page, SITE, breadcrumb }) {
     <p>Assistants use your own information to answer common customer questions. I can also automate data entry and copying between spreadsheets.</p>
   </section>
 </div>
-<section>
-<h2>What a refresh looks like</h2>
-<p class="work-intro">An example for a made-up local bakery, as seen on a phone.</p>
-<div class="ba">
-  <figure><img src="/img/work/bakery-before.webp" width="480" height="690" loading="lazy" alt="An old bakery website that is tiny and hard to read on a phone"><figcaption><strong>Before:</strong> tiny on a phone, and cake orders mean phoning the shop.</figcaption></figure>
-  <figure><img src="/img/work/bakery-after.webp" width="480" height="690" loading="lazy" alt="A modern bakery website with an Order a cake button, opening hours and reviews"><figcaption><strong>After:</strong> customers order online, see if you’re open and read your reviews.</figcaption></figure>
-</div>
-</section>
 <section>
 <h2>Things I’ve built</h2>
 <div class="work">
