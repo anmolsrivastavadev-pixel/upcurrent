@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-16T10:01:18.079Z"
+  "updated": "2026-12-16T10:30:59.645Z"
  },
  "pulse": {
-  "trending": 84,
+  "trending": 83,
   "accelerating": 0,
   "newModels": 10,
-  "discussions": 43,
-  "stars": 9272
+  "discussions": 51,
+  "stars": 9303
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 12,113",
-    "~8,560 in 24h",
+    "★ 12,360",
+    "~8,609 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -57,8 +57,8 @@
    "grow": 1,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 7,068",
-    "+160 in 24h",
+    "★ 7,069",
+    "+154 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -74,8 +74,8 @@
    "grow": 3,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 3,018",
-    "+128 in 24h",
+    "★ 3,017",
+    "+123 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -103,7 +103,7 @@
    "owner": "ideogram-ai",
    "src": "hf",
    "cat": "Vision",
-   "score": 88,
+   "score": 87,
    "grow": 0,
    "desc": "Vision on Hugging Face · open weights · ♥ 1.2K",
    "meta": [
@@ -179,82 +179,14 @@
    "breakout": null
   }
  ],
- "breakouts": [
-  {
-   "key": "gpt 6.3",
-   "label": "GPT-6.3",
-   "n": 3,
-   "sources": [
-    {
-     "src": "Hacker News",
-     "t": "GPT 6.3 Astra can reconstruct shredded documents",
-     "url": "https://news.ycombinator.com/item?id=50910824"
-    },
-    {
-     "src": "VentureBeat",
-     "t": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models",
-     "url": "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models"
-    },
-    {
-     "src": "GitHub",
-     "t": "51bodila/awesome-chatgpt-trading",
-     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
-    }
-   ],
-   "since": "2026-12-11T20:30:55.611Z"
-  }
- ],
+ "breakouts": [],
  "hype": [
-  {
-   "name": "GPT-6.3",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "Hacker News",
-     "t": "GPT 6.3 Astra can reconstruct shredded documents",
-     "url": "https://news.ycombinator.com/item?id=50910824"
-    },
-    {
-     "src": "VentureBeat",
-     "t": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models",
-     "url": "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
-  },
-  {
-   "name": "Deepseek 4.1",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "DEV",
-     "t": "I priced out self-hosting DeepSeek V4.1 Flash on B300 GPUs vs just using the API",
-     "url": "https://dev.to/sivarampg/i-priced-out-self-hosting-deepseek-v41-flash-on-b300-gpus-vs-just-using-the-api-2b6f"
-    },
-    {
-     "src": "VentureBeat",
-     "t": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models",
-     "url": "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
-  },
   {
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 8560,
-   "useLabel": "~8,560 stars/day",
+   "use": 8609,
+   "useLabel": "~8,609 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -277,7 +209,7 @@
    "from": "Hugging Face",
    "use": 12116254,
    "useLabel": "12M downloads",
-   "usePct": 0.9722222222222222,
+   "usePct": 0.9714285714285714,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -368,10 +300,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 12113,
-   "d24": 8560,
+   "stars": 12360,
+   "d24": 8609,
    "est": true,
-   "forks": 2145,
+   "forks": 2195,
    "contrib": 12,
    "score": 98,
    "cat": "Agents",
@@ -379,7 +311,7 @@
   },
   {
    "repo": "future-agi/omega",
-   "stars": 1066,
+   "stars": 1073,
    "d24": 175,
    "est": true,
    "forks": 42,
@@ -390,8 +322,8 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 7068,
-   "d24": 160,
+   "stars": 7069,
+   "d24": 154,
    "est": false,
    "forks": 730,
    "contrib": 2,
@@ -401,10 +333,10 @@
   },
   {
    "repo": "zhenbai123/GPT-code-video-skills",
-   "stars": 985,
-   "d24": 131,
+   "stars": 986,
+   "d24": 127,
    "est": false,
-   "forks": 123,
+   "forks": 124,
    "contrib": null,
    "score": 82,
    "cat": "Agents",
@@ -412,8 +344,8 @@
   },
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 3018,
-   "d24": 128,
+   "stars": 3017,
+   "d24": 123,
    "est": false,
    "forks": 359,
    "contrib": null,
@@ -423,10 +355,10 @@
   },
   {
    "repo": "ShintoKosei/Opusetta",
-   "stars": 1010,
-   "d24": 75,
+   "stars": 1011,
+   "d24": 73,
    "est": false,
-   "forks": 89,
+   "forks": 90,
    "contrib": null,
    "score": 79,
    "cat": "Tools",
@@ -435,7 +367,7 @@
   {
    "repo": "51bodila/awesome-chatgpt-trading",
    "stars": 1138,
-   "d24": 43,
+   "d24": 42,
    "est": false,
    "forks": 136,
    "contrib": null,
@@ -454,7 +386,7 @@
    "grow": null,
    "score": 95,
    "cat": "Vision",
-   "likes": 3020
+   "likes": 3029
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -466,7 +398,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Vision",
-   "likes": 10027
+   "likes": 10030
   },
   {
    "name": "Ideogram-4.6-dev",
@@ -475,9 +407,9 @@
    "at": "2026-12-01T19:10:20.000Z",
    "dl": 7989,
    "grow": 0,
-   "score": 88,
+   "score": 87,
    "cat": "Vision",
-   "likes": 1245
+   "likes": 1246
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -489,7 +421,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 3911
+   "likes": 3919
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -924,42 +856,51 @@
    "kind": "News"
   },
   {
-   "t": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-   "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-   "at": "2026-12-15T21:42:25Z",
-   "src": "The Guardian",
+   "t": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "at": "2026-12-16T00:00:00.000Z",
+   "src": "OpenAI",
+   "kind": "Lab blog"
+  },
+  {
+   "t": "Pope Leo urges global action to avert AI warfare spiral",
+   "url": "https://www.perthnow.com.au/news/religion-and-belief/pope-leo-urges-global-action-to-avert-ai-warfare-spiral-c-23304573",
+   "at": "2026-12-15T22:29:46Z",
+   "src": "PerthNow",
    "kind": "News"
   },
   {
-   "t": "My GPU had room for nearly twice the context llama.cpp was giving my local LLM, and one change unlocked it",
-   "url": "https://www.xda-developers.com/my-gpu-fits-twice-the-context-for-my-local-llm-after-one-llamacpp-change/",
-   "at": "2026-12-15T21:30:20Z",
-   "src": "XDA Developers",
+   "t": "AI risks no longer hypothetical, Meloni tells G20, proposes verifiable commitments",
+   "url": "https://www.lokmattimes.com/technology/ai-risks-no-longer-hypothetical-meloni-tells-g20-proposes-verifiable-commitments-a001-w02/",
+   "at": "2026-12-15T22:14:04Z",
+   "src": "Lokmat Times",
    "kind": "News"
   },
   {
-   "t": "Google's answer to Meta Muse and OpenAI Dots is here",
-   "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
-   "at": "2026-12-15T21:23:38Z",
-   "src": "ZDNet",
-   "kind": "News"
-  },
-  {
-   "t": "Trump hands G20 presidency to UK’s Burnham; trusted AI, healthcare and inclusive growth top 2027 agenda",
-   "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-hands-g20-presidency-to-uks-burnham-trusted-ai-healthcare-and-inclusive-growth-top-2027-agenda/articleshow/136771282.cms",
-   "at": "2026-12-15T21:21:03Z",
-   "src": "The Economic Times",
+   "t": "Trump says he will discuss AI with Chinese President Xi Jinping",
+   "url": "https://scanx.trade/stock-market-news/global/trump-says-he-will-discuss-ai-chinese-president-xi-jinping/58917926",
+   "at": "2026-12-15T22:05:34Z",
+   "src": "scanx.trade",
    "kind": "News"
   }
  ],
  "discussions": [
   {
    "src": "Hacker News",
+   "t": "Researcher releases iOS zero-day after no response from Apple",
+   "url": "https://news.ycombinator.com/item?id=50906571",
+   "link": "https://github.com/lostfnm/hotd0g",
+   "up": 2207,
+   "com": 1097,
+   "at": "2026-12-15T16:03:32.000Z"
+  },
+  {
+   "src": "Hacker News",
    "t": "We call upon Congress to protect open source and open-weight A.I.",
    "url": "https://news.ycombinator.com/item?id=50913048",
    "link": "https://openintelligence.foundation/protect-open-models/",
-   "up": 801,
-   "com": 274,
+   "up": 817,
+   "com": 277,
    "at": "2026-12-16T00:36:57.000Z"
   },
   {
@@ -967,8 +908,8 @@
    "t": "OpenPilot 1.0",
    "url": "https://news.ycombinator.com/item?id=50909348",
    "link": "https://blog.comma.ai/openpilot1.0/",
-   "up": 867,
-   "com": 310,
+   "up": 883,
+   "com": 312,
    "at": "2026-12-15T19:14:36.000Z"
   },
   {
@@ -976,8 +917,8 @@
    "t": "Gemini Decision 2",
    "url": "https://news.ycombinator.com/item?id=50911482",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "up": 423,
-   "com": 122,
+   "up": 437,
+   "com": 127,
    "at": "2026-12-15T22:07:20.000Z"
   },
   {
@@ -985,8 +926,8 @@
    "t": "AI attack tools are making margin calls on tech debt",
    "url": "https://news.ycombinator.com/item?id=50914441",
    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "up": 219,
-   "com": 141,
+   "up": 236,
+   "com": 154,
    "at": "2026-12-16T03:26:39.000Z"
   },
   {
@@ -994,17 +935,9 @@
    "t": "Ask HN: How do I stop getting dumber",
    "url": "https://news.ycombinator.com/item?id=50906074",
    "link": "",
-   "up": 612,
-   "com": 441,
+   "up": 613,
+   "com": 443,
    "at": "2026-12-15T15:26:14.000Z"
-  },
-  {
-   "src": "DEV",
-   "t": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
-   "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
-   "up": 39,
-   "com": 9,
-   "at": "2026-12-16T08:37:07Z"
   }
  ]
 }
