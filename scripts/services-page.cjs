@@ -86,8 +86,8 @@ module.exports = function servicesPage({ page, SITE, breadcrumb }) {
   </article>
   <article>
     <div class="work-tag">AI research · Part-time role</div>
-    <h3>Mindral research</h3>
-    <p>Since November 2026 I’ve worked part-time as a research scientist at Mindral, an international AI research team. I co-authored a public preprint on how AI models decide when to use tools, and I now lead a workstream on how small models learn.</p>
+    <h3><a href="https://zenodo.org/records/24785215">Mindral research</a></h3>
+    <p>Since November 2026 I’ve worked part-time as a research scientist at Mindral, an international AI research team. I co-authored <a href="https://zenodo.org/records/24785215">a published preprint</a> on how AI models decide when to use tools, and I now lead a workstream on how small models learn.</p>
     <p class="for-you"><strong>For you:</strong> I know where AI models go wrong, so the assistants I build for you are tested before you rely on them.</p>
   </article>
 </div>
