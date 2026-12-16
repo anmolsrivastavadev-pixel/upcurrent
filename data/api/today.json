@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-16T20:30:59.887Z"
+  "updated": "2026-12-16T21:01:07.817Z"
  },
  "pulse": {
   "trending": 84,
   "accelerating": 3,
   "newModels": 11,
-  "discussions": 50,
-  "stars": 13787
+  "discussions": 51,
+  "stars": 14576
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 97,
-   "grow": 72,
+   "grow": 74,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 17,385",
-    "+12,513 in 24h",
+    "★ 17,537",
+    "+12,331 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -54,11 +54,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 91,
-   "grow": 2,
+   "grow": null,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 7,147",
-    "+171 in 24h",
+    "★ 7,149",
+    "~1,155 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -87,11 +87,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 88,
-   "grow": 0,
+   "grow": 1,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 3,037",
-    "+51 in 24h",
+    "★ 3,039",
+    "+54 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -121,7 +121,7 @@
    "cat": "LLMs",
    "score": 87,
    "grow": 16,
-   "desc": "Model on Hugging Face · open weights · ♥ 947",
+   "desc": "Model on Hugging Face · open weights · ♥ 951",
    "meta": [
     "7.8K downloads",
     "Released 6 days ago"
@@ -181,32 +181,32 @@
  ],
  "breakouts": [
   {
-   "key": "gpt 6.3",
-   "label": "GPT-6.3",
+   "key": "google-ai",
+   "label": "google-ai",
    "n": 3,
    "sources": [
     {
-     "src": "Hacker News",
-     "t": "GPT 6.3 Astra can reconstruct shredded documents",
-     "url": "https://news.ycombinator.com/item?id=50910824"
-    },
-    {
-     "src": "Fortune",
-     "t": "Why OpenAI’s GPT-6.3 Astra, Skydive releases make me more bullish on the future of voice AI",
-     "url": "https://fortune.com/2026/12/15/why-openais-gpt-6-3-astra-skydive-releases-make-me-more-bullish-on-the-future-of-voice-ai/"
-    },
-    {
      "src": "GitHub",
-     "t": "51bodila/awesome-chatgpt-trading",
-     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+     "t": "hoangsvit/google-ai",
+     "url": "https://github.com/hoangsvit/google-ai"
+    },
+    {
+     "src": "Mastodon",
+     "t": "Ok but why can't *I* turn this all off? # Gemini # AI theguardian.com/technology/202 6/dec/16/google-ai-settlement-schools",
+     "url": "https://pdx.social/@mossyfoot/117797951673128564"
+    },
+    {
+     "src": "The Guardian",
+     "t": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+     "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
     }
    ],
-   "since": "2026-12-11T20:30:55.611Z"
+   "since": "2026-12-16T21:01:07.817Z"
   }
  ],
  "hype": [
   {
-   "name": "GPT-6.3",
+   "name": "Gemini 4",
    "url": null,
    "from": null,
    "use": null,
@@ -214,14 +214,14 @@
    "usePct": null,
    "talk": [
     {
-     "src": "Hacker News",
-     "t": "GPT 6.3 Astra can reconstruct shredded documents",
-     "url": "https://news.ycombinator.com/item?id=50910824"
+     "src": "Google DeepMind blog",
+     "t": "How Gemini 4 is helping scientists accelerate their research",
+     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
     },
     {
-     "src": "Fortune",
-     "t": "Why OpenAI’s GPT-6.3 Astra, Skydive releases make me more bullish on the future of voice AI",
-     "url": "https://fortune.com/2026/12/15/why-openais-gpt-6-3-astra-skydive-releases-make-me-more-bullish-on-the-future-of-voice-ai/"
+     "src": "Techmeme",
+     "t": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live",
+     "url": "https://www.techmeme.com/261216/p62#a261216p62"
     }
    ],
    "buzz": 2,
@@ -231,8 +231,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 12513,
-   "useLabel": "+12,513 stars/day",
+   "use": 12331,
+   "useLabel": "+12,331 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -346,19 +346,30 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 17385,
-   "d24": 12513,
+   "stars": 17537,
+   "d24": 12331,
    "est": false,
-   "forks": 3115,
+   "forks": 3151,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
   },
   {
+   "repo": "51bodila/all-uncensored-ai",
+   "stars": 7149,
+   "d24": 1155,
+   "est": true,
+   "forks": 739,
+   "contrib": 2,
+   "score": 91,
+   "cat": "LLMs",
+   "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
+  },
+  {
    "repo": "future-agi/omega",
-   "stars": 1432,
-   "d24": 760,
+   "stars": 1437,
+   "d24": 744,
    "est": false,
    "forks": 52,
    "contrib": null,
@@ -368,41 +379,19 @@
   },
   {
    "repo": "zhenbai123/GPT-code-video-skills",
-   "stars": 1006,
-   "d24": 223,
+   "stars": 1007,
+   "d24": 222,
    "est": true,
-   "forks": 128,
+   "forks": 129,
    "contrib": null,
    "score": 79,
    "cat": "Agents",
    "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"
   },
   {
-   "repo": "51bodila/all-uncensored-ai",
-   "stars": 7147,
-   "d24": 171,
-   "est": false,
-   "forks": 736,
-   "contrib": 2,
-   "score": 91,
-   "cat": "LLMs",
-   "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
-  },
-  {
-   "repo": "ShintoKosei/Opusetta",
-   "stars": 1027,
-   "d24": 54,
-   "est": false,
-   "forks": 92,
-   "contrib": null,
-   "score": 77,
-   "cat": "Tools",
-   "desc": "LSPosed (API 102) Device Region & Environment Guard Module for Android"
-  },
-  {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 3037,
-   "d24": 51,
+   "stars": 3039,
+   "d24": 54,
    "est": false,
    "forks": 363,
    "contrib": null,
@@ -411,9 +400,20 @@
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
   },
   {
+   "repo": "ShintoKosei/Opusetta",
+   "stars": 1027,
+   "d24": 53,
+   "est": false,
+   "forks": 92,
+   "contrib": null,
+   "score": 77,
+   "cat": "Tools",
+   "desc": "LSPosed (API 102) Device Region & Environment Guard Module for Android"
+  },
+  {
    "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 1146,
-   "d24": 15,
+   "stars": 1147,
+   "d24": 17,
    "est": false,
    "forks": 138,
    "contrib": null,
@@ -432,7 +432,7 @@
    "grow": 102,
    "score": 95,
    "cat": "Vision",
-   "likes": 3193
+   "likes": 3199
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -444,7 +444,7 @@
    "grow": null,
    "score": 89,
    "cat": "Vision",
-   "likes": 10124
+   "likes": 10130
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -456,7 +456,7 @@
    "grow": 0,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 3988
+   "likes": 3993
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -467,7 +467,7 @@
    "grow": 16,
    "score": 87,
    "cat": "LLMs",
-   "likes": 947
+   "likes": 951
   },
   {
    "name": "Ideogram-4.6-dev",
@@ -478,7 +478,7 @@
    "grow": 8,
    "score": 86,
    "cat": "Vision",
-   "likes": 1283
+   "likes": 1287
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -490,7 +490,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2340
+   "likes": 2343
   }
  ],
  "free": [
@@ -797,6 +797,13 @@
  },
  "headlines": [
   {
+   "t": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live",
+   "url": "https://www.techmeme.com/261216/p62#a261216p62",
+   "at": "2026-12-16T20:35:02.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
    "at": "2026-12-16T20:03:38.000Z",
@@ -900,13 +907,6 @@
    "at": "2026-12-16T16:30:01.000Z",
    "src": "Techmeme",
    "kind": "News"
-  },
-  {
-   "t": "Google unveils Gemini Titanium, its new frontier cybersecurity model, available to approved partners through Fairwind Beacon, a new tier of its Fairwind Program",
-   "url": "https://www.techmeme.com/261216/p49#a261216p49",
-   "at": "2026-12-16T16:10:03.000Z",
-   "src": "Techmeme",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -915,8 +915,8 @@
    "t": "Gemini Titanium",
    "url": "https://news.ycombinator.com/item?id=50921547",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "up": 533,
-   "com": 246,
+   "up": 549,
+   "com": 254,
    "at": "2026-12-16T16:03:28.000Z"
   },
   {
@@ -924,8 +924,8 @@
    "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "url": "https://news.ycombinator.com/item?id=50921426",
    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "up": 431,
-   "com": 176,
+   "up": 458,
+   "com": 185,
    "at": "2026-12-16T15:54:59.000Z"
   },
   {
@@ -933,36 +933,36 @@
    "t": "Allstate has been attacked almost continuously by AI tools",
    "url": "https://news.ycombinator.com/item?id=50921788",
    "link": "https://www.allstate.com/serviceupdate",
-   "up": 312,
-   "com": 232,
+   "up": 325,
+   "com": 249,
    "at": "2026-12-16T16:22:03.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Opensky – Open-source alternative to OpenAI Skydive",
-   "url": "https://news.ycombinator.com/item?id=50920909",
-   "link": "https://github.com/saadkamal/opensky",
-   "up": 306,
-   "com": 86,
-   "at": "2026-12-16T15:19:06.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-   "url": "https://news.ycombinator.com/item?id=50917761",
-   "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "up": 554,
-   "com": 331,
-   "at": "2026-12-16T11:02:32.000Z"
+   "t": "Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://news.ycombinator.com/item?id=50925298",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "up": 66,
+   "com": 12,
+   "at": "2026-12-16T20:07:25.000Z"
   },
   {
    "src": "Hacker News",
    "t": "We call upon Congress to protect open source and open-weight A.I.",
    "url": "https://news.ycombinator.com/item?id=50913048",
    "link": "https://openintelligence.foundation/protect-open-models/",
-   "up": 1138,
-   "com": 382,
+   "up": 1140,
+   "com": 385,
    "at": "2026-12-16T00:36:57.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "url": "https://news.ycombinator.com/item?id=50917761",
+   "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "up": 555,
+   "com": 332,
+   "at": "2026-12-16T11:02:32.000Z"
   }
  ]
 }
