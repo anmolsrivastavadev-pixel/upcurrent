@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-16T16:01:05.911Z"
+  "updated": "2026-12-16T16:30:56.932Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 3,
   "newModels": 11,
-  "discussions": 48,
-  "stars": 15663
+  "discussions": 47,
+  "stars": 15613
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 97,
-   "grow": 55,
+   "grow": 57,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 15,590",
-    "+13,903 in 24h",
+    "★ 15,863",
+    "+13,867 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -54,11 +54,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 91,
-   "grow": 1,
+   "grow": 2,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 7,109",
-    "+162 in 24h",
+    "★ 7,114",
+    "+164 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -75,7 +75,7 @@
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
     "★ 3,029",
-    "~503 in 24h",
+    "~501 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -115,6 +115,22 @@
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
   },
   {
+   "name": "ACE-Music-V1-Flash",
+   "owner": "ACE-Music",
+   "src": "hf",
+   "cat": "LLMs",
+   "score": 87,
+   "grow": 16,
+   "desc": "Model on Hugging Face · open weights · ♥ 935",
+   "meta": [
+    "7.8K downloads",
+    "Released 6 days ago"
+   ],
+   "at": "2026-12-11T04:24:00.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+  },
+  {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
    "owner": "AtomicChat",
    "src": "hf",
@@ -129,22 +145,6 @@
    "at": "2026-12-04T06:23:33.000Z",
    "breakout": null,
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
-  },
-  {
-   "name": "ACE-Music-V1-Flash",
-   "owner": "ACE-Music",
-   "src": "hf",
-   "cat": "LLMs",
-   "score": 86,
-   "grow": 16,
-   "desc": "Model on Hugging Face · open weights · ♥ 933",
-   "meta": [
-    "7.8K downloads",
-    "Released 5 days ago"
-   ],
-   "at": "2026-12-11T04:24:00.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -185,8 +185,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 13903,
-   "useLabel": "+13,903 stars/day",
+   "use": 13867,
+   "useLabel": "+13,867 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -300,10 +300,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 15590,
-   "d24": 13903,
+   "stars": 15863,
+   "d24": 13867,
    "est": false,
-   "forks": 2762,
+   "forks": 2798,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
@@ -311,10 +311,10 @@
   },
   {
    "repo": "future-agi/omega",
-   "stars": 1253,
-   "d24": 681,
+   "stars": 1264,
+   "d24": 674,
    "est": false,
-   "forks": 45,
+   "forks": 46,
    "contrib": null,
    "score": 74,
    "cat": "Agents",
@@ -323,9 +323,9 @@
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
    "stars": 3029,
-   "d24": 503,
+   "d24": 501,
    "est": true,
-   "forks": 361,
+   "forks": 362,
    "contrib": null,
    "score": 89,
    "cat": "LLMs",
@@ -334,18 +334,18 @@
   {
    "repo": "51bodila/awesome-chatgpt-trading",
    "stars": 1143,
-   "d24": 240,
+   "d24": 239,
    "est": true,
    "forks": 137,
    "contrib": null,
-   "score": 81,
+   "score": 80,
    "cat": "Agents",
    "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 7109,
-   "d24": 162,
+   "stars": 7114,
+   "d24": 164,
    "est": false,
    "forks": 734,
    "contrib": 2,
@@ -356,18 +356,18 @@
   {
    "repo": "zhenbai123/GPT-code-video-skills",
    "stars": 1001,
-   "d24": 105,
+   "d24": 102,
    "est": false,
    "forks": 126,
    "contrib": null,
-   "score": 80,
+   "score": 79,
    "cat": "Agents",
    "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"
   },
   {
    "repo": "ShintoKosei/Opusetta",
    "stars": 1025,
-   "d24": 69,
+   "d24": 66,
    "est": false,
    "forks": 91,
    "contrib": null,
@@ -386,7 +386,7 @@
    "grow": 102,
    "score": 95,
    "cat": "Vision",
-   "likes": 3123
+   "likes": 3132
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -398,7 +398,7 @@
    "grow": 7,
    "score": 89,
    "cat": "Vision",
-   "likes": 10077
+   "likes": 10081
   },
   {
    "name": "Ideogram-4.6-dev",
@@ -409,7 +409,18 @@
    "grow": null,
    "score": 87,
    "cat": "Vision",
-   "likes": 1263
+   "likes": 1264
+  },
+  {
+   "name": "ACE-Music-V1-Flash",
+   "org": "ACE-Music",
+   "lic": "Open weights",
+   "at": "2026-12-11T04:24:00.000Z",
+   "dl": 7849,
+   "grow": 16,
+   "score": 87,
+   "cat": "LLMs",
+   "likes": 935
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -421,18 +432,7 @@
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 3951
-  },
-  {
-   "name": "ACE-Music-V1-Flash",
-   "org": "ACE-Music",
-   "lic": "Open weights",
-   "at": "2026-12-11T04:24:00.000Z",
-   "dl": 7849,
-   "grow": 16,
-   "score": 86,
-   "cat": "LLMs",
-   "likes": 933
+   "likes": 3953
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -758,6 +758,20 @@
  },
  "headlines": [
   {
+   "t": "The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date",
+   "url": "https://www.techmeme.com/261216/p51#a261216p51",
+   "at": "2026-12-16T16:30:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Google unveils Gemini Titanium, its new frontier cybersecurity model, available to approved partners through Fairwind Beacon, a new tier of its Fairwind Program",
+   "url": "https://www.techmeme.com/261216/p49#a261216p49",
+   "at": "2026-12-16T16:10:03.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Advancing frontier cyber defense with Gemini Titanium",
    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
    "at": "2026-12-16T16:00:35.000Z",
@@ -821,27 +835,6 @@
    "kind": "News"
   },
   {
-   "t": "At the G20, President Xi courted US allies to join China's AI body; sources say the EU and the UK are actively seeking Beijing's cooperation on AI safeguards",
-   "url": "https://www.techmeme.com/261216/p36#a261216p36",
-   "at": "2026-12-16T14:19:43.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Cloudflare's 2026 review: bots were 60% of HTML requests, Claude took the lead among AI agents in request volume, and Starlink is a top-five ISP in 114 places",
-   "url": "https://www.techmeme.com/261216/p35#a261216p35",
-   "at": "2026-12-16T14:15:02.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Sources: Howard Lutnick raised concerns in November about OpenAI's cybersecurity safeguards in its GPT-6.2 models, delaying their release by about a week",
-   "url": "https://www.techmeme.com/261216/p34#a261216p34",
-   "at": "2026-12-16T14:10:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Hugging Face Memo Series",
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
    "at": "2026-12-16T12:20:44.000Z",
@@ -868,6 +861,13 @@
    "at": "2026-12-16T06:02:47Z",
    "src": "The Guardian",
    "kind": "News"
+  },
+  {
+   "t": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+   "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+   "at": "2026-12-16T05:06:20Z",
+   "src": "The Guardian",
+   "kind": "News"
   }
  ],
  "discussions": [
@@ -876,26 +876,44 @@
    "t": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
    "url": "https://news.ycombinator.com/item?id=50917761",
    "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "up": 537,
-   "com": 319,
+   "up": 540,
+   "com": 324,
    "at": "2026-12-16T11:02:32.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Researcher releases iOS zero-day after no response from Apple",
-   "url": "https://news.ycombinator.com/item?id=50906571",
-   "link": "https://github.com/lostfnm/hotd0g",
-   "up": 2405,
-   "com": 1202,
-   "at": "2026-12-15T16:03:32.000Z"
+   "t": "Gemini Titanium",
+   "url": "https://news.ycombinator.com/item?id=50921547",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "up": 85,
+   "com": 24,
+   "at": "2026-12-16T16:03:28.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "url": "https://news.ycombinator.com/item?id=50921426",
+   "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "up": 70,
+   "com": 10,
+   "at": "2026-12-16T15:54:59.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Opensky – The best open-source alternative to OpenAI Skydive",
+   "url": "https://news.ycombinator.com/item?id=50920909",
+   "link": "https://github.com/saadkamal/opensky",
+   "up": 83,
+   "com": 28,
+   "at": "2026-12-16T15:19:06.000Z"
   },
   {
    "src": "Hacker News",
    "t": "We call upon Congress to protect open source and open-weight A.I.",
    "url": "https://news.ycombinator.com/item?id=50913048",
    "link": "https://openintelligence.foundation/protect-open-models/",
-   "up": 1049,
-   "com": 341,
+   "up": 1078,
+   "com": 346,
    "at": "2026-12-16T00:36:57.000Z"
   },
   {
@@ -903,27 +921,9 @@
    "t": "OpenPilot 1.0",
    "url": "https://news.ycombinator.com/item?id=50909348",
    "link": "https://blog.comma.ai/openpilot1.0/",
-   "up": 1027,
-   "com": 359,
+   "up": 1035,
+   "com": 374,
    "at": "2026-12-15T19:14:36.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Opensky – The best open-source alternative to OpenAI Skydive",
-   "url": "https://news.ycombinator.com/item?id=50920909",
-   "link": "https://github.com/saadkamal/opensky",
-   "up": 49,
-   "com": 13,
-   "at": "2026-12-16T15:19:06.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "AI attack tools are making margin calls on tech debt",
-   "url": "https://news.ycombinator.com/item?id=50914441",
-   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "up": 384,
-   "com": 237,
-   "at": "2026-12-16T03:26:39.000Z"
   }
  ]
 }
