@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-16T17:01:29.573Z"
+  "updated": "2026-12-16T17:30:57.257Z"
  },
  "pulse": {
   "trending": 84,
   "accelerating": 3,
   "newModels": 11,
-  "discussions": 50,
-  "stars": 15479
+  "discussions": 49,
+  "stars": 15371
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 97,
-   "grow": 60,
+   "grow": 62,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 16,091",
-    "+13,716 in 24h",
+    "★ 16,310",
+    "+13,581 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -57,30 +57,13 @@
    "grow": 2,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 7,115",
-    "+160 in 24h",
+    "★ 7,122",
+    "+166 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
    "breakout": null,
    "url": "https://github.com/51bodila/all-uncensored-ai"
-  },
-  {
-   "name": "awesome-free-ai-apis",
-   "owner": "RitOnchain",
-   "src": "gh",
-   "cat": "LLMs",
-   "score": 89,
-   "grow": null,
-   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-   "meta": [
-    "★ 3,030",
-    "~499 in 24h",
-    "Created 6 days ago"
-   ],
-   "at": "2026-12-10T15:21:20Z",
-   "breakout": null,
-   "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -97,6 +80,23 @@
    "at": "2026-12-03T02:45:46.000Z",
    "breakout": null,
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "name": "awesome-free-ai-apis",
+   "owner": "RitOnchain",
+   "src": "gh",
+   "cat": "LLMs",
+   "score": 88,
+   "grow": null,
+   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+   "meta": [
+    "★ 3,030",
+    "~498 in 24h",
+    "Created 6 days ago"
+   ],
+   "at": "2026-12-10T15:21:20Z",
+   "breakout": null,
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
   },
   {
    "name": "Ideogram-4.6-dev",
@@ -121,7 +121,7 @@
    "cat": "LLMs",
    "score": 87,
    "grow": 16,
-   "desc": "Model on Hugging Face · open weights · ♥ 935",
+   "desc": "Model on Hugging Face · open weights · ♥ 937",
    "meta": [
     "7.8K downloads",
     "Released 6 days ago"
@@ -183,12 +183,17 @@
   {
    "key": "gpt 6.3",
    "label": "GPT-6.3",
-   "n": 3,
+   "n": 4,
    "sources": [
     {
      "src": "Hacker News",
      "t": "GPT 6.3 Astra can reconstruct shredded documents",
      "url": "https://news.ycombinator.com/item?id=50910824"
+    },
+    {
+     "src": "Firstpost",
+     "t": "OpenAI’s GPT-6.3 Astra reconstructs four shredded documents in 20 minutes| Watch",
+     "url": "https://www.firstpost.com/tech/openais-gpt-6-3-astra-reconstructs-four-shredded-documents-in-20-minutes-watch-14067042.html"
     },
     {
      "src": "NDTV Profit",
@@ -219,20 +224,25 @@
      "url": "https://news.ycombinator.com/item?id=50910824"
     },
     {
+     "src": "Firstpost",
+     "t": "OpenAI’s GPT-6.3 Astra reconstructs four shredded documents in 20 minutes| Watch",
+     "url": "https://www.firstpost.com/tech/openais-gpt-6-3-astra-reconstructs-four-shredded-documents-in-20-minutes-watch-14067042.html"
+    },
+    {
      "src": "NDTV Profit",
      "t": "Can GPT-6.3 Astra Guess Your Phone Password? Viral X Video Sparks Buzz",
      "url": "https://www.ndtvprofit.com/technology/can-gpt-6-3-astra-guess-your-phone-password-viral-x-video-sparks-buzz-12470703"
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "verdict": "Talk only, no public usage numbers"
   },
   {
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 13716,
-   "useLabel": "+13,716 stars/day",
+   "use": 13581,
+   "useLabel": "+13,581 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -346,10 +356,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 16091,
-   "d24": 13716,
+   "stars": 16310,
+   "d24": 13581,
    "est": false,
-   "forks": 2851,
+   "forks": 2891,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
@@ -357,10 +367,10 @@
   },
   {
    "repo": "future-agi/omega",
-   "stars": 1292,
-   "d24": 702,
+   "stars": 1320,
+   "d24": 728,
    "est": false,
-   "forks": 46,
+   "forks": 47,
    "contrib": null,
    "score": 74,
    "cat": "Agents",
@@ -369,17 +379,17 @@
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
    "stars": 3030,
-   "d24": 499,
+   "d24": 498,
    "est": true,
    "forks": 362,
    "contrib": null,
-   "score": 89,
+   "score": 88,
    "cat": "LLMs",
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 1143,
+   "stars": 1144,
    "d24": 237,
    "est": true,
    "forks": 138,
@@ -390,8 +400,8 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 7115,
-   "d24": 160,
+   "stars": 7122,
+   "d24": 166,
    "est": false,
    "forks": 735,
    "contrib": 2,
@@ -402,7 +412,7 @@
   {
    "repo": "zhenbai123/GPT-code-video-skills",
    "stars": 1001,
-   "d24": 99,
+   "d24": 96,
    "est": false,
    "forks": 126,
    "contrib": null,
@@ -412,10 +422,10 @@
   },
   {
    "repo": "ShintoKosei/Opusetta",
-   "stars": 1026,
-   "d24": 66,
+   "stars": 1027,
+   "d24": 65,
    "est": false,
-   "forks": 91,
+   "forks": 92,
    "contrib": null,
    "score": 78,
    "cat": "Tools",
@@ -432,7 +442,7 @@
    "grow": 102,
    "score": 95,
    "cat": "Vision",
-   "likes": 3137
+   "likes": 3146
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -444,7 +454,7 @@
    "grow": 7,
    "score": 89,
    "cat": "Vision",
-   "likes": 10085
+   "likes": 10092
   },
   {
    "name": "Ideogram-4.6-dev",
@@ -455,7 +465,7 @@
    "grow": null,
    "score": 88,
    "cat": "Vision",
-   "likes": 1264
+   "likes": 1268
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -466,7 +476,7 @@
    "grow": 16,
    "score": 87,
    "cat": "LLMs",
-   "likes": 935
+   "likes": 937
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -478,7 +488,7 @@
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 3954
+   "likes": 3960
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -490,7 +500,7 @@
    "grow": null,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2323
+   "likes": 2325
   }
  ],
  "free": [
@@ -804,6 +814,34 @@
  },
  "headlines": [
   {
+   "t": "Sources: some OpenAI executives have discussed making its IPO filing public as early as late February, setting up an IPO possibly in the spring",
+   "url": "https://www.techmeme.com/261216/p56#a261216p56",
+   "at": "2026-12-16T17:20:03.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement personnel",
+   "url": "https://www.techmeme.com/261216/p55#a261216p55",
+   "at": "2026-12-16T17:15:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "How the US Commerce Department's BIS became mired in dysfunction during the second Trump administration as it expedited Nvidia's requests while delaying others",
+   "url": "https://www.techmeme.com/261216/p54#a261216p54",
+   "at": "2026-12-16T17:10:16.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "They were laid off in the AI boom. But they’re still betting on tech",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
+   "at": "2026-12-16T17:00:49Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026",
    "url": "https://www.techmeme.com/261216/p53#a261216p53",
    "at": "2026-12-16T16:45:01.000Z",
@@ -881,39 +919,11 @@
    "kind": "News"
   },
   {
-   "t": "Enterprise AI adoption is driving silent hiring freezes, unfilled roles, and attrition, not mass layoffs; nearly 2M Americans have been unemployed for 6+ months",
-   "url": "https://www.techmeme.com/261216/p41#a261216p41",
-   "at": "2026-12-16T14:50:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Hugging Face Memo Series",
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
    "at": "2026-12-16T12:20:44.000Z",
    "src": "Hugging Face",
    "kind": "Lab blog"
-  },
-  {
-   "t": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
-   "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
-   "at": "2026-12-16T11:08:31Z",
-   "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-   "at": "2026-12-16T11:01:36Z",
-   "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-   "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
-   "at": "2026-12-16T06:02:47Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -922,8 +932,8 @@
    "t": "Gemini Titanium",
    "url": "https://news.ycombinator.com/item?id=50921547",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "up": 177,
-   "com": 82,
+   "up": 251,
+   "com": 119,
    "at": "2026-12-16T16:03:28.000Z"
   },
   {
@@ -931,8 +941,8 @@
    "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "url": "https://news.ycombinator.com/item?id=50921426",
    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "up": 147,
-   "com": 39,
+   "up": 203,
+   "com": 52,
    "at": "2026-12-16T15:54:59.000Z"
   },
   {
@@ -940,17 +950,26 @@
    "t": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
    "url": "https://news.ycombinator.com/item?id=50917761",
    "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "up": 541,
-   "com": 325,
+   "up": 545,
+   "com": 327,
    "at": "2026-12-16T11:02:32.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Allstate has been attacked almost continuously by AI tools",
+   "url": "https://news.ycombinator.com/item?id=50921788",
+   "link": "https://www.allstate.com/serviceupdate",
+   "up": 91,
+   "com": 38,
+   "at": "2026-12-16T16:22:03.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Opensky – Open-source alternative to OpenAI Skydive",
    "url": "https://news.ycombinator.com/item?id=50920909",
    "link": "https://github.com/saadkamal/opensky",
-   "up": 114,
-   "com": 38,
+   "up": 147,
+   "com": 46,
    "at": "2026-12-16T15:19:06.000Z"
   },
   {
@@ -958,18 +977,9 @@
    "t": "We call upon Congress to protect open source and open-weight A.I.",
    "url": "https://news.ycombinator.com/item?id=50913048",
    "link": "https://openintelligence.foundation/protect-open-models/",
-   "up": 1090,
-   "com": 354,
+   "up": 1096,
+   "com": 358,
    "at": "2026-12-16T00:36:57.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "OpenPilot 1.0",
-   "url": "https://news.ycombinator.com/item?id=50909348",
-   "link": "https://blog.comma.ai/openpilot1.0/",
-   "up": 1047,
-   "com": 385,
-   "at": "2026-12-15T19:14:36.000Z"
   }
  ]
 }
