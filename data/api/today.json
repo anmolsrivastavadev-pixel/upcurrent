@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T22:01:09.435Z"
+  "updated": "2026-12-17T22:31:19.634Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 1,
   "newModels": 10,
-  "discussions": 43,
-  "stars": 9926
+  "discussions": 42,
+  "stars": 9642
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 31,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 25,397",
-    "+7,575 in 24h",
+    "★ 25,482",
+    "+7,484 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 96,
-   "grow": 42,
+   "grow": 43,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 1,465",
-    "+983 in 24h",
+    "★ 1,475",
+    "+959 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -55,7 +55,7 @@
    "src": "hf",
    "cat": "Vision",
    "score": 94,
-   "grow": 50,
+   "grow": null,
    "desc": "Vision on Hugging Face · open source · ♥ 3.6K",
    "meta": [
     "67K downloads",
@@ -74,13 +74,29 @@
    "grow": null,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 2,184",
-    "~870 in 24h",
+    "★ 2,197",
+    "~868 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
    "breakout": null,
    "url": "https://github.com/lymvista/DeskDive"
+  },
+  {
+   "name": "NemoChonk-Nano-95B-A7B-Preview",
+   "owner": "mistralai",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 91,
+   "grow": null,
+   "desc": "Model on Hugging Face · open weights · ♥ 676",
+   "meta": [
+    "0 downloads",
+    "Released yesterday"
+   ],
+   "at": "2026-12-16T13:29:19.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -99,28 +115,12 @@
    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
   },
   {
-   "name": "NemoChonk-Nano-95B-A7B-Preview",
-   "owner": "mistralai",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 90,
-   "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 641",
-   "meta": [
-    "0 downloads",
-    "Released yesterday"
-   ],
-   "at": "2026-12-16T13:29:19.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
-  },
-  {
    "name": "Qwen4-35B-A3B",
    "owner": "Qwen",
    "src": "hf",
    "cat": "Infrastructure",
    "score": 89,
-   "grow": null,
+   "grow": 0,
    "desc": "Model on Hugging Face · open source · ♥ 10K",
    "meta": [
     "379K downloads",
@@ -183,7 +183,7 @@
   {
    "key": "gpt 6.3",
    "label": "GPT-6.3",
-   "n": 5,
+   "n": 4,
    "sources": [
     {
      "src": "Techmeme",
@@ -194,11 +194,6 @@
      "src": "Times of India",
      "t": "20-year-old Stanford student says that he found 109 pages of scans of shredded paper in Epstein Files, shares how he used GPT-6.3 Astra to do what 'FBI could not'",
      "url": "https://timesofindia.indiatimes.com/technology/tech-news/20-year-old-stanford-student-says-that-he-found-109-pages-of-scans-of-shredded-paper-in-epstein-files-shares-how-he-used-gpt-6-3-astra-to-do-what-fbi-could-not/articleshow/136816457.cms"
-    },
-    {
-     "src": "NDTV Profit",
-     "t": "GPT-6.3 Astra Reconstructs Shredded Documents, Detects Hidden Dice Under A Cup: Viral Videos",
-     "url": "https://www.ndtvprofit.com/technology/gpt-6-3-astra-reconstructs-shredded-documents-detects-hidden-dice-under-a-cup-viral-videos-12477350"
     },
     {
      "src": "YouTube",
@@ -257,17 +252,12 @@
      "url": "https://timesofindia.indiatimes.com/technology/tech-news/20-year-old-stanford-student-says-that-he-found-109-pages-of-scans-of-shredded-paper-in-epstein-files-shares-how-he-used-gpt-6-3-astra-to-do-what-fbi-could-not/articleshow/136816457.cms"
     },
     {
-     "src": "NDTV Profit",
-     "t": "GPT-6.3 Astra Reconstructs Shredded Documents, Detects Hidden Dice Under A Cup: Viral Videos",
-     "url": "https://www.ndtvprofit.com/technology/gpt-6-3-astra-reconstructs-shredded-documents-detects-hidden-dice-under-a-cup-viral-videos-12477350"
-    },
-    {
      "src": "YouTube",
      "t": "OpenAI Strikes Back With GPT-6.3 Astra, AI's Soft Nationalization, and Vance Rejects UBI | EP #322",
      "url": "https://www.youtube.com/watch?v=zPQ_tOXu-bw"
     }
    ],
-   "buzz": 4,
+   "buzz": 3,
    "verdict": "Talk only, no public usage numbers"
   },
   {
@@ -318,8 +308,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 7575,
-   "useLabel": "+7,575 stars/day",
+   "use": 7484,
+   "useLabel": "+7,484 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -433,10 +423,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 25397,
-   "d24": 7575,
+   "stars": 25482,
+   "d24": 7484,
    "est": false,
-   "forks": 4506,
+   "forks": 4512,
    "contrib": 12,
    "score": 96,
    "cat": "Agents",
@@ -444,10 +434,10 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 1465,
-   "d24": 983,
+   "stars": 1475,
+   "d24": 959,
    "est": false,
-   "forks": 179,
+   "forks": 180,
    "contrib": null,
    "score": 96,
    "cat": "LLMs",
@@ -455,30 +445,19 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 2184,
-   "d24": 870,
+   "stars": 2197,
+   "d24": 868,
    "est": true,
-   "forks": 243,
+   "forks": 244,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
   },
   {
-   "repo": "zhenbai123/GPT-code-video-skills",
-   "stars": 1072,
-   "d24": 192,
-   "est": true,
-   "forks": 131,
-   "contrib": null,
-   "score": 74,
-   "cat": "Agents",
-   "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"
-  },
-  {
    "repo": "ShintoKosei/Opusetta",
    "stars": 1053,
-   "d24": 177,
+   "d24": 176,
    "est": true,
    "forks": 93,
    "contrib": null,
@@ -488,14 +467,25 @@
   },
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
-   "stars": 1054,
-   "d24": 120,
+   "stars": 1055,
+   "d24": 118,
    "est": false,
    "forks": 123,
    "contrib": null,
    "score": 78,
    "cat": "Agents",
    "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler."
+  },
+  {
+   "repo": "zhenbai123/GPT-code-video-skills",
+   "stars": 1073,
+   "d24": 28,
+   "est": false,
+   "forks": 131,
+   "contrib": null,
+   "score": 74,
+   "cat": "Agents",
+   "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
@@ -516,10 +506,22 @@
    "lic": "Open source",
    "at": "2026-12-12T15:40:56.000Z",
    "dl": 66827,
-   "grow": 50,
+   "grow": null,
    "score": 94,
    "cat": "Vision",
-   "likes": 3558
+   "likes": 3566
+  },
+  {
+   "name": "NemoChonk-Nano-95B-A7B-Preview",
+   "org": "mistralai",
+   "size": "95B",
+   "lic": "Open weights",
+   "at": "2026-12-16T13:29:19.000Z",
+   "dl": 0,
+   "grow": null,
+   "score": 91,
+   "cat": "Infrastructure",
+   "likes": 676
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -530,19 +532,7 @@
    "grow": 15,
    "score": 90,
    "cat": "LLMs",
-   "likes": 1071
-  },
-  {
-   "name": "NemoChonk-Nano-95B-A7B-Preview",
-   "org": "mistralai",
-   "size": "95B",
-   "lic": "Open weights",
-   "at": "2026-12-16T13:29:19.000Z",
-   "dl": 0,
-   "grow": null,
-   "score": 90,
-   "cat": "Infrastructure",
-   "likes": 641
+   "likes": 1073
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -551,10 +541,10 @@
    "lic": "Open source",
    "at": "2026-12-03T02:45:46.000Z",
    "dl": 378565,
-   "grow": null,
+   "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 10392
+   "likes": 10399
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -566,7 +556,7 @@
    "grow": 6,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 4189
+   "likes": 4194
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -578,7 +568,7 @@
    "grow": 9,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2446
+   "likes": 2448
   }
  ],
  "free": [
@@ -872,7 +862,7 @@
   {
    "t": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "at": "2026-12-17T21:52:21Z",
+   "at": "2026-12-17T22:21:18Z",
    "src": "The Guardian",
    "kind": "News"
   },
@@ -947,13 +937,6 @@
    "kind": "News"
   },
   {
-   "t": "Sources: Microsoft ended September with ~38M Microsoft 365 Copilot paid seats, but withheld the number in its October report as growth slowed sharply to 15% QoQ",
-   "url": "https://www.techmeme.com/261217/p47#a261217p47",
-   "at": "2026-12-17T17:55:00.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
    "at": "2026-12-17T17:52:43.000Z",
@@ -975,9 +958,16 @@
    "kind": "Lab blog"
   },
   {
-   "t": "AI, boy kibble and parasite cleanses: the 20 biggest wellness trends of 2026",
+   "t": "Cadaver fat, boy kibble and parasite cleanses: the 20 biggest wellness trends of 2026",
    "url": "https://www.theguardian.com/wellness/2026/aug/07/biggest-wellness-trends-2026",
    "at": "2026-12-17T16:59:15Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
+   "url": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+   "at": "2026-12-17T14:00:42Z",
    "src": "The Guardian",
    "kind": "News"
   }
@@ -988,8 +978,8 @@
    "t": "Mistral 5 Nano and Flash",
    "url": "https://news.ycombinator.com/item?id=50940325",
    "link": "https://mistral.ai/news/mistral-5/",
-   "up": 620,
-   "com": 188,
+   "up": 688,
+   "com": 200,
    "at": "2026-12-17T18:33:57.000Z"
   },
   {
@@ -997,8 +987,8 @@
    "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 2415,
-   "com": 992,
+   "up": 2418,
+   "com": 996,
    "at": "2026-12-16T23:44:46.000Z"
   },
   {
@@ -1006,17 +996,26 @@
    "t": "Goodbye Electron: Native desktop and web on Rune",
    "url": "https://news.ycombinator.com/item?id=50936753",
    "link": "https://opencode.ai/changelog/v2.6.0",
-   "up": 715,
-   "com": 401,
+   "up": 736,
+   "com": 412,
    "at": "2026-12-17T15:01:06.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "AI companies said the quiet part out loud",
+   "url": "https://news.ycombinator.com/item?id=50943084",
+   "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+   "up": 83,
+   "com": 56,
+   "at": "2026-12-17T21:33:07.000Z"
   },
   {
    "src": "Hacker News",
    "t": "I don't want your Claude output",
    "url": "https://news.ycombinator.com/item?id=50927814",
    "link": "",
-   "up": 1784,
-   "com": 794,
+   "up": 1790,
+   "com": 795,
    "at": "2026-12-16T23:28:40.000Z"
   },
   {
@@ -1024,18 +1023,9 @@
    "t": "Claude Conjectures",
    "url": "https://news.ycombinator.com/item?id=50938868",
    "link": "https://www.anthropic.com/conjectures",
-   "up": 384,
-   "com": 221,
+   "up": 402,
+   "com": 230,
    "at": "2026-12-17T17:05:34.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Ask HN: Google disabled my company's billing mail out of the blue",
-   "url": "https://news.ycombinator.com/item?id=50936177",
-   "link": "",
-   "up": 561,
-   "com": 217,
-   "at": "2026-12-17T14:24:41.000Z"
   }
  ]
 }
