@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T20:01:05.777Z"
+  "updated": "2026-12-17T20:31:19.467Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 1,
   "newModels": 10,
-  "discussions": 41,
-  "stars": 10515
+  "discussions": 40,
+  "stars": 10356
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 29,
+   "grow": 30,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 25,028",
-    "+7,946 in 24h",
+    "★ 25,131",
+    "+7,858 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 96,
-   "grow": 40,
+   "grow": 41,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 1,454",
-    "+1,183 in 24h",
+    "★ 1,455",
+    "+1,119 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 2,126",
-    "~876 in 24h",
+    "★ 2,139",
+    "~874 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -99,6 +99,22 @@
    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
   },
   {
+   "name": "NemoChonk-Nano-95B-A7B-Preview",
+   "owner": "mistralai",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 90,
+   "grow": null,
+   "desc": "Model on Hugging Face · open weights · ♥ 506",
+   "meta": [
+    "0 downloads",
+    "Released yesterday"
+   ],
+   "at": "2026-12-16T13:29:19.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
    "name": "Qwen4-35B-A3B",
    "owner": "Qwen",
    "src": "hf",
@@ -113,22 +129,6 @@
    "at": "2026-12-03T02:45:46.000Z",
    "breakout": null,
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-  },
-  {
-   "name": "NemoChonk-Nano-95B-A7B-Preview",
-   "owner": "mistralai",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 87,
-   "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 455",
-   "meta": [
-    "0 downloads",
-    "Released yesterday"
-   ],
-   "at": "2026-12-16T13:29:19.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -187,8 +187,8 @@
    "sources": [
     {
      "src": "Hacker News",
-     "t": "Mistral 5 Flash and Nano",
-     "url": "https://news.ycombinator.com/item?id=50937919"
+     "t": "Mistral 5 Nano and Flash",
+     "url": "https://news.ycombinator.com/item?id=50940325"
     },
     {
      "src": "DEV",
@@ -202,6 +202,29 @@
     }
    ],
    "since": "2026-12-17T19:31:02.912Z"
+  },
+  {
+   "key": "gpt 6.3",
+   "label": "GPT-6.3",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Techmeme",
+     "t": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more",
+     "url": "https://www.techmeme.com/261217/p55#a261217p55"
+    },
+    {
+     "src": "YouTube",
+     "t": "OpenAI Strikes Back With GPT-6.3 Astra, AI's Soft Nationalization, and Vance Rejects UBI | EP #322",
+     "url": "https://www.youtube.com/watch?v=zPQ_tOXu-bw"
+    },
+    {
+     "src": "GitHub",
+     "t": "51bodila/awesome-chatgpt-trading",
+     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+   ],
+   "since": "2026-12-11T20:30:55.611Z"
   },
   {
    "key": "gemini decision 2",
@@ -238,8 +261,8 @@
    "talk": [
     {
      "src": "Hacker News",
-     "t": "Mistral 5 Flash and Nano",
-     "url": "https://news.ycombinator.com/item?id=50937919"
+     "t": "Mistral 5 Nano and Flash",
+     "url": "https://news.ycombinator.com/item?id=50940325"
     },
     {
      "src": "DEV",
@@ -253,6 +276,28 @@
     }
    ],
    "buzz": 3,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
+   "name": "GPT-6.3",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Techmeme",
+     "t": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more",
+     "url": "https://www.techmeme.com/261217/p55#a261217p55"
+    },
+    {
+     "src": "YouTube",
+     "t": "OpenAI Strikes Back With GPT-6.3 Astra, AI's Soft Nationalization, and Vance Rejects UBI | EP #322",
+     "url": "https://www.youtube.com/watch?v=zPQ_tOXu-bw"
+    }
+   ],
+   "buzz": 2,
    "verdict": "Talk only, no public usage numbers"
   },
   {
@@ -281,8 +326,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 7946,
-   "useLabel": "+7,946 stars/day",
+   "use": 7858,
+   "useLabel": "+7,858 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -396,10 +441,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 25028,
-   "d24": 7946,
+   "stars": 25131,
+   "d24": 7858,
    "est": false,
-   "forks": 4458,
+   "forks": 4473,
    "contrib": 12,
    "score": 96,
    "cat": "Agents",
@@ -407,8 +452,8 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 1454,
-   "d24": 1183,
+   "stars": 1455,
+   "d24": 1119,
    "est": false,
    "forks": 177,
    "contrib": null,
@@ -418,10 +463,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 2126,
-   "d24": 876,
+   "stars": 2139,
+   "d24": 874,
    "est": true,
-   "forks": 240,
+   "forks": 241,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -430,7 +475,7 @@
   {
    "repo": "zhenbai123/GPT-code-video-skills",
    "stars": 1071,
-   "d24": 195,
+   "d24": 194,
    "est": true,
    "forks": 131,
    "contrib": null,
@@ -441,7 +486,7 @@
   {
    "repo": "ShintoKosei/Opusetta",
    "stars": 1053,
-   "d24": 179,
+   "d24": 178,
    "est": true,
    "forks": 93,
    "contrib": null,
@@ -451,21 +496,21 @@
   },
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
-   "stars": 1049,
-   "d24": 127,
+   "stars": 1050,
+   "d24": 125,
    "est": false,
    "forks": 122,
    "contrib": null,
-   "score": 79,
+   "score": 78,
    "cat": "Agents",
    "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler."
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
    "stars": 1159,
-   "d24": 9,
+   "d24": 8,
    "est": false,
-   "forks": 138,
+   "forks": 139,
    "contrib": null,
    "score": 75,
    "cat": "Agents",
@@ -482,7 +527,7 @@
    "grow": 50,
    "score": 94,
    "cat": "Vision",
-   "likes": 3528
+   "likes": 3534
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -493,7 +538,19 @@
    "grow": 15,
    "score": 90,
    "cat": "LLMs",
-   "likes": 1059
+   "likes": 1063
+  },
+  {
+   "name": "NemoChonk-Nano-95B-A7B-Preview",
+   "org": "mistralai",
+   "size": "95B",
+   "lic": "Open weights",
+   "at": "2026-12-16T13:29:19.000Z",
+   "dl": 0,
+   "grow": null,
+   "score": 90,
+   "cat": "Infrastructure",
+   "likes": 506
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -505,19 +562,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 10357
-  },
-  {
-   "name": "NemoChonk-Nano-95B-A7B-Preview",
-   "org": "mistralai",
-   "size": "95B",
-   "lic": "Open weights",
-   "at": "2026-12-16T13:29:19.000Z",
-   "dl": 0,
-   "grow": null,
-   "score": 87,
-   "cat": "Infrastructure",
-   "likes": 455
+   "likes": 10363
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -529,7 +574,7 @@
    "grow": 6,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 4168
+   "likes": 4176
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -541,7 +586,7 @@
    "grow": 9,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2428
+   "likes": 2432
   }
  ],
  "free": [
@@ -835,8 +880,15 @@
   {
    "t": "Epstein files bill becomes US law after both chambers of Congress override Trump’s veto in back-to-back votes – live",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "at": "2026-12-17T19:59:34Z",
+   "at": "2026-12-17T20:19:50Z",
    "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more",
+   "url": "https://www.techmeme.com/261217/p55#a261217p55",
+   "at": "2026-12-17T20:01:08.000Z",
+   "src": "Techmeme",
    "kind": "News"
   },
   {
@@ -936,13 +988,6 @@
    "at": "2026-12-17T17:00:00.000Z",
    "src": "OpenAI",
    "kind": "Lab blog"
-  },
-  {
-   "t": "AI, boy kibble and parasite cleanses: the 20 biggest wellness trends of 2026",
-   "url": "https://www.theguardian.com/wellness/2026/aug/07/biggest-wellness-trends-2026",
-   "at": "2026-12-17T16:59:15Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -951,8 +996,8 @@
    "t": "Mistral 5 Nano and Flash",
    "url": "https://news.ycombinator.com/item?id=50940325",
    "link": "https://mistral.ai/news/mistral-5/",
-   "up": 280,
-   "com": 139,
+   "up": 373,
+   "com": 155,
    "at": "2026-12-17T18:33:57.000Z"
   },
   {
@@ -960,8 +1005,8 @@
    "t": "Goodbye Electron: Native desktop and web on Rune",
    "url": "https://news.ycombinator.com/item?id=50936753",
    "link": "https://opencode.ai/changelog/v2.6.0",
-   "up": 629,
-   "com": 332,
+   "up": 654,
+   "com": 348,
    "at": "2026-12-17T15:01:06.000Z"
   },
   {
@@ -969,7 +1014,7 @@
    "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 2400,
+   "up": 2405,
    "com": 978,
    "at": "2026-12-16T23:44:46.000Z"
   },
@@ -978,8 +1023,8 @@
    "t": "Google suspended our whole GCP project on a suspected Gemini terms violation",
    "url": "https://news.ycombinator.com/item?id=50938539",
    "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "up": 322,
-   "com": 154,
+   "up": 339,
+   "com": 165,
    "at": "2026-12-17T16:45:43.000Z"
   },
   {
@@ -987,18 +1032,18 @@
    "t": "Claude Conjectures",
    "url": "https://news.ycombinator.com/item?id=50938868",
    "link": "https://www.anthropic.com/conjectures",
-   "up": 274,
-   "com": 134,
+   "up": 308,
+   "com": 155,
    "at": "2026-12-17T17:05:34.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Ask HN: Google disabled my company's billing mail out of the blue",
-   "url": "https://news.ycombinator.com/item?id=50936177",
+   "t": "I don't want your Claude output",
+   "url": "https://news.ycombinator.com/item?id=50927814",
    "link": "",
-   "up": 497,
-   "com": 187,
-   "at": "2026-12-17T14:24:41.000Z"
+   "up": 1772,
+   "com": 789,
+   "at": "2026-12-16T23:28:40.000Z"
   }
  ]
 }
