@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T09:01:15.171Z"
+  "updated": "2026-12-17T09:30:59.998Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 0,
   "newModels": 10,
-  "discussions": 37,
-  "stars": 11916
+  "discussions": 38,
+  "stars": 12206
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 97,
-   "grow": 13,
+   "grow": 14,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 21,918",
-    "+10,069 in 24h",
+    "★ 22,099",
+    "+9,969 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": 60,
+   "grow": 62,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 1,640",
-    "+1,335 in 24h",
+    "★ 1,666",
+    "+1,332 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -74,8 +74,8 @@
    "grow": 1,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 7,206",
-    "+114 in 24h",
+    "★ 7,209",
+    "+115 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -120,11 +120,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 87,
-   "grow": 2,
+   "grow": null,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 3,076",
-    "+66 in 24h",
+    "★ 3,079",
+    "~456 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -137,7 +137,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 87,
-   "grow": 0,
+   "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 4.1K",
    "meta": [
     "13M downloads",
@@ -153,7 +153,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 85,
-   "grow": 0,
+   "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 2.4K",
    "meta": [
     "5M downloads",
@@ -232,8 +232,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 10069,
-   "useLabel": "+10,069 stars/day",
+   "use": 9969,
+   "useLabel": "+9,969 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -347,10 +347,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 21918,
-   "d24": 10069,
+   "stars": 22099,
+   "d24": 9969,
    "est": false,
-   "forks": 3948,
+   "forks": 3983,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
@@ -358,19 +358,30 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 1640,
-   "d24": 1335,
+   "stars": 1666,
+   "d24": 1332,
    "est": false,
-   "forks": 181,
+   "forks": 184,
    "contrib": null,
    "score": 95,
    "cat": "Agents",
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
   },
   {
+   "repo": "RitOnchain/awesome-free-ai-apis",
+   "stars": 3079,
+   "d24": 456,
+   "est": true,
+   "forks": 367,
+   "contrib": null,
+   "score": 87,
+   "cat": "LLMs",
+   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
+  },
+  {
    "repo": "51bodila/awesome-chatgpt-trading",
    "stars": 1155,
-   "d24": 211,
+   "d24": 210,
    "est": true,
    "forks": 137,
    "contrib": null,
@@ -380,8 +391,8 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 7206,
-   "d24": 114,
+   "stars": 7209,
+   "d24": 115,
    "est": false,
    "forks": 751,
    "contrib": 2,
@@ -391,8 +402,8 @@
   },
   {
    "repo": "zhenbai123/GPT-code-video-skills",
-   "stars": 1055,
-   "d24": 94,
+   "stars": 1059,
+   "d24": 98,
    "est": false,
    "forks": 132,
    "contrib": null,
@@ -401,20 +412,9 @@
    "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"
   },
   {
-   "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 3076,
-   "d24": 66,
-   "est": false,
-   "forks": 366,
-   "contrib": null,
-   "score": 87,
-   "cat": "LLMs",
-   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
-  },
-  {
    "repo": "ShintoKosei/Opusetta",
    "stars": 1039,
-   "d24": 27,
+   "d24": 26,
    "est": false,
    "forks": 92,
    "contrib": null,
@@ -433,7 +433,7 @@
    "grow": 0,
    "score": 94,
    "cat": "Vision",
-   "likes": 3384
+   "likes": 3390
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -445,7 +445,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Vision",
-   "likes": 10249
+   "likes": 10252
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -456,7 +456,7 @@
    "grow": 0,
    "score": 89,
    "cat": "LLMs",
-   "likes": 1017
+   "likes": 1020
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -465,10 +465,10 @@
    "lic": "Open source",
    "at": "2026-12-04T06:23:33.000Z",
    "dl": 13017502,
-   "grow": 0,
+   "grow": null,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 4088
+   "likes": 4094
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -477,10 +477,10 @@
    "lic": "Open source",
    "at": "2026-12-05T18:27:15.000Z",
    "dl": 5044120,
-   "grow": 0,
+   "grow": null,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2394
+   "likes": 2397
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -492,7 +492,7 @@
    "grow": 0,
    "score": 84,
    "cat": "Infrastructure",
-   "likes": 4168
+   "likes": 4169
   }
  ],
  "free": [
@@ -840,11 +840,11 @@
    "kind": "News"
   },
   {
-   "t": "Docs: Google executives said it was too much of a \"boy scout\" in its strategy promoting Gemini to kids, telling workers to \"stop playing nice\" and go \"hardcore\"",
-   "url": "https://www.techmeme.com/261216/p79#a261216p79",
-   "at": "2026-12-17T04:40:03.000Z",
-   "src": "Techmeme",
-   "kind": "News"
+   "t": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "at": "2026-12-17T00:00:00.000Z",
+   "src": "OpenAI",
+   "kind": "Lab blog"
   },
   {
    "t": "Building planetary resilience against disease outbreaks",
@@ -854,74 +854,74 @@
    "kind": "Lab blog"
   },
   {
+   "t": "AI regulations recently discussed with Anthropic and OpenAI, Carney says",
+   "url": "https://globalnews.ca/news/12195277/mark-carney-ai-regulations-anthropic-openai/",
+   "at": "2026-12-16T21:24:01Z",
+   "src": "Global News",
+   "kind": "News"
+  },
+  {
+   "t": "Meta shares early holiday shopping data from Adobe Analytics",
+   "url": "https://www.socialmediatoday.com/news/meta-shares-early-holiday-shopping-data-from-adobe-analytics/886127/",
+   "at": "2026-12-16T21:21:08Z",
+   "src": "Social Media Today",
+   "kind": "News"
+  },
+  {
+   "t": "Snapchat adds AI-generated study tool",
+   "url": "https://www.socialmediatoday.com/news/snapchat-adds-ai-generated-study-tool/886126/",
+   "at": "2026-12-16T21:18:40Z",
+   "src": "Social Media Today",
+   "kind": "News"
+  },
+  {
+   "t": "Maris-Tech Announces 1-for-15 Reverse Split of Ordinary Shares and Tradable Warrants",
+   "url": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/maris-tech-announces-1-for-15-reverse-split-of-ordinary-shares-and-tradable-warrants/2493055",
+   "at": "2026-12-16T21:17:14Z",
+   "src": "The Manila Times",
+   "kind": "News"
+  },
+  {
+   "t": "Meta faces more fines and lawsuits over ads and AI",
+   "url": "https://www.socialmediatoday.com/news/meta-faces-more-fines-and-lawsuits-over-ads-and-ai/886125/",
+   "at": "2026-12-16T21:15:57Z",
+   "src": "Social Media Today",
+   "kind": "News"
+  },
+  {
    "t": "The Risks Of Giving ChatGPT Access To Your Computer",
    "url": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
    "at": "2026-12-16T21:00:00Z",
    "src": "Engadget",
-   "kind": "News"
-  },
-  {
-   "t": "Google will let schools opt out of AI on its search tool",
-   "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/16/google-says-it-will-let-schools-using-its-search-tool-opt-out-of-ai-following-a-1b-settlement/",
-   "at": "2026-12-16T20:56:17Z",
-   "src": "Bnn Bloomberg",
-   "kind": "News"
-  },
-  {
-   "t": "New ChatGPT model reconstructs shredded documents — including a Social Security card and an IRS form — raising security alarms",
-   "url": "https://nypost.com/2026/12/16/business/new-chatgpt-model-reconstructs-shredded-documents-including-a-social-security-card-and-an-irs-form-raising-security-alarms/",
-   "at": "2026-12-16T20:55:17Z",
-   "src": "New York Post",
-   "kind": "News"
-  },
-  {
-   "t": "Police Recover More Than $200 Million in Stolen Nvidia Chips. They Were Being Taken in Two Trailers.",
-   "url": "https://www.ibtimes.com/california-police-recover-stolen-nvidia-chips-3810978",
-   "at": "2026-12-16T20:47:45Z",
-   "src": "International Business Times",
-   "kind": "News"
-  },
-  {
-   "t": "4 states sue U.S., Chinese AI companies demanding safety",
-   "url": "https://www.breitbart.com/news/4-states-sue-u-s-chinese-ai-companies-demanding-safety/",
-   "at": "2026-12-16T20:46:07Z",
-   "src": "Breitbart News Network",
-   "kind": "News"
-  },
-  {
-   "t": "Google to pay $1 bn penalty, let schools turn off AI search features",
-   "url": "https://www.bangkokpost.com/world/3373959/google-to-pay-1-bn-penalty-let-schools-turn-off-ai-search-features",
-   "at": "2026-12-16T20:45:00Z",
-   "src": "Bangkok Post",
    "kind": "News"
   }
  ],
  "discussions": [
   {
    "src": "Hacker News",
-   "t": "I don't want your goddamn Claude output",
-   "url": "https://news.ycombinator.com/item?id=50927814",
-   "link": "",
-   "up": 1503,
-   "com": 677,
-   "at": "2026-12-16T23:28:40.000Z"
-  },
-  {
-   "src": "Hacker News",
    "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 1447,
-   "com": 568,
+   "up": 1505,
+   "com": 585,
    "at": "2026-12-16T23:44:46.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "I don't want your goddamn Claude output",
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "link": "",
+   "up": 1519,
+   "com": 686,
+   "at": "2026-12-16T23:28:40.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Gemini Titanium",
    "url": "https://news.ycombinator.com/item?id=50921547",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "up": 703,
-   "com": 316,
+   "up": 704,
+   "com": 320,
    "at": "2026-12-16T16:03:28.000Z"
   },
   {
@@ -929,8 +929,8 @@
    "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "url": "https://news.ycombinator.com/item?id=50921426",
    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "up": 596,
-   "com": 229,
+   "up": 597,
+   "com": 230,
    "at": "2026-12-16T15:54:59.000Z"
   },
   {
@@ -938,7 +938,7 @@
    "t": "AI undermines decades of research on effective problem solving",
    "url": "https://news.ycombinator.com/item?id=50921804",
    "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-   "up": 498,
+   "up": 502,
    "com": 208,
    "at": "2026-12-16T16:23:17.000Z"
   },
@@ -947,8 +947,8 @@
    "t": "Allstate has been attacked almost continuously by AI tools",
    "url": "https://news.ycombinator.com/item?id=50921788",
    "link": "https://www.allstate.com/serviceupdate",
-   "up": 495,
-   "com": 364,
+   "up": 499,
+   "com": 366,
    "at": "2026-12-16T16:22:03.000Z"
   }
  ]
