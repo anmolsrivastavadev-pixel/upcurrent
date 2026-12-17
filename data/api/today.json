@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T20:31:19.467Z"
+  "updated": "2026-12-17T21:01:07.929Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 1,
   "newModels": 10,
-  "discussions": 40,
-  "stars": 10356
+  "discussions": 38,
+  "stars": 10220
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 30,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 25,131",
-    "+7,858 in 24h",
+    "★ 25,229",
+    "+7,772 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -41,30 +41,13 @@
    "grow": 41,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 1,455",
-    "+1,119 in 24h",
+    "★ 1,458",
+    "+1,068 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-16T14:01:50Z",
    "breakout": null,
    "url": "https://github.com/SirilLM/siri-llm"
-  },
-  {
-   "name": "DeskDive",
-   "owner": "lymvista",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 94,
-   "grow": null,
-   "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-   "meta": [
-    "★ 2,139",
-    "~874 in 24h",
-    "Created 2 days ago"
-   ],
-   "at": "2026-12-15T09:45:49Z",
-   "breakout": null,
-   "url": "https://github.com/lymvista/DeskDive"
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -81,6 +64,23 @@
    "at": "2026-12-12T15:40:56.000Z",
    "breakout": null,
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "name": "DeskDive",
+   "owner": "lymvista",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 93,
+   "grow": null,
+   "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "meta": [
+    "★ 2,155",
+    "~873 in 24h",
+    "Created 2 days ago"
+   ],
+   "at": "2026-12-15T09:45:49Z",
+   "breakout": null,
+   "url": "https://github.com/lymvista/DeskDive"
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -105,7 +105,7 @@
    "cat": "Infrastructure",
    "score": 90,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 506",
+   "desc": "Model on Hugging Face · open weights · ♥ 555",
    "meta": [
     "0 downloads",
     "Released yesterday"
@@ -181,6 +181,39 @@
  ],
  "breakouts": [
   {
+   "key": "gpt 6.3",
+   "label": "GPT-6.3",
+   "n": 5,
+   "sources": [
+    {
+     "src": "Techmeme",
+     "t": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more",
+     "url": "https://www.techmeme.com/261217/p55#a261217p55"
+    },
+    {
+     "src": "http://forklog.com/",
+     "t": "GPT-6.3 Astra Accurately Guesses PIN Codes from Videos with Hidden Smartphone Screens",
+     "url": "https://forklog.com/en/gpt-6-3-astra-accurately-guesses-pin-codes-from-videos-with-hidden-smartphone-screens/"
+    },
+    {
+     "src": "Analytics India Magazine",
+     "t": "OpenAI’s GPT-6.3 Astra Makes Anthropic Look Ridiculously Expensive",
+     "url": "https://analyticsindiamag.com/ai-features/openais-gpt-63-astra-makes-anthropic-look-ridiculously-expensive"
+    },
+    {
+     "src": "YouTube",
+     "t": "OpenAI Strikes Back With GPT-6.3 Astra, AI's Soft Nationalization, and Vance Rejects UBI | EP #322",
+     "url": "https://www.youtube.com/watch?v=zPQ_tOXu-bw"
+    },
+    {
+     "src": "GitHub",
+     "t": "51bodila/awesome-chatgpt-trading",
+     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+   ],
+   "since": "2026-12-11T20:30:55.611Z"
+  },
+  {
    "key": "mistral 5",
    "label": "Mistral 5",
    "n": 3,
@@ -202,29 +235,6 @@
     }
    ],
    "since": "2026-12-17T19:31:02.912Z"
-  },
-  {
-   "key": "gpt 6.3",
-   "label": "GPT-6.3",
-   "n": 3,
-   "sources": [
-    {
-     "src": "Techmeme",
-     "t": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more",
-     "url": "https://www.techmeme.com/261217/p55#a261217p55"
-    },
-    {
-     "src": "YouTube",
-     "t": "OpenAI Strikes Back With GPT-6.3 Astra, AI's Soft Nationalization, and Vance Rejects UBI | EP #322",
-     "url": "https://www.youtube.com/watch?v=zPQ_tOXu-bw"
-    },
-    {
-     "src": "GitHub",
-     "t": "51bodila/awesome-chatgpt-trading",
-     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
-    }
-   ],
-   "since": "2026-12-11T20:30:55.611Z"
   },
   {
    "key": "gemini decision 2",
@@ -251,6 +261,38 @@
   }
  ],
  "hype": [
+  {
+   "name": "GPT-6.3",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Techmeme",
+     "t": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more",
+     "url": "https://www.techmeme.com/261217/p55#a261217p55"
+    },
+    {
+     "src": "http://forklog.com/",
+     "t": "GPT-6.3 Astra Accurately Guesses PIN Codes from Videos with Hidden Smartphone Screens",
+     "url": "https://forklog.com/en/gpt-6-3-astra-accurately-guesses-pin-codes-from-videos-with-hidden-smartphone-screens/"
+    },
+    {
+     "src": "Analytics India Magazine",
+     "t": "OpenAI’s GPT-6.3 Astra Makes Anthropic Look Ridiculously Expensive",
+     "url": "https://analyticsindiamag.com/ai-features/openais-gpt-63-astra-makes-anthropic-look-ridiculously-expensive"
+    },
+    {
+     "src": "YouTube",
+     "t": "OpenAI Strikes Back With GPT-6.3 Astra, AI's Soft Nationalization, and Vance Rejects UBI | EP #322",
+     "url": "https://www.youtube.com/watch?v=zPQ_tOXu-bw"
+    }
+   ],
+   "buzz": 4,
+   "verdict": "Talk only, no public usage numbers"
+  },
   {
    "name": "Mistral 5",
    "url": null,
@@ -279,28 +321,6 @@
    "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "GPT-6.3",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "Techmeme",
-     "t": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more",
-     "url": "https://www.techmeme.com/261217/p55#a261217p55"
-    },
-    {
-     "src": "YouTube",
-     "t": "OpenAI Strikes Back With GPT-6.3 Astra, AI's Soft Nationalization, and Vance Rejects UBI | EP #322",
-     "url": "https://www.youtube.com/watch?v=zPQ_tOXu-bw"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
-  },
-  {
    "name": "Gemini Decision 2",
    "url": null,
    "from": null,
@@ -326,8 +346,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 7858,
-   "useLabel": "+7,858 stars/day",
+   "use": 7772,
+   "useLabel": "+7,772 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -441,10 +461,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 25131,
-   "d24": 7858,
+   "stars": 25229,
+   "d24": 7772,
    "est": false,
-   "forks": 4473,
+   "forks": 4480,
    "contrib": 12,
    "score": 96,
    "cat": "Agents",
@@ -452,8 +472,8 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 1455,
-   "d24": 1119,
+   "stars": 1458,
+   "d24": 1068,
    "est": false,
    "forks": 177,
    "contrib": null,
@@ -463,19 +483,19 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 2139,
-   "d24": 874,
+   "stars": 2155,
+   "d24": 873,
    "est": true,
-   "forks": 241,
+   "forks": 243,
    "contrib": null,
-   "score": 94,
+   "score": 93,
    "cat": "Agents",
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
   },
   {
    "repo": "zhenbai123/GPT-code-video-skills",
    "stars": 1071,
-   "d24": 194,
+   "d24": 193,
    "est": true,
    "forks": 131,
    "contrib": null,
@@ -490,14 +510,14 @@
    "est": true,
    "forks": 93,
    "contrib": null,
-   "score": 73,
+   "score": 72,
    "cat": "Tools",
    "desc": "LSPosed (API 102) Device Region & Environment Guard Module for Android"
   },
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
-   "stars": 1050,
-   "d24": 125,
+   "stars": 1053,
+   "d24": 126,
    "est": false,
    "forks": 122,
    "contrib": null,
@@ -507,8 +527,8 @@
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 1159,
-   "d24": 8,
+   "stars": 1160,
+   "d24": 10,
    "est": false,
    "forks": 139,
    "contrib": null,
@@ -527,7 +547,7 @@
    "grow": 50,
    "score": 94,
    "cat": "Vision",
-   "likes": 3534
+   "likes": 3540
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -538,7 +558,7 @@
    "grow": 15,
    "score": 90,
    "cat": "LLMs",
-   "likes": 1063
+   "likes": 1068
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -550,7 +570,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 506
+   "likes": 555
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -562,7 +582,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 10363
+   "likes": 10368
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -574,7 +594,7 @@
    "grow": 6,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 4176
+   "likes": 4181
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -586,7 +606,7 @@
    "grow": 9,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2432
+   "likes": 2440
   }
  ],
  "free": [
@@ -878,9 +898,9 @@
  },
  "headlines": [
   {
-   "t": "Epstein files bill becomes US law after both chambers of Congress override Trump’s veto in back-to-back votes – live",
+   "t": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "at": "2026-12-17T20:19:50Z",
+   "at": "2026-12-17T20:50:06Z",
    "src": "The Guardian",
    "kind": "News"
   },
@@ -996,53 +1016,53 @@
    "t": "Mistral 5 Nano and Flash",
    "url": "https://news.ycombinator.com/item?id=50940325",
    "link": "https://mistral.ai/news/mistral-5/",
-   "up": 373,
-   "com": 155,
+   "up": 457,
+   "com": 167,
    "at": "2026-12-17T18:33:57.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Goodbye Electron: Native desktop and web on Rune",
-   "url": "https://news.ycombinator.com/item?id=50936753",
-   "link": "https://opencode.ai/changelog/v2.6.0",
-   "up": 654,
-   "com": 348,
-   "at": "2026-12-17T15:01:06.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 2405,
-   "com": 978,
+   "up": 2407,
+   "com": 980,
    "at": "2026-12-16T23:44:46.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-   "url": "https://news.ycombinator.com/item?id=50938539",
-   "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "up": 339,
-   "com": 165,
-   "at": "2026-12-17T16:45:43.000Z"
+   "t": "Goodbye Electron: Native desktop and web on Rune",
+   "url": "https://news.ycombinator.com/item?id=50936753",
+   "link": "https://opencode.ai/changelog/v2.6.0",
+   "up": 676,
+   "com": 373,
+   "at": "2026-12-17T15:01:06.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Claude Conjectures",
    "url": "https://news.ycombinator.com/item?id=50938868",
    "link": "https://www.anthropic.com/conjectures",
-   "up": 308,
-   "com": 155,
+   "up": 335,
+   "com": 184,
    "at": "2026-12-17T17:05:34.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "url": "https://news.ycombinator.com/item?id=50938539",
+   "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "up": 354,
+   "com": 169,
+   "at": "2026-12-17T16:45:43.000Z"
   },
   {
    "src": "Hacker News",
    "t": "I don't want your Claude output",
    "url": "https://news.ycombinator.com/item?id=50927814",
    "link": "",
-   "up": 1772,
-   "com": 789,
+   "up": 1776,
+   "com": 790,
    "at": "2026-12-16T23:28:40.000Z"
   }
  ]
