@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T05:30:55.693Z"
+  "updated": "2026-12-17T06:01:08.563Z"
  },
  "pulse": {
   "trending": 85,
   "accelerating": 0,
   "newModels": 10,
   "discussions": 39,
-  "stars": 11088
+  "stars": 11157
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 20,368",
-    "~9,145 in 24h",
+    "★ 20,598",
+    "~9,162 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": 37,
+   "grow": 41,
    "desc": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 1,405",
-    "+1,207 in 24h",
+    "★ 1,447",
+    "+1,257 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -74,8 +74,8 @@
    "grow": 1,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 7,188",
-    "+110 in 24h",
+    "★ 7,190",
+    "+109 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -105,7 +105,7 @@
    "cat": "LLMs",
    "score": 89,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 997",
+   "desc": "Model on Hugging Face · open weights · ♥ 1K",
    "meta": [
     "7.8K downloads",
     "Released 6 days ago"
@@ -123,8 +123,8 @@
    "grow": 1,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 3,054",
-    "+48 in 24h",
+    "★ 3,058",
+    "+52 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -173,25 +173,80 @@
    "grow": null,
    "desc": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters.",
    "meta": [
-    "▲ 36 upvotes",
+    "▲ 45 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-12-06T19:00:00.000Z",
    "breakout": null
   }
  ],
- "breakouts": [],
+ "breakouts": [
+  {
+   "key": "google-ai",
+   "label": "google-ai",
+   "n": 8,
+   "sources": [
+    {
+     "src": "GitHub",
+     "t": "hoangsvit/google-ai",
+     "url": "https://github.com/hoangsvit/google-ai"
+    },
+    {
+     "src": "The Guardian",
+     "t": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+     "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
+    },
+    {
+     "src": "Norfolk Virginian-Pilot",
+     "t": "Google says it will let schools using its search tool opt out of AI",
+     "url": "https://www.pilotonline.com/2026/12/16/google-ai-tools-in-schools/"
+    },
+    {
+     "src": "Reading Eagle",
+     "t": "Google says it will let schools using its search tool opt out of AI",
+     "url": "https://www.readingeagle.com/2026/12/16/google-ai-tools-in-schools/"
+    },
+    {
+     "src": "St. Paul Pioneer Press",
+     "t": "Google says it will let schools using its search tool opt out of AI",
+     "url": "https://www.twincities.com/2026/12/16/google-ai-tools-in-schools/"
+    },
+    {
+     "src": "The Denver Post",
+     "t": "Google says it will let schools using its search tool opt out of AI",
+     "url": "https://www.denverpost.com/2026/12/16/google-ai-tools-in-schools/"
+    },
+    {
+     "src": "Santa Ana Orange County Register",
+     "t": "Google says it will let schools using its search tool opt out of AI",
+     "url": "https://www.ocregister.com/2026/12/16/google-ai-tools-in-schools/"
+    },
+    {
+     "src": "Hartford Courant",
+     "t": "Google says it will let schools using its search tool opt out of AI",
+     "url": "https://www.courant.com/2026/12/16/google-ai-tools-in-schools/"
+    }
+   ],
+   "since": "2026-12-16T21:01:07.817Z"
+  }
+ ],
  "hype": [
   {
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 9145,
-   "useLabel": "~9,145 stars/day",
+   "use": 9162,
+   "useLabel": "~9,162 stars/day",
    "usePct": 1,
-   "talk": [],
-   "buzz": 0,
-   "verdict": "Used a lot, hardly talked about"
+   "talk": [
+    {
+     "src": "Github.com",
+     "t": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+     "url": "https://github.com/walidboulanouar/freefall"
+    }
+   ],
+   "buzz": 1,
+   "verdict": "The hype matches real use"
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -211,6 +266,17 @@
    "use": 13017502,
    "useLabel": "13M downloads",
    "usePct": 0.9714285714285714,
+   "talk": [],
+   "buzz": 0,
+   "verdict": "Used a lot, hardly talked about"
+  },
+  {
+   "name": "Qwen4-35B-A3B-abliterated-UD-GGUF",
+   "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+   "from": "Hugging Face",
+   "use": 7272867,
+   "useLabel": "7.3M downloads",
+   "usePct": 0.9428571428571428,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -301,10 +367,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 20368,
-   "d24": 9145,
+   "stars": 20598,
+   "d24": 9162,
    "est": true,
-   "forks": 3670,
+   "forks": 3705,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
@@ -312,10 +378,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 1405,
-   "d24": 1207,
+   "stars": 1447,
+   "d24": 1257,
    "est": false,
-   "forks": 154,
+   "forks": 157,
    "contrib": null,
    "score": 95,
    "cat": "Agents",
@@ -323,10 +389,10 @@
   },
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
-   "stars": 973,
+   "stars": 977,
    "d24": 237,
    "est": true,
-   "forks": 113,
+   "forks": 115,
    "contrib": null,
    "score": 83,
    "cat": "Agents",
@@ -334,10 +400,10 @@
   },
   {
    "repo": "future-agi/omega",
-   "stars": 1536,
-   "d24": 222,
+   "stars": 1552,
+   "d24": 224,
    "est": true,
-   "forks": 53,
+   "forks": 54,
    "contrib": null,
    "score": 77,
    "cat": "Agents",
@@ -345,10 +411,10 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 7188,
-   "d24": 110,
+   "stars": 7190,
+   "d24": 109,
    "est": false,
-   "forks": 745,
+   "forks": 747,
    "contrib": 2,
    "score": 91,
    "cat": "LLMs",
@@ -356,8 +422,8 @@
   },
   {
    "repo": "zhenbai123/GPT-code-video-skills",
-   "stars": 1031,
-   "d24": 67,
+   "stars": 1032,
+   "d24": 66,
    "est": false,
    "forks": 129,
    "contrib": null,
@@ -367,8 +433,8 @@
   },
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 3054,
-   "d24": 48,
+   "stars": 3058,
+   "d24": 52,
    "est": false,
    "forks": 366,
    "contrib": null,
@@ -379,7 +445,7 @@
   {
    "repo": "ShintoKosei/Opusetta",
    "stars": 1037,
-   "d24": 34,
+   "d24": 32,
    "est": false,
    "forks": 92,
    "contrib": null,
@@ -409,7 +475,7 @@
    "grow": null,
    "score": 94,
    "cat": "Vision",
-   "likes": 3332
+   "likes": 3340
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -421,7 +487,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Vision",
-   "likes": 10213
+   "likes": 10216
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -432,7 +498,7 @@
    "grow": null,
    "score": 89,
    "cat": "LLMs",
-   "likes": 997
+   "likes": 1002
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -444,7 +510,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 4069
+   "likes": 4072
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -456,7 +522,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2382
+   "likes": 2383
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -468,7 +534,7 @@
    "grow": 0,
    "score": 84,
    "cat": "Infrastructure",
-   "likes": 4161
+   "likes": 4160
   }
  ],
  "free": [
@@ -768,6 +834,20 @@
  },
  "headlines": [
   {
+   "t": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
+   "at": "2026-12-17T06:00:05Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Sources: Sergey Brin's growing role in Google's AI strategy marks a shift toward commercial goals, prompting execs including Jeff Dean and Noam Shazeer to leave",
+   "url": "https://www.techmeme.com/261217/p1#a261217p1",
+   "at": "2026-12-17T05:40:07.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Docs: Google executives said it was too much of a \"boy scout\" in its strategy promoting Gemini to kids, telling workers to \"stop playing nice\" and go \"hardcore\"",
    "url": "https://www.techmeme.com/261216/p79#a261216p79",
    "at": "2026-12-17T04:40:03.000Z",
@@ -838,13 +918,6 @@
    "kind": "Lab blog"
   },
   {
-   "t": "Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029",
-   "url": "https://www.techmeme.com/261216/p66#a261216p66",
-   "at": "2026-12-16T21:45:02.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
    "at": "2026-12-16T20:03:38.000Z",
@@ -871,13 +944,6 @@
    "at": "2026-12-16T18:35:03Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "Far-flung myths of sharia law in London | Brief letters",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/16/far-flung-myths-of-sharia-law-in-london",
-   "at": "2026-12-16T17:49:04Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -886,8 +952,8 @@
    "t": "I don't want your goddamn Claude output",
    "url": "https://news.ycombinator.com/item?id=50927814",
    "link": "",
-   "up": 1282,
-   "com": 583,
+   "up": 1330,
+   "com": 598,
    "at": "2026-12-16T23:28:40.000Z"
   },
   {
@@ -895,8 +961,8 @@
    "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 912,
-   "com": 366,
+   "up": 976,
+   "com": 394,
    "at": "2026-12-16T23:44:46.000Z"
   },
   {
@@ -904,7 +970,7 @@
    "t": "Gemini Titanium",
    "url": "https://news.ycombinator.com/item?id=50921547",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "up": 671,
+   "up": 672,
    "com": 310,
    "at": "2026-12-16T16:03:28.000Z"
   },
@@ -913,7 +979,7 @@
    "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "url": "https://news.ycombinator.com/item?id=50921426",
    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "up": 580,
+   "up": 584,
    "com": 227,
    "at": "2026-12-16T15:54:59.000Z"
   },
@@ -922,7 +988,7 @@
    "t": "Allstate has been attacked almost continuously by AI tools",
    "url": "https://news.ycombinator.com/item?id=50921788",
    "link": "https://www.allstate.com/serviceupdate",
-   "up": 468,
+   "up": 471,
    "com": 351,
    "at": "2026-12-16T16:22:03.000Z"
   },
@@ -931,7 +997,7 @@
    "t": "Opensky – Open-source alternative to OpenAI Skydive",
    "url": "https://news.ycombinator.com/item?id=50920909",
    "link": "https://github.com/saadkamal/opensky",
-   "up": 475,
+   "up": 479,
    "com": 121,
    "at": "2026-12-16T15:19:06.000Z"
   }
