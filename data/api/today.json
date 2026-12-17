@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T04:01:02.308Z"
+  "updated": "2026-12-17T04:30:57.081Z"
  },
  "pulse": {
   "trending": 86,
   "accelerating": 1,
   "newModels": 10,
   "discussions": 40,
-  "stars": 10810
+  "stars": 11051
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 19,848",
-    "~9,168 in 24h",
+    "★ 20,004",
+    "~9,152 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": null,
+   "grow": 31,
    "desc": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 1,324",
-    "~752 in 24h",
+    "★ 1,347",
+    "+1,178 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -74,9 +74,9 @@
    "grow": 0,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 7,179",
-    "+103 in 24h",
-    "Created 6 days ago"
+    "★ 7,181",
+    "+102 in 24h",
+    "Created 7 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
    "breakout": null,
@@ -105,7 +105,7 @@
    "cat": "LLMs",
    "score": 89,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 992",
+   "desc": "Model on Hugging Face · open weights · ♥ 994",
    "meta": [
     "7.8K downloads",
     "Released 6 days ago"
@@ -140,7 +140,7 @@
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
     "★ 3,050",
-    "+46 in 24h",
+    "+45 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -173,7 +173,7 @@
    "grow": null,
    "desc": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment.",
    "meta": [
-    "▲ 13 upvotes",
+    "▲ 16 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-12-13T19:00:00.000Z",
@@ -183,33 +183,11 @@
  "breakouts": [],
  "hype": [
   {
-   "name": "Gemini 4",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "Google DeepMind blog",
-     "t": "How Gemini 4 is helping scientists accelerate their research",
-     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
-    },
-    {
-     "src": "Techmeme",
-     "t": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live",
-     "url": "https://www.techmeme.com/261216/p62#a261216p62"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
-  },
-  {
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 9168,
-   "useLabel": "~9,168 stars/day",
+   "use": 9152,
+   "useLabel": "~9,152 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -239,6 +217,16 @@
   }
  ],
  "receipts": [
+  {
+   "name": "sol1560/Captae",
+   "url": "https://github.com/sol1560/Captae",
+   "kind": "stars",
+   "first": "2026-11-29T09:30:54.850Z",
+   "firstV": 908,
+   "m": 2500,
+   "at": "2026-12-17T04:30:57.081Z",
+   "lead": 427.0006197222222
+  },
   {
    "name": "gary23w/f-ck_data_brokers",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
@@ -308,25 +296,15 @@
    "m": 100000,
    "at": "2026-12-16T13:01:20.003Z",
    "lead": 24.506161666666667
-  },
-  {
-   "name": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-   "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-   "kind": "downloads",
-   "first": "2026-12-15T16:31:09.866Z",
-   "firstV": 20800,
-   "m": 100000,
-   "at": "2026-12-16T13:01:20.003Z",
-   "lead": 20.502815833333333
   }
  ],
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 19848,
-   "d24": 9168,
+   "stars": 20004,
+   "d24": 9152,
    "est": true,
-   "forks": 3563,
+   "forks": 3598,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
@@ -334,10 +312,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 1324,
-   "d24": 752,
-   "est": true,
-   "forks": 143,
+   "stars": 1347,
+   "d24": 1178,
+   "est": false,
+   "forks": 145,
    "contrib": null,
    "score": 95,
    "cat": "Agents",
@@ -345,43 +323,32 @@
   },
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
-   "stars": 964,
-   "d24": 239,
+   "stars": 966,
+   "d24": 238,
    "est": true,
    "forks": 113,
    "contrib": null,
-   "score": 84,
+   "score": 83,
    "cat": "Agents",
    "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler."
   },
   {
    "repo": "future-agi/omega",
-   "stars": 1498,
-   "d24": 218,
+   "stars": 1509,
+   "d24": 219,
    "est": true,
    "forks": 52,
    "contrib": null,
-   "score": 76,
+   "score": 77,
    "cat": "Agents",
    "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
   },
   {
-   "repo": "ShintoKosei/Opusetta",
-   "stars": 1034,
-   "d24": 198,
-   "est": true,
-   "forks": 92,
-   "contrib": null,
-   "score": 75,
-   "cat": "Tools",
-   "desc": "LSPosed (API 102) Device Region & Environment Guard Module for Android"
-  },
-  {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 7179,
-   "d24": 103,
+   "stars": 7181,
+   "d24": 102,
    "est": false,
-   "forks": 744,
+   "forks": 745,
    "contrib": 2,
    "score": 91,
    "cat": "LLMs",
@@ -390,7 +357,7 @@
   {
    "repo": "zhenbai123/GPT-code-video-skills",
    "stars": 1027,
-   "d24": 67,
+   "d24": 63,
    "est": false,
    "forks": 129,
    "contrib": null,
@@ -401,18 +368,29 @@
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
    "stars": 3050,
-   "d24": 46,
+   "d24": 45,
    "est": false,
-   "forks": 365,
+   "forks": 366,
    "contrib": null,
    "score": 87,
    "cat": "LLMs",
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
   },
   {
+   "repo": "ShintoKosei/Opusetta",
+   "stars": 1036,
+   "d24": 36,
+   "est": false,
+   "forks": 92,
+   "contrib": null,
+   "score": 75,
+   "cat": "Tools",
+   "desc": "LSPosed (API 102) Device Region & Environment Guard Module for Android"
+  },
+  {
    "repo": "51bodila/awesome-chatgpt-trading",
    "stars": 1153,
-   "d24": 19,
+   "d24": 18,
    "est": false,
    "forks": 138,
    "contrib": null,
@@ -431,7 +409,7 @@
    "grow": null,
    "score": 94,
    "cat": "Vision",
-   "likes": 3314
+   "likes": 3316
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -443,7 +421,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Vision",
-   "likes": 10200
+   "likes": 10206
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -454,7 +432,7 @@
    "grow": null,
    "score": 89,
    "cat": "LLMs",
-   "likes": 992
+   "likes": 994
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -466,7 +444,7 @@
    "grow": 0,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 4064
+   "likes": 4065
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -478,7 +456,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2375
+   "likes": 2378
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -790,6 +768,27 @@
  },
  "headlines": [
   {
+   "t": "Filing: Allstate says it believes AI-driven cyberattacks beginning November 18 forced it to take applications offline after detecting suspicious activity",
+   "url": "https://www.techmeme.com/261216/p77#a261216p77",
+   "at": "2026-12-17T04:15:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Sources: Anthropic suspended its work with Mercor after a late November cyberattack on the AI data company that also prompted Google to pause its partnership",
+   "url": "https://www.techmeme.com/261216/p76#a261216p76",
+   "at": "2026-12-17T04:00:13.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "The literary industry may hurt its credibility and help cheaters by rejecting AI detectors like Pangram as unreliable or biased, despite evidence of accuracy",
+   "url": "https://www.techmeme.com/261216/p75#a261216p75",
+   "at": "2026-12-17T03:40:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Sources: Howard Lutnick did little in response to a March warning from staff that billions of dollars of Nvidia chips were being illegally diverted to China",
    "url": "https://www.techmeme.com/261216/p72#a261216p72",
    "at": "2026-12-17T02:20:00.000Z",
@@ -846,39 +845,11 @@
    "kind": "News"
   },
   {
-   "t": "Google's Gemini Live Duplex 1 ranks #1 on Artificial Analysis' Speech to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 at under half Duplex 1's price",
-   "url": "https://www.techmeme.com/261216/p63#a261216p63",
-   "at": "2026-12-16T21:00:57.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live",
-   "url": "https://www.techmeme.com/261216/p62#a261216p62",
-   "at": "2026-12-16T20:35:02.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
    "at": "2026-12-16T20:03:38.000Z",
    "src": "Google DeepMind",
    "kind": "Lab blog"
-  },
-  {
-   "t": "Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year",
-   "url": "https://www.techmeme.com/261216/p61#a261216p61",
-   "at": "2026-12-16T19:45:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it",
-   "url": "https://www.techmeme.com/261216/p60#a261216p60",
-   "at": "2026-12-16T19:35:00.000Z",
-   "src": "Techmeme",
-   "kind": "News"
   },
   {
    "t": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
@@ -900,6 +871,13 @@
    "at": "2026-12-16T18:35:03Z",
    "src": "The Guardian",
    "kind": "News"
+  },
+  {
+   "t": "Far-flung myths of sharia law in London | Brief letters",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/16/far-flung-myths-of-sharia-law-in-london",
+   "at": "2026-12-16T17:49:04Z",
+   "src": "The Guardian",
+   "kind": "News"
   }
  ],
  "discussions": [
@@ -908,8 +886,8 @@
    "t": "I don't want your goddamn Claude output",
    "url": "https://news.ycombinator.com/item?id=50927814",
    "link": "",
-   "up": 1151,
-   "com": 518,
+   "up": 1193,
+   "com": 542,
    "at": "2026-12-16T23:28:40.000Z"
   },
   {
@@ -917,8 +895,8 @@
    "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 659,
-   "com": 265,
+   "up": 739,
+   "com": 301,
    "at": "2026-12-16T23:44:46.000Z"
   },
   {
@@ -926,8 +904,8 @@
    "t": "Gemini Titanium",
    "url": "https://news.ycombinator.com/item?id=50921547",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "up": 661,
-   "com": 307,
+   "up": 665,
+   "com": 308,
    "at": "2026-12-16T16:03:28.000Z"
   },
   {
@@ -935,7 +913,7 @@
    "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "url": "https://news.ycombinator.com/item?id=50921426",
    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "up": 570,
+   "up": 575,
    "com": 226,
    "at": "2026-12-16T15:54:59.000Z"
   },
@@ -944,8 +922,8 @@
    "t": "Allstate has been attacked almost continuously by AI tools",
    "url": "https://news.ycombinator.com/item?id=50921788",
    "link": "https://www.allstate.com/serviceupdate",
-   "up": 446,
-   "com": 343,
+   "up": 456,
+   "com": 345,
    "at": "2026-12-16T16:22:03.000Z"
   },
   {
@@ -953,7 +931,7 @@
    "t": "Opensky – Open-source alternative to OpenAI Skydive",
    "url": "https://news.ycombinator.com/item?id=50920909",
    "link": "https://github.com/saadkamal/opensky",
-   "up": 458,
+   "up": 463,
    "com": 120,
    "at": "2026-12-16T15:19:06.000Z"
   }
