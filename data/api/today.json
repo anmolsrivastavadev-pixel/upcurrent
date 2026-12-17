@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T19:31:02.912Z"
+  "updated": "2026-12-17T20:01:05.777Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 1,
   "newModels": 10,
-  "discussions": 42,
-  "stars": 10677
+  "discussions": 41,
+  "stars": 10515
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 28,
+   "grow": 29,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 24,929",
-    "+8,043 in 24h",
+    "★ 25,028",
+    "+7,946 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -41,8 +41,8 @@
    "grow": 40,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 1,449",
-    "+1,242 in 24h",
+    "★ 1,454",
+    "+1,183 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 2,106",
-    "~875 in 24h",
+    "★ 2,126",
+    "~876 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -115,6 +115,22 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
+   "name": "NemoChonk-Nano-95B-A7B-Preview",
+   "owner": "mistralai",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 87,
+   "grow": null,
+   "desc": "Model on Hugging Face · open weights · ♥ 455",
+   "meta": [
+    "0 downloads",
+    "Released yesterday"
+   ],
+   "at": "2026-12-16T13:29:19.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
    "owner": "AtomicChat",
    "src": "hf",
@@ -129,22 +145,6 @@
    "at": "2026-12-04T06:23:33.000Z",
    "breakout": null,
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
-  },
-  {
-   "name": "NemoChonk-Nano-95B-A7B-Preview",
-   "owner": "mistralai",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 86,
-   "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 412",
-   "meta": [
-    "0 downloads",
-    "Released yesterday"
-   ],
-   "at": "2026-12-16T13:29:19.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -211,7 +211,7 @@
     {
      "src": "Product Hunt",
      "t": "Gemini Decision 2",
-     "url": "https://www.producthunt.com/products/gemini-decision-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+     "url": "https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
     },
     {
      "src": "DEV",
@@ -281,8 +281,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 8043,
-   "useLabel": "+8,043 stars/day",
+   "use": 7946,
+   "useLabel": "+7,946 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -312,6 +312,16 @@
   }
  ],
  "receipts": [
+  {
+   "name": "walidboulanouar/freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "kind": "stars",
+   "first": "2026-12-15T10:01:13.987Z",
+   "firstV": 1096,
+   "m": 25000,
+   "at": "2026-12-17T20:01:05.777Z",
+   "lead": 57.99771944444444
+  },
   {
    "name": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
    "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
@@ -381,25 +391,15 @@
    "m": 2500,
    "at": "2026-12-16T19:01:07.331Z",
    "lead": 187.0007236111111
-  },
-  {
-   "name": "PopostAI/popost",
-   "url": "https://github.com/PopostAI/popost",
-   "kind": "stars",
-   "first": "2026-12-15T16:31:09.866Z",
-   "firstV": 991,
-   "m": 2500,
-   "at": "2026-12-16T18:01:18.519Z",
-   "lead": 25.50240361111111
   }
  ],
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 24929,
-   "d24": 8043,
+   "stars": 25028,
+   "d24": 7946,
    "est": false,
-   "forks": 4450,
+   "forks": 4458,
    "contrib": 12,
    "score": 96,
    "cat": "Agents",
@@ -407,8 +407,8 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 1449,
-   "d24": 1242,
+   "stars": 1454,
+   "d24": 1183,
    "est": false,
    "forks": 177,
    "contrib": null,
@@ -418,10 +418,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 2106,
-   "d24": 875,
+   "stars": 2126,
+   "d24": 876,
    "est": true,
-   "forks": 239,
+   "forks": 240,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -430,7 +430,7 @@
   {
    "repo": "zhenbai123/GPT-code-video-skills",
    "stars": 1071,
-   "d24": 196,
+   "d24": 195,
    "est": true,
    "forks": 131,
    "contrib": null,
@@ -441,7 +441,7 @@
   {
    "repo": "ShintoKosei/Opusetta",
    "stars": 1053,
-   "d24": 180,
+   "d24": 179,
    "est": true,
    "forks": 93,
    "contrib": null,
@@ -452,7 +452,7 @@
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
    "stars": 1049,
-   "d24": 132,
+   "d24": 127,
    "est": false,
    "forks": 122,
    "contrib": null,
@@ -482,7 +482,7 @@
    "grow": 50,
    "score": 94,
    "cat": "Vision",
-   "likes": 3523
+   "likes": 3528
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -493,7 +493,7 @@
    "grow": 15,
    "score": 90,
    "cat": "LLMs",
-   "likes": 1057
+   "likes": 1059
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -505,7 +505,19 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 10352
+   "likes": 10357
+  },
+  {
+   "name": "NemoChonk-Nano-95B-A7B-Preview",
+   "org": "mistralai",
+   "size": "95B",
+   "lic": "Open weights",
+   "at": "2026-12-16T13:29:19.000Z",
+   "dl": 0,
+   "grow": null,
+   "score": 87,
+   "cat": "Infrastructure",
+   "likes": 455
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -517,19 +529,7 @@
    "grow": 6,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 4161
-  },
-  {
-   "name": "NemoChonk-Nano-95B-A7B-Preview",
-   "org": "mistralai",
-   "size": "95B",
-   "lic": "Open weights",
-   "at": "2026-12-16T13:29:19.000Z",
-   "dl": 0,
-   "grow": null,
-   "score": 86,
-   "cat": "Infrastructure",
-   "likes": 412
+   "likes": 4168
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -541,7 +541,7 @@
    "grow": 9,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2424
+   "likes": 2428
   }
  ],
  "free": [
@@ -833,6 +833,27 @@
  },
  "headlines": [
   {
+   "t": "Epstein files bill becomes US law after both chambers of Congress override Trump’s veto in back-to-back votes – live",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+   "at": "2026-12-17T19:59:34Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents",
+   "url": "https://www.techmeme.com/261217/p54#a261217p54",
+   "at": "2026-12-17T19:45:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Nvidia stock jumps 10%+, on track for its best day since Jensen Huang was reinstated, as traders conclude Lutnick's testimony did not intensify the scandal",
+   "url": "https://www.techmeme.com/261217/p53#a261217p53",
+   "at": "2026-12-17T19:35:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Anthropic launches quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app, and adds live translation on mobile",
    "url": "https://www.techmeme.com/261217/p52#a261217p52",
    "at": "2026-12-17T19:25:02.000Z",
@@ -845,13 +866,6 @@
    "at": "2026-12-17T19:24:18.000Z",
    "src": "Hugging Face",
    "kind": "Lab blog"
-  },
-  {
-   "t": "Epstein files bill becomes US law after both chambers of Congress override Trump’s veto in back-to-back votes – live",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "at": "2026-12-17T19:20:17Z",
-   "src": "The Guardian",
-   "kind": "News"
   },
   {
    "t": "Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed \"NemoChonks\" and developed with Nvidia, claiming Flash beats US open models",
@@ -896,7 +910,7 @@
    "kind": "Lab blog"
   },
   {
-   "t": "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M in research grants",
+   "t": "Anthropic launches Claude Conjectures, an open catalog of hundreds of candidate biology discoveries made using Claude agents, and offers up to $100M in grants",
    "url": "https://www.techmeme.com/261217/p45#a261217p45",
    "at": "2026-12-17T17:35:01.000Z",
    "src": "Techmeme",
@@ -929,20 +943,6 @@
    "at": "2026-12-17T16:59:15Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "Howard Lutnick deflects responsibility for the flow of Nvidia chips to China, instead blaming Scott Bessent, US trade rep Jamieson Greer, and agencies like DOD",
-   "url": "https://www.techmeme.com/261217/p42#a261217p42",
-   "at": "2026-12-17T16:20:02.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Lutnick says Nvidia's internal no-sale list, which included Megaspeed, was \"identical in effect\" to Commerce's Entity List; senators in both parties disagree",
-   "url": "https://www.techmeme.com/261217/p40#a261217p40",
-   "at": "2026-12-17T16:05:02.000Z",
-   "src": "Techmeme",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -951,17 +951,17 @@
    "t": "Mistral 5 Nano and Flash",
    "url": "https://news.ycombinator.com/item?id=50940325",
    "link": "https://mistral.ai/news/mistral-5/",
-   "up": 188,
-   "com": 117,
+   "up": 280,
+   "com": 139,
    "at": "2026-12-17T18:33:57.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+   "t": "Goodbye Electron: Native desktop and web on Rune",
    "url": "https://news.ycombinator.com/item?id=50936753",
    "link": "https://opencode.ai/changelog/v2.6.0",
-   "up": 599,
-   "com": 305,
+   "up": 629,
+   "com": 332,
    "at": "2026-12-17T15:01:06.000Z"
   },
   {
@@ -969,8 +969,8 @@
    "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 2395,
-   "com": 970,
+   "up": 2400,
+   "com": 978,
    "at": "2026-12-16T23:44:46.000Z"
   },
   {
@@ -978,8 +978,8 @@
    "t": "Google suspended our whole GCP project on a suspected Gemini terms violation",
    "url": "https://news.ycombinator.com/item?id=50938539",
    "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "up": 300,
-   "com": 144,
+   "up": 322,
+   "com": 154,
    "at": "2026-12-17T16:45:43.000Z"
   },
   {
@@ -987,8 +987,8 @@
    "t": "Claude Conjectures",
    "url": "https://news.ycombinator.com/item?id=50938868",
    "link": "https://www.anthropic.com/conjectures",
-   "up": 239,
-   "com": 115,
+   "up": 274,
+   "com": 134,
    "at": "2026-12-17T17:05:34.000Z"
   },
   {
@@ -996,8 +996,8 @@
    "t": "Ask HN: Google disabled my company's billing mail out of the blue",
    "url": "https://news.ycombinator.com/item?id=50936177",
    "link": "",
-   "up": 466,
-   "com": 170,
+   "up": 497,
+   "com": 187,
    "at": "2026-12-17T14:24:41.000Z"
   }
  ]
