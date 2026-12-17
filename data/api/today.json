@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T18:30:55.999Z"
+  "updated": "2026-12-17T19:01:02.642Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 1,
-  "newModels": 9,
+  "newModels": 10,
   "discussions": 42,
-  "stars": 11008
+  "stars": 10849
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 27,
+   "grow": 28,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 24,714",
-    "+8,230 in 24h",
+    "★ 24,824",
+    "+8,137 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 96,
-   "grow": 39,
+   "grow": 40,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 1,436",
-    "+1,375 in 24h",
+    "★ 1,446",
+    "+1,315 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 2,083",
-    "~881 in 24h",
+    "★ 2,094",
+    "~878 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -147,6 +147,22 @@
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
   },
   {
+   "name": "NemoChonk-Nano-95B-A7B-Preview",
+   "owner": "mistralai",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 85,
+   "grow": null,
+   "desc": "Model on Hugging Face · open weights · ♥ 363",
+   "meta": [
+    "0 downloads",
+    "Released yesterday"
+   ],
+   "at": "2026-12-16T13:29:19.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
    "name": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
    "owner": "Paper",
    "src": "paper",
@@ -160,23 +176,6 @@
     "Hugging Face Papers"
    ],
    "at": "2026-12-15T19:00:00.000Z",
-   "breakout": null
-  },
-  {
-   "name": "LayerPx",
-   "owner": "Product Hunt",
-   "src": "ph",
-   "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29",
-   "cat": "Tools",
-   "score": 85,
-   "grow": null,
-   "desc": "From messy ideas to a plan tree for solo or team work",
-   "meta": [
-    "▲ 423 votes",
-    "192 comments",
-    "Launched 10h ago"
-   ],
-   "at": "2026-12-17T08:01:00Z",
    "breakout": null
   }
  ],
@@ -232,8 +231,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 8230,
-   "useLabel": "+8,230 stars/day",
+   "use": 8137,
+   "useLabel": "+8,137 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -347,10 +346,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 24714,
-   "d24": 8230,
+   "stars": 24824,
+   "d24": 8137,
    "est": false,
-   "forks": 4416,
+   "forks": 4431,
    "contrib": 12,
    "score": 96,
    "cat": "Agents",
@@ -358,10 +357,10 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 1436,
-   "d24": 1375,
+   "stars": 1446,
+   "d24": 1315,
    "est": false,
-   "forks": 175,
+   "forks": 176,
    "contrib": null,
    "score": 96,
    "cat": "LLMs",
@@ -369,10 +368,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 2083,
-   "d24": 881,
+   "stars": 2094,
+   "d24": 878,
    "est": true,
-   "forks": 234,
+   "forks": 237,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -381,7 +380,7 @@
   {
    "repo": "zhenbai123/GPT-code-video-skills",
    "stars": 1070,
-   "d24": 197,
+   "d24": 196,
    "est": true,
    "forks": 131,
    "contrib": null,
@@ -392,7 +391,7 @@
   {
    "repo": "ShintoKosei/Opusetta",
    "stars": 1053,
-   "d24": 181,
+   "d24": 180,
    "est": true,
    "forks": 93,
    "contrib": null,
@@ -402,8 +401,8 @@
   },
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
-   "stars": 1046,
-   "d24": 136,
+   "stars": 1047,
+   "d24": 133,
    "est": false,
    "forks": 122,
    "contrib": null,
@@ -413,10 +412,10 @@
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 1158,
-   "d24": 8,
+   "stars": 1159,
+   "d24": 10,
    "est": false,
-   "forks": 137,
+   "forks": 138,
    "contrib": null,
    "score": 75,
    "cat": "Agents",
@@ -433,7 +432,7 @@
    "grow": 50,
    "score": 94,
    "cat": "Vision",
-   "likes": 3513
+   "likes": 3516
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -444,7 +443,7 @@
    "grow": 15,
    "score": 90,
    "cat": "LLMs",
-   "likes": 1051
+   "likes": 1052
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -456,7 +455,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 10346
+   "likes": 10352
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -480,19 +479,19 @@
    "grow": 9,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2422
+   "likes": 2423
   },
   {
-   "name": "Qwen4-35B-A3B-GGUF",
-   "org": "unsloth",
-   "size": "35B",
-   "lic": "Open source",
-   "at": "2026-12-03T04:11:31.000Z",
-   "dl": 34959868,
+   "name": "NemoChonk-Nano-95B-A7B-Preview",
+   "org": "mistralai",
+   "size": "95B",
+   "lic": "Open weights",
+   "at": "2026-12-16T13:29:19.000Z",
+   "dl": 0,
    "grow": null,
-   "score": 84,
+   "score": 85,
    "cat": "Infrastructure",
-   "likes": 4204
+   "likes": 363
   }
  ],
  "free": [
@@ -786,7 +785,14 @@
   {
    "t": "Senate voting to override Trump’s veto of Epstein bill after House measure passes – live ",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "at": "2026-12-17T18:29:32Z",
+   "at": "2026-12-17T18:52:33Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "The Guardian view on Andy Burnham’s Britain: a radical challenge to 40 years of neoliberalism | Editorial",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-andy-burnhams-britain-a-radical-challenge-to-40-years-of-neoliberalism",
+   "at": "2026-12-17T18:44:54Z",
    "src": "The Guardian",
    "kind": "News"
   },
@@ -887,13 +893,6 @@
    "at": "2026-12-17T14:00:42Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "HSBC prevents AI agents from accessing customer accounts",
-   "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-   "at": "2026-12-17T13:33:05Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -902,8 +901,8 @@
    "t": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
    "url": "https://news.ycombinator.com/item?id=50936753",
    "link": "https://opencode.ai/changelog/v2.6.0",
-   "up": 501,
-   "com": 262,
+   "up": 555,
+   "com": 288,
    "at": "2026-12-17T15:01:06.000Z"
   },
   {
@@ -911,35 +910,35 @@
    "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 2363,
-   "com": 957,
+   "up": 2384,
+   "com": 964,
    "at": "2026-12-16T23:44:46.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Mistral 5 Flash and Nano",
-   "url": "https://news.ycombinator.com/item?id=50937919",
-   "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-   "up": 280,
-   "com": 87,
-   "at": "2026-12-17T16:05:10.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Google suspended our whole GCP project on a suspected Gemini terms violation",
    "url": "https://news.ycombinator.com/item?id=50938539",
    "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "up": 179,
-   "com": 85,
+   "up": 272,
+   "com": 127,
    "at": "2026-12-17T16:45:43.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Mistral 5 Flash and Nano",
+   "url": "https://news.ycombinator.com/item?id=50937919",
+   "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+   "up": 301,
+   "com": 9,
+   "at": "2026-12-17T16:05:10.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Claude Conjectures",
    "url": "https://news.ycombinator.com/item?id=50938868",
    "link": "https://www.anthropic.com/conjectures",
-   "up": 144,
-   "com": 56,
+   "up": 187,
+   "com": 79,
    "at": "2026-12-17T17:05:34.000Z"
   },
   {
@@ -947,8 +946,8 @@
    "t": "Ask HN: Google disabled my company's billing mail out of the blue",
    "url": "https://news.ycombinator.com/item?id=50936177",
    "link": "",
-   "up": 413,
-   "com": 152,
+   "up": 441,
+   "com": 157,
    "at": "2026-12-17T14:24:41.000Z"
   }
  ]
