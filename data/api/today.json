@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T19:01:02.642Z"
+  "updated": "2026-12-17T19:31:02.912Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 1,
   "newModels": 10,
   "discussions": 42,
-  "stars": 10849
+  "stars": 10677
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 28,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 24,824",
-    "+8,137 in 24h",
+    "★ 24,929",
+    "+8,043 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -41,8 +41,8 @@
    "grow": 40,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 1,446",
-    "+1,315 in 24h",
+    "★ 1,449",
+    "+1,242 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 2,094",
-    "~878 in 24h",
+    "★ 2,106",
+    "~875 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -131,6 +131,22 @@
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   },
   {
+   "name": "NemoChonk-Nano-95B-A7B-Preview",
+   "owner": "mistralai",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 86,
+   "grow": null,
+   "desc": "Model on Hugging Face · open weights · ♥ 412",
+   "meta": [
+    "0 downloads",
+    "Released yesterday"
+   ],
+   "at": "2026-12-16T13:29:19.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "owner": "ISTA-DASLab",
    "src": "hf",
@@ -145,22 +161,6 @@
    "at": "2026-12-05T18:27:15.000Z",
    "breakout": null,
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-  },
-  {
-   "name": "NemoChonk-Nano-95B-A7B-Preview",
-   "owner": "mistralai",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 85,
-   "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 363",
-   "meta": [
-    "0 downloads",
-    "Released yesterday"
-   ],
-   "at": "2026-12-16T13:29:19.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
    "name": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
@@ -180,6 +180,29 @@
   }
  ],
  "breakouts": [
+  {
+   "key": "mistral 5",
+   "label": "Mistral 5",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Hacker News",
+     "t": "Mistral 5 Flash and Nano",
+     "url": "https://news.ycombinator.com/item?id=50937919"
+    },
+    {
+     "src": "DEV",
+     "t": "Mistral 5 Flash and Nano Dropped by Torrent: 422B and 95B, 1M Context, No Benchmarks Yet",
+     "url": "https://dev.to/paullovelace/mistral-5-flash-and-nano-dropped-by-torrent-422b-and-95b-1m-context-no-benchmarks-yet-3f04"
+    },
+    {
+     "src": "Techmeme",
+     "t": "Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed \"NemoChonks\" and developed with Nvidia, claiming Flash beats US open models",
+     "url": "https://www.techmeme.com/261217/p51#a261217p51"
+    }
+   ],
+   "since": "2026-12-17T19:31:02.912Z"
+  },
   {
    "key": "gemini decision 2",
    "label": "Gemini Decision 2",
@@ -206,6 +229,33 @@
  ],
  "hype": [
   {
+   "name": "Mistral 5",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "Mistral 5 Flash and Nano",
+     "url": "https://news.ycombinator.com/item?id=50937919"
+    },
+    {
+     "src": "DEV",
+     "t": "Mistral 5 Flash and Nano Dropped by Torrent: 422B and 95B, 1M Context, No Benchmarks Yet",
+     "url": "https://dev.to/paullovelace/mistral-5-flash-and-nano-dropped-by-torrent-422b-and-95b-1m-context-no-benchmarks-yet-3f04"
+    },
+    {
+     "src": "Techmeme",
+     "t": "Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed \"NemoChonks\" and developed with Nvidia, claiming Flash beats US open models",
+     "url": "https://www.techmeme.com/261217/p51#a261217p51"
+    }
+   ],
+   "buzz": 3,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
    "name": "Gemini Decision 2",
    "url": null,
    "from": null,
@@ -231,8 +281,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 8137,
-   "useLabel": "+8,137 stars/day",
+   "use": 8043,
+   "useLabel": "+8,043 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -346,10 +396,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 24824,
-   "d24": 8137,
+   "stars": 24929,
+   "d24": 8043,
    "est": false,
-   "forks": 4431,
+   "forks": 4450,
    "contrib": 12,
    "score": 96,
    "cat": "Agents",
@@ -357,10 +407,10 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 1446,
-   "d24": 1315,
+   "stars": 1449,
+   "d24": 1242,
    "est": false,
-   "forks": 176,
+   "forks": 177,
    "contrib": null,
    "score": 96,
    "cat": "LLMs",
@@ -368,10 +418,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 2094,
-   "d24": 878,
+   "stars": 2106,
+   "d24": 875,
    "est": true,
-   "forks": 237,
+   "forks": 239,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -379,7 +429,7 @@
   },
   {
    "repo": "zhenbai123/GPT-code-video-skills",
-   "stars": 1070,
+   "stars": 1071,
    "d24": 196,
    "est": true,
    "forks": 131,
@@ -401,8 +451,8 @@
   },
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
-   "stars": 1047,
-   "d24": 133,
+   "stars": 1049,
+   "d24": 132,
    "est": false,
    "forks": 122,
    "contrib": null,
@@ -413,7 +463,7 @@
   {
    "repo": "51bodila/awesome-chatgpt-trading",
    "stars": 1159,
-   "d24": 10,
+   "d24": 9,
    "est": false,
    "forks": 138,
    "contrib": null,
@@ -432,7 +482,7 @@
    "grow": 50,
    "score": 94,
    "cat": "Vision",
-   "likes": 3516
+   "likes": 3523
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -443,7 +493,7 @@
    "grow": 15,
    "score": 90,
    "cat": "LLMs",
-   "likes": 1052
+   "likes": 1057
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -467,7 +517,19 @@
    "grow": 6,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 4158
+   "likes": 4161
+  },
+  {
+   "name": "NemoChonk-Nano-95B-A7B-Preview",
+   "org": "mistralai",
+   "size": "95B",
+   "lic": "Open weights",
+   "at": "2026-12-16T13:29:19.000Z",
+   "dl": 0,
+   "grow": null,
+   "score": 86,
+   "cat": "Infrastructure",
+   "likes": 412
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -479,19 +541,7 @@
    "grow": 9,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2423
-  },
-  {
-   "name": "NemoChonk-Nano-95B-A7B-Preview",
-   "org": "mistralai",
-   "size": "95B",
-   "lic": "Open weights",
-   "at": "2026-12-16T13:29:19.000Z",
-   "dl": 0,
-   "grow": null,
-   "score": 85,
-   "cat": "Infrastructure",
-   "likes": 363
+   "likes": 2424
   }
  ],
  "free": [
@@ -783,10 +833,38 @@
  },
  "headlines": [
   {
-   "t": "Senate voting to override Trump’s veto of Epstein bill after House measure passes – live ",
+   "t": "Anthropic launches quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app, and adds live translation on mobile",
+   "url": "https://www.techmeme.com/261217/p52#a261217p52",
+   "at": "2026-12-17T19:25:02.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "at": "2026-12-17T19:24:18.000Z",
+   "src": "Hugging Face",
+   "kind": "Lab blog"
+  },
+  {
+   "t": "Epstein files bill becomes US law after both chambers of Congress override Trump’s veto in back-to-back votes – live",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "at": "2026-12-17T18:52:33Z",
+   "at": "2026-12-17T19:20:17Z",
    "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed \"NemoChonks\" and developed with Nvidia, claiming Flash beats US open models",
+   "url": "https://www.techmeme.com/261217/p51#a261217p51",
+   "at": "2026-12-17T19:10:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Sources: Nvidia's model for non-US cloud providers involves multi-year commitments, taking the first ~$5/hour rental fee and splitting revenue above $8/hour",
+   "url": "https://www.techmeme.com/261217/p50#a261217p50",
+   "at": "2026-12-17T19:05:06.000Z",
+   "src": "Techmeme",
    "kind": "News"
   },
   {
@@ -865,44 +943,25 @@
    "at": "2026-12-17T16:05:02.000Z",
    "src": "Techmeme",
    "kind": "News"
-  },
-  {
-   "t": "Vertical, which is developing an \"AI teammate\" for engineers in aerospace, defense, energy, and robotics, raised a $15M seed led by Founders Fund and Creandum",
-   "url": "https://www.techmeme.com/261217/p39#a261217p39",
-   "at": "2026-12-17T15:56:12.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Source: the timeline for OpenAI's first device, expected to be a $300+ donut-shaped speaker, has slipped from February 2027 to at least March or April",
-   "url": "https://www.techmeme.com/261217/p37#a261217p37",
-   "at": "2026-12-17T15:35:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Crux, an energy financing platform that says its AI agents are 3x more accurate than frontier models at financial modeling, raised a $100M Series C",
-   "url": "https://www.techmeme.com/261217/p36#a261217p36",
-   "at": "2026-12-17T15:20:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
-   "url": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
-   "at": "2026-12-17T14:00:42Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
   {
    "src": "Hacker News",
+   "t": "Mistral 5 Nano and Flash",
+   "url": "https://news.ycombinator.com/item?id=50940325",
+   "link": "https://mistral.ai/news/mistral-5/",
+   "up": 188,
+   "com": 117,
+   "at": "2026-12-17T18:33:57.000Z"
+  },
+  {
+   "src": "Hacker News",
    "t": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
    "url": "https://news.ycombinator.com/item?id=50936753",
    "link": "https://opencode.ai/changelog/v2.6.0",
-   "up": 555,
-   "com": 288,
+   "up": 599,
+   "com": 305,
    "at": "2026-12-17T15:01:06.000Z"
   },
   {
@@ -910,8 +969,8 @@
    "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 2384,
-   "com": 964,
+   "up": 2395,
+   "com": 970,
    "at": "2026-12-16T23:44:46.000Z"
   },
   {
@@ -919,26 +978,17 @@
    "t": "Google suspended our whole GCP project on a suspected Gemini terms violation",
    "url": "https://news.ycombinator.com/item?id=50938539",
    "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "up": 272,
-   "com": 127,
+   "up": 300,
+   "com": 144,
    "at": "2026-12-17T16:45:43.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Mistral 5 Flash and Nano",
-   "url": "https://news.ycombinator.com/item?id=50937919",
-   "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-   "up": 301,
-   "com": 9,
-   "at": "2026-12-17T16:05:10.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Claude Conjectures",
    "url": "https://news.ycombinator.com/item?id=50938868",
    "link": "https://www.anthropic.com/conjectures",
-   "up": 187,
-   "com": 79,
+   "up": 239,
+   "com": 115,
    "at": "2026-12-17T17:05:34.000Z"
   },
   {
@@ -946,8 +996,8 @@
    "t": "Ask HN: Google disabled my company's billing mail out of the blue",
    "url": "https://news.ycombinator.com/item?id=50936177",
    "link": "",
-   "up": 441,
-   "com": 157,
+   "up": 466,
+   "com": 170,
    "at": "2026-12-17T14:24:41.000Z"
   }
  ]
