@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T07:11:09.483Z"
+  "updated": "2026-12-17T07:30:59.625Z"
  },
  "pulse": {
-  "trending": 84,
+  "trending": 83,
   "accelerating": 0,
   "newModels": 10,
   "discussions": 39,
-  "stars": 11019
+  "stars": 10800
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 21,146",
-    "~9,206 in 24h",
+    "★ 21,276",
+    "~9,208 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": 48,
+   "grow": 50,
    "desc": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 1,523",
-    "+1,296 in 24h",
+    "★ 1,538",
+    "+1,289 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -74,8 +74,8 @@
    "grow": 1,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 7,195",
-    "+109 in 24h",
+    "★ 7,199",
+    "+114 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -123,8 +123,8 @@
    "grow": 1,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 3,064",
-    "+57 in 24h",
+    "★ 3,067",
+    "+60 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -173,45 +173,21 @@
    "grow": null,
    "desc": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters.",
    "meta": [
-    "▲ 59 upvotes",
+    "▲ 68 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-12-06T19:00:00.000Z",
    "breakout": null
   }
  ],
- "breakouts": [
-  {
-   "key": "google-ai",
-   "label": "google-ai",
-   "n": 3,
-   "sources": [
-    {
-     "src": "GitHub",
-     "t": "hoangsvit/google-ai",
-     "url": "https://github.com/hoangsvit/google-ai"
-    },
-    {
-     "src": "The Guardian",
-     "t": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-     "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
-    },
-    {
-     "src": "The Denver Post",
-     "t": "Google says it will let schools using its search tool opt out of AI",
-     "url": "https://www.denverpost.com/2026/12/16/google-ai-tools-in-schools/"
-    }
-   ],
-   "since": "2026-12-16T21:01:07.817Z"
-  }
- ],
+ "breakouts": [],
  "hype": [
   {
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 9206,
-   "useLabel": "~9,206 stars/day",
+   "use": 9208,
+   "useLabel": "~9,208 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -325,10 +301,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 21146,
-   "d24": 9206,
+   "stars": 21276,
+   "d24": 9208,
    "est": true,
-   "forks": 3794,
+   "forks": 3822,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
@@ -336,32 +312,21 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 1523,
-   "d24": 1296,
+   "stars": 1538,
+   "d24": 1289,
    "est": false,
-   "forks": 166,
+   "forks": 168,
    "contrib": null,
    "score": 95,
    "cat": "Agents",
    "desc": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
   },
   {
-   "repo": "future-agi/omega",
-   "stars": 1570,
-   "d24": 225,
-   "est": true,
-   "forks": 55,
-   "contrib": null,
-   "score": 78,
-   "cat": "Agents",
-   "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
-  },
-  {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 7195,
-   "d24": 109,
+   "stars": 7199,
+   "d24": 114,
    "est": false,
-   "forks": 749,
+   "forks": 750,
    "contrib": 2,
    "score": 91,
    "cat": "LLMs",
@@ -369,8 +334,8 @@
   },
   {
    "repo": "zhenbai123/GPT-code-video-skills",
-   "stars": 1041,
-   "d24": 79,
+   "stars": 1045,
+   "d24": 85,
    "est": false,
    "forks": 129,
    "contrib": null,
@@ -380,8 +345,8 @@
   },
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 3064,
-   "d24": 57,
+   "stars": 3067,
+   "d24": 60,
    "est": false,
    "forks": 366,
    "contrib": null,
@@ -392,7 +357,7 @@
   {
    "repo": "ShintoKosei/Opusetta",
    "stars": 1038,
-   "d24": 30,
+   "d24": 29,
    "est": false,
    "forks": 92,
    "contrib": null,
@@ -402,8 +367,8 @@
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 1154,
-   "d24": 17,
+   "stars": 1153,
+   "d24": 15,
    "est": false,
    "forks": 137,
    "contrib": null,
@@ -422,7 +387,7 @@
    "grow": null,
    "score": 94,
    "cat": "Vision",
-   "likes": 3365
+   "likes": 3369
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -434,7 +399,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Vision",
-   "likes": 10226
+   "likes": 10229
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -445,7 +410,7 @@
    "grow": null,
    "score": 89,
    "cat": "LLMs",
-   "likes": 1010
+   "likes": 1011
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -457,7 +422,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 4079
+   "likes": 4081
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -469,7 +434,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2387
+   "likes": 2388
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -781,6 +746,20 @@
  },
  "headlines": [
   {
+   "t": "Neocloud and data center companies backed by Nvidia, including Nscale and Firmus, face setbacks, testing the AI chipmaker's support for the broader industry",
+   "url": "https://www.techmeme.com/261217/p11#a261217p11",
+   "at": "2026-12-17T07:25:36.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of compromising safety to stay competitive",
+   "url": "https://www.techmeme.com/261217/p10#a261217p10",
+   "at": "2026-12-17T07:20:02.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "From Feb. 1, Google will require third-party AI agents to use its MCP servers to access Workspace and cap \"Google Technical Information\" retention at 30 days",
    "url": "https://www.techmeme.com/261217/p6#a261217p6",
    "at": "2026-12-17T06:35:01.000Z",
@@ -823,13 +802,6 @@
    "kind": "News"
   },
   {
-   "t": "The literary industry may hurt its credibility and help cheaters by rejecting AI detectors like Pangram as unreliable or biased, despite their accuracy",
-   "url": "https://www.techmeme.com/261216/p75#a261216p75",
-   "at": "2026-12-17T03:40:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Building planetary resilience against disease outbreaks",
    "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
    "at": "2026-12-16T21:50:44.000Z",
@@ -842,6 +814,13 @@
    "at": "2026-12-16T20:03:38.000Z",
    "src": "Google DeepMind",
    "kind": "Lab blog"
+  },
+  {
+   "t": "Google says it will let schools using its search tool opt out of AI following a $1B settlement",
+   "url": "https://www.breitbart.com/news/google-says-it-will-let-schools-using-its-search-tool-opt-out-of-ai-following-a-1b-settlement/",
+   "at": "2026-12-16T19:16:17Z",
+   "src": "Breitbart News Network",
+   "kind": "News"
   },
   {
    "t": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
@@ -877,20 +856,6 @@
    "at": "2026-12-16T18:31:44Z",
    "src": "TechStartups.com",
    "kind": "News"
-  },
-  {
-   "t": "Data centres not key to New Brunswick’s economic growth, premier says",
-   "url": "https://globalnews.ca/news/12195015/new-brunswick-data-centres-not-key-economic-growth/",
-   "at": "2026-12-16T18:16:45Z",
-   "src": "Global News",
-   "kind": "News"
-  },
-  {
-   "t": "Google settlement allowing schools to opt out of AI in search seen as win for NYC",
-   "url": "https://www.nydailynews.com/2026/12/16/google-ftc-settlement-schools-search-opt-out-ai-nyc-public-schools-samuels/",
-   "at": "2026-12-16T18:15:06Z",
-   "src": "New York Daily News",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -899,8 +864,8 @@
    "t": "I don't want your goddamn Claude output",
    "url": "https://news.ycombinator.com/item?id=50927814",
    "link": "",
-   "up": 1427,
-   "com": 644,
+   "up": 1441,
+   "com": 653,
    "at": "2026-12-16T23:28:40.000Z"
   },
   {
@@ -908,8 +873,8 @@
    "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 1180,
-   "com": 472,
+   "up": 1224,
+   "com": 485,
    "at": "2026-12-16T23:44:46.000Z"
   },
   {
@@ -917,33 +882,33 @@
    "t": "Gemini Titanium",
    "url": "https://news.ycombinator.com/item?id=50921547",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "up": 682,
+   "up": 688,
    "com": 313,
    "at": "2026-12-16T16:03:28.000Z"
-  },
-  {
-   "src": "DEV",
-   "t": "The Third Cup: Less Is More",
-   "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
-   "up": 50,
-   "com": 10,
-   "at": "2026-12-17T06:00:57Z"
   },
   {
    "src": "Hacker News",
    "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "url": "https://news.ycombinator.com/item?id=50921426",
    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "up": 588,
-   "com": 227,
+   "up": 589,
+   "com": 228,
    "at": "2026-12-16T15:54:59.000Z"
+  },
+  {
+   "src": "DEV",
+   "t": "The Third Cup: Less Is More",
+   "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
+   "up": 51,
+   "com": 14,
+   "at": "2026-12-17T06:00:57Z"
   },
   {
    "src": "Hacker News",
    "t": "Allstate has been attacked almost continuously by AI tools",
    "url": "https://news.ycombinator.com/item?id=50921788",
    "link": "https://www.allstate.com/serviceupdate",
-   "up": 483,
+   "up": 488,
    "com": 359,
    "at": "2026-12-16T16:22:03.000Z"
   }
