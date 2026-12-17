@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T16:24:28.868Z"
+  "updated": "2026-12-17T16:31:00.169Z"
  },
  "pulse": {
-  "trending": 84,
+  "trending": 83,
   "accelerating": 0,
   "newModels": 8,
-  "discussions": 44,
-  "stars": 11562
+  "discussions": 36,
+  "stars": 11460
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 25,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 24,196",
-    "+8,597 in 24h",
+    "★ 24,226",
+    "+8,581 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 1,354",
-    "~1,232 in 24h",
+    "★ 1,361",
+    "~1,233 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -58,8 +58,8 @@
    "grow": 95,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 2,002",
-    "+1,271 in 24h",
+    "★ 2,007",
+    "+1,270 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -81,23 +81,6 @@
    "at": "2026-12-12T15:40:56.000Z",
    "breakout": null,
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-  },
-  {
-   "name": "all-uncensored-ai",
-   "owner": "51bodila",
-   "src": "gh",
-   "cat": "LLMs",
-   "score": 90,
-   "grow": 2,
-   "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-   "meta": [
-    "★ 7,321",
-    "+213 in 24h",
-    "Created 7 days ago"
-   ],
-   "at": "2026-12-10T16:25:28Z",
-   "breakout": null,
-   "url": "https://github.com/51bodila/all-uncensored-ai"
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -177,6 +160,23 @@
     "Hugging Face Papers"
    ],
    "at": "2026-12-15T19:00:00.000Z",
+   "breakout": null
+  },
+  {
+   "name": "LayerPx",
+   "owner": "Product Hunt",
+   "src": "ph",
+   "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29",
+   "cat": "Tools",
+   "score": 85,
+   "grow": null,
+   "desc": "From messy ideas to a plan tree for solo or team work",
+   "meta": [
+    "▲ 368 votes",
+    "133 comments",
+    "Launched 9h ago"
+   ],
+   "at": "2026-12-17T08:01:00Z",
    "breakout": null
   }
  ],
@@ -277,8 +277,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 8597,
-   "useLabel": "+8,597 stars/day",
+   "use": 8581,
+   "useLabel": "+8,581 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -392,10 +392,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 24196,
-   "d24": 8597,
+   "stars": 24226,
+   "d24": 8581,
    "est": false,
-   "forks": 4327,
+   "forks": 4332,
    "contrib": 12,
    "score": 96,
    "cat": "Agents",
@@ -403,10 +403,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 2002,
-   "d24": 1271,
+   "stars": 2007,
+   "d24": 1270,
    "est": false,
-   "forks": 222,
+   "forks": 223,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -414,30 +414,30 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 1354,
-   "d24": 1232,
+   "stars": 1361,
+   "d24": 1233,
    "est": true,
-   "forks": 169,
+   "forks": 170,
    "contrib": null,
    "score": 96,
    "cat": "LLMs",
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
   },
   {
-   "repo": "51bodila/all-uncensored-ai",
-   "stars": 7321,
-   "d24": 213,
-   "est": false,
-   "forks": 763,
-   "contrib": 3,
-   "score": 90,
-   "cat": "LLMs",
-   "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
+   "repo": "zhenbai123/GPT-code-video-skills",
+   "stars": 1066,
+   "d24": 199,
+   "est": true,
+   "forks": 132,
+   "contrib": null,
+   "score": 75,
+   "cat": "Agents",
+   "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"
   },
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
    "stars": 1036,
-   "d24": 139,
+   "d24": 138,
    "est": false,
    "forks": 122,
    "contrib": null,
@@ -446,20 +446,9 @@
    "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler."
   },
   {
-   "repo": "zhenbai123/GPT-code-video-skills",
-   "stars": 1064,
-   "d24": 70,
-   "est": false,
-   "forks": 132,
-   "contrib": null,
-   "score": 75,
-   "cat": "Agents",
-   "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"
-  },
-  {
    "repo": "ShintoKosei/Opusetta",
    "stars": 1052,
-   "d24": 34,
+   "d24": 33,
    "est": false,
    "forks": 93,
    "contrib": null,
@@ -489,7 +478,7 @@
    "grow": 50,
    "score": 94,
    "cat": "Vision",
-   "likes": 3480
+   "likes": 3483
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -524,7 +513,7 @@
    "grow": 6,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 4147
+   "likes": 4149
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -536,7 +525,7 @@
    "grow": 9,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2415
+   "likes": 2416
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -548,7 +537,7 @@
    "grow": null,
    "score": 84,
    "cat": "Infrastructure",
-   "likes": 4196
+   "likes": 4198
   }
  ],
  "free": [
@@ -938,17 +927,17 @@
    "kind": "News"
   },
   {
-   "t": "'Make commitments to Americans...': Trump opens door for Amazon, Microsoft to sign SI accord",
-   "url": "https://economictimes.indiatimes.com/news/international/world-news/make-commitments-to-americans-trump-opens-door-for-amazon-microsoft-to-sign-si-accord/videoshow/136809228.cms",
-   "at": "2026-12-17T04:19:00Z",
-   "src": "The Economic Times",
+   "t": "driven cyber threats raise security concerns",
+   "url": "https://www.lokmattimes.com/business/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns-a001-w01/",
+   "at": "2026-12-17T04:27:51Z",
+   "src": "Lokmat Times",
    "kind": "News"
   },
   {
-   "t": "Malaysia must boost preparedness to manage rapid AI advances, says Digital Ministry",
-   "url": "https://www.thestar.com.my/news/nation/2026/12/17/malaysia-must-boost-preparedness-to-manage-rapid-ai-advances-says-digital-ministry",
-   "at": "2026-12-17T03:57:00Z",
-   "src": "The Star",
+   "t": "Priyank Kharge Urges Caution Over Overseas Jobs After AI",
+   "url": "https://www.lokmattimes.com/national/priyank-kharge-urges-caution-over-overseas-jobs-after-ai-enabled-russian-recruitment-operation-exposed-a001-w01/",
+   "at": "2026-12-17T04:24:57Z",
+   "src": "Lokmat Times",
    "kind": "News"
   }
  ],
@@ -958,8 +947,8 @@
    "t": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
    "url": "https://news.ycombinator.com/item?id=50936753",
    "link": "https://opencode.ai/changelog/v2.6.0",
-   "up": 203,
-   "com": 110,
+   "up": 221,
+   "com": 122,
    "at": "2026-12-17T15:01:06.000Z"
   },
   {
@@ -967,8 +956,8 @@
    "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 2269,
-   "com": 906,
+   "up": 2276,
+   "com": 909,
    "at": "2026-12-16T23:44:46.000Z"
   },
   {
@@ -976,8 +965,8 @@
    "t": "Ask HN: Google disabled my company's billing mail out of the blue",
    "url": "https://news.ycombinator.com/item?id=50936177",
    "link": "",
-   "up": 252,
-   "com": 99,
+   "up": 262,
+   "com": 102,
    "at": "2026-12-17T14:24:41.000Z"
   },
   {
@@ -985,7 +974,7 @@
    "t": "I don't want your goddamn Claude output",
    "url": "https://news.ycombinator.com/item?id=50927814",
    "link": "",
-   "up": 1713,
+   "up": 1717,
    "com": 770,
    "at": "2026-12-16T23:28:40.000Z"
   },
@@ -994,18 +983,18 @@
    "t": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
    "url": "https://news.ycombinator.com/item?id=50933107",
    "link": "",
-   "up": 514,
-   "com": 239,
+   "up": 515,
+   "com": 242,
    "at": "2026-12-17T09:18:12.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-   "url": "https://news.ycombinator.com/item?id=50936130",
-   "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-   "up": 117,
-   "com": 35,
-   "at": "2026-12-17T14:22:02.000Z"
+   "t": "Mistral 5 Flash and Nano",
+   "url": "https://news.ycombinator.com/item?id=50937919",
+   "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+   "up": 40,
+   "com": 11,
+   "at": "2026-12-17T16:05:10.000Z"
   }
  ]
 }
