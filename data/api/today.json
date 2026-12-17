@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T16:31:00.169Z"
+  "updated": "2026-12-17T16:44:29.165Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 0,
   "newModels": 8,
-  "discussions": 36,
-  "stars": 11460
+  "discussions": 43,
+  "stars": 11420
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 25,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 24,226",
-    "+8,581 in 24h",
+    "★ 24,284",
+    "+8,542 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 1,361",
-    "~1,233 in 24h",
+    "★ 1,370",
+    "~1,231 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 95,
+   "grow": 96,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 2,007",
-    "+1,270 in 24h",
+    "★ 2,018",
+    "+1,269 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -172,8 +172,8 @@
    "grow": null,
    "desc": "From messy ideas to a plan tree for solo or team work",
    "meta": [
-    "▲ 368 votes",
-    "133 comments",
+    "▲ 385 votes",
+    "149 comments",
     "Launched 9h ago"
    ],
    "at": "2026-12-17T08:01:00Z",
@@ -184,8 +184,13 @@
   {
    "key": "gpt 6.3",
    "label": "GPT-6.3",
-   "n": 3,
+   "n": 4,
    "sources": [
+    {
+     "src": "Times Now",
+     "t": "Can AI Guess Your Phone Password Just By Watching You Type? GPT-6.3 Astra Viral Video Raises Privacy Concerns",
+     "url": "https://www.timesnownews.com/technology-science/can-ai-guess-your-phone-password-just-by-watching-you-type-gpt-6-3-astra-viral-video-raises-privacy-concerns-article-156686512"
+    },
     {
      "src": "Firstpost",
      "t": "Sam Altman mocks Musk's flying car plans, says GPT-6.3 Astra can build one with 140 characters",
@@ -238,6 +243,11 @@
    "usePct": null,
    "talk": [
     {
+     "src": "Times Now",
+     "t": "Can AI Guess Your Phone Password Just By Watching You Type? GPT-6.3 Astra Viral Video Raises Privacy Concerns",
+     "url": "https://www.timesnownews.com/technology-science/can-ai-guess-your-phone-password-just-by-watching-you-type-gpt-6-3-astra-viral-video-raises-privacy-concerns-article-156686512"
+    },
+    {
      "src": "Firstpost",
      "t": "Sam Altman mocks Musk's flying car plans, says GPT-6.3 Astra can build one with 140 characters",
      "url": "https://www.firstpost.com/tech/sam-altman-mocks-musks-flying-car-plans-says-gpt-6-3-astra-can-build-one-with-140-characters-14067303.html"
@@ -248,7 +258,7 @@
      "url": "https://www.youtube.com/watch?v=zPQ_tOXu-bw"
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "verdict": "Talk only, no public usage numbers"
   },
   {
@@ -277,8 +287,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 8581,
-   "useLabel": "+8,581 stars/day",
+   "use": 8542,
+   "useLabel": "+8,542 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -392,10 +402,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 24226,
-   "d24": 8581,
+   "stars": 24284,
+   "d24": 8542,
    "est": false,
-   "forks": 4332,
+   "forks": 4341,
    "contrib": 12,
    "score": 96,
    "cat": "Agents",
@@ -403,10 +413,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 2007,
-   "d24": 1270,
+   "stars": 2018,
+   "d24": 1269,
    "est": false,
-   "forks": 223,
+   "forks": 224,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -414,8 +424,8 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 1361,
-   "d24": 1233,
+   "stars": 1370,
+   "d24": 1231,
    "est": true,
    "forks": 170,
    "contrib": null,
@@ -436,8 +446,8 @@
   },
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
-   "stars": 1036,
-   "d24": 138,
+   "stars": 1038,
+   "d24": 140,
    "est": false,
    "forks": 122,
    "contrib": null,
@@ -463,7 +473,7 @@
    "est": false,
    "forks": 137,
    "contrib": null,
-   "score": 76,
+   "score": 75,
    "cat": "Agents",
    "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
   }
@@ -478,7 +488,7 @@
    "grow": 50,
    "score": 94,
    "cat": "Vision",
-   "likes": 3483
+   "likes": 3485
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -490,7 +500,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 10318
+   "likes": 10321
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -525,7 +535,7 @@
    "grow": 9,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2416
+   "likes": 2417
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -927,17 +937,17 @@
    "kind": "News"
   },
   {
-   "t": "driven cyber threats raise security concerns",
-   "url": "https://www.lokmattimes.com/business/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns-a001-w01/",
-   "at": "2026-12-17T04:27:51Z",
-   "src": "Lokmat Times",
+   "t": "Can AI Guess Your Phone Password Just By Watching You Type? GPT-6.3 Astra Viral Video Raises Privacy Concerns",
+   "url": "https://www.timesnownews.com/technology-science/can-ai-guess-your-phone-password-just-by-watching-you-type-gpt-6-3-astra-viral-video-raises-privacy-concerns-article-156686512",
+   "at": "2026-12-17T04:36:24Z",
+   "src": "Times Now",
    "kind": "News"
   },
   {
-   "t": "Priyank Kharge Urges Caution Over Overseas Jobs After AI",
-   "url": "https://www.lokmattimes.com/national/priyank-kharge-urges-caution-over-overseas-jobs-after-ai-enabled-russian-recruitment-operation-exposed-a001-w01/",
-   "at": "2026-12-17T04:24:57Z",
-   "src": "Lokmat Times",
+   "t": "driven cyber threats raise security concerns",
+   "url": "https://www.tribuneindia.com/news/business/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/",
+   "at": "2026-12-17T04:32:25Z",
+   "src": "The Tribune",
    "kind": "News"
   }
  ],
@@ -947,8 +957,8 @@
    "t": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
    "url": "https://news.ycombinator.com/item?id=50936753",
    "link": "https://opencode.ai/changelog/v2.6.0",
-   "up": 221,
-   "com": 122,
+   "up": 259,
+   "com": 137,
    "at": "2026-12-17T15:01:06.000Z"
   },
   {
@@ -956,8 +966,8 @@
    "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 2276,
-   "com": 909,
+   "up": 2284,
+   "com": 918,
    "at": "2026-12-16T23:44:46.000Z"
   },
   {
@@ -965,8 +975,8 @@
    "t": "Ask HN: Google disabled my company's billing mail out of the blue",
    "url": "https://news.ycombinator.com/item?id=50936177",
    "link": "",
-   "up": 262,
-   "com": 102,
+   "up": 286,
+   "com": 111,
    "at": "2026-12-17T14:24:41.000Z"
   },
   {
@@ -974,8 +984,8 @@
    "t": "I don't want your goddamn Claude output",
    "url": "https://news.ycombinator.com/item?id=50927814",
    "link": "",
-   "up": 1717,
-   "com": 770,
+   "up": 1719,
+   "com": 771,
    "at": "2026-12-16T23:28:40.000Z"
   },
   {
@@ -983,8 +993,8 @@
    "t": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
    "url": "https://news.ycombinator.com/item?id=50933107",
    "link": "",
-   "up": 515,
-   "com": 242,
+   "up": 523,
+   "com": 251,
    "at": "2026-12-17T09:18:12.000Z"
   },
   {
@@ -992,8 +1002,8 @@
    "t": "Mistral 5 Flash and Nano",
    "url": "https://news.ycombinator.com/item?id=50937919",
    "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-   "up": 40,
-   "com": 11,
+   "up": 69,
+   "com": 21,
    "at": "2026-12-17T16:05:10.000Z"
   }
  ]
