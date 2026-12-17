@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T15:31:00.663Z"
+  "updated": "2026-12-17T16:02:07.796Z"
  },
  "pulse": {
   "trending": 84,
   "accelerating": 0,
   "newModels": 8,
-  "discussions": 46,
-  "stars": 11730
+  "discussions": 44,
+  "stars": 11648
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 24,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 23,969",
-    "+8,774 in 24h",
+    "★ 24,111",
+    "+8,686 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 1,314",
-    "~1,237 in 24h",
+    "★ 1,338",
+    "~1,235 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 91,
+   "grow": 93,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 1,959",
-    "+1,277 in 24h",
+    "★ 1,986",
+    "+1,276 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -91,8 +91,8 @@
    "grow": 2,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 7,294",
-    "+188 in 24h",
+    "★ 7,310",
+    "+203 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -105,7 +105,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 89,
-   "grow": 6,
+   "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 10K",
    "meta": [
     "379K downloads",
@@ -182,27 +182,27 @@
  ],
  "breakouts": [
   {
-   "key": "google-ai",
-   "label": "google-ai",
+   "key": "gpt 6.3",
+   "label": "GPT-6.3",
    "n": 3,
    "sources": [
     {
+     "src": "Firstpost",
+     "t": "Sam Altman mocks Musk's flying car plans, says GPT-6.3 Astra can build one with 140 characters",
+     "url": "https://www.firstpost.com/tech/sam-altman-mocks-musks-flying-car-plans-says-gpt-6-3-astra-can-build-one-with-140-characters-14067303.html"
+    },
+    {
+     "src": "YouTube",
+     "t": "OpenAI Strikes Back With GPT-6.3 Astra, AI's Soft Nationalization, and Vance Rejects UBI | EP #322",
+     "url": "https://www.youtube.com/watch?v=zPQ_tOXu-bw"
+    },
+    {
      "src": "GitHub",
-     "t": "hoangsvit/google-ai",
-     "url": "https://github.com/hoangsvit/google-ai"
-    },
-    {
-     "src": "The Guardian",
-     "t": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-     "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
-    },
-    {
-     "src": "The Next Web",
-     "t": "The New York Times licenses its journalism to Google’s AI products",
-     "url": "https://thenextweb.com/news/new-york-times-google-ai-licensing-deal"
+     "t": "51bodila/awesome-chatgpt-trading",
+     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
     }
    ],
-   "since": "2026-12-16T21:01:07.817Z"
+   "since": "2026-12-11T20:30:55.611Z"
   },
   {
    "key": "gemini decision 2",
@@ -230,6 +230,28 @@
  ],
  "hype": [
   {
+   "name": "GPT-6.3",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Firstpost",
+     "t": "Sam Altman mocks Musk's flying car plans, says GPT-6.3 Astra can build one with 140 characters",
+     "url": "https://www.firstpost.com/tech/sam-altman-mocks-musks-flying-car-plans-says-gpt-6-3-astra-can-build-one-with-140-characters-14067303.html"
+    },
+    {
+     "src": "YouTube",
+     "t": "OpenAI Strikes Back With GPT-6.3 Astra, AI's Soft Nationalization, and Vance Rejects UBI | EP #322",
+     "url": "https://www.youtube.com/watch?v=zPQ_tOXu-bw"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
    "name": "Gemini Decision 2",
    "url": null,
    "from": null,
@@ -255,8 +277,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 8774,
-   "useLabel": "+8,774 stars/day",
+   "use": 8686,
+   "useLabel": "+8,686 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -370,10 +392,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 23969,
-   "d24": 8774,
+   "stars": 24111,
+   "d24": 8686,
    "est": false,
-   "forks": 4283,
+   "forks": 4311,
    "contrib": 12,
    "score": 96,
    "cat": "Agents",
@@ -381,10 +403,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 1959,
-   "d24": 1277,
+   "stars": 1986,
+   "d24": 1276,
    "est": false,
-   "forks": 218,
+   "forks": 219,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -392,10 +414,10 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 1314,
-   "d24": 1237,
+   "stars": 1338,
+   "d24": 1235,
    "est": true,
-   "forks": 163,
+   "forks": 166,
    "contrib": null,
    "score": 96,
    "cat": "LLMs",
@@ -403,10 +425,10 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 7294,
-   "d24": 188,
+   "stars": 7310,
+   "d24": 203,
    "est": false,
-   "forks": 758,
+   "forks": 763,
    "contrib": 2,
    "score": 90,
    "cat": "LLMs",
@@ -415,7 +437,7 @@
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
    "stars": 1032,
-   "d24": 142,
+   "d24": 136,
    "est": false,
    "forks": 122,
    "contrib": null,
@@ -426,7 +448,7 @@
   {
    "repo": "zhenbai123/GPT-code-video-skills",
    "stars": 1064,
-   "d24": 73,
+   "d24": 71,
    "est": false,
    "forks": 132,
    "contrib": null,
@@ -437,7 +459,7 @@
   {
    "repo": "ShintoKosei/Opusetta",
    "stars": 1052,
-   "d24": 35,
+   "d24": 34,
    "est": false,
    "forks": 93,
    "contrib": null,
@@ -447,8 +469,8 @@
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 1156,
-   "d24": 4,
+   "stars": 1157,
+   "d24": 7,
    "est": false,
    "forks": 137,
    "contrib": null,
@@ -467,7 +489,7 @@
    "grow": 50,
    "score": 94,
    "cat": "Vision",
-   "likes": 3469
+   "likes": 3474
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -476,10 +498,10 @@
    "lic": "Open source",
    "at": "2026-12-03T02:45:46.000Z",
    "dl": 378565,
-   "grow": 6,
+   "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 10309
+   "likes": 10312
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -502,7 +524,7 @@
    "grow": 6,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 4141
+   "likes": 4146
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -514,7 +536,7 @@
    "grow": 9,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2410
+   "likes": 2411
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -523,7 +545,7 @@
    "lic": "Open source",
    "at": "2026-12-03T04:11:31.000Z",
    "dl": 34959868,
-   "grow": 5,
+   "grow": null,
    "score": 84,
    "cat": "Infrastructure",
    "likes": 4193
@@ -818,10 +840,24 @@
  },
  "headlines": [
   {
-   "t": "House votes to override Trump’s veto of Epstein bill – live",
+   "t": "House overrides Trump’s veto of Epstein bill – live ",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "at": "2026-12-17T15:24:50Z",
+   "at": "2026-12-17T15:57:51Z",
    "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Vertical, which is developing an \"AI teammate\" for engineers in aerospace, defense, energy, and robotics, raised a $15M seed led by Founders Fund and Creandum",
+   "url": "https://www.techmeme.com/261217/p39#a261217p39",
+   "at": "2026-12-17T15:56:12.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Source: the timeline for OpenAI's first device, expected to be a $300+ donut-shaped speaker, has slipped from February 2027 to at least March or April",
+   "url": "https://www.techmeme.com/261217/p37#a261217p37",
+   "at": "2026-12-17T15:35:01.000Z",
+   "src": "Techmeme",
    "kind": "News"
   },
   {
@@ -881,24 +917,10 @@
    "kind": "News"
   },
   {
-   "t": "Taiwanese media: Foxconn says it fired all staff at subsidiary Ingrasys implicated in an alleged scheme to steal and smuggle Nvidia chips to China and Hong Kong",
-   "url": "https://www.techmeme.com/261217/p24#a261217p24",
-   "at": "2026-12-17T12:19:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
    "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
    "at": "2026-12-17T12:02:40Z",
    "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "Investigation: Nvidia and Jensen Huang's yearslong campaign to dilute US chip controls went far beyond the standard playbook, including targeting think tanks",
-   "url": "https://www.techmeme.com/261217/p22#a261217p22",
-   "at": "2026-12-17T11:45:02.000Z",
-   "src": "Techmeme",
    "kind": "News"
   },
   {
@@ -916,17 +938,17 @@
    "kind": "News"
   },
   {
-   "t": "Amazon, Microsoft join Trump’s White House AI safety pact as signatories expand to eight",
-   "url": "https://www.firstpost.com/tech/amazon-microsoft-join-trumps-white-house-ai-safety-pact-as-signatories-expand-to-eight-14067292.html",
-   "at": "2026-12-17T03:12:37Z",
-   "src": "Firstpost",
+   "t": "Malaysia must boost preparedness to manage rapid AI advances, says Digital Ministry",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/17/malaysia-must-boost-preparedness-to-manage-rapid-ai-advances-says-digital-ministry",
+   "at": "2026-12-17T03:57:00Z",
+   "src": "The Star",
    "kind": "News"
   },
   {
-   "t": "Google launches Gemini Titanium, Sundar Pichai says it is built for hardest security tasks",
-   "url": "https://www.indiatoday.in/technology/news/story/google-gemini-titanium-cybersecurity-ai-hardest-security-tasks-3062938-2026-12-17",
-   "at": "2026-12-17T03:05:56Z",
-   "src": "India Today",
+   "t": "Sam Altman mocks Musk's flying car plans, says GPT-6.3 Astra can build one with 140 characters",
+   "url": "https://www.firstpost.com/tech/sam-altman-mocks-musks-flying-car-plans-says-gpt-6-3-astra-can-build-one-with-140-characters-14067303.html",
+   "at": "2026-12-17T03:55:27Z",
+   "src": "Firstpost",
    "kind": "News"
   }
  ],
@@ -936,35 +958,44 @@
    "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 2214,
-   "com": 890,
+   "up": 2249,
+   "com": 901,
    "at": "2026-12-16T23:44:46.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "I don't want your goddamn Claude output",
-   "url": "https://news.ycombinator.com/item?id=50927814",
-   "link": "",
-   "up": 1693,
-   "com": 762,
-   "at": "2026-12-16T23:28:40.000Z"
+   "t": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+   "url": "https://news.ycombinator.com/item?id=50936753",
+   "link": "https://opencode.ai/changelog/v2.6.0",
+   "up": 130,
+   "com": 76,
+   "at": "2026-12-17T15:01:06.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Gmail is still locking accounts out of the blue",
    "url": "https://news.ycombinator.com/item?id=50936177",
    "link": "",
-   "up": 93,
-   "com": 18,
+   "up": 201,
+   "com": 80,
    "at": "2026-12-17T14:24:41.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "I don't want your goddamn Claude output",
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "link": "",
+   "up": 1707,
+   "com": 766,
+   "at": "2026-12-16T23:28:40.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
    "url": "https://news.ycombinator.com/item?id=50933107",
    "link": "",
-   "up": 455,
-   "com": 208,
+   "up": 493,
+   "com": 228,
    "at": "2026-12-17T09:18:12.000Z"
   },
   {
@@ -972,18 +1003,9 @@
    "t": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
    "url": "https://news.ycombinator.com/item?id=50936130",
    "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-   "up": 80,
-   "com": 19,
+   "up": 98,
+   "com": 23,
    "at": "2026-12-17T14:22:02.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-   "url": "https://news.ycombinator.com/item?id=50936753",
-   "link": "https://opencode.ai/changelog/v2.6.0",
-   "up": 36,
-   "com": 17,
-   "at": "2026-12-17T15:01:06.000Z"
   }
  ]
 }
