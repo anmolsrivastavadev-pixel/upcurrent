@@ -45,7 +45,6 @@ Each of these switches on when you add its repository secret:
 |---|---|---|
 | The Guardian | `GUARDIAN_API_KEY` | https://open-platform.theguardian.com/access/ |
 | GNews | `GNEWS_API_KEY` | https://gnews.io/register |
-| NewsAPI | `NEWSAPI_KEY` | https://newsapi.org/register (free plan is for development only) |
 | YouTube | `YOUTUBE_API_KEY` | Google Cloud console, enable "YouTube Data API v3", create an API key |
 | Product Hunt | `PRODUCTHUNT_TOKEN` | https://www.producthunt.com/v2/oauth/applications, use the developer token |
 

@@ -1930,7 +1930,7 @@ function aboutPage(days, data, nExplained) {
   const url = SITE + "about/";
   const qa = [
     ["What is Upcurrent?", "A free dashboard of what is rising in AI. Every 30 minutes it checks public sources and ranks the AI repos, models, papers and stories that are picking up speed, with links back to each original page."],
-    ["Where does the data come from?", "GitHub, Hugging Face (models and daily papers), arXiv, Hacker News, Lobsters, DEV, Mastodon, Techmeme, AI lab blogs, news APIs (The Guardian, GNews, NewsAPI), YouTube, Product Hunt, OpenRouter and OpenCode Zen. Only official APIs and public feeds are used."],
+    ["Where does the data come from?", "GitHub, Hugging Face (models and daily papers), arXiv, Hacker News, Lobsters, DEV, Mastodon, Techmeme, AI lab blogs, news APIs (The Guardian and GNews), YouTube, Product Hunt, OpenRouter and OpenCode Zen. Only official APIs and public feeds are used."],
     ["How is the momentum score worked out?", "Each item gets a 0 to 100 score. It is ranked against other items from the same source by attention per day (GitHub stars gained, Hugging Face trending score, paper upvotes), then gets a small boost if it is less than nine days old. Scores compare items within a day, so a 95 means near the top of that day, not a grade."],
     ["How often does it update?", "Every 30 minutes, around the clock. The morning email goes out at 7am in each reader's own time zone."],
     ["Are the numbers real?", "Yes. Every number is what the source reported when Upcurrent checked it. Nothing is estimated except where marked with ~ (GitHub stars gained in 24 hours, when a repo is too new for an exact count). Daily pages keep the numbers as they were recorded."],

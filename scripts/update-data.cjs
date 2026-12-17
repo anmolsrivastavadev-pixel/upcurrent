@@ -41,7 +41,6 @@ function writeOpenData(out) {
     keys: {
       guardian: process.env.GUARDIAN_API_KEY,
       gnews: process.env.GNEWS_API_KEY,
-      newsapi: process.env.NEWSAPI_KEY,
       youtube: process.env.YOUTUBE_API_KEY,
       producthunt: process.env.PRODUCTHUNT_TOKEN
     },

@@ -187,13 +187,8 @@
       },
       async gnews() {
         if (!opts.keys?.gnews) return null;
-        const j = await getJSON(`https://gnews.io/api/v4/search?q=%22artificial%20intelligence%22%20OR%20OpenAI%20OR%20LLM&lang=en&max=20&sortby=publishedAt&apikey=${opts.keys.gnews}`);
+        const j = await getJSON(`https://gnews.io/api/v4/search?q=%22artificial%20intelligence%22%20OR%20OpenAI%20OR%20LLM&lang=en&max=20&sortby=publishedAt`, { "X-Api-Key": opts.keys.gnews });
         return j.articles.map(a => ({ t: a.title, url: a.url, at: a.publishedAt, src: a.source?.name || "GNews", kind: "News" }));
-      },
-      async newsapi() {
-        if (!opts.keys?.newsapi) return null;
-        const j = await getJSON("https://newsapi.org/v2/everything?q=%22artificial%20intelligence%22%20OR%20OpenAI%20OR%20LLM&language=en&sortBy=publishedAt&pageSize=20", { "X-Api-Key": opts.keys.newsapi, "User-Agent": "Upcurrent/1.0 (+https://upcurrent.dev/)" });
-        return j.articles.filter(a => a.title && a.title !== "[Removed]").map(a => ({ t: a.title, url: a.url, at: a.publishedAt, src: a.source?.name || "NewsAPI", kind: "News" }));
       },
       async youtube() {
         if (!opts.keys?.youtube) return null;
@@ -226,9 +221,9 @@
       }
     };
   }
-  const SOURCE_NAMES = ["github", "hfModels", "hfPapers", "arxiv", "producthunt", "hn", "reddit", "bluesky", "x", "lobsters", "dev", "mastodon", "blogs", "techmeme", "guardian", "gnews", "newsapi", "youtube", "openrouter", "zen"];
+  const SOURCE_NAMES = ["github", "hfModels", "hfPapers", "arxiv", "producthunt", "hn", "reddit", "bluesky", "x", "lobsters", "dev", "mastodon", "blogs", "techmeme", "guardian", "gnews", "youtube", "openrouter", "zen"];
   // Sources that only run when their key is configured.
-  const KEYED = { x: o => o.xToken, guardian: o => o.keys?.guardian, gnews: o => o.keys?.gnews, newsapi: o => o.keys?.newsapi, youtube: o => o.keys?.youtube, producthunt: o => o.keys?.producthunt };
+  const KEYED = { x: o => o.xToken, guardian: o => o.keys?.guardian, gnews: o => o.keys?.gnews, youtube: o => o.keys?.youtube, producthunt: o => o.keys?.producthunt };
 
   // Returns { raw, errors }. A source that fails or returns nothing is null in raw.
   async function fetchAll(opts = {}) {
@@ -270,7 +265,7 @@
     const out = [];
     const add = (name, label, rows, text) => (rows || []).filter(fresh).forEach(r => out.push({ name, src: label(r), t: r.t || r.title || r.name || r.repo || r.id, title: String(r.title || r.t || r.name || "").toLowerCase(), url: r.url || (name === "github" ? `https://github.com/${r.repo}` : name === "hfModels" ? `https://huggingface.co/${r.id}` : name === "hfPapers" ? `https://huggingface.co/papers/${r.id}` : ""), text: text(r).toLowerCase() }));
     for (const n of ["hn", "reddit", "bluesky", "x", "lobsters", "dev", "mastodon"]) add(n, r => n === "reddit" ? "Reddit" : r.src, raw[n], r => `${r.t} ${r.link || ""}`);
-    for (const n of ["blogs", "techmeme", "guardian", "gnews", "newsapi", "youtube", "arxiv"]) add(n, r => SOURCE_LABEL[n] || (n === "blogs" ? r.src + " blog" : r.src), raw[n], r => `${r.t} ${r.url}`);
+    for (const n of ["blogs", "techmeme", "guardian", "gnews", "youtube", "arxiv"]) add(n, r => SOURCE_LABEL[n] || (n === "blogs" ? r.src + " blog" : r.src), raw[n], r => `${r.t} ${r.url}`);
     add("producthunt", () => "Product Hunt", raw.producthunt, r => `${r.name} ${r.tagline} ${r.url}`);
     add("github", () => "GitHub", (raw.github || []).map(r => ({ ...r, at: undefined, t: r.repo, title: `${r.repo} ${r.desc}` })), r => `${r.repo} ${r.desc}`);
     add("hfModels", () => "Hugging Face", (raw.hfModels || []).map(r => ({ ...r, at: undefined })), r => r.id);
@@ -462,7 +457,7 @@
     const freeRows = raw.zen && raw.openrouter ? free : free.length ? [...free, ...S.free.filter(f => !(raw.zen && f.prov === "OpenCode Zen") && !(raw.openrouter && f.prov === "OpenRouter"))].sort((a, b) => Date.parse(b.at) - Date.parse(a.at)) : S.free;
 
     const seenT = new Set();
-    const headlines = [...(raw.blogs || []), ...(raw.techmeme || []), ...(raw.guardian || []), ...(raw.gnews || []), ...(raw.newsapi || []), ...(raw.youtube || [])]
+    const headlines = [...(raw.blogs || []), ...(raw.techmeme || []), ...(raw.guardian || []), ...(raw.gnews || []), ...(raw.youtube || [])]
       .filter(h => now - Date.parse(h.at) < 7 * DAY)
       .sort((a, b) => Date.parse(b.at) - Date.parse(a.at))
       .filter(h => { const k = h.t.toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 60); if (seenT.has(k)) return false; seenT.add(k); return true; })
