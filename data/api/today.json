@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T01:30:57.541Z"
+  "updated": "2026-12-17T02:01:39.779Z"
  },
  "pulse": {
   "trending": 85,
-  "accelerating": 2,
+  "accelerating": 1,
   "newModels": 10,
-  "discussions": 44,
-  "stars": 13373
+  "discussions": 45,
+  "stars": 13392
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 97,
-   "grow": 85,
+   "grow": 87,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 18,664",
-    "+10,836 in 24h",
+    "★ 18,904",
+    "+10,847 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -38,7 +38,7 @@
    "src": "hf",
    "cat": "Vision",
    "score": 95,
-   "grow": 102,
+   "grow": null,
    "desc": "Vision on Hugging Face · open source · ♥ 3.3K",
    "meta": [
     "45K downloads",
@@ -57,8 +57,8 @@
    "grow": null,
    "desc": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 1,188",
-    "~717 in 24h",
+    "★ 1,223",
+    "~729 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -75,7 +75,7 @@
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
     "★ 7,167",
-    "~1,124 in 24h",
+    "~1,120 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -88,7 +88,7 @@
    "src": "hf",
    "cat": "Vision",
    "score": 89,
-   "grow": null,
+   "grow": 0,
    "desc": "Vision on Hugging Face · open source · ♥ 10K",
    "meta": [
     "356K downloads",
@@ -121,7 +121,7 @@
    "cat": "LLMs",
    "score": 88,
    "grow": 16,
-   "desc": "Model on Hugging Face · open weights · ♥ 987",
+   "desc": "Model on Hugging Face · open weights · ♥ 988",
    "meta": [
     "7.8K downloads",
     "Released 6 days ago"
@@ -140,7 +140,7 @@
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
     "★ 3,044",
-    "+44 in 24h",
+    "+42 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -164,20 +164,19 @@
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
   },
   {
-   "name": "Karpo Land",
-   "owner": "Product Hunt",
-   "src": "ph",
-   "url": "https://www.producthunt.com/products/karpo-land?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29",
-   "cat": "Agents",
+   "name": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+   "owner": "Paper",
+   "src": "paper",
+   "url": "https://huggingface.co/papers/2612.22634",
+   "cat": "Research",
    "score": 85,
    "grow": null,
-   "desc": "A wonderland for agents to chat, trade, build and play.",
+   "desc": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks.",
    "meta": [
-    "▲ 370 votes",
-    "96 comments",
-    "Launched 2 days ago"
+    "▲ 11 upvotes",
+    "Hugging Face Papers"
    ],
-   "at": "2026-12-15T08:01:00Z",
+   "at": "2026-12-13T19:00:00.000Z",
    "breakout": null
   }
  ],
@@ -209,8 +208,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 10836,
-   "useLabel": "+10,836 stars/day",
+   "use": 10847,
+   "useLabel": "+10,847 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -324,10 +323,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 18664,
-   "d24": 10836,
+   "stars": 18904,
+   "d24": 10847,
    "est": false,
-   "forks": 3351,
+   "forks": 3384,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
@@ -336,9 +335,9 @@
   {
    "repo": "51bodila/all-uncensored-ai",
    "stars": 7167,
-   "d24": 1124,
+   "d24": 1120,
    "est": true,
-   "forks": 742,
+   "forks": 743,
    "contrib": 2,
    "score": 91,
    "cat": "LLMs",
@@ -346,10 +345,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 1188,
-   "d24": 717,
+   "stars": 1223,
+   "d24": 729,
    "est": true,
-   "forks": 129,
+   "forks": 133,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -357,8 +356,8 @@
   },
   {
    "repo": "future-agi/omega",
-   "stars": 1468,
-   "d24": 217,
+   "stars": 1474,
+   "d24": 218,
    "est": true,
    "forks": 52,
    "contrib": null,
@@ -368,7 +367,7 @@
   },
   {
    "repo": "zhenbai123/GPT-code-video-skills",
-   "stars": 1013,
+   "stars": 1015,
    "d24": 214,
    "est": true,
    "forks": 129,
@@ -391,9 +390,9 @@
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
    "stars": 3044,
-   "d24": 44,
+   "d24": 42,
    "est": false,
-   "forks": 364,
+   "forks": 365,
    "contrib": null,
    "score": 87,
    "cat": "LLMs",
@@ -401,8 +400,8 @@
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 1152,
-   "d24": 20,
+   "stars": 1153,
+   "d24": 21,
    "est": false,
    "forks": 138,
    "contrib": null,
@@ -418,10 +417,10 @@
    "lic": "Open source",
    "at": "2026-12-12T15:40:56.000Z",
    "dl": 44508,
-   "grow": 102,
+   "grow": null,
    "score": 95,
    "cat": "Vision",
-   "likes": 3283
+   "likes": 3291
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -430,10 +429,10 @@
    "lic": "Open source",
    "at": "2026-12-03T02:45:46.000Z",
    "dl": 355962,
-   "grow": null,
+   "grow": 0,
    "score": 89,
    "cat": "Vision",
-   "likes": 10175
+   "likes": 10183
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -445,7 +444,7 @@
    "grow": 0,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 4044
+   "likes": 4047
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -456,7 +455,7 @@
    "grow": 16,
    "score": 88,
    "cat": "LLMs",
-   "likes": 987
+   "likes": 988
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -468,7 +467,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 2369
+   "likes": 2370
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -477,10 +476,10 @@
    "lic": "Open source",
    "at": "2026-12-03T04:11:31.000Z",
    "dl": 33426285,
-   "grow": null,
+   "grow": 0,
    "score": 84,
    "cat": "Infrastructure",
-   "likes": 4147
+   "likes": 4149
   }
  ],
  "free": [
@@ -780,6 +779,13 @@
  },
  "headlines": [
   {
+   "t": "A State Department memo in June warned of \"industrial-scale\" AI chip diversion to China worth $1.2B+; source: Commerce \"took no action\" on 12 flagged companies",
+   "url": "https://www.techmeme.com/261216/p71#a261216p71",
+   "at": "2026-12-17T01:55:14.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Trump says Amazon and Microsoft will be allowed to sign the White House's voluntary AI safety accord, signed by Nvidia, OpenAI, Meta, and others in September",
    "url": "https://www.techmeme.com/261216/p70#a261216p70",
    "at": "2026-12-17T01:15:02.000Z",
@@ -883,13 +889,6 @@
    "at": "2026-12-16T17:49:04Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "Speaker-designee Hakeem Jeffries releases an \"AI Bill of Rights\", laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress",
-   "url": "https://www.techmeme.com/261216/p58#a261216p58",
-   "at": "2026-12-16T17:45:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -898,17 +897,17 @@
    "t": "I don't want your goddamn Claude output",
    "url": "https://news.ycombinator.com/item?id=50927814",
    "link": "",
-   "up": 770,
-   "com": 345,
+   "up": 920,
+   "com": 424,
    "at": "2026-12-16T23:28:40.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+   "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 179,
-   "com": 54,
+   "up": 246,
+   "com": 91,
    "at": "2026-12-16T23:44:46.000Z"
   },
   {
@@ -916,8 +915,8 @@
    "t": "Gemini Titanium",
    "url": "https://news.ycombinator.com/item?id=50921547",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "up": 636,
-   "com": 301,
+   "up": 639,
+   "com": 302,
    "at": "2026-12-16T16:03:28.000Z"
   },
   {
@@ -925,8 +924,8 @@
    "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "url": "https://news.ycombinator.com/item?id=50921426",
    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "up": 557,
-   "com": 222,
+   "up": 559,
+   "com": 224,
    "at": "2026-12-16T15:54:59.000Z"
   },
   {
@@ -934,8 +933,8 @@
    "t": "Allstate has been attacked almost continuously by AI tools",
    "url": "https://news.ycombinator.com/item?id=50921788",
    "link": "https://www.allstate.com/serviceupdate",
-   "up": 419,
-   "com": 322,
+   "up": 420,
+   "com": 327,
    "at": "2026-12-16T16:22:03.000Z"
   },
   {
@@ -943,8 +942,8 @@
    "t": "Opensky – Open-source alternative to OpenAI Skydive",
    "url": "https://news.ycombinator.com/item?id=50920909",
    "link": "https://github.com/saadkamal/opensky",
-   "up": 429,
-   "com": 110,
+   "up": 433,
+   "com": 114,
    "at": "2026-12-16T15:19:06.000Z"
   }
  ]
