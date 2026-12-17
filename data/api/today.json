@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T14:01:15.514Z"
+  "updated": "2026-12-17T14:21:32.813Z"
  },
  "pulse": {
   "trending": 84,
   "accelerating": 0,
   "newModels": 8,
   "discussions": 40,
-  "stars": 12384
+  "stars": 12333
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 21,
+   "grow": 22,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 23,510",
-    "+8,966 in 24h",
+    "★ 23,610",
+    "+8,910 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -41,9 +41,9 @@
    "grow": null,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 1,203",
-    "~1,203 in 24h",
-    "Created 24h ago"
+    "★ 1,223",
+    "~1,206 in 24h",
+    "Created yesterday"
    ],
    "at": "2026-12-16T14:01:50Z",
    "breakout": null,
@@ -55,11 +55,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 84,
+   "grow": 86,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 1,888",
-    "+1,290 in 24h",
+    "★ 1,908",
+    "+1,293 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -91,8 +91,8 @@
    "grow": 2,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 7,262",
-    "+160 in 24h",
+    "★ 7,265",
+    "+161 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -157,7 +157,7 @@
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
     "★ 3,096",
-    "~446 in 24h",
+    "~445 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
@@ -185,12 +185,17 @@
   {
    "key": "gpt 6.3",
    "label": "GPT-6.3",
-   "n": 3,
+   "n": 4,
    "sources": [
     {
      "src": "Techmeme",
      "t": "Tsinghua mathematician Kaiyi Zhang says he used GPT-6.3 Astra to develop a classical, non-quantum algorithm to attack elliptic curve encryption in just 10 hours",
      "url": "https://www.techmeme.com/261217/p20#a261217p20"
+    },
+    {
+     "src": "Tom's Hardware UK",
+     "t": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam"
     },
     {
      "src": "YouTube",
@@ -231,28 +236,6 @@
  ],
  "hype": [
   {
-   "name": "GPT-6",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "Hacker News",
-     "t": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-     "url": "https://news.ycombinator.com/item?id=50922254"
-    },
-    {
-     "src": "VentureBeat",
-     "t": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
-     "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
-  },
-  {
    "name": "GPT-6.3",
    "url": null,
    "from": null,
@@ -266,12 +249,17 @@
      "url": "https://www.techmeme.com/261217/p20#a261217p20"
     },
     {
+     "src": "Tom's Hardware UK",
+     "t": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam"
+    },
+    {
      "src": "YouTube",
      "t": "OpenAI Strikes Back With GPT-6.3 Astra, AI's Soft Nationalization, and Vance Rejects UBI | EP #322",
      "url": "https://www.youtube.com/watch?v=zPQ_tOXu-bw"
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "verdict": "Talk only, no public usage numbers"
   },
   {
@@ -300,8 +288,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 8966,
-   "useLabel": "+8,966 stars/day",
+   "use": 8910,
+   "useLabel": "+8,910 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -415,10 +403,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 23510,
-   "d24": 8966,
+   "stars": 23610,
+   "d24": 8910,
    "est": false,
-   "forks": 4211,
+   "forks": 4232,
    "contrib": 12,
    "score": 96,
    "cat": "Agents",
@@ -426,10 +414,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 1888,
-   "d24": 1290,
+   "stars": 1908,
+   "d24": 1293,
    "est": false,
-   "forks": 213,
+   "forks": 214,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -437,10 +425,10 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 1203,
-   "d24": 1203,
+   "stars": 1223,
+   "d24": 1206,
    "est": true,
-   "forks": 151,
+   "forks": 155,
    "contrib": null,
    "score": 96,
    "cat": "LLMs",
@@ -449,7 +437,7 @@
   {
    "repo": "RitOnchain/awesome-free-ai-apis",
    "stars": 3096,
-   "d24": 446,
+   "d24": 445,
    "est": true,
    "forks": 370,
    "contrib": null,
@@ -459,7 +447,7 @@
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 1156,
+   "stars": 1157,
    "d24": 203,
    "est": true,
    "forks": 137,
@@ -470,8 +458,8 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 7262,
-   "d24": 160,
+   "stars": 7265,
+   "d24": 161,
    "est": false,
    "forks": 753,
    "contrib": 2,
@@ -481,7 +469,7 @@
   },
   {
    "repo": "zhenbai123/GPT-code-video-skills",
-   "stars": 1062,
+   "stars": 1063,
    "d24": 77,
    "est": false,
    "forks": 132,
@@ -493,7 +481,7 @@
   {
    "repo": "ShintoKosei/Opusetta",
    "stars": 1052,
-   "d24": 39,
+   "d24": 38,
    "est": false,
    "forks": 93,
    "contrib": null,
@@ -512,7 +500,7 @@
    "grow": 50,
    "score": 94,
    "cat": "Vision",
-   "likes": 3452
+   "likes": 3457
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -524,7 +512,7 @@
    "grow": 6,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 10296
+   "likes": 10297
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -547,7 +535,7 @@
    "grow": null,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 4128
+   "likes": 4132
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -559,7 +547,7 @@
    "grow": null,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2406
+   "likes": 2407
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -865,7 +853,14 @@
   {
    "t": "Trump doubles down on his last-minute veto of Epstein bill as House moves toward override vote – live",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "at": "2026-12-17T13:58:33Z",
+   "at": "2026-12-17T14:20:00Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
+   "url": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+   "at": "2026-12-17T14:00:42Z",
    "src": "The Guardian",
    "kind": "News"
   },
@@ -961,17 +956,10 @@
    "kind": "News"
   },
   {
-   "t": "Graduate student survey shows how AI is becoming part of epidemiology training",
-   "url": "https://phys.org/news/2026-12-student-survey-ai-epidemiology.html",
-   "at": "2026-12-17T02:00:01Z",
-   "src": "Phys.org",
-   "kind": "News"
-  },
-  {
-   "t": "Skydive: OpenAI's plan to let you use your voice instead of a mouse",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/skydive-openai039s-plan-to-let-you-use-your-voice-instead-of-a-mouse",
-   "at": "2026-12-17T02:00:00Z",
-   "src": "The Star",
+   "t": "OpenAI, Anthropic, Google, Meta, SpaceX Sued By 4 US States Over Safety Risks",
+   "url": "https://www.ndtv.com/world-news/openai-anthropic-google-meta-spacex-sued-by-4-us-states-over-safety-risks-12475689",
+   "at": "2026-12-17T02:20:11Z",
+   "src": "NDTV.com",
    "kind": "News"
   }
  ],
@@ -981,8 +969,8 @@
    "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 1996,
-   "com": 785,
+   "up": 2048,
+   "com": 804,
    "at": "2026-12-16T23:44:46.000Z"
   },
   {
@@ -990,8 +978,8 @@
    "t": "I don't want your goddamn Claude output",
    "url": "https://news.ycombinator.com/item?id=50927814",
    "link": "",
-   "up": 1663,
-   "com": 746,
+   "up": 1670,
+   "com": 755,
    "at": "2026-12-16T23:28:40.000Z"
   },
   {
@@ -999,34 +987,34 @@
    "t": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
    "url": "https://news.ycombinator.com/item?id=50933107",
    "link": "",
-   "up": 348,
-   "com": 139,
+   "up": 369,
+   "com": 158,
    "at": "2026-12-17T09:18:12.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
-   "url": "https://news.ycombinator.com/item?id=50933620",
-   "link": "",
-   "up": 126,
-   "com": 156,
-   "at": "2026-12-17T10:19:50.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Gemini Titanium",
    "url": "https://news.ycombinator.com/item?id=50921547",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "up": 723,
+   "up": 726,
    "com": 330,
    "at": "2026-12-16T16:03:28.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+   "url": "https://news.ycombinator.com/item?id=50933620",
+   "link": "",
+   "up": 131,
+   "com": 166,
+   "at": "2026-12-17T10:19:50.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "url": "https://news.ycombinator.com/item?id=50921426",
    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "up": 605,
+   "up": 606,
    "com": 239,
    "at": "2026-12-16T15:54:59.000Z"
   }
