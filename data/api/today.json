@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T03:01:08.159Z"
+  "updated": "2026-12-17T03:30:55.181Z"
  },
  "pulse": {
   "trending": 85,
   "accelerating": 1,
   "newModels": 10,
-  "discussions": 43,
-  "stars": 10485
+  "discussions": 41,
+  "stars": 10537
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 19,400",
-    "~9,137 in 24h",
+    "★ 19,624",
+    "~9,153 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 1,276",
-    "~742 in 24h",
+    "★ 1,303",
+    "~749 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -74,8 +74,8 @@
    "grow": 0,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "meta": [
-    "★ 7,171",
-    "+88 in 24h",
+    "★ 7,174",
+    "+92 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-10T16:25:28Z",
@@ -105,7 +105,7 @@
    "cat": "LLMs",
    "score": 89,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 989",
+   "desc": "Model on Hugging Face · open weights · ♥ 991",
    "meta": [
     "7.8K downloads",
     "Released 6 days ago"
@@ -139,9 +139,9 @@
    "grow": 1,
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "meta": [
-    "★ 3,045",
-    "+41 in 24h",
-    "Created 6 days ago"
+    "★ 3,048",
+    "+45 in 24h",
+    "Created 7 days ago"
    ],
    "at": "2026-12-10T15:21:20Z",
    "breakout": null,
@@ -180,7 +180,31 @@
    "breakout": null
   }
  ],
- "breakouts": [],
+ "breakouts": [
+  {
+   "key": "google-ai",
+   "label": "google-ai",
+   "n": 3,
+   "sources": [
+    {
+     "src": "GitHub",
+     "t": "hoangsvit/google-ai",
+     "url": "https://github.com/hoangsvit/google-ai"
+    },
+    {
+     "src": "The Guardian",
+     "t": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+     "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
+    },
+    {
+     "src": "TNW",
+     "t": "The New York Times licenses its journalism to Google’s AI products",
+     "url": "https://thenextweb.com/news/new-york-times-google-ai-licensing-deal"
+    }
+   ],
+   "since": "2026-12-16T21:01:07.817Z"
+  }
+ ],
  "hype": [
   {
    "name": "Gemini 4",
@@ -208,8 +232,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 9137,
-   "useLabel": "~9,137 stars/day",
+   "use": 9153,
+   "useLabel": "~9,153 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -323,10 +347,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 19400,
-   "d24": 9137,
+   "stars": 19624,
+   "d24": 9153,
    "est": true,
-   "forks": 3476,
+   "forks": 3516,
    "contrib": 12,
    "score": 97,
    "cat": "Agents",
@@ -334,10 +358,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 1276,
-   "d24": 742,
+   "stars": 1303,
+   "d24": 749,
    "est": true,
-   "forks": 137,
+   "forks": 140,
    "contrib": null,
    "score": 95,
    "cat": "Agents",
@@ -345,8 +369,8 @@
   },
   {
    "repo": "future-agi/omega",
-   "stars": 1482,
-   "d24": 217,
+   "stars": 1491,
+   "d24": 218,
    "est": true,
    "forks": 52,
    "contrib": null,
@@ -356,7 +380,7 @@
   },
   {
    "repo": "ShintoKosei/Opusetta",
-   "stars": 1030,
+   "stars": 1033,
    "d24": 199,
    "est": true,
    "forks": 92,
@@ -367,30 +391,19 @@
   },
   {
    "repo": "51bodila/all-uncensored-ai",
-   "stars": 7171,
-   "d24": 88,
+   "stars": 7174,
+   "d24": 92,
    "est": false,
-   "forks": 743,
+   "forks": 744,
    "contrib": 2,
    "score": 91,
    "cat": "LLMs",
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
   },
   {
-   "repo": "RitOnchain/awesome-free-ai-apis",
-   "stars": 3045,
-   "d24": 41,
-   "est": false,
-   "forks": 365,
-   "contrib": null,
-   "score": 87,
-   "cat": "LLMs",
-   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
-  },
-  {
    "repo": "zhenbai123/GPT-code-video-skills",
-   "stars": 1017,
-   "d24": 41,
+   "stars": 1024,
+   "d24": 62,
    "est": false,
    "forks": 129,
    "contrib": null,
@@ -399,9 +412,20 @@
    "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"
   },
   {
+   "repo": "RitOnchain/awesome-free-ai-apis",
+   "stars": 3048,
+   "d24": 45,
+   "est": false,
+   "forks": 365,
+   "contrib": null,
+   "score": 87,
+   "cat": "LLMs",
+   "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
+  },
+  {
    "repo": "51bodila/awesome-chatgpt-trading",
    "stars": 1153,
-   "d24": 20,
+   "d24": 19,
    "est": false,
    "forks": 138,
    "contrib": null,
@@ -420,7 +444,7 @@
    "grow": null,
    "score": 95,
    "cat": "Vision",
-   "likes": 3300
+   "likes": 3310
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -432,7 +456,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Vision",
-   "likes": 10188
+   "likes": 10194
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -443,7 +467,7 @@
    "grow": null,
    "score": 89,
    "cat": "LLMs",
-   "likes": 989
+   "likes": 991
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -455,7 +479,7 @@
    "grow": 0,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 4056
+   "likes": 4060
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -467,7 +491,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2371
+   "likes": 2374
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -479,7 +503,7 @@
    "grow": 0,
    "score": 84,
    "cat": "Infrastructure",
-   "likes": 4153
+   "likes": 4155
   }
  ],
  "free": [
@@ -897,8 +921,8 @@
    "t": "I don't want your goddamn Claude output",
    "url": "https://news.ycombinator.com/item?id=50927814",
    "link": "",
-   "up": 1032,
-   "com": 470,
+   "up": 1092,
+   "com": 492,
    "at": "2026-12-16T23:28:40.000Z"
   },
   {
@@ -906,8 +930,8 @@
    "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 477,
-   "com": 178,
+   "up": 555,
+   "com": 230,
    "at": "2026-12-16T23:44:46.000Z"
   },
   {
@@ -915,8 +939,8 @@
    "t": "Gemini Titanium",
    "url": "https://news.ycombinator.com/item?id=50921547",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "up": 648,
-   "com": 306,
+   "up": 654,
+   "com": 307,
    "at": "2026-12-16T16:03:28.000Z"
   },
   {
@@ -924,8 +948,8 @@
    "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "url": "https://news.ycombinator.com/item?id=50921426",
    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "up": 565,
-   "com": 225,
+   "up": 569,
+   "com": 226,
    "at": "2026-12-16T15:54:59.000Z"
   },
   {
@@ -933,8 +957,8 @@
    "t": "Allstate has been attacked almost continuously by AI tools",
    "url": "https://news.ycombinator.com/item?id=50921788",
    "link": "https://www.allstate.com/serviceupdate",
-   "up": 434,
-   "com": 335,
+   "up": 439,
+   "com": 338,
    "at": "2026-12-16T16:22:03.000Z"
   },
   {
@@ -942,8 +966,8 @@
    "t": "Opensky – Open-source alternative to OpenAI Skydive",
    "url": "https://news.ycombinator.com/item?id=50920909",
    "link": "https://github.com/saadkamal/opensky",
-   "up": 444,
-   "com": 117,
+   "up": 452,
+   "com": 118,
    "at": "2026-12-16T15:19:06.000Z"
   }
  ]
