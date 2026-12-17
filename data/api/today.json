@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-17T21:30:53.169Z"
+  "updated": "2026-12-17T22:01:09.435Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 1,
   "newModels": 10,
-  "discussions": 38,
-  "stars": 10068
+  "discussions": 43,
+  "stars": 9926
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 30,
+   "grow": 31,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 25,313",
-    "+7,673 in 24h",
+    "★ 25,397",
+    "+7,575 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 96,
-   "grow": 41,
+   "grow": 42,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 1,461",
-    "+1,023 in 24h",
+    "★ 1,465",
+    "+983 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -56,7 +56,7 @@
    "cat": "Vision",
    "score": 94,
    "grow": 50,
-   "desc": "Vision on Hugging Face · open source · ♥ 3.5K",
+   "desc": "Vision on Hugging Face · open source · ♥ 3.6K",
    "meta": [
     "67K downloads",
     "Released 5 days ago"
@@ -74,9 +74,9 @@
    "grow": null,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 2,167",
+    "★ 2,184",
     "~870 in 24h",
-    "Created 2 days ago"
+    "Created 3 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
    "breakout": null,
@@ -105,7 +105,7 @@
    "cat": "Infrastructure",
    "score": 90,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 597",
+   "desc": "Model on Hugging Face · open weights · ♥ 641",
    "meta": [
     "0 downloads",
     "Released yesterday"
@@ -172,7 +172,7 @@
    "grow": null,
    "desc": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution.",
    "meta": [
-    "▲ 53 upvotes",
+    "▲ 54 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-12-15T19:00:00.000Z",
@@ -183,12 +183,17 @@
   {
    "key": "gpt 6.3",
    "label": "GPT-6.3",
-   "n": 4,
+   "n": 5,
    "sources": [
     {
      "src": "Techmeme",
      "t": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more",
      "url": "https://www.techmeme.com/261217/p55#a261217p55"
+    },
+    {
+     "src": "Times of India",
+     "t": "20-year-old Stanford student says that he found 109 pages of scans of shredded paper in Epstein Files, shares how he used GPT-6.3 Astra to do what 'FBI could not'",
+     "url": "https://timesofindia.indiatimes.com/technology/tech-news/20-year-old-stanford-student-says-that-he-found-109-pages-of-scans-of-shredded-paper-in-epstein-files-shares-how-he-used-gpt-6-3-astra-to-do-what-fbi-could-not/articleshow/136816457.cms"
     },
     {
      "src": "NDTV Profit",
@@ -247,6 +252,11 @@
      "url": "https://www.techmeme.com/261217/p55#a261217p55"
     },
     {
+     "src": "Times of India",
+     "t": "20-year-old Stanford student says that he found 109 pages of scans of shredded paper in Epstein Files, shares how he used GPT-6.3 Astra to do what 'FBI could not'",
+     "url": "https://timesofindia.indiatimes.com/technology/tech-news/20-year-old-stanford-student-says-that-he-found-109-pages-of-scans-of-shredded-paper-in-epstein-files-shares-how-he-used-gpt-6-3-astra-to-do-what-fbi-could-not/articleshow/136816457.cms"
+    },
+    {
      "src": "NDTV Profit",
      "t": "GPT-6.3 Astra Reconstructs Shredded Documents, Detects Hidden Dice Under A Cup: Viral Videos",
      "url": "https://www.ndtvprofit.com/technology/gpt-6-3-astra-reconstructs-shredded-documents-detects-hidden-dice-under-a-cup-viral-videos-12477350"
@@ -257,7 +267,7 @@
      "url": "https://www.youtube.com/watch?v=zPQ_tOXu-bw"
     }
    ],
-   "buzz": 3,
+   "buzz": 4,
    "verdict": "Talk only, no public usage numbers"
   },
   {
@@ -308,8 +318,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 7673,
-   "useLabel": "+7,673 stars/day",
+   "use": 7575,
+   "useLabel": "+7,575 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -423,10 +433,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 25313,
-   "d24": 7673,
+   "stars": 25397,
+   "d24": 7575,
    "est": false,
-   "forks": 4493,
+   "forks": 4506,
    "contrib": 12,
    "score": 96,
    "cat": "Agents",
@@ -434,10 +444,10 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 1461,
-   "d24": 1023,
+   "stars": 1465,
+   "d24": 983,
    "est": false,
-   "forks": 178,
+   "forks": 179,
    "contrib": null,
    "score": 96,
    "cat": "LLMs",
@@ -445,7 +455,7 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 2167,
+   "stars": 2184,
    "d24": 870,
    "est": true,
    "forks": 243,
@@ -457,7 +467,7 @@
   {
    "repo": "zhenbai123/GPT-code-video-skills",
    "stars": 1072,
-   "d24": 193,
+   "d24": 192,
    "est": true,
    "forks": 131,
    "contrib": null,
@@ -478,10 +488,10 @@
   },
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
-   "stars": 1053,
-   "d24": 122,
+   "stars": 1054,
+   "d24": 120,
    "est": false,
-   "forks": 122,
+   "forks": 123,
    "contrib": null,
    "score": 78,
    "cat": "Agents",
@@ -490,7 +500,7 @@
   {
    "repo": "51bodila/awesome-chatgpt-trading",
    "stars": 1160,
-   "d24": 10,
+   "d24": 9,
    "est": false,
    "forks": 139,
    "contrib": null,
@@ -509,7 +519,7 @@
    "grow": 50,
    "score": 94,
    "cat": "Vision",
-   "likes": 3550
+   "likes": 3558
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -520,7 +530,7 @@
    "grow": 15,
    "score": 90,
    "cat": "LLMs",
-   "likes": 1069
+   "likes": 1071
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -532,7 +542,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 597
+   "likes": 641
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -544,7 +554,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 10383
+   "likes": 10392
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -556,7 +566,7 @@
    "grow": 6,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 4186
+   "likes": 4189
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -568,7 +578,7 @@
    "grow": 9,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2444
+   "likes": 2446
   }
  ],
  "free": [
@@ -862,7 +872,7 @@
   {
    "t": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "at": "2026-12-17T21:25:31Z",
+   "at": "2026-12-17T21:52:21Z",
    "src": "The Guardian",
    "kind": "News"
   },
@@ -888,7 +898,7 @@
    "kind": "News"
   },
   {
-   "t": "Nvidia stock jumps 10%+, on track for its best day since Jensen Huang was reinstated, as traders conclude Lutnick's testimony did not intensify the scandal",
+   "t": "Nvidia stock closes up 11.75%, its best day since Jensen Huang was reinstated as CEO, as traders conclude Lutnick's testimony did not intensify the scandal",
    "url": "https://www.techmeme.com/261217/p53#a261217p53",
    "at": "2026-12-17T19:35:01.000Z",
    "src": "Techmeme",
@@ -951,13 +961,6 @@
    "kind": "Lab blog"
   },
   {
-   "t": "Anthropic launches Claude Conjectures, an open catalog of hundreds of candidate biology discoveries made using Claude agents, and offers up to $100M in grants",
-   "url": "https://www.techmeme.com/261217/p45#a261217p45",
-   "at": "2026-12-17T17:35:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
    "at": "2026-12-17T17:00:35.000Z",
@@ -970,6 +973,13 @@
    "at": "2026-12-17T17:00:00.000Z",
    "src": "OpenAI",
    "kind": "Lab blog"
+  },
+  {
+   "t": "AI, boy kibble and parasite cleanses: the 20 biggest wellness trends of 2026",
+   "url": "https://www.theguardian.com/wellness/2026/aug/07/biggest-wellness-trends-2026",
+   "at": "2026-12-17T16:59:15Z",
+   "src": "The Guardian",
+   "kind": "News"
   }
  ],
  "discussions": [
@@ -978,8 +988,8 @@
    "t": "Mistral 5 Nano and Flash",
    "url": "https://news.ycombinator.com/item?id=50940325",
    "link": "https://mistral.ai/news/mistral-5/",
-   "up": 528,
-   "com": 177,
+   "up": 620,
+   "com": 188,
    "at": "2026-12-17T18:33:57.000Z"
   },
   {
@@ -987,8 +997,8 @@
    "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "link": "",
-   "up": 2411,
-   "com": 985,
+   "up": 2415,
+   "com": 992,
    "at": "2026-12-16T23:44:46.000Z"
   },
   {
@@ -996,36 +1006,36 @@
    "t": "Goodbye Electron: Native desktop and web on Rune",
    "url": "https://news.ycombinator.com/item?id=50936753",
    "link": "https://opencode.ai/changelog/v2.6.0",
-   "up": 698,
-   "com": 389,
+   "up": 715,
+   "com": 401,
    "at": "2026-12-17T15:01:06.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Claude Conjectures",
-   "url": "https://news.ycombinator.com/item?id=50938868",
-   "link": "https://www.anthropic.com/conjectures",
-   "up": 360,
-   "com": 202,
-   "at": "2026-12-17T17:05:34.000Z"
   },
   {
    "src": "Hacker News",
    "t": "I don't want your Claude output",
    "url": "https://news.ycombinator.com/item?id=50927814",
    "link": "",
-   "up": 1782,
-   "com": 793,
+   "up": 1784,
+   "com": 794,
    "at": "2026-12-16T23:28:40.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-   "url": "https://news.ycombinator.com/item?id=50938539",
-   "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "up": 364,
-   "com": 173,
-   "at": "2026-12-17T16:45:43.000Z"
+   "t": "Claude Conjectures",
+   "url": "https://news.ycombinator.com/item?id=50938868",
+   "link": "https://www.anthropic.com/conjectures",
+   "up": 384,
+   "com": 221,
+   "at": "2026-12-17T17:05:34.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Ask HN: Google disabled my company's billing mail out of the blue",
+   "url": "https://news.ycombinator.com/item?id=50936177",
+   "link": "",
+   "up": 561,
+   "com": 217,
+   "at": "2026-12-17T14:24:41.000Z"
   }
  ]
 }
