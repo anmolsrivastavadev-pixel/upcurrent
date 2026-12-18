@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-18T15:31:11.164Z"
+  "updated": "2026-12-18T16:01:15.959Z"
  },
  "pulse": {
   "trending": 84,
-  "accelerating": 0,
+  "accelerating": 1,
   "newModels": 11,
-  "discussions": 39,
-  "stars": 7977
+  "discussions": 38,
+  "stars": 7975
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": 14,
+   "grow": 15,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 29,304",
-    "+5,496 in 24h",
+    "★ 29,418",
+    "+5,495 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -41,8 +41,8 @@
    "grow": 10,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 1,964",
-    "+525 in 24h",
+    "★ 1,974",
+    "+522 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -74,8 +74,8 @@
    "grow": null,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 2,918",
-    "~901 in 24h",
+    "★ 2,954",
+    "~906 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -136,11 +136,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 87,
-   "grow": 35,
+   "grow": 36,
    "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
    "meta": [
-    "★ 1,384",
-    "+561 in 24h",
+    "★ 1,394",
+    "+558 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-14T16:35:31Z",
@@ -154,7 +154,7 @@
    "cat": "Infrastructure",
    "score": 87,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 459",
+   "desc": "Model on Hugging Face · open weights · ♥ 466",
    "meta": [
     "1.8K downloads",
     "Released 2 days ago"
@@ -164,20 +164,20 @@
    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
   },
   {
-   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "owner": "ISTA-DASLab",
+   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+   "owner": "AtomicChat",
    "src": "hf",
    "cat": "Infrastructure",
    "score": 85,
    "grow": 5,
-   "desc": "Model on Hugging Face · open source · ♥ 2.5K",
+   "desc": "Model on Hugging Face · open source · ♥ 4.2K",
    "meta": [
-    "5.8M downloads",
-    "Released 13 days ago"
+    "15M downloads",
+    "Released 14 days ago"
    ],
-   "at": "2026-12-05T18:27:15.000Z",
+   "at": "2026-12-04T06:23:33.000Z",
    "breakout": null,
-   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   }
  ],
  "breakouts": [],
@@ -186,8 +186,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 5496,
-   "useLabel": "+5,496 stars/day",
+   "use": 5495,
+   "useLabel": "+5,495 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -301,10 +301,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 29304,
-   "d24": 5496,
+   "stars": 29418,
+   "d24": 5495,
    "est": false,
-   "forks": 5099,
+   "forks": 5113,
    "contrib": 12,
    "score": 95,
    "cat": "Agents",
@@ -312,10 +312,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 2918,
-   "d24": 901,
+   "stars": 2954,
+   "d24": 906,
    "est": true,
-   "forks": 332,
+   "forks": 335,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -323,10 +323,10 @@
   },
   {
    "repo": "nexu-io/opentv",
-   "stars": 1384,
-   "d24": 561,
+   "stars": 1394,
+   "d24": 558,
    "est": false,
-   "forks": 284,
+   "forks": 286,
    "contrib": null,
    "score": 87,
    "cat": "Agents",
@@ -334,10 +334,10 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 1964,
-   "d24": 525,
+   "stars": 1974,
+   "d24": 522,
    "est": false,
-   "forks": 246,
+   "forks": 247,
    "contrib": null,
    "score": 95,
    "cat": "LLMs",
@@ -345,12 +345,12 @@
   },
   {
    "repo": "zhenbai123/GPT-code-video-skills",
-   "stars": 1112,
+   "stars": 1113,
    "d24": 176,
    "est": true,
    "forks": 136,
    "contrib": null,
-   "score": 74,
+   "score": 73,
    "cat": "Agents",
    "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"
   },
@@ -361,14 +361,14 @@
    "est": true,
    "forks": 95,
    "contrib": null,
-   "score": 71,
+   "score": 70,
    "cat": "Tools",
    "desc": "LSPosed (API 102) Device Region & Environment Guard Module for Android"
   },
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
-   "stars": 1153,
-   "d24": 142,
+   "stars": 1156,
+   "d24": 143,
    "est": false,
    "forks": 137,
    "contrib": null,
@@ -379,7 +379,7 @@
   {
    "repo": "51bodila/awesome-chatgpt-trading",
    "stars": 1174,
-   "d24": 17,
+   "d24": 16,
    "est": false,
    "forks": 140,
    "contrib": null,
@@ -399,7 +399,7 @@
    "grow": null,
    "score": 94,
    "cat": "Infrastructure",
-   "likes": 1280
+   "likes": 1289
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -410,7 +410,7 @@
    "grow": 35,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 3719
+   "likes": 3720
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -422,7 +422,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 10475
+   "likes": 10479
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -433,7 +433,7 @@
    "grow": 10,
    "score": 88,
    "cat": "LLMs",
-   "likes": 1098
+   "likes": 1099
   },
   {
    "name": "NemoChonk-Flash-422B-A24B-Preview",
@@ -445,19 +445,19 @@
    "grow": null,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 459
+   "likes": 466
   },
   {
-   "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "org": "ISTA-DASLab",
+   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+   "org": "AtomicChat",
    "size": "35B",
    "lic": "Open source",
-   "at": "2026-12-05T18:27:15.000Z",
-   "dl": 5775642,
+   "at": "2026-12-04T06:23:33.000Z",
+   "dl": 14535156,
    "grow": 5,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2454
+   "likes": 4202
   }
  ],
  "free": [
@@ -749,6 +749,13 @@
  },
  "headlines": [
   {
+   "t": "A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids",
+   "url": "https://www.techmeme.com/261218/p17#a261218p17",
+   "at": "2026-12-18T15:51:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Anthropic paid UK staff £1.2m on average last year",
    "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
    "at": "2026-12-18T14:57:29Z",
@@ -819,44 +826,37 @@
    "kind": "Lab blog"
   },
   {
-   "t": "Meta plans enterprise version of Muse AI assistant in first half of 2027",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/meta-plans-enterprise-version-of-muse-ai-assistant-in-first-half-of-2027/articleshow/136838526.cms",
-   "at": "2026-12-18T03:27:42Z",
-   "src": "The Economic Times",
+   "t": "Why are Nvidia’s chips so important to the AI Race?",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/18/why-are-nvidias-chips-so-important-to-the-ai-race",
+   "at": "2026-12-18T04:00:00Z",
+   "src": "The Star",
    "kind": "News"
   },
   {
-   "t": "US House China committee seeks answers from six AI data",
-   "url": "https://www.lokmattimes.com/international/us-house-china-committee-seeks-answers-from-six-ai-data-labelling-firms-on-chinese-ties-a001-w02/",
-   "at": "2026-12-18T03:09:29Z",
+   "t": "After OpenAI's Skydive, Anthropic Gives Claude New Voice Powers To Get Your Work Done",
+   "url": "https://www.timesnownews.com/technology-science/after-openais-skydive-anthropic-gives-claude-new-voice-powers-to-get-your-work-done-article-156691475",
+   "at": "2026-12-18T03:54:32Z",
+   "src": "Times Now",
+   "kind": "News"
+  },
+  {
+   "t": "After OpenAI, Anthropic brings voice features to Claude, lets you talk to AI and use apps",
+   "url": "https://www.indiatoday.in/technology/news/story/after-openai-anthropic-brings-voice-features-to-claude-lets-you-talk-to-ai-and-use-apps-3063787-2026-12-18",
+   "at": "2026-12-18T03:48:52Z",
+   "src": "India Today",
+   "kind": "News"
+  },
+  {
+   "t": "Foreigners offload S. Korean stocks for third month in November",
+   "url": "https://www.lokmattimes.com/technology/foreigners-offload-s-korean-stocks-for-third-month-in-november-a001-w02/",
+   "at": "2026-12-18T03:41:36Z",
    "src": "Lokmat Times",
    "kind": "News"
   },
   {
-   "t": "OpenAI demonstrates how AI can adapt cyberattacks to exploit software flaws in real time",
-   "url": "https://timesofindia.indiatimes.com/technology/aiq/openai-demonstrates-how-ai-can-adapt-cyberattacks-to-exploit-software-flaws-in-real-time/articleshow/136824127.cms",
-   "at": "2026-12-18T03:00:00Z",
-   "src": "Times of India",
-   "kind": "News"
-  },
-  {
-   "t": "ChatGPT for Apple Watch lets you call or message your Dot",
-   "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
-   "at": "2026-12-18T02:58:07Z",
-   "src": "9to5Mac",
-   "kind": "News"
-  },
-  {
-   "t": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "at": "2026-12-18T02:51:37Z",
-   "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "India Inc earnings growth seen slowing to 7",
-   "url": "https://www.tribuneindia.com/news/business/india-inc-earnings-growth-seen-slowing-to-7-8-as-tailwinds-fade-in-2027-nuvama/",
-   "at": "2026-12-18T02:47:40Z",
+   "t": "generated biology leads into scientific discoveries",
+   "url": "https://www.tribuneindia.com/news/business/anthropic-offers-usd-100-million-to-turn-ai-generated-biology-leads-into-scientific-discoveries/",
+   "at": "2026-12-18T03:37:25Z",
    "src": "The Tribune",
    "kind": "News"
   }
@@ -867,8 +867,8 @@
    "t": "Mistral 5 Nano and Flash",
    "url": "https://news.ycombinator.com/item?id=50940325",
    "link": "https://mistral.ai/news/mistral-5/",
-   "up": 1531,
-   "com": 367,
+   "up": 1541,
+   "com": 368,
    "at": "2026-12-17T18:33:57.000Z"
   },
   {
@@ -876,8 +876,8 @@
    "t": "Contabo got pwned. How bad is it? They'd like to know too",
    "url": "https://news.ycombinator.com/item?id=50951711",
    "link": "https://chalmovsky.com/posts/contabo",
-   "up": 62,
-   "com": 11,
+   "up": 107,
+   "com": 19,
    "at": "2026-12-18T14:10:45.000Z"
   },
   {
@@ -885,8 +885,8 @@
    "t": "Ask HN: Should HN have its own /meet page?",
    "url": "https://news.ycombinator.com/item?id=50950472",
    "link": "",
-   "up": 143,
-   "com": 72,
+   "up": 162,
+   "com": 84,
    "at": "2026-12-18T12:25:18.000Z"
   },
   {
@@ -894,8 +894,8 @@
    "t": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
    "url": "https://news.ycombinator.com/item?id=50947421",
    "link": "https://github.com/jonathanmuller/NoModem",
-   "up": 444,
-   "com": 132,
+   "up": 461,
+   "com": 134,
    "at": "2026-12-18T05:40:48.000Z"
   },
   {
@@ -903,18 +903,17 @@
    "t": "Lies, Damned Lies, and AI Benchmarks",
    "url": "https://news.ycombinator.com/item?id=50948647",
    "link": "https://hamel.dev/blog/posts/benchmarks/",
-   "up": 266,
-   "com": 102,
+   "up": 285,
+   "com": 117,
    "at": "2026-12-18T08:44:07.000Z"
   },
   {
-   "src": "Hacker News",
-   "t": "Claude Conjectures",
-   "url": "https://news.ycombinator.com/item?id=50938868",
-   "link": "https://www.anthropic.com/conjectures",
-   "up": 639,
-   "com": 382,
-   "at": "2026-12-17T17:05:34.000Z"
+   "src": "DEV",
+   "t": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+   "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+   "up": 30,
+   "com": 5,
+   "at": "2026-12-18T15:17:01Z"
   }
  ]
 }
