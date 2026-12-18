@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-18T03:30:54.374Z"
+  "updated": "2026-12-18T04:01:10.244Z"
  },
  "pulse": {
   "trending": 84,
   "accelerating": 1,
   "newModels": 12,
-  "discussions": 43,
-  "stars": 10772
+  "discussions": 42,
+  "stars": 10725
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 26,578",
-    "~8,454 in 24h",
+    "★ 26,670",
+    "~8,427 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 96,
-   "grow": 61,
+   "grow": 62,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 1,662",
-    "+941 in 24h",
+    "★ 1,673",
+    "+928 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -56,7 +56,7 @@
    "cat": "Infrastructure",
    "score": 95,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 883",
+   "desc": "Model on Hugging Face · open weights · ♥ 902",
    "meta": [
     "0 downloads",
     "Released 2 days ago"
@@ -64,22 +64,6 @@
    "at": "2026-12-16T13:29:19.000Z",
    "breakout": null,
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
-  },
-  {
-   "name": "DeepSeek-V4.1-Flash-1214",
-   "owner": "deepseek-ai",
-   "src": "hf",
-   "cat": "Vision",
-   "score": 94,
-   "grow": null,
-   "desc": "Vision on Hugging Face · open source · ♥ 3.6K",
-   "meta": [
-    "67K downloads",
-    "Released 5 days ago"
-   ],
-   "at": "2026-12-12T15:40:56.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
    "name": "DeskDive",
@@ -90,13 +74,29 @@
    "grow": 14,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 2,371",
-    "+768 in 24h",
+    "★ 2,385",
+    "+763 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
    "breakout": null,
    "url": "https://github.com/lymvista/DeskDive"
+  },
+  {
+   "name": "DeepSeek-V4.1-Flash-1214",
+   "owner": "deepseek-ai",
+   "src": "hf",
+   "cat": "Vision",
+   "score": 93,
+   "grow": null,
+   "desc": "Vision on Hugging Face · open source · ♥ 3.6K",
+   "meta": [
+    "67K downloads",
+    "Released 6 days ago"
+   ],
+   "at": "2026-12-12T15:40:56.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -123,8 +123,8 @@
    "grow": null,
    "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
    "meta": [
-    "★ 1,129",
-    "~327 in 24h",
+    "★ 1,139",
+    "~328 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-14T16:35:31Z",
@@ -277,8 +277,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 8454,
-   "useLabel": "~8,454 stars/day",
+   "use": 8427,
+   "useLabel": "~8,427 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -392,10 +392,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 26578,
-   "d24": 8454,
+   "stars": 26670,
+   "d24": 8427,
    "est": true,
-   "forks": 4684,
+   "forks": 4704,
    "contrib": 12,
    "score": 96,
    "cat": "Agents",
@@ -403,10 +403,10 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 1662,
-   "d24": 941,
+   "stars": 1673,
+   "d24": 928,
    "est": false,
-   "forks": 205,
+   "forks": 208,
    "contrib": null,
    "score": 96,
    "cat": "LLMs",
@@ -414,10 +414,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 2371,
-   "d24": 768,
+   "stars": 2385,
+   "d24": 763,
    "est": false,
-   "forks": 278,
+   "forks": 282,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -425,8 +425,8 @@
   },
   {
    "repo": "nexu-io/opentv",
-   "stars": 1129,
-   "d24": 327,
+   "stars": 1139,
+   "d24": 328,
    "est": true,
    "forks": 229,
    "contrib": null,
@@ -436,8 +436,8 @@
   },
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
-   "stars": 1082,
-   "d24": 216,
+   "stars": 1084,
+   "d24": 215,
    "est": true,
    "forks": 124,
    "contrib": null,
@@ -448,7 +448,7 @@
   {
    "repo": "zhenbai123/GPT-code-video-skills",
    "stars": 1085,
-   "d24": 41,
+   "d24": 40,
    "est": false,
    "forks": 134,
    "contrib": null,
@@ -470,7 +470,7 @@
   {
    "repo": "ShintoKosei/Opusetta",
    "stars": 1057,
-   "d24": 11,
+   "d24": 10,
    "est": false,
    "forks": 94,
    "contrib": null,
@@ -490,7 +490,7 @@
    "grow": null,
    "score": 95,
    "cat": "Infrastructure",
-   "likes": 883
+   "likes": 902
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -499,9 +499,9 @@
    "at": "2026-12-12T15:40:56.000Z",
    "dl": 66827,
    "grow": null,
-   "score": 94,
+   "score": 93,
    "cat": "Vision",
-   "likes": 3633
+   "likes": 3637
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -513,7 +513,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 10457
+   "likes": 10464
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -524,7 +524,7 @@
    "grow": null,
    "score": 88,
    "cat": "LLMs",
-   "likes": 1097
+   "likes": 1098
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -536,7 +536,7 @@
    "grow": 9,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2472
+   "likes": 2473
   },
   {
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -548,7 +548,7 @@
    "grow": 6,
    "score": 84,
    "cat": "Infrastructure",
-   "likes": 4225
+   "likes": 4227
   }
  ],
  "free": [
@@ -889,13 +889,6 @@
    "kind": "News"
   },
   {
-   "t": "Nvidia stock closes up 11.75%, its best day since Jensen Huang was reinstated as CEO, as traders conclude Lutnick's testimony did not intensify the scandal",
-   "url": "https://www.techmeme.com/261217/p53#a261217p53",
-   "at": "2026-12-17T19:35:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
    "at": "2026-12-17T19:24:18.000Z",
@@ -938,17 +931,24 @@
    "kind": "News"
   },
   {
-   "t": "Newsweek files class action against OpenAI over training",
-   "url": "https://thenextweb.com/news/newsweek-openai-class-action-ai-training",
-   "at": "2026-12-17T15:29:55Z",
-   "src": "TNW",
+   "t": "China enters the new year with upper hand",
+   "url": "https://www.thestar.com.my/business/insight/2026/12/18/china-enters-the-new-year-with-upper-hand",
+   "at": "2026-12-17T16:00:00Z",
+   "src": "The Star",
    "kind": "News"
   },
   {
-   "t": "Oracle: From Boring Software Company To Dangerous Neocloud",
-   "url": "https://seekingalpha.com/article/4978673-oracle-from-boring-software-company-to-dangerous-neocloud",
-   "at": "2026-12-17T15:24:32Z",
-   "src": "Seeking Alpha",
+   "t": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+   "url": "https://www.sfgate.com/business/article/commerce-secretary-lutnick-is-testifying-to-a-22585197.php",
+   "at": "2026-12-17T15:54:26Z",
+   "src": "SFGATE",
+   "kind": "News"
+  },
+  {
+   "t": "AI may now be smarter than humans, some experts say",
+   "url": "https://triblive.com/business/technology/ai-may-officially-be-smarter-than-humans-some-experts-say/",
+   "at": "2026-12-17T15:52:31Z",
+   "src": "Pittsburgh Tribune-Review",
    "kind": "News"
   }
  ],
@@ -958,8 +958,8 @@
    "t": "Mistral 5 Nano and Flash",
    "url": "https://news.ycombinator.com/item?id=50940325",
    "link": "https://mistral.ai/news/mistral-5/",
-   "up": 1057,
-   "com": 293,
+   "up": 1081,
+   "com": 299,
    "at": "2026-12-17T18:33:57.000Z"
   },
   {
@@ -967,8 +967,8 @@
    "t": "Goodbye Electron: Native desktop and web on Rune",
    "url": "https://news.ycombinator.com/item?id=50936753",
    "link": "https://opencode.ai/changelog/v2.6.0",
-   "up": 838,
-   "com": 486,
+   "up": 848,
+   "com": 491,
    "at": "2026-12-17T15:01:06.000Z"
   },
   {
@@ -976,8 +976,8 @@
    "t": "Claude Conjectures",
    "url": "https://news.ycombinator.com/item?id=50938868",
    "link": "https://www.anthropic.com/conjectures",
-   "up": 519,
-   "com": 304,
+   "up": 526,
+   "com": 309,
    "at": "2026-12-17T17:05:34.000Z"
   },
   {
@@ -985,8 +985,8 @@
    "t": "Ask HN: Google disabled my company's billing mail out of the blue",
    "url": "https://news.ycombinator.com/item?id=50936177",
    "link": "",
-   "up": 648,
-   "com": 249,
+   "up": 653,
+   "com": 253,
    "at": "2026-12-17T14:24:41.000Z"
   },
   {
@@ -994,7 +994,7 @@
    "t": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
    "url": "https://news.ycombinator.com/item?id=50933107",
    "link": "",
-   "up": 718,
+   "up": 722,
    "com": 330,
    "at": "2026-12-17T09:18:12.000Z"
   },
@@ -1003,7 +1003,7 @@
    "t": "Google suspended our whole GCP project on a suspected Gemini terms violation",
    "url": "https://news.ycombinator.com/item?id=50938539",
    "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "up": 415,
+   "up": 418,
    "com": 187,
    "at": "2026-12-17T16:45:43.000Z"
   }
