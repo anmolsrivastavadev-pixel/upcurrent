@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-18T09:31:11.973Z"
+  "updated": "2026-12-18T10:01:12.055Z"
  },
  "pulse": {
   "trending": 84,
   "accelerating": 0,
   "newModels": 10,
-  "discussions": 43,
-  "stars": 8222
+  "discussions": 36,
+  "stars": 8235
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 9,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 27,891",
-    "+5,403 in 24h",
+    "★ 28,012",
+    "+5,422 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 1,858",
-    "~1,025 in 24h",
+    "★ 1,870",
+    "~1,020 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -71,11 +71,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 93,
-   "grow": 23,
+   "grow": 24,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 2,559",
-    "+761 in 24h",
+    "★ 2,581",
+    "+771 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -120,11 +120,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 88,
-   "grow": 25,
+   "grow": 26,
    "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
    "meta": [
-    "★ 1,273",
-    "+634 in 24h",
+    "★ 1,284",
+    "+629 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-14T16:35:31Z",
@@ -148,6 +148,22 @@
    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
   },
   {
+   "name": "NemoChonk-Flash-422B-A24B-Preview",
+   "owner": "mistralai",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 86,
+   "grow": null,
+   "desc": "Model on Hugging Face · open weights · ♥ 410",
+   "meta": [
+    "0 downloads",
+    "Released 2 days ago"
+   ],
+   "at": "2026-12-16T13:27:53.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+  },
+  {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "owner": "ISTA-DASLab",
    "src": "hf",
@@ -162,78 +178,16 @@
    "at": "2026-12-05T18:27:15.000Z",
    "breakout": null,
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-  },
-  {
-   "name": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-   "owner": "Paper",
-   "src": "paper",
-   "url": "https://huggingface.co/papers/2612.29132",
-   "cat": "Research",
-   "score": 85,
-   "grow": null,
-   "desc": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements.",
-   "meta": [
-    "▲ 20 upvotes",
-    "Hugging Face Papers"
-   ],
-   "at": "2026-12-17T11:56:37.000Z",
-   "breakout": null
   }
  ],
- "breakouts": [
-  {
-   "key": "gemini decision 2",
-   "label": "Gemini Decision 2",
-   "n": 3,
-   "sources": [
-    {
-     "src": "Product Hunt",
-     "t": "Gemini Decision 2",
-     "url": "https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
-    },
-    {
-     "src": "DEV",
-     "t": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
-     "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j"
-    },
-    {
-     "src": "Google DeepMind blog",
-     "t": "Gemini Decision 2: A frontier decision model",
-     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
-    }
-   ],
-   "since": "2026-12-17T09:01:15.171Z"
-  }
- ],
+ "breakouts": [],
  "hype": [
-  {
-   "name": "Gemini Decision 2",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "DEV",
-     "t": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
-     "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j"
-    },
-    {
-     "src": "Google DeepMind blog",
-     "t": "Gemini Decision 2: A frontier decision model",
-     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
-  },
   {
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 5403,
-   "useLabel": "+5,403 stars/day",
+   "use": 5422,
+   "useLabel": "+5,422 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -347,10 +301,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 27891,
-   "d24": 5403,
+   "stars": 28012,
+   "d24": 5422,
    "est": false,
-   "forks": 4883,
+   "forks": 4906,
    "contrib": 12,
    "score": 96,
    "cat": "Agents",
@@ -358,10 +312,10 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 1858,
-   "d24": 1025,
+   "stars": 1870,
+   "d24": 1020,
    "est": true,
-   "forks": 229,
+   "forks": 231,
    "contrib": null,
    "score": 96,
    "cat": "LLMs",
@@ -369,10 +323,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 2559,
-   "d24": 761,
+   "stars": 2581,
+   "d24": 771,
    "est": false,
-   "forks": 313,
+   "forks": 315,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -380,10 +334,10 @@
   },
   {
    "repo": "nexu-io/opentv",
-   "stars": 1273,
-   "d24": 634,
+   "stars": 1284,
+   "d24": 629,
    "est": false,
-   "forks": 253,
+   "forks": 256,
    "contrib": null,
    "score": 88,
    "cat": "Agents",
@@ -391,8 +345,8 @@
   },
   {
    "repo": "51bodila/awesome-chatgpt-trading",
-   "stars": 1168,
-   "d24": 180,
+   "stars": 1169,
+   "d24": 179,
    "est": true,
    "forks": 140,
    "contrib": null,
@@ -402,8 +356,8 @@
   },
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
-   "stars": 1123,
-   "d24": 157,
+   "stars": 1125,
+   "d24": 154,
    "est": false,
    "forks": 131,
    "contrib": null,
@@ -414,7 +368,7 @@
   {
    "repo": "zhenbai123/GPT-code-video-skills",
    "stars": 1103,
-   "d24": 52,
+   "d24": 51,
    "est": false,
    "forks": 136,
    "contrib": null,
@@ -425,7 +379,7 @@
   {
    "repo": "ShintoKosei/Opusetta",
    "stars": 1059,
-   "d24": 10,
+   "d24": 9,
    "est": false,
    "forks": 95,
    "contrib": null,
@@ -445,7 +399,7 @@
    "grow": null,
    "score": 95,
    "cat": "Infrastructure",
-   "likes": 1099
+   "likes": 1121
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -456,7 +410,7 @@
    "grow": 0,
    "score": 93,
    "cat": "Vision",
-   "likes": 3702
+   "likes": 3711
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -468,7 +422,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 10517
+   "likes": 10522
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -479,7 +433,19 @@
    "grow": 0,
    "score": 88,
    "cat": "LLMs",
-   "likes": 1113
+   "likes": 1114
+  },
+  {
+   "name": "NemoChonk-Flash-422B-A24B-Preview",
+   "org": "mistralai",
+   "size": "422B",
+   "lic": "Open weights",
+   "at": "2026-12-16T13:27:53.000Z",
+   "dl": 0,
+   "grow": null,
+   "score": 86,
+   "cat": "Infrastructure",
+   "likes": 410
   },
   {
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -491,19 +457,7 @@
    "grow": null,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 2481
-  },
-  {
-   "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-   "org": "AtomicChat",
-   "size": "35B",
-   "lic": "Open source",
-   "at": "2026-12-04T06:23:33.000Z",
-   "dl": 13846172,
-   "grow": null,
-   "score": 84,
-   "cat": "Infrastructure",
-   "likes": 4253
+   "likes": 2483
   }
  ],
  "free": [
@@ -851,59 +805,59 @@
    "kind": "News"
   },
   {
-   "t": "Can Democrats and Trump find common ground on AI regulation?",
-   "url": "https://wjla.com/news/connect-to-congress/can-democrats-and-trump-find-common-ground-on-ai-regulation-encryption-recursive-self-improvement-data-centers",
-   "at": "2026-12-17T20:38:11Z",
-   "src": "WJLA",
+   "t": "Extreme cold advance paves the way for interconnected quantum computers",
+   "url": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
+   "at": "2026-12-17T22:00:04Z",
+   "src": "Phys.org",
    "kind": "News"
   },
   {
-   "t": "‘South Park’ Creators Troll Trump With Name Change",
-   "url": "https://www.buzzfeed.com/marcomargaritoff/south-park-creators-troll-trump-superintelligence",
-   "at": "2026-12-17T20:32:29Z",
-   "src": "BuzzFeed",
+   "t": "Andrew Garfield says playing Sam Altman was harder than The Social Network role",
+   "url": "https://www.lokmattimes.com/entertainment/andrew-garfield-says-playing-sam-altman-was-harder-than-the-social-network-role-a001-w02/",
+   "at": "2026-12-17T21:51:29Z",
+   "src": "Lokmat Times",
    "kind": "News"
   },
   {
-   "t": "State of the World from NPR",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6084119/the-secretary-general-of-the-united-nations-departs",
-   "at": "2026-12-17T20:24:03Z",
-   "src": "NPR",
+   "t": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models",
+   "at": "2026-12-17T21:46:18Z",
+   "src": "Al Jazeera",
    "kind": "News"
   },
   {
-   "t": "Putin outlines military modernization plans, vows to press on in Ukraine",
-   "url": "https://www.manilatimes.net/2026/12/18/world/putin-outlines-military-modernization-plans-vows-to-press-on-in-ukraine/2493936",
-   "at": "2026-12-17T20:05:00Z",
-   "src": "The Manila Times",
+   "t": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+   "at": "2026-12-17T21:45:45Z",
+   "src": "Ars Technica",
    "kind": "News"
   },
   {
-   "t": "Howard Lutnick shifts blame",
-   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/17/howard-lutnick-shifts-blame-over-nvidia-ai-chip-sales-in-combative-senate-hearing/",
-   "at": "2026-12-17T19:57:51Z",
-   "src": "Bnn Bloomberg",
+   "t": "Trump suggests US-China cooperation on joint guardrails against Artificial Intelligence is unlikely",
+   "url": "https://www.hindustantimes.com/world-news/trump-suggests-us-china-cooperation-on-joint-guardrails-against-artificial-intelligence-is-unlikely-101797543468544.html",
+   "at": "2026-12-17T21:42:35Z",
+   "src": "Hindustan Times",
    "kind": "News"
   },
   {
-   "t": "OpenAI banned nearly 10,000 accounts over election interference attempts",
-   "url": "https://thenextweb.com/news/openai-election-report-10000-bans-cartoonified-images",
-   "at": "2026-12-17T19:49:52Z",
-   "src": "TNW",
+   "t": "Carney says cyberattacks could cut off cities as Canada urges citizens to prepare",
+   "url": "https://wtop.com/world/2026/12/carney-says-cyberattacks-could-cut-off-cities-as-canada-urges-citizens-to-prepare/",
+   "at": "2026-12-17T21:42:10Z",
+   "src": "WTOP",
    "kind": "News"
   },
   {
-   "t": "OpenAI tried and failed to stop risky AI training days before Hugging Face hack, former staffer says",
-   "url": "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/",
-   "at": "2026-12-17T19:43:10Z",
-   "src": "Fortune",
+   "t": "Free school meals, money for energy costs: Spanberger unveils proposed changes to Va. spending plan",
+   "url": "https://wtop.com/virginia/2026/12/free-school-meals-money-for-energy-costs-spanberger-unveils-proposed-changes-to-va-spending-plan/",
+   "at": "2026-12-17T21:36:27Z",
+   "src": "WTOP",
    "kind": "News"
   },
   {
-   "t": "From Ramanujan to AI & a maths revolution",
-   "url": "https://www.tribuneindia.com/news/comment/from-ramanujan-to-ai-a-maths-revolution/",
-   "at": "2026-12-17T19:38:19Z",
-   "src": "The Tribune",
+   "t": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying",
+   "url": "https://www.latimes.com/business/story/2026-12-17/s-p-500-soars-3-2-dow-jumps-more-than-1-000-points-after-ai-stocks-keep-rallying",
+   "at": "2026-12-17T21:32:14Z",
+   "src": "Los Angeles Times",
    "kind": "News"
   }
  ],
@@ -913,8 +867,8 @@
    "t": "Mistral 5 Nano and Flash",
    "url": "https://news.ycombinator.com/item?id=50940325",
    "link": "https://mistral.ai/news/mistral-5/",
-   "up": 1347,
-   "com": 338,
+   "up": 1365,
+   "com": 342,
    "at": "2026-12-17T18:33:57.000Z"
   },
   {
@@ -922,26 +876,17 @@
    "t": "Goodbye Electron: Native desktop and web on Rune",
    "url": "https://news.ycombinator.com/item?id=50936753",
    "link": "https://opencode.ai/changelog/v2.6.0",
-   "up": 923,
-   "com": 541,
+   "up": 927,
+   "com": 542,
    "at": "2026-12-17T15:01:06.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-   "url": "https://news.ycombinator.com/item?id=50947421",
-   "link": "https://github.com/jonathanmuller/NoModem",
-   "up": 189,
-   "com": 49,
-   "at": "2026-12-18T05:40:48.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Ask HN: Google disabled my company's billing mail out of the blue",
    "url": "https://news.ycombinator.com/item?id=50936177",
    "link": "",
-   "up": 708,
-   "com": 280,
+   "up": 713,
+   "com": 284,
    "at": "2026-12-17T14:24:41.000Z"
   },
   {
@@ -949,8 +894,8 @@
    "t": "Claude Conjectures",
    "url": "https://news.ycombinator.com/item?id=50938868",
    "link": "https://www.anthropic.com/conjectures",
-   "up": 587,
-   "com": 349,
+   "up": 594,
+   "com": 352,
    "at": "2026-12-17T17:05:34.000Z"
   },
   {
@@ -958,9 +903,18 @@
    "t": "Google suspended our whole GCP project on a suspected Gemini terms violation",
    "url": "https://news.ycombinator.com/item?id=50938539",
    "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "up": 437,
+   "up": 439,
    "com": 191,
    "at": "2026-12-17T16:45:43.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "url": "https://news.ycombinator.com/item?id=50947359",
+   "link": "https://github.com/web-casa/divemakeup",
+   "up": 104,
+   "com": 49,
+   "at": "2026-12-18T05:30:04.000Z"
   }
  ]
 }
