@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-19T05:31:00.420Z"
+  "updated": "2026-12-19T06:01:03.916Z"
  },
  "pulse": {
   "trending": 83,
-  "accelerating": 1,
+  "accelerating": 0,
   "newModels": 11,
-  "discussions": 45,
-  "stars": 5764
+  "discussions": 44,
+  "stars": 5753
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 4,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 31,274",
-    "+2,964 in 24h",
+    "★ 31,332",
+    "+2,955 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -57,9 +57,9 @@
    "grow": null,
    "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
    "meta": [
-    "★ 1,072",
-    "~719 in 24h",
-    "Created yesterday"
+    "★ 1,081",
+    "~715 in 24h",
+    "Created 2 days ago"
    ],
    "at": "2026-12-17T17:43:09Z",
    "breakout": null,
@@ -71,10 +71,10 @@
    "src": "gh",
    "cat": "Agents",
    "score": 93,
-   "grow": 22,
+   "grow": 23,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 3,483",
+    "★ 3,504",
     "+1,013 in 24h",
     "Created 4 days ago"
    ],
@@ -91,8 +91,8 @@
    "grow": null,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 2,097",
-    "~793 in 24h",
+    "★ 2,103",
+    "~789 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -114,6 +114,22 @@
    "at": "2026-12-12T15:40:56.000Z",
    "breakout": null,
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "name": "NemoChonk-Flash-422B-A24B-Preview",
+   "owner": "mistralai",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 89,
+   "grow": 0,
+   "desc": "Model on Hugging Face · open weights · ♥ 571",
+   "meta": [
+    "1.8K downloads",
+    "Released 3 days ago"
+   ],
+   "at": "2026-12-16T13:27:53.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -148,32 +164,16 @@
    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
   },
   {
-   "name": "NemoChonk-Flash-422B-A24B-Preview",
-   "owner": "mistralai",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 87,
-   "grow": 0,
-   "desc": "Model on Hugging Face · open weights · ♥ 568",
-   "meta": [
-    "1.8K downloads",
-    "Released 3 days ago"
-   ],
-   "at": "2026-12-16T13:27:53.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
-  },
-  {
    "name": "opentv",
    "owner": "nexu-io",
    "src": "gh",
    "cat": "Agents",
    "score": 86,
-   "grow": 4,
+   "grow": 5,
    "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
    "meta": [
-    "★ 1,503",
-    "+163 in 24h",
+    "★ 1,508",
+    "+167 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-14T16:35:31Z",
@@ -185,8 +185,13 @@
   {
    "key": "gpt 6.3",
    "label": "GPT-6.3",
-   "n": 3,
+   "n": 4,
    "sources": [
+    {
+     "src": "TechRadar",
+     "t": "OpenAI’s GPT-6.3 Astra has helped reconstruct 182 shredded Epstein documents that stumped the FBI — and the implications go far beyond the Epstein case",
+     "url": "https://www.techradar.com/ai-platforms-assistants/openais-gpt-6-3-astra-has-helped-reconstruct-182-shredded-epstein-documents-that-stumped-the-fbi-and-the-implications-go-far-beyond-the-epstein-case"
+    },
     {
      "src": "TNW",
      "t": "GPT-6.3 Astra helped find a theoretical attack on elliptic curve encryption",
@@ -216,6 +221,11 @@
    "usePct": null,
    "talk": [
     {
+     "src": "TechRadar",
+     "t": "OpenAI’s GPT-6.3 Astra has helped reconstruct 182 shredded Epstein documents that stumped the FBI — and the implications go far beyond the Epstein case",
+     "url": "https://www.techradar.com/ai-platforms-assistants/openais-gpt-6-3-astra-has-helped-reconstruct-182-shredded-epstein-documents-that-stumped-the-fbi-and-the-implications-go-far-beyond-the-epstein-case"
+    },
+    {
      "src": "TNW",
      "t": "GPT-6.3 Astra helped find a theoretical attack on elliptic curve encryption",
      "url": "https://thenextweb.com/news/gpt-6-3-astra-elliptic-curve-attack-kaiyi-zhang"
@@ -226,15 +236,15 @@
      "url": "https://www.youtube.com/watch?v=BJS_1FH5_bs"
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "verdict": "Talk only, no public usage numbers"
   },
   {
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 2964,
-   "useLabel": "+2,964 stars/day",
+   "use": 2955,
+   "useLabel": "+2,955 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -348,10 +358,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 31274,
-   "d24": 2964,
+   "stars": 31332,
+   "d24": 2955,
    "est": false,
-   "forks": 5424,
+   "forks": 5436,
    "contrib": 12,
    "score": 95,
    "cat": "Agents",
@@ -359,10 +369,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 3483,
+   "stars": 3504,
    "d24": 1013,
    "est": false,
-   "forks": 388,
+   "forks": 391,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -370,10 +380,10 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 2097,
-   "d24": 793,
+   "stars": 2103,
+   "d24": 789,
    "est": true,
-   "forks": 262,
+   "forks": 263,
    "contrib": null,
    "score": 93,
    "cat": "LLMs",
@@ -381,8 +391,8 @@
   },
   {
    "repo": "51bodila/101-percent-of-astra-6.3",
-   "stars": 1072,
-   "d24": 719,
+   "stars": 1081,
+   "d24": 715,
    "est": true,
    "forks": 40,
    "contrib": null,
@@ -392,8 +402,8 @@
   },
   {
    "repo": "nexu-io/opentv",
-   "stars": 1503,
-   "d24": 163,
+   "stars": 1508,
+   "d24": 167,
    "est": false,
    "forks": 313,
    "contrib": null,
@@ -403,8 +413,8 @@
   },
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
-   "stars": 1202,
-   "d24": 75,
+   "stars": 1204,
+   "d24": 76,
    "est": false,
    "forks": 141,
    "contrib": null,
@@ -414,8 +424,8 @@
   },
   {
    "repo": "zhenbai123/GPT-code-video-skills",
-   "stars": 1130,
-   "d24": 37,
+   "stars": 1132,
+   "d24": 38,
    "est": false,
    "forks": 139,
    "contrib": null,
@@ -435,7 +445,7 @@
    "grow": 0,
    "score": 95,
    "cat": "Infrastructure",
-   "likes": 1515
+   "likes": 1519
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -446,7 +456,19 @@
    "grow": 0,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 3872
+   "likes": 3877
+  },
+  {
+   "name": "NemoChonk-Flash-422B-A24B-Preview",
+   "org": "mistralai",
+   "size": "422B",
+   "lic": "Open weights",
+   "at": "2026-12-16T13:27:53.000Z",
+   "dl": 1840,
+   "grow": 0,
+   "score": 89,
+   "cat": "Infrastructure",
+   "likes": 571
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -458,7 +480,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 10614
+   "likes": 10617
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -472,18 +494,6 @@
    "likes": 1156
   },
   {
-   "name": "NemoChonk-Flash-422B-A24B-Preview",
-   "org": "mistralai",
-   "size": "422B",
-   "lic": "Open weights",
-   "at": "2026-12-16T13:27:53.000Z",
-   "dl": 1840,
-   "grow": 0,
-   "score": 87,
-   "cat": "Infrastructure",
-   "likes": 568
-  },
-  {
    "name": "loyal-6gb",
    "org": "LoyalAI",
    "lic": "Open source",
@@ -492,7 +502,7 @@
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 509
+   "likes": 510
   }
  ],
  "free": [
@@ -803,6 +813,20 @@
  },
  "headlines": [
   {
+   "t": "Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November",
+   "url": "https://www.techmeme.com/261219/p2#a261219p2",
+   "at": "2026-12-19T05:55:14.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks",
+   "url": "https://www.techmeme.com/261219/p1#a261219p1",
+   "at": "2026-12-19T05:50:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft",
    "url": "https://www.techmeme.com/261218/p48#a261218p48",
    "at": "2026-12-19T04:05:06.000Z",
@@ -887,13 +911,6 @@
    "kind": "News"
   },
   {
-   "t": "A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 \"Flawed\", and a new audit found issues in all five benchmarks it examined",
-   "url": "https://www.techmeme.com/261218/p34#a261218p34",
-   "at": "2026-12-18T21:00:53.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Mathematical proof discovery with Gemini",
    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
    "at": "2026-12-18T19:40:00.000Z",
@@ -906,13 +923,6 @@
    "at": "2026-12-18T19:37:05Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "Christmas: never as starry as advertised | Brief letters",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/christmas-never-as-starry-as-advertised",
-   "at": "2026-12-18T17:34:25Z",
-   "src": "The Guardian",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -921,8 +931,8 @@
    "t": "Anna's Archive Torrent Swarm Triage",
    "url": "https://news.ycombinator.com/item?id=50955002",
    "link": "https://project-elyx.github.io/ATor/",
-   "up": 984,
-   "com": 292,
+   "up": 1004,
+   "com": 293,
    "at": "2026-12-18T18:06:01.000Z"
   },
   {
@@ -930,8 +940,8 @@
    "t": "Expanding our safeguards on AI research",
    "url": "https://news.ycombinator.com/item?id=50960304",
    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "up": 248,
-   "com": 209,
+   "up": 302,
+   "com": 256,
    "at": "2026-12-19T01:45:19.000Z"
   },
   {
@@ -939,8 +949,8 @@
    "t": "Muse Glimmer 1.5",
    "url": "https://news.ycombinator.com/item?id=50957517",
    "link": "https://dev.meta.ai/models/muse-glimmer",
-   "up": 428,
-   "com": 132,
+   "up": 438,
+   "com": 137,
    "at": "2026-12-18T21:24:54.000Z"
   },
   {
@@ -948,8 +958,8 @@
    "t": "Gemini Helium",
    "url": "https://news.ycombinator.com/item?id=50953587",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "up": 646,
-   "com": 537,
+   "up": 655,
+   "com": 540,
    "at": "2026-12-18T16:33:12.000Z"
   },
   {
@@ -957,7 +967,7 @@
    "t": "Anthropic's Rattle Language",
    "url": "https://news.ycombinator.com/item?id=50953345",
    "link": "https://github.com/anthropics/rattle",
-   "up": 614,
+   "up": 621,
    "com": 371,
    "at": "2026-12-18T16:15:01.000Z"
   },
@@ -966,8 +976,8 @@
    "t": "GTA VI Now Playable at 30 FPS on Linux",
    "url": "https://news.ycombinator.com/item?id=50957790",
    "link": "https://portwatch-vi.xyz/",
-   "up": 311,
-   "com": 294,
+   "up": 322,
+   "com": 303,
    "at": "2026-12-18T21:47:17.000Z"
   }
  ]
