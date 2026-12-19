@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-19T15:30:55.811Z"
+  "updated": "2026-12-19T16:01:03.230Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 2,
-  "newModels": 15,
-  "discussions": 39,
-  "stars": 5148
+  "newModels": 14,
+  "discussions": 40,
+  "stars": 8863
  },
  "rising": [
   {
@@ -37,11 +37,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 9,
+   "grow": null,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 32,820",
-    "+3,337 in 24h",
+    "★ 32,910",
+    "~7,055 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -57,7 +57,7 @@
    "grow": 7,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 2,209",
+    "★ 2,215",
     "+286 in 24h",
     "Created 3 days ago"
    ],
@@ -74,8 +74,8 @@
    "grow": 24,
    "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
    "meta": [
-    "★ 1,229",
-    "+369 in 24h",
+    "★ 1,233",
+    "+363 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-17T17:43:09Z",
@@ -91,8 +91,8 @@
    "grow": null,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 3,824",
-    "~902 in 24h",
+    "★ 3,838",
+    "~901 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -128,7 +128,7 @@
     "Released 17 days ago"
    ],
    "at": "2026-12-03T02:45:46.000Z",
-   "breakout": null,
+   "breakout": 3,
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
@@ -138,7 +138,7 @@
    "cat": "Infrastructure",
    "score": 88,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 597",
+   "desc": "Model on Hugging Face · open weights · ♥ 598",
    "meta": [
     "4.4K downloads",
     "Released 3 days ago"
@@ -148,12 +148,28 @@
    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
   },
   {
+   "name": "Muse-Glimmer-1.5-30B",
+   "owner": "meta-models",
+   "src": "hf",
+   "cat": "Vision",
+   "score": 86,
+   "grow": 154733,
+   "desc": "Vision on Hugging Face · open source · ♥ 619",
+   "meta": [
+    "4.6K downloads",
+    "Released 9 days ago"
+   ],
+   "at": "2026-12-10T21:32:05.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+  },
+  {
    "name": "ACE-Music-V1-Flash",
    "owner": "ACE-Music",
    "src": "hf",
    "cat": "LLMs",
-   "score": 87,
-   "grow": 9,
+   "score": 86,
+   "grow": null,
    "desc": "Model on Hugging Face · open weights · ♥ 1.2K",
    "meta": [
     "11K downloads",
@@ -162,33 +178,102 @@
    "at": "2026-12-11T04:24:00.000Z",
    "breakout": null,
    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
-  },
-  {
-   "name": "opentv",
-   "owner": "nexu-io",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 85,
-   "grow": 10,
-   "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-   "meta": [
-    "★ 1,583",
-    "+178 in 24h",
-    "Created 5 days ago"
-   ],
-   "at": "2026-12-14T16:35:31Z",
-   "breakout": null,
-   "url": "https://github.com/nexu-io/opentv"
   }
  ],
- "breakouts": [],
+ "breakouts": [
+  {
+   "key": "qwen 4",
+   "label": "Qwen 4",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Hacker News",
+     "t": "Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality",
+     "url": "https://news.ycombinator.com/item?id=50964502"
+    },
+    {
+     "src": "Hugging Face blog",
+     "t": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+     "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+    },
+    {
+     "src": "GitHub",
+     "t": "alesha-pro/llm.asm",
+     "url": "https://github.com/alesha-pro/llm.asm"
+    }
+   ],
+   "since": "2026-12-04T19:30:56.847Z"
+  },
+  {
+   "key": "qwen4-35b-a3b",
+   "label": "Qwen4-35B-A3B",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Hugging Face",
+     "t": "Qwen/Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+     "src": "Hacker News",
+     "t": "Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality",
+     "url": "https://news.ycombinator.com/item?id=50964502"
+    },
+    {
+     "src": "GitHub",
+     "t": "alesha-pro/llm.asm",
+     "url": "https://github.com/alesha-pro/llm.asm"
+    }
+   ],
+   "since": "2026-12-04T19:30:56.847Z"
+  }
+ ],
  "hype": [
+  {
+   "name": "Qwen 4",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality",
+     "url": "https://news.ycombinator.com/item?id=50964502"
+    },
+    {
+     "src": "Hugging Face blog",
+     "t": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+     "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
+   "name": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "from": "Hugging Face",
+   "use": 423983,
+   "useLabel": "424K downloads",
+   "usePct": 0.7222222222222222,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality",
+     "url": "https://news.ycombinator.com/item?id=50964502"
+    }
+   ],
+   "buzz": 1,
+   "verdict": "The hype matches real use"
+  },
   {
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 3337,
-   "useLabel": "+3,337 stars/day",
+   "use": 7055,
+   "useLabel": "~7,055 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -302,10 +387,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 32820,
-   "d24": 3337,
-   "est": false,
-   "forks": 5626,
+   "stars": 32910,
+   "d24": 7055,
+   "est": true,
+   "forks": 5641,
    "contrib": 12,
    "score": 94,
    "cat": "Agents",
@@ -313,10 +398,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 3824,
-   "d24": 902,
+   "stars": 3838,
+   "d24": 901,
    "est": true,
-   "forks": 421,
+   "forks": 422,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -324,10 +409,10 @@
   },
   {
    "repo": "51bodila/101-percent-of-astra-6.3",
-   "stars": 1229,
-   "d24": 369,
+   "stars": 1233,
+   "d24": 363,
    "est": false,
-   "forks": 61,
+   "forks": 62,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -335,7 +420,7 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 2209,
+   "stars": 2215,
    "d24": 286,
    "est": false,
    "forks": 268,
@@ -346,10 +431,10 @@
   },
   {
    "repo": "nexu-io/opentv",
-   "stars": 1583,
-   "d24": 178,
+   "stars": 1588,
+   "d24": 180,
    "est": false,
-   "forks": 333,
+   "forks": 335,
    "contrib": null,
    "score": 85,
    "cat": "Agents",
@@ -357,8 +442,8 @@
   },
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
-   "stars": 1234,
-   "d24": 76,
+   "stars": 1237,
+   "d24": 78,
    "est": false,
    "forks": 143,
    "contrib": null,
@@ -378,7 +463,7 @@
    "grow": null,
    "score": 95,
    "cat": "Infrastructure",
-   "likes": 1630
+   "likes": 1642
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -389,7 +474,7 @@
    "grow": null,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 3971
+   "likes": 3974
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -401,7 +486,7 @@
    "grow": 5,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 10675
+   "likes": 10678
   },
   {
    "name": "NemoChonk-Flash-422B-A24B-Preview",
@@ -413,18 +498,7 @@
    "grow": null,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 597
-  },
-  {
-   "name": "ACE-Music-V1-Flash",
-   "org": "ACE-Music",
-   "lic": "Open weights",
-   "at": "2026-12-11T04:24:00.000Z",
-   "dl": 10868,
-   "grow": 9,
-   "score": 87,
-   "cat": "LLMs",
-   "likes": 1182
+   "likes": 598
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
@@ -434,9 +508,20 @@
    "at": "2026-12-10T21:32:05.000Z",
    "dl": 4645,
    "grow": 154733,
-   "score": 85,
+   "score": 86,
    "cat": "Vision",
-   "likes": 601
+   "likes": 619
+  },
+  {
+   "name": "ACE-Music-V1-Flash",
+   "org": "ACE-Music",
+   "lic": "Open weights",
+   "at": "2026-12-11T04:24:00.000Z",
+   "dl": 10868,
+   "grow": null,
+   "score": 86,
+   "cat": "LLMs",
+   "likes": 1186
   }
  ],
  "free": [
@@ -747,6 +832,13 @@
  },
  "headlines": [
   {
+   "t": "Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more",
+   "url": "https://www.techmeme.com/261219/p11#a261219p11",
+   "at": "2026-12-19T15:40:02.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "San Francisco hunger striker nears fourth week outside Anthropic: ‘It’s empowering’",
    "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
    "at": "2026-12-19T14:00:39Z",
@@ -831,31 +923,24 @@
    "kind": "News"
   },
   {
-   "t": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms",
-   "at": "2026-12-19T03:19:18Z",
-   "src": "The Economic Times",
+   "t": "MP Must Move Beyond IT Services To Build Globally Competitive Tech Products, Experts Push For AI And Startup Innovation At Indore Meet",
+   "url": "https://www.freepressjournal.in/indore/mp-must-move-beyond-it-services-to-build-globally-competitive-tech-products-experts-push-for-ai-and-startup-innovation-at-indore-meet",
+   "at": "2026-12-19T03:54:55Z",
+   "src": "Free Press Journal",
    "kind": "News"
   },
   {
-   "t": "OpenAI models get unfamiliar chips to 97% of peak speed in 28 hours",
-   "url": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours",
-   "at": "2026-12-19T03:13:31Z",
+   "t": "The AI take that everyone from Elon Musk to Eric Schmidt is talking about",
+   "url": "https://www.cnbctv18.com/technology/the-ai-forecast-that-has-elon-musk-and-eric-schmidt-talking-20057376.htm",
+   "at": "2026-12-19T03:49:52Z",
+   "src": "CNBC TV18",
+   "kind": "News"
+  },
+  {
+   "t": "Anthropic limits Claude's LLM research capabilities over safety risks",
+   "url": "https://interestingengineering.com/ai-robotics/anthropic-claude-restricts-llm-research-capabilities",
+   "at": "2026-12-19T03:49:49Z",
    "src": "Interesting Engineering",
-   "kind": "News"
-  },
-  {
-   "t": "It's important to protect Inaaya from public eye: Soha Ali Khan shares concern over use of AI in cybercrime, photomorphing",
-   "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/its-important-to-protect-inaaya-from-public-eye-soha-ali-khan-shares-concern-over-use-of-ai-in-cybercrime-photomorphing/articleshow/136867719.cms",
-   "at": "2026-12-19T03:13:00Z",
-   "src": "Times of India",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time",
-   "url": "https://www.techmeme.com/261218/p47#a261218p47",
-   "at": "2026-12-19T03:05:01.000Z",
-   "src": "Techmeme",
    "kind": "News"
   }
  ],
@@ -865,8 +950,8 @@
    "t": "Anna's Archive Torrent Swarm Triage",
    "url": "https://news.ycombinator.com/item?id=50955002",
    "link": "https://project-elyx.github.io/ATor/",
-   "up": 1331,
-   "com": 350,
+   "up": 1348,
+   "com": 351,
    "at": "2026-12-18T18:06:01.000Z"
   },
   {
@@ -874,8 +959,8 @@
    "t": "Expanding our safeguards on AI research",
    "url": "https://news.ycombinator.com/item?id=50960304",
    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "up": 621,
-   "com": 651,
+   "up": 626,
+   "com": 662,
    "at": "2026-12-19T01:45:19.000Z"
   },
   {
@@ -883,8 +968,8 @@
    "t": "Former employees say OpenAI and Anthropic prioritized winning over safety",
    "url": "https://news.ycombinator.com/item?id=50964854",
    "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "up": 67,
-   "com": 53,
+   "up": 98,
+   "com": 84,
    "at": "2026-12-19T13:39:22.000Z"
   },
   {
@@ -892,8 +977,8 @@
    "t": "Muse Glimmer 1.5",
    "url": "https://news.ycombinator.com/item?id=50957517",
    "link": "https://dev.meta.ai/models/muse-glimmer",
-   "up": 650,
-   "com": 190,
+   "up": 663,
+   "com": 195,
    "at": "2026-12-18T21:24:54.000Z"
   },
   {
@@ -901,8 +986,8 @@
    "t": "GTA VI Now Playable at 30 FPS on Linux",
    "url": "https://news.ycombinator.com/item?id=50957790",
    "link": "https://portwatch-vi.xyz/",
-   "up": 598,
-   "com": 517,
+   "up": 609,
+   "com": 543,
    "at": "2026-12-18T21:47:17.000Z"
   },
   {
@@ -910,8 +995,8 @@
    "t": "Gemini Helium",
    "url": "https://news.ycombinator.com/item?id=50953587",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "up": 763,
-   "com": 620,
+   "up": 769,
+   "com": 621,
    "at": "2026-12-18T16:33:12.000Z"
   }
  ]
