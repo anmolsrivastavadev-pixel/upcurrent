@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-19T13:30:56.390Z"
+  "updated": "2026-12-19T14:01:10.061Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 2,
   "newModels": 14,
-  "discussions": 38,
-  "stars": 5085
+  "discussions": 19,
+  "stars": 5119
  },
  "rising": [
   {
@@ -40,8 +40,8 @@
    "grow": 8,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 32,501",
-    "+3,283 in 24h",
+    "★ 32,585",
+    "+3,302 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -49,33 +49,16 @@
    "url": "https://github.com/walidboulanouar/freefall"
   },
   {
-   "name": "DeskDive",
-   "owner": "lymvista",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 93,
-   "grow": null,
-   "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-   "meta": [
-    "★ 3,765",
-    "~906 in 24h",
-    "Created 4 days ago"
-   ],
-   "at": "2026-12-15T09:45:49Z",
-   "breakout": null,
-   "url": "https://github.com/lymvista/DeskDive"
-  },
-  {
    "name": "siri-llm",
    "owner": "SirilLM",
    "src": "gh",
    "cat": "LLMs",
    "score": 93,
-   "grow": 5,
+   "grow": 6,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 2,184",
-    "+283 in 24h",
+    "★ 2,196",
+    "+298 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -88,16 +71,33 @@
    "src": "gh",
    "cat": "Agents",
    "score": 93,
-   "grow": 20,
+   "grow": 21,
    "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
    "meta": [
-    "★ 1,193",
-    "+359 in 24h",
+    "★ 1,201",
+    "+360 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-17T17:43:09Z",
    "breakout": null,
    "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
+  },
+  {
+   "name": "DeskDive",
+   "owner": "lymvista",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 92,
+   "grow": null,
+   "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "meta": [
+    "★ 3,779",
+    "~905 in 24h",
+    "Created 4 days ago"
+   ],
+   "at": "2026-12-15T09:45:49Z",
+   "breakout": null,
+   "url": "https://github.com/lymvista/DeskDive"
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -106,7 +106,7 @@
    "cat": "Infrastructure",
    "score": 92,
    "grow": 22,
-   "desc": "Model on Hugging Face · open source · ♥ 3.9K",
+   "desc": "Model on Hugging Face · open source · ♥ 4K",
    "meta": [
     "110K downloads",
     "Released 7 days ago"
@@ -154,7 +154,7 @@
    "cat": "Infrastructure",
    "score": 87,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 594",
+   "desc": "Model on Hugging Face · open weights · ♥ 595",
    "meta": [
     "4.4K downloads",
     "Released 3 days ago"
@@ -172,8 +172,8 @@
    "grow": 9,
    "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
    "meta": [
-    "★ 1,565",
-    "+174 in 24h",
+    "★ 1,570",
+    "+176 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-14T16:35:31Z",
@@ -187,8 +187,8 @@
    "name": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "from": "GitHub",
-   "use": 3283,
-   "useLabel": "+3,283 stars/day",
+   "use": 3302,
+   "useLabel": "+3,302 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -302,10 +302,10 @@
  "github": [
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 32501,
-   "d24": 3283,
+   "stars": 32585,
+   "d24": 3302,
    "est": false,
-   "forks": 5582,
+   "forks": 5591,
    "contrib": 12,
    "score": 94,
    "cat": "Agents",
@@ -313,21 +313,21 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 3765,
-   "d24": 906,
+   "stars": 3779,
+   "d24": 905,
    "est": true,
-   "forks": 413,
+   "forks": 414,
    "contrib": null,
-   "score": 93,
+   "score": 92,
    "cat": "Agents",
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
   },
   {
    "repo": "51bodila/101-percent-of-astra-6.3",
-   "stars": 1193,
-   "d24": 359,
+   "stars": 1201,
+   "d24": 360,
    "est": false,
-   "forks": 57,
+   "forks": 60,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -335,10 +335,10 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 2184,
-   "d24": 283,
+   "stars": 2196,
+   "d24": 298,
    "est": false,
-   "forks": 266,
+   "forks": 268,
    "contrib": null,
    "score": 93,
    "cat": "LLMs",
@@ -346,10 +346,10 @@
   },
   {
    "repo": "nexu-io/opentv",
-   "stars": 1565,
-   "d24": 174,
+   "stars": 1570,
+   "d24": 176,
    "est": false,
-   "forks": 328,
+   "forks": 329,
    "contrib": null,
    "score": 86,
    "cat": "Agents",
@@ -358,7 +358,7 @@
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
    "stars": 1231,
-   "d24": 80,
+   "d24": 78,
    "est": false,
    "forks": 143,
    "contrib": null,
@@ -378,7 +378,7 @@
    "grow": null,
    "score": 95,
    "cat": "Infrastructure",
-   "likes": 1602
+   "likes": 1613
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -389,7 +389,7 @@
    "grow": 22,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 3948
+   "likes": 3952
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -401,7 +401,7 @@
    "grow": null,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 10657
+   "likes": 10661
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -412,7 +412,7 @@
    "grow": 9,
    "score": 87,
    "cat": "LLMs",
-   "likes": 1174
+   "likes": 1176
   },
   {
    "name": "NemoChonk-Flash-422B-A24B-Preview",
@@ -424,7 +424,7 @@
    "grow": null,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 594
+   "likes": 595
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
@@ -436,7 +436,7 @@
    "grow": 154733,
    "score": 85,
    "cat": "Vision",
-   "likes": 556
+   "likes": 567
   }
  ],
  "free": [
@@ -831,88 +831,87 @@
    "kind": "News"
   },
   {
-   "t": "OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling",
-   "url": "https://www.techmeme.com/261218/p44#a261218p44",
-   "at": "2026-12-19T01:35:01.000Z",
-   "src": "Techmeme",
+   "t": "Second Google engineer resigns publicly amid AI concerns",
+   "url": "https://www.breitbart.com/news/second-google-engineer-resigns-publicly-amid-ai-concerns/",
+   "at": "2026-12-19T02:01:05Z",
+   "src": "Breitbart News Network",
    "kind": "News"
   },
   {
-   "t": "ChatGPT’s voice mode can now respond to live video.",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059822/chatgpts-voice-mode-can-now-respond-to-live-video",
-   "at": "2026-12-19T00:43:17Z",
-   "src": "The Verge",
+   "t": "Neel Nanda Joins AI Researchers Quitting Google, Anthropic, OpenAI",
+   "url": "https://www.newsweek.com/neel-nanda-ai-researchers-quit-google-anthropic-openai-safety-12842181",
+   "at": "2026-12-19T01:54:48Z",
+   "src": "Newsweek",
    "kind": "News"
   },
   {
-   "t": "IT minister on why govt wants to question Meta over its ‘restrictive’ WhatsApp AI policy",
-   "url": "https://economictimes.indiatimes.com/tech/technology/it-minister-on-why-govt-wants-to-question-meta-over-its-restrictive-whatsapp-ai-policy/articleshow/136859122.cms",
-   "at": "2026-12-19T00:30:00Z",
-   "src": "The Economic Times",
+   "t": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit",
+   "url": "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/",
+   "at": "2026-12-19T01:54:37Z",
+   "src": "9to5Mac",
    "kind": "News"
   },
   {
-   "t": "Foundation Friday: Google, OpenAI and Meta release new AI models",
-   "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
-   "at": "2026-12-19T00:17:40Z",
-   "src": "SiliconANGLE News",
+   "t": "OpenAI researchers struggle to track decisions made by AI agents during experiments",
+   "url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-researchers-struggle-to-track-decisions-made-by-ai-agents-during-experiments-11012206/",
+   "at": "2026-12-19T01:43:28Z",
+   "src": "The Indian Express",
    "kind": "News"
   }
  ],
  "discussions": [
   {
    "src": "Hacker News",
-   "t": "Anna's Archive Torrent Swarm Triage",
-   "url": "https://news.ycombinator.com/item?id=50955002",
-   "link": "https://project-elyx.github.io/ATor/",
-   "up": 1267,
-   "com": 343,
-   "at": "2026-12-18T18:06:01.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Expanding our safeguards on AI research",
-   "url": "https://news.ycombinator.com/item?id=50960304",
-   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "up": 583,
-   "com": 615,
-   "at": "2026-12-19T01:45:19.000Z"
-  },
-  {
-   "src": "Hacker News",
    "t": "“Reject all” didn’t stop tracking on popular websites where the click worked",
    "url": "https://news.ycombinator.com/item?id=50961743",
    "link": "https://opendingo.com/research/2026-11-popular-websites",
-   "up": 317,
-   "com": 152,
+   "up": 322,
+   "com": 158,
    "at": "2026-12-19T05:17:10.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Muse Glimmer 1.5",
-   "url": "https://news.ycombinator.com/item?id=50957517",
-   "link": "https://dev.meta.ai/models/muse-glimmer",
-   "up": 612,
-   "com": 182,
-   "at": "2026-12-18T21:24:54.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Gemini Helium",
    "url": "https://news.ycombinator.com/item?id=50953587",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "up": 739,
-   "com": 608,
+   "up": 746,
+   "com": 611,
    "at": "2026-12-18T16:33:12.000Z"
   },
   {
+   "src": "DEV",
+   "t": "When You Forget What You Coded Yesterday (A Small Chat Between Me and Claude)",
+   "url": "https://dev.to/thethirdcup/when-you-forget-what-you-coded-yesterday-a-small-chat-between-me-and-claude-4jf5",
+   "up": 55,
+   "com": 43,
+   "at": "2026-12-19T11:55:06Z"
+  },
+  {
    "src": "Hacker News",
-   "t": "GTA VI Now Playable at 30 FPS on Linux",
-   "url": "https://news.ycombinator.com/item?id=50957790",
-   "link": "https://portwatch-vi.xyz/",
-   "up": 533,
-   "com": 451,
-   "at": "2026-12-18T21:47:17.000Z"
+   "t": "GPT‑Live‑1.2 with full-duplex video",
+   "url": "https://news.ycombinator.com/item?id=50953208",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "up": 454,
+   "com": 203,
+   "at": "2026-12-18T16:04:39.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+   "url": "https://news.ycombinator.com/item?id=50954980",
+   "link": "https://github.com/emberian/swarmholler",
+   "up": 324,
+   "com": 26,
+   "at": "2026-12-18T18:04:36.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Gemini Helium",
+   "url": "https://news.ycombinator.com/item?id=50953462",
+   "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+   "up": 90,
+   "com": 22,
+   "at": "2026-12-18T16:24:46.000Z"
   }
  ]
 }
