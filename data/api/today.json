@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-20T00:01:07.459Z"
+  "updated": "2026-12-20T00:30:55.916Z"
  },
  "pulse": {
-  "trending": 85,
+  "trending": 86,
   "accelerating": 1,
   "newModels": 15,
-  "discussions": 39,
-  "stars": 8157
+  "discussions": 43,
+  "stars": 9113
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 1,563",
-    "~3,126 in 24h",
+    "★ 1,660",
+    "~3,320 in 24h",
     "Created 11h ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -37,11 +37,11 @@
    "owner": "Bndrwe",
    "src": "gh",
    "cat": "Agents",
-   "score": 96,
+   "score": 95,
    "grow": null,
    "desc": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
    "meta": [
-    "★ 1,189",
+    "★ 1,211",
     "~1,054 in 24h",
     "Created yesterday"
    ],
@@ -58,8 +58,8 @@
    "grow": 3,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 33,764",
-    "+2,562 in 24h",
+    "★ 33,801",
+    "+2,516 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
@@ -73,7 +73,7 @@
    "cat": "Infrastructure",
    "score": 94,
    "grow": 155,
-   "desc": "Model on Hugging Face · open weights · ♥ 1.7K",
+   "desc": "Model on Hugging Face · open weights · ♥ 1.8K",
    "meta": [
     "16K downloads",
     "Released 3 days ago"
@@ -104,11 +104,11 @@
    "src": "gh",
    "cat": "LLMs",
    "score": 91,
-   "grow": 8,
+   "grow": null,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 2,239",
-    "+200 in 24h",
+    "★ 2,242",
+    "~652 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -122,7 +122,7 @@
    "cat": "Infrastructure",
    "score": 91,
    "grow": 0,
-   "desc": "Model on Hugging Face · open weights · ♥ 646",
+   "desc": "Model on Hugging Face · open weights · ♥ 648",
    "meta": [
     "4.4K downloads",
     "Released 3 days ago"
@@ -140,8 +140,8 @@
    "grow": 8,
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 3,993",
-    "+530 in 24h",
+    "★ 4,003",
+    "+528 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -157,8 +157,8 @@
    "grow": null,
    "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
    "meta": [
-    "★ 1,271",
-    "~562 in 24h",
+    "★ 1,275",
+    "~558 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-17T17:43:09Z",
@@ -257,8 +257,8 @@
    "name": "mitnc",
    "url": "https://github.com/the-shop/mitnc",
    "from": "GitHub",
-   "use": 3126,
-   "useLabel": "~3,126 stars/day",
+   "use": 3320,
+   "useLabel": "~3,320 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -276,7 +276,7 @@
    "from": "Hugging Face",
    "use": 423983,
    "useLabel": "424K downloads",
-   "usePct": 0.75,
+   "usePct": 0.7222222222222222,
    "talk": [
     {
      "src": "Hacker News",
@@ -406,10 +406,10 @@
  "github": [
   {
    "repo": "the-shop/mitnc",
-   "stars": 1563,
-   "d24": 3126,
+   "stars": 1660,
+   "d24": 3320,
    "est": true,
-   "forks": 43,
+   "forks": 46,
    "contrib": null,
    "score": 98,
    "cat": "Tools",
@@ -417,10 +417,10 @@
   },
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 33764,
-   "d24": 2562,
+   "stars": 33801,
+   "d24": 2516,
    "est": false,
-   "forks": 5766,
+   "forks": 5774,
    "contrib": 12,
    "score": 94,
    "cat": "Agents",
@@ -428,21 +428,32 @@
   },
   {
    "repo": "Bndrwe/bob",
-   "stars": 1189,
+   "stars": 1211,
    "d24": 1054,
    "est": true,
-   "forks": 106,
+   "forks": 107,
    "contrib": null,
-   "score": 96,
+   "score": 95,
    "cat": "Agents",
    "desc": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies."
   },
   {
-   "repo": "51bodila/101-percent-of-astra-6.3",
-   "stars": 1271,
-   "d24": 562,
+   "repo": "SirilLM/siri-llm",
+   "stars": 2242,
+   "d24": 652,
    "est": true,
-   "forks": 65,
+   "forks": 270,
+   "contrib": null,
+   "score": 91,
+   "cat": "LLMs",
+   "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
+  },
+  {
+   "repo": "51bodila/101-percent-of-astra-6.3",
+   "stars": 1275,
+   "d24": 558,
+   "est": true,
+   "forks": 66,
    "contrib": null,
    "score": 90,
    "cat": "Agents",
@@ -450,30 +461,30 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 3993,
-   "d24": 530,
+   "stars": 4003,
+   "d24": 528,
    "est": false,
-   "forks": 432,
+   "forks": 434,
    "contrib": null,
    "score": 90,
    "cat": "Agents",
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
   },
   {
-   "repo": "SirilLM/siri-llm",
-   "stars": 2239,
-   "d24": 200,
-   "est": false,
-   "forks": 269,
+   "repo": "web-casa/divemakeup",
+   "stars": 1038,
+   "d24": 366,
+   "est": true,
+   "forks": 66,
    "contrib": null,
-   "score": 91,
-   "cat": "LLMs",
-   "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
+   "score": 87,
+   "cat": "Agents",
+   "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP."
   },
   {
    "repo": "nexu-io/opentv",
-   "stars": 1620,
-   "d24": 96,
+   "stars": 1621,
+   "d24": 93,
    "est": false,
    "forks": 345,
    "contrib": null,
@@ -484,7 +495,7 @@
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
    "stars": 1248,
-   "d24": 27,
+   "d24": 26,
    "est": false,
    "forks": 144,
    "contrib": null,
@@ -504,7 +515,7 @@
    "grow": 155,
    "score": 94,
    "cat": "Infrastructure",
-   "likes": 1743
+   "likes": 1751
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -515,7 +526,7 @@
    "grow": 0,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 4065
+   "likes": 4071
   },
   {
    "name": "NemoChonk-Flash-422B-A24B-Preview",
@@ -527,7 +538,7 @@
    "grow": 0,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 646
+   "likes": 648
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -539,7 +550,7 @@
    "grow": 5,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 10732
+   "likes": 10742
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
@@ -551,7 +562,7 @@
    "grow": null,
    "score": 86,
    "cat": "Vision",
-   "likes": 773
+   "likes": 778
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -562,7 +573,7 @@
    "grow": 0,
    "score": 84,
    "cat": "LLMs",
-   "likes": 1216
+   "likes": 1218
   }
  ],
  "free": [
@@ -873,6 +884,13 @@
  },
  "headlines": [
   {
+   "t": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China",
+   "url": "https://www.techmeme.com/261219/p15#a261219p15",
+   "at": "2026-12-20T00:00:14.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027",
    "url": "https://www.techmeme.com/261219/p14#a261219p14",
    "at": "2026-12-19T21:00:50.000Z",
@@ -922,6 +940,20 @@
    "kind": "News"
   },
   {
+   "t": "I gave my laptop's NPU its own 20B local LLM with FastFlowLM, and my GPU stayed idle",
+   "url": "https://www.xda-developers.com/run-local-llms-laptop-npu-fastflowlm/",
+   "at": "2026-12-19T12:30:19Z",
+   "src": "XDA Developers",
+   "kind": "News"
+  },
+  {
+   "t": "Report lodged over AI-generated video of TMJ performing viral dance",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/19/report-lodged-over-ai-generated-video-of-tmj-performing-viral-dance",
+   "at": "2026-12-19T12:13:00Z",
+   "src": "The Star",
+   "kind": "News"
+  },
+  {
    "t": "‘It’s me but not me’: can AI give good beauty advice?",
    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
    "at": "2026-12-19T12:00:38Z",
@@ -962,27 +994,6 @@
    "at": "2026-12-19T11:47:28Z",
    "src": "The Economic Times",
    "kind": "News"
-  },
-  {
-   "t": "OpenAI launches GPT-Live-1.2: ChatGPT can now see, listen and speak at the same time, gets 15 new voices",
-   "url": "https://timesofindia.indiatimes.com/technology/tech-news/openai-launches-gpt-live-1-2-chatgpt-can-now-see-listen-and-speak-at-the-same-time-gets-15-new-voices/articleshow/136875408.cms",
-   "at": "2026-12-19T11:37:00Z",
-   "src": "Times of India",
-   "kind": "News"
-  },
-  {
-   "t": "State attorneys general gain power as federal oversight retreats",
-   "url": "https://www.masslive.com/politics/2026/12/from-ai-to-affordability-state-attorneys-general-set-to-tackle-top-voter-concerns.html",
-   "at": "2026-12-19T10:50:00Z",
-   "src": "MassLive",
-   "kind": "News"
-  },
-  {
-   "t": "Some US States Are Suing Major Tech Companies Over Safety Risks Brought On By AI",
-   "url": "https://www.slashgear.com/2350263/us-states-suing-major-tech-companies-over-ai-security-risks/",
-   "at": "2026-12-19T10:45:00Z",
-   "src": "SlashGear",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -991,52 +1002,52 @@
    "t": "MIT + NO CLAUDE License (MITNC-1.0)",
    "url": "https://news.ycombinator.com/item?id=50966598",
    "link": "https://github.com/the-shop/mitnc",
-   "up": 1593,
-   "com": 397,
+   "up": 1628,
+   "com": 400,
    "at": "2026-12-19T16:14:51.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Don't Pay Claude API Rates",
-   "url": "https://news.ycombinator.com/item?id=50971112",
-   "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-   "up": 214,
-   "com": 90,
-   "at": "2026-12-19T22:47:07.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
    "url": "https://news.ycombinator.com/item?id=50968353",
    "link": "",
-   "up": 952,
-   "com": 331,
+   "up": 989,
+   "com": 343,
    "at": "2026-12-19T18:29:30.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Cancel Claude and Keep AI Research Open",
-   "url": "https://news.ycombinator.com/item?id=50970379",
-   "link": "https://dumpclaude.com/",
-   "up": 193,
-   "com": 44,
-   "at": "2026-12-19T21:29:21.000Z"
+   "t": "Don't Pay Claude API Rates",
+   "url": "https://news.ycombinator.com/item?id=50971112",
+   "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "up": 270,
+   "com": 129,
+   "at": "2026-12-19T22:47:07.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Tell HN: LinkedIn is resorting to fraud to sell premium",
    "url": "https://news.ycombinator.com/item?id=50968901",
    "link": "",
-   "up": 334,
-   "com": 60,
+   "up": 360,
+   "com": 61,
    "at": "2026-12-19T19:18:21.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Cancel Claude and Keep AI Research Open",
+   "url": "https://news.ycombinator.com/item?id=50970379",
+   "link": "https://dumpclaude.com/",
+   "up": 199,
+   "com": 47,
+   "at": "2026-12-19T21:29:21.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Expanding our safeguards on AI research",
    "url": "https://news.ycombinator.com/item?id=50960304",
    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "up": 749,
+   "up": 752,
    "com": 765,
    "at": "2026-12-19T01:45:19.000Z"
   }
