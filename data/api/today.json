@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-20T09:01:22.608Z"
+  "updated": "2026-12-20T09:30:59.180Z"
  },
  "pulse": {
   "trending": 86,
   "accelerating": 1,
   "newModels": 16,
-  "discussions": 41,
-  "stars": 14716
+  "discussions": 42,
+  "stars": 14913
  },
  "rising": [
   {
@@ -20,12 +20,12 @@
    "owner": "the-shop",
    "src": "gh",
    "cat": "Tools",
-   "score": 97,
-   "grow": 376,
+   "score": 98,
+   "grow": 399,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 5,270",
-    "+8,683 in 24h",
+    "★ 5,528",
+    "+8,841 in 24h",
     "Created 20h ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -38,33 +38,16 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": 65,
+   "grow": 68,
    "desc": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
    "meta": [
-    "★ 1,761",
-    "+1,452 in 24h",
+    "★ 1,790",
+    "+1,450 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-18T20:56:48Z",
    "breakout": null,
    "url": "https://github.com/Bndrwe/bob"
-  },
-  {
-   "name": "freefall",
-   "owner": "walidboulanouar",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 94,
-   "grow": 5,
-   "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "meta": [
-    "★ 34,700",
-    "+2,526 in 24h",
-    "Created 5 days ago"
-   ],
-   "at": "2026-12-15T00:03:35Z",
-   "breakout": null,
-   "url": "https://github.com/walidboulanouar/freefall"
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -83,6 +66,23 @@
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
+   "name": "freefall",
+   "owner": "walidboulanouar",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 93,
+   "grow": 6,
+   "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "meta": [
+    "★ 34,758",
+    "+2,535 in 24h",
+    "Created 5 days ago"
+   ],
+   "at": "2026-12-15T00:03:35Z",
+   "breakout": null,
+   "url": "https://github.com/walidboulanouar/freefall"
+  },
+  {
    "name": "siri-llm",
    "owner": "SirilLM",
    "src": "gh",
@@ -91,8 +91,8 @@
    "grow": 4,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 2,322",
-    "+226 in 24h",
+    "★ 2,327",
+    "+227 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -124,7 +124,7 @@
    "grow": null,
    "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 4,172",
+    "★ 4,191",
     "~840 in 24h",
     "Created 5 days ago"
    ],
@@ -141,7 +141,7 @@
    "grow": 8,
    "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
    "meta": [
-    "★ 1,355",
+    "★ 1,359",
     "+190 in 24h",
     "Created 3 days ago"
    ],
@@ -267,8 +267,8 @@
    "name": "mitnc",
    "url": "https://github.com/the-shop/mitnc",
    "from": "GitHub",
-   "use": 8683,
-   "useLabel": "+8,683 stars/day",
+   "use": 8841,
+   "useLabel": "+8,841 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -416,30 +416,30 @@
  "github": [
   {
    "repo": "the-shop/mitnc",
-   "stars": 5270,
-   "d24": 8683,
+   "stars": 5528,
+   "d24": 8841,
    "est": false,
-   "forks": 140,
+   "forks": 149,
    "contrib": 1,
-   "score": 97,
+   "score": 98,
    "cat": "Tools",
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
   },
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 34700,
-   "d24": 2526,
+   "stars": 34758,
+   "d24": 2535,
    "est": false,
-   "forks": 5926,
+   "forks": 5932,
    "contrib": 12,
-   "score": 94,
+   "score": 93,
    "cat": "Agents",
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
   },
   {
    "repo": "Bndrwe/bob",
-   "stars": 1761,
-   "d24": 1452,
+   "stars": 1790,
+   "d24": 1450,
    "est": false,
    "forks": 157,
    "contrib": null,
@@ -449,7 +449,7 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 4172,
+   "stars": 4191,
    "d24": 840,
    "est": true,
    "forks": 456,
@@ -460,10 +460,10 @@
   },
   {
    "repo": "TiElixir/blender-anything",
-   "stars": 1193,
-   "d24": 496,
+   "stars": 1213,
+   "d24": 532,
    "est": false,
-   "forks": 84,
+   "forks": 87,
    "contrib": null,
    "score": 84,
    "cat": "Agents",
@@ -471,10 +471,10 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 2322,
-   "d24": 226,
+   "stars": 2327,
+   "d24": 227,
    "est": false,
-   "forks": 281,
+   "forks": 282,
    "contrib": null,
    "score": 91,
    "cat": "LLMs",
@@ -482,7 +482,7 @@
   },
   {
    "repo": "51bodila/101-percent-of-astra-6.3",
-   "stars": 1355,
+   "stars": 1359,
    "d24": 190,
    "est": false,
    "forks": 74,
@@ -493,8 +493,8 @@
   },
   {
    "repo": "web-casa/divemakeup",
-   "stars": 1105,
-   "d24": 189,
+   "stars": 1108,
+   "d24": 187,
    "est": false,
    "forks": 78,
    "contrib": null,
@@ -505,11 +505,11 @@
   {
    "repo": "nexu-io/opentv",
    "stars": 1668,
-   "d24": 114,
+   "d24": 111,
    "est": false,
-   "forks": 352,
+   "forks": 353,
    "contrib": null,
-   "score": 81,
+   "score": 80,
    "cat": "Agents",
    "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok."
   }
@@ -525,7 +525,7 @@
    "grow": null,
    "score": 94,
    "cat": "Infrastructure",
-   "likes": 1825
+   "likes": 1828
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -536,7 +536,7 @@
    "grow": 0,
    "score": 91,
    "cat": "Infrastructure",
-   "likes": 4155
+   "likes": 4159
   },
   {
    "name": "NemoChonk-Flash-422B-A24B-Preview",
@@ -560,7 +560,7 @@
    "grow": null,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 10801
+   "likes": 10803
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
@@ -572,7 +572,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Vision",
-   "likes": 887
+   "likes": 893
   },
   {
    "name": "ACE-Music-V1-Flash",
@@ -970,6 +970,13 @@
    "kind": "News"
   },
   {
+   "t": "I tried OpenAI's Skydive, and it's everything I thought ChatGPT would be four years ago",
+   "url": "https://www.xda-developers.com/tried-openais-skydive-everything-i-thought-chatgpt-would-be-four-years-ago/",
+   "at": "2026-12-19T21:00:19Z",
+   "src": "XDA Developers",
+   "kind": "News"
+  },
+  {
    "t": "Growing unease over AI safety: Google researcher Nanda quits",
    "url": "https://www.tribuneindia.com/news/india/growing-unease-over-ai-safety-google-researcher-nanda-quits/",
    "at": "2026-12-19T19:39:31Z",
@@ -989,13 +996,6 @@
    "at": "2026-12-19T19:00:19Z",
    "src": "XDA Developers",
    "kind": "News"
-  },
-  {
-   "t": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain",
-   "url": "https://www.techmeme.com/261219/p13#a261219p13",
-   "at": "2026-12-19T17:55:00.000Z",
-   "src": "Techmeme",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -1004,8 +1004,8 @@
    "t": "MIT + NO CLAUDE License (MITNC-1.0)",
    "url": "https://news.ycombinator.com/item?id=50966598",
    "link": "https://github.com/the-shop/mitnc",
-   "up": 1882,
-   "com": 444,
+   "up": 1894,
+   "com": 446,
    "at": "2026-12-19T16:14:51.000Z"
   },
   {
@@ -1013,8 +1013,8 @@
    "t": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
    "url": "https://news.ycombinator.com/item?id=50968353",
    "link": "",
-   "up": 1439,
-   "com": 457,
+   "up": 1453,
+   "com": 460,
    "at": "2026-12-19T18:29:30.000Z"
   },
   {
@@ -1022,8 +1022,8 @@
    "t": "Don't pay Claude API rates",
    "url": "https://news.ycombinator.com/item?id=50971112",
    "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-   "up": 743,
-   "com": 340,
+   "up": 754,
+   "com": 351,
    "at": "2026-12-19T22:47:07.000Z"
   },
   {
@@ -1031,8 +1031,8 @@
    "t": "Tell HN: LinkedIn is resorting to fraud to sell premium",
    "url": "https://news.ycombinator.com/item?id=50968901",
    "link": "",
-   "up": 652,
-   "com": 111,
+   "up": 664,
+   "com": 113,
    "at": "2026-12-19T19:18:21.000Z"
   },
   {
@@ -1040,8 +1040,8 @@
    "t": "Claudnt: A chatbot that refuses every request",
    "url": "https://news.ycombinator.com/item?id=50972693",
    "link": "https://www.daniellitt.com/research-preview/",
-   "up": 285,
-   "com": 53,
+   "up": 292,
+   "com": 56,
    "at": "2026-12-20T02:16:33.000Z"
   },
   {
@@ -1049,8 +1049,8 @@
    "t": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
    "url": "https://news.ycombinator.com/item?id=50972208",
    "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-   "up": 247,
-   "com": 205,
+   "up": 251,
+   "com": 211,
    "at": "2026-12-20T00:59:15.000Z"
   }
  ]
