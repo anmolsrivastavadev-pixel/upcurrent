@@ -486,7 +486,10 @@ ${faqHtml(qa)}`;
       out["llm-api-pricing"] = page({ title: `LLM API Pricing Compared: ${main.length} Models, Live Prices`, description: clip(lede, 160), canonical: url, body, up: "../",
         ld: [faq(qa), breadcrumb([["Upcurrent", SITE], ["LLM API pricing", url]])] });
       // The rest of the funnel: lab pages, comparisons, calculator and beginner guides.
-      const C = require("./pricing-cluster.cjs")(P, { page, esc, link, faq, faqHtml, breadcrumb, clip, asOf, chart, SITE });
+      // Saved daily prices ([id, in, out, cached] per model) feed the /llm-api-pricing/price-changes/ tracker.
+      const dailyDir = path.join(ROOT, "data", "api", "llm-pricing-daily"), daily = [];
+      try { for (const f of fs.readdirSync(dailyDir).filter(f => /^\d{4}-\d\d-\d\d\.json$/.test(f)).sort()) { try { const rows = JSON.parse(fs.readFileSync(path.join(dailyDir, f), "utf8")); if (Array.isArray(rows)) daily.push([f.slice(0, 10), rows]); } catch {} } } catch {}
+      const C = require("./pricing-cluster.cjs")(P, { page, esc, link, faq, faqHtml, breadcrumb, clip, asOf, chart, SITE, daily });
       Object.assign(out, C.pages);
       out["llm-api-pricing"] = out["llm-api-pricing"].replace('<section id="source">', C.moneyLinks + '\n<section id="source">');
     }
