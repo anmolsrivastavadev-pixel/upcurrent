@@ -136,7 +136,7 @@ ${L.facts.length && !L.directRates ? `<section id="direct"><h2>${esc(L.maker)} p
 ${batched.length ? `<section id="batch"><h2>${esc(L.brand)} batch prices</h2><p>If an answer can wait, the batch version of a model costs less. These are the batch prices OpenRouter lists today.</p><div class="tablewrap"><table><thead><tr><th>Model</th><th>Normal in / out</th><th>Batch in / out</th><th>Saving on output</th></tr></thead><tbody>${batched.map(m => { const b = batchOf(m); return `<tr><th scope="row">${esc(short(m))}</th><td class="num">${usd(m.in)} / ${usd(m.out)}</td><td class="num">${usd(b.in)} / ${usd(b.out)}</td><td class="num">${m.out ? Math.round((1 - b.out / m.out) * 100) + "%" : "—"}</td></tr>`; }).join("")}</tbody></table></div></section>` : ""}
 ${cachedOnes.length ? `<section id="caching"><h2>Cached input on ${esc(L.brand)}</h2><p>When you send the same long prompt again (a system prompt, a document, a codebase), the repeated part can be read from a cache at a much lower price. ${cachedOnes.map(m => `${esc(short(m))}: ${usd(m.cached)} cached against ${usd(m.in)} normal, ${Math.round((1 - m.cached / m.in) * 100)}% off`).join("; ")}. How it works: <a href="../../llm-api/prompt-caching/">prompt caching explained</a>.</p></section>` : ""}
 <section id="all"><h2>Every current ${esc(L.brand)} model</h2><p>${ms.length} ${esc(L.brand)} models are on OpenRouter's list today${ms.length > 20 ? "; these are the 20 newest" : ""}, newest first.</p>${table(recent)}</section>
-<section id="compare"><h2>How ${esc(L.brand)} compares</h2><p>${compareLinks(L.slug)}See the <a href="../cheapest/">cheapest LLM APIs</a> across every lab.</p></section>
+<section id="compare"><h2>How ${esc(L.brand)} compares</h2><p>${compareLinks(L.slug)}See the <a href="../cheapest/">cheapest LLM APIs</a> across every lab${(h.daily || []).length >= 21 ? ', and which prices have moved on <a href="../price-changes/">LLM API price changes</a>' : ""}.</p></section>
 ${toMoney}
 <section id="source"><h2>Where these prices come from</h2><p>Prices are read every 30 minutes from <a href="https://openrouter.ai/docs/api/reference/models" rel="noopener">OpenRouter's public models API</a>, which <a href="https://openrouter.ai/docs/faq" rel="noopener">passes through each provider's price</a> with no markup (it adds a 5.5% fee when you buy credits).${L.official ? ` Buying direct, check <a href="${L.official}" rel="noopener">${esc(L.maker)}'s own pricing page</a>.` : ""}</p></section>
 ${guideLinks("../../")}
@@ -420,7 +420,83 @@ ${faqHtml(qa)}`,
       ld: [faq(qa), breadcrumb([["Upcurrent", SITE], ["LLM API guide", url]])] });
   }
 
+  // ---------- Price changes tracker ----------
+  // Built from the saved daily snapshots (data/api/llm-pricing-daily). A change only counts if it lasted:
+  // the model's price today differs from its first saved price. Models whose price switched 3+ times are
+  // listed apart, since their OpenRouter price moves with whichever host is cheapest that day.
+  let changesBuilt = false;
+  {
+    const D = (h.daily || []).filter(([, rows]) => rows.length > 50);
+    if (D.length >= 21) {
+      changesBuilt = true;
+      const url = `${PRICING}price-changes/`, n = D.length, first = D[0][0], last = D[n - 1][0];
+      const skip = id => /[:~]/.test(id) || /batch|guard/i.test(id);
+      const byId = new Map(P.models.map(m => [m.id, m]));
+      const nameOf = id => { const m = byId.get(id); return m ? short(m) : id.split("/").pop(); };
+      const labL = id => built.find(L => L.labs.includes(id.split("/")[0]));
+      const labCell = id => { const L = labL(id); return L ? `<a href="../${L.slug}/">${esc(L.brand)}</a>` : esc(id.split("/")[0]); };
+      const fmtD = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+      const pctS = p => (p > 0 ? "+" : "−") + Math.abs(p) + "%";
+      const series = new Map();
+      D.forEach(([, rows], i) => rows.forEach(r => {
+        if (skip(r[0]) || r[1] == null || r[2] == null) return;
+        if (!series.has(r[0])) series.set(r[0], new Array(n).fill(null));
+        series.get(r[0])[i] = [r[1], r[2]];
+      }));
+      const lasting = [], flappy = [], fresh = [], gone = [];
+      for (const [id, s] of series) {
+        const seen = s.map((v, i) => v ? i : -1).filter(i => i >= 0), f0 = seen[0], fl = seen[seen.length - 1], live = s[n - 1];
+        let sw = 0, prevK = null, changeAt = null;
+        for (const i of seen) { const k = s[i].join("/"); if (prevK !== null && k !== prevK) { sw++; changeAt = i; } prevK = k; }
+        if (f0 > 0 && live && live[1] > 0) fresh.push({ id, day: D[f0][0], in: live[0], out: live[1] });
+        if (f0 === 0 && fl <= n - 4 && s[fl][1] > 0) gone.push({ id, day: D[fl][0], in: s[fl][0], out: s[fl][1] });
+        if (!live) continue;
+        if (sw >= 3) { flappy.push(id); continue; }
+        const [a, b] = s[f0], [c, d] = live;
+        if ((a === c && b === d) || !(a > 0 && b > 0)) continue;
+        const pct = Math.round(((c * 3 + d) - (a * 3 + b)) / (a * 3 + b) * 100);
+        if (Math.abs(pct) >= 5) lasting.push({ id, day: D[changeAt][0], wasIn: a, wasOut: b, in: c, out: d, pct });
+      }
+      const drops = lasting.filter(x => x.pct < 0).sort((a, b) => a.pct - b.pct);
+      const rises = lasting.filter(x => x.pct > 0).sort((a, b) => b.pct - a.pct);
+      fresh.sort((a, b) => b.day.localeCompare(a.day) || a.id.localeCompare(b.id));
+      gone.sort((a, b) => b.day.localeCompare(a.day) || a.id.localeCompare(b.id));
+      const weeks = Math.round(n / 7);
+      const orLink = id => byId.has(id) ? link(or(byId.get(id)), nameOf(id)) : esc(nameOf(id));
+      const chgTable = rows => `<div class="tablewrap"><table><thead><tr><th>Model</th><th>Lab</th><th>Changed</th><th>Was in / out</th><th>Now in / out</th><th>Change</th></tr></thead><tbody>${rows.map(x => `<tr><th scope="row">${orLink(x.id)}</th><td>${labCell(x.id)}</td><td>${fmtD(x.day)}</td><td class="num">${usd(x.wasIn)} / ${usd(x.wasOut)}</td><td class="num">${usd(x.in)} / ${usd(x.out)}</td><td class="num"><b>${pctS(x.pct)}</b></td></tr>`).join("")}</tbody></table></div>`;
+      const listTable = (rows, dayHead) => `<div class="tablewrap"><table><thead><tr><th>Model</th><th>Lab</th><th>${dayHead}</th><th>Input / 1M</th><th>Output / 1M</th></tr></thead><tbody>${rows.map(x => `<tr><th scope="row">${orLink(x.id)}</th><td>${labCell(x.id)}</td><td>${fmtD(x.day)}</td><td class="num">${usd(x.in)}</td><td class="num">${usd(x.out)}</td></tr>`).join("")}</tbody></table></div>`;
+      const big = [...lasting].sort((a, b) => Math.abs(b.pct) - Math.abs(a.pct)).slice(0, 10);
+      const chartFig = big.length >= 3 ? chart("llm-api-pricing/price-changes/llm-api-price-changes.svg", "llm-api-price-changes.svg",
+        { title: "Biggest lasting LLM API price changes", sub: `Change in blended price (3× input + output), ${fmtD(first)} to ${fmtD(last)} · OpenRouter`, horizontal: true,
+          rows: big.map(x => [`${nameOf(x.id)} (${x.pct < 0 ? "cut" : "rise"})`, Math.abs(x.pct), pctS(x.pct)]) },
+        `Bar chart of the biggest lasting LLM API price changes since ${fmtD(first)}: ${big.map(x => `${nameOf(x.id)} ${pctS(x.pct)}`).join(", ")}.`,
+        `The ${big.length} biggest price changes that lasted, ${fmtD(first)} to ${fmtD(last)}.`) : "";
+      const d0 = drops[0], r0 = rises[0];
+      const lede = `In the ${weeks} weeks since ${fmtD(first)}, ${drops.length} LLM API prices on OpenRouter fell and stayed down, ${rises.length} rose, ${fresh.length} new paid models arrived and ${gone.length} were removed.${d0 ? ` Biggest cut: ${nameOf(d0.id)}, ${pctS(d0.pct)}.` : ""}${r0 ? ` Biggest rise: ${nameOf(r0.id)}, ${pctS(r0.pct)}.` : ""}`;
+      const qa = [
+        ["Are LLM API prices going down?", `${drops.length > rises.length ? "Slowly: more prices fell than rose" : drops.length < rises.length ? "Not across the board: more prices rose than fell" : "About as many prices rose as fell"}, and most stayed the same. Of ${series.size} models tracked since ${fmtD(first)}, ${drops.length} got lasting price cuts and ${rises.length} got lasting rises; ${flappy.length} moved up and down, and the rest held steady, were added or were removed.`],
+        ...(d0 ? [["Which LLM API got cheaper recently?", `${nameOf(d0.id)} had the biggest lasting cut: from ${usd(d0.wasIn)} in and ${usd(d0.wasOut)} out per million tokens to ${usd(d0.in)} and ${usd(d0.out)}, on ${fmtD(d0.day)}.${drops[1] ? ` Next was ${nameOf(drops[1].id)} (${pctS(drops[1].pct)}).` : ""}`]] : []),
+        ...(r0 ? [["Which LLM API got more expensive?", `${nameOf(r0.id)} had the biggest lasting rise: from ${usd(r0.wasIn)} in and ${usd(r0.wasOut)} out per million tokens to ${usd(r0.in)} and ${usd(r0.out)}, on ${fmtD(r0.day)}.${rises[1] ? ` Next was ${nameOf(rises[1].id)} (${pctS(rises[1].pct)}).` : ""}`]] : []),
+        ["How often do LLM API prices change?", `Rarely for the big labs' own models. ${flappy.length} models changed price three or more times in ${weeks} weeks; nearly all are open-weight models sold by several hosts, where the listed price moves as hosts change their rates. Those are left out of the tables above.`],
+        ["How do you count a price change?", `Upcurrent saves OpenRouter's price for every model once a day. A change counts if today's price differs from the first saved price by 5% or more, measured on a blended price of 3× input plus output, since most requests send about three times more tokens than they get back. Changes that were reversed are not counted.`]
+      ];
+      const body = `<section><div class="eyebrow">LLM API pricing · price changes</div><h1>LLM API price changes</h1><p class="lede">${esc(lede)}</p><p class="asof">Prices in US dollars per 1 million tokens, from ${n} daily snapshots of OpenRouter's price list, ${fmtD(first)} to ${fmtD(last)}. Rebuilt every day.</p>${labNav("price-changes")}</section>
+<section id="biggest"><h2>Biggest price changes</h2>${chartFig || "<p>No big lasting changes yet.</p>"}</section>
+<section id="drops"><h2>Price drops (${drops.length})</h2>${drops.length ? `<p>Models that are cheaper today than when Upcurrent first saved their price, biggest cut first.</p>${chgTable(drops.slice(0, 30))}` : "<p>No lasting price cuts in this period.</p>"}</section>
+<section id="rises"><h2>Price rises (${rises.length})</h2>${rises.length ? `<p>Models that cost more today, biggest rise first.</p>${chgTable(rises.slice(0, 30))}` : "<p>No lasting price rises in this period.</p>"}</section>
+<section id="new"><h2>New paid models (${fresh.length})</h2><p>Models that appeared on OpenRouter after ${fmtD(first)} and are still sold today${fresh.length > 25 ? ", newest 25 shown" : ""}.</p>${listTable(fresh.slice(0, 25), "First seen")}</section>
+<section id="removed"><h2>Removed models (${gone.length})</h2>${gone.length ? `<p>Models on the list on ${fmtD(first)} that have been gone for at least three days${gone.length > 25 ? ", latest 25 shown" : ""}. The price is the last one saved.</p>${listTable(gone.slice(0, 25), "Last seen")}` : "<p>None removed in this period.</p>"}</section>
+<section id="moving"><h2>Prices that move every few days</h2><p>${flappy.length} models changed price three or more times. Their price on OpenRouter follows whichever host is selling them, so the number you see can differ from day to day. Check the price on the day you run a big job. Day-by-day cuts of 10% or more are listed on <a href="../../alerts/">model alerts</a>.</p></section>
+<section id="data"><h2>Use this data</h2><p>Every daily snapshot is free JSON under CC BY 4.0, one file per day, for example <a href="../../data/api/llm-pricing-daily/${last}.json">${last}.json</a>. Each row is a model id with input, output and cached-input prices per million tokens. Please credit Upcurrent with a link.</p></section>
+${toMoney}
+${guideLinks("../../")}
+${faqHtml(qa)}`;
+      out["llm-api-pricing/price-changes"] = page({ title: `LLM API Price Changes (${mon}): Drops, Rises, New Models`, description: clip(lede, 160), canonical: url, body, up: "../../",
+        ld: [faq(qa), breadcrumb([["Upcurrent", SITE], ["LLM API pricing", PRICING], ["LLM API price changes", url]])] });
+    }
+  }
+
   // Links from the money page down into the cluster.
-  const moneyLinks = `<section id="cluster"><h2>Pricing by lab, calculator and guides</h2><p>By lab: ${built.map(L => `<a href="${L.slug}/">${esc(L.brand)} API pricing</a>`).join(", ")}. Head to head: ${PAIRS.map(([a, b]) => `<a href="${a}-vs-${b}/">${esc(LABS.find(x => x.slug === a).brand)} vs ${esc(LABS.find(x => x.slug === b).brand)}</a>`).join(", ")}. Tools: the <a href="calculator/">LLM API cost calculator</a> and the <a href="cheapest/">cheapest LLM APIs</a>. New to this? Start with the <a href="../llm-api/">LLM API guide for beginners</a>.</p></section>`;
+  const moneyLinks = `<section id="cluster"><h2>Pricing by lab, calculator and guides</h2><p>By lab: ${built.map(L => `<a href="${L.slug}/">${esc(L.brand)} API pricing</a>`).join(", ")}. Head to head: ${PAIRS.map(([a, b]) => `<a href="${a}-vs-${b}/">${esc(LABS.find(x => x.slug === a).brand)} vs ${esc(LABS.find(x => x.slug === b).brand)}</a>`).join(", ")}. Tools: the <a href="calculator/">LLM API cost calculator</a>, the <a href="cheapest/">cheapest LLM APIs</a>${changesBuilt ? ' and <a href="price-changes/">LLM API price changes</a> (drops, rises and new models)' : ""}. New to this? Start with the <a href="../llm-api/">LLM API guide for beginners</a>.</p></section>`;
   return { pages: out, moneyLinks };
 };
