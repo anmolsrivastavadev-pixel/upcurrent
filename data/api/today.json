@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-21T04:01:06.137Z"
+  "updated": "2026-12-21T04:31:08.477Z"
  },
  "pulse": {
-  "trending": 86,
-  "accelerating": 1,
+  "trending": 87,
+  "accelerating": 0,
   "newModels": 16,
-  "discussions": 37,
-  "stars": 13047
+  "discussions": 39,
+  "stars": 13906
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 97,
-   "grow": 36,
+   "grow": 38,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 14,086",
-    "+8,540 in 24h",
+    "★ 14,285",
+    "+8,586 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -41,13 +41,30 @@
    "grow": 12,
    "desc": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs.",
    "meta": [
-    "★ 2,467",
-    "+583 in 24h",
+    "★ 2,480",
+    "+585 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-18T20:56:48Z",
    "breakout": null,
    "url": "https://github.com/Bndrwe/bob"
+  },
+  {
+   "name": "pretrain-index",
+   "owner": "Sudhendra",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 94,
+   "grow": null,
+   "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+   "meta": [
+    "★ 1,092",
+    "~838 in 24h",
+    "Created yesterday"
+   ],
+   "at": "2026-12-19T21:14:14Z",
+   "breakout": null,
+   "url": "https://github.com/Sudhendra/pretrain-index"
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -71,33 +88,16 @@
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": 4,
+   "grow": 5,
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "meta": [
-    "★ 36,563",
-    "+2,307 in 24h",
+    "★ 36,602",
+    "+2,294 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-15T00:03:35Z",
    "breakout": null,
    "url": "https://github.com/walidboulanouar/freefall"
-  },
-  {
-   "name": "DeskDive",
-   "owner": "lymvista",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 90,
-   "grow": null,
-   "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-   "meta": [
-    "★ 4,595",
-    "~798 in 24h",
-    "Created 6 days ago"
-   ],
-   "at": "2026-12-15T09:45:49Z",
-   "breakout": null,
-   "url": "https://github.com/lymvista/DeskDive"
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -116,21 +116,21 @@
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
-   "name": "siri-llm",
-   "owner": "SirilLM",
+   "name": "DeskDive",
+   "owner": "lymvista",
    "src": "gh",
-   "cat": "LLMs",
+   "cat": "Agents",
    "score": 89,
-   "grow": 1,
-   "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+   "grow": null,
+   "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 2,407",
-    "+74 in 24h",
-    "Created 5 days ago"
+    "★ 4,599",
+    "~795 in 24h",
+    "Created 6 days ago"
    ],
-   "at": "2026-12-16T14:01:50Z",
+   "at": "2026-12-15T09:45:49Z",
    "breakout": null,
-   "url": "https://github.com/SirilLM/siri-llm"
+   "url": "https://github.com/lymvista/DeskDive"
   },
   {
    "name": "NemoChonk-Flash-422B-A24B-Preview",
@@ -138,7 +138,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 89,
-   "grow": 25,
+   "grow": null,
    "desc": "Model on Hugging Face · open weights · ♥ 757",
    "meta": [
     "5.5K downloads",
@@ -149,37 +149,38 @@
    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
   },
   {
+   "name": "siri-llm",
+   "owner": "SirilLM",
+   "src": "gh",
+   "cat": "LLMs",
+   "score": 88,
+   "grow": 1,
+   "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+   "meta": [
+    "★ 2,407",
+    "+69 in 24h",
+    "Created 5 days ago"
+   ],
+   "at": "2026-12-16T14:01:50Z",
+   "breakout": null,
+   "url": "https://github.com/SirilLM/siri-llm"
+  },
+  {
    "name": "101-percent-of-astra-6.3",
    "owner": "51bodila",
    "src": "gh",
    "cat": "Agents",
    "score": 88,
-   "grow": 2,
+   "grow": 3,
    "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
    "meta": [
-    "★ 1,448",
-    "+76 in 24h",
+    "★ 1,449",
+    "+75 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-17T17:43:09Z",
    "breakout": null,
    "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
-  },
-  {
-   "name": "Qwen4-35B-A3B",
-   "owner": "Qwen",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 88,
-   "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 11K",
-   "meta": [
-    "439K downloads",
-    "Released 18 days ago"
-   ],
-   "at": "2026-12-03T02:45:46.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   }
  ],
  "breakouts": [],
@@ -188,8 +189,8 @@
    "name": "mitnc",
    "url": "https://github.com/the-shop/mitnc",
    "from": "GitHub",
-   "use": 8540,
-   "useLabel": "+8,540 stars/day",
+   "use": 8586,
+   "useLabel": "+8,586 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -303,10 +304,10 @@
  "github": [
   {
    "repo": "the-shop/mitnc",
-   "stars": 14086,
-   "d24": 8540,
+   "stars": 14285,
+   "d24": 8586,
    "est": false,
-   "forks": 375,
+   "forks": 378,
    "contrib": 1,
    "score": 97,
    "cat": "Tools",
@@ -314,32 +315,43 @@
   },
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 36563,
-   "d24": 2307,
+   "stars": 36602,
+   "d24": 2294,
    "est": false,
-   "forks": 6208,
+   "forks": 6216,
    "contrib": 12,
    "score": 92,
    "cat": "Agents",
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
   },
   {
-   "repo": "lymvista/DeskDive",
-   "stars": 4595,
-   "d24": 798,
+   "repo": "Sudhendra/pretrain-index",
+   "stars": 1092,
+   "d24": 838,
    "est": true,
-   "forks": 498,
+   "forks": 308,
+   "contrib": null,
+   "score": 94,
+   "cat": "Agents",
+   "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
+  },
+  {
+   "repo": "lymvista/DeskDive",
+   "stars": 4599,
+   "d24": 795,
+   "est": true,
+   "forks": 499,
    "contrib": 26,
-   "score": 90,
+   "score": 89,
    "cat": "Agents",
    "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
   },
   {
    "repo": "Bndrwe/bob",
-   "stars": 2467,
-   "d24": 583,
+   "stars": 2480,
+   "d24": 585,
    "est": false,
-   "forks": 212,
+   "forks": 214,
    "contrib": null,
    "score": 94,
    "cat": "Agents",
@@ -347,41 +359,41 @@
   },
   {
    "repo": "TiElixir/blender-anything",
-   "stars": 1648,
+   "stars": 1653,
    "d24": 356,
    "est": true,
-   "forks": 120,
+   "forks": 121,
    "contrib": null,
-   "score": 85,
+   "score": 84,
    "cat": "Agents",
    "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."
   },
   {
    "repo": "nexu-io/opentv",
-   "stars": 1827,
-   "d24": 211,
+   "stars": 1830,
+   "d24": 209,
    "est": false,
-   "forks": 380,
+   "forks": 382,
    "contrib": null,
-   "score": 78,
+   "score": 77,
    "cat": "Agents",
    "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok."
   },
   {
    "repo": "web-casa/divemakeup",
-   "stars": 1201,
-   "d24": 102,
+   "stars": 1202,
+   "d24": 99,
    "est": false,
    "forks": 83,
    "contrib": null,
-   "score": 82,
+   "score": 81,
    "cat": "Agents",
    "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP."
   },
   {
    "repo": "51bodila/101-percent-of-astra-6.3",
-   "stars": 1448,
-   "d24": 76,
+   "stars": 1449,
+   "d24": 75,
    "est": false,
    "forks": 84,
    "contrib": null,
@@ -392,11 +404,11 @@
   {
    "repo": "SirilLM/siri-llm",
    "stars": 2407,
-   "d24": 74,
+   "d24": 69,
    "est": false,
    "forks": 289,
    "contrib": null,
-   "score": 89,
+   "score": 88,
    "cat": "LLMs",
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
   }
@@ -423,7 +435,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 4352
+   "likes": 4356
   },
   {
    "name": "NemoChonk-Flash-422B-A24B-Preview",
@@ -432,7 +444,7 @@
    "lic": "Open weights",
    "at": "2026-12-16T13:27:53.000Z",
    "dl": 5548,
-   "grow": 25,
+   "grow": null,
    "score": 89,
    "cat": "Infrastructure",
    "likes": 757
@@ -447,7 +459,7 @@
    "grow": null,
    "score": 88,
    "cat": "Infrastructure",
-   "likes": 10944
+   "likes": 10947
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
@@ -459,7 +471,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Vision",
-   "likes": 1115
+   "likes": 1122
   },
   {
    "name": "FLiTo",
@@ -470,7 +482,7 @@
    "grow": null,
    "score": 86,
    "cat": "Vision",
-   "likes": 653
+   "likes": 654
   }
  ],
  "free": [
@@ -836,13 +848,6 @@
    "kind": "News"
   },
   {
-   "t": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
-   "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-   "at": "2026-12-20T21:24:17Z",
-   "src": "Lex Fridman",
-   "kind": "Video"
-  },
-  {
    "t": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more",
    "url": "https://www.techmeme.com/261220/p18#a261220p18",
    "at": "2026-12-20T21:05:01.000Z",
@@ -864,10 +869,17 @@
    "kind": "News"
   },
   {
-   "t": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday",
-   "url": "https://www.techmeme.com/261220/p14#a261220p14",
-   "at": "2026-12-20T17:25:01.000Z",
-   "src": "Techmeme",
+   "t": "Chilling AI warning as Google engineer quits - 'no one knows how much time we have left'",
+   "url": "https://www.express.co.uk/life-style/science-technology/2275741/chilling-ai-warning-google-engineer-quits",
+   "at": "2026-12-20T16:31:00Z",
+   "src": "Daily Express",
+   "kind": "News"
+  },
+  {
+   "t": "Timothée Chalamet asks for AI guardrails during SNL goodnights; Dune star says: We don't all want to...",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/timothe-chalamet-asks-for-ai-guardrails-during-snl-goodnights-dune-star-says-we-dont-all-want-to-/articleshow/136900332.cms",
+   "at": "2026-12-20T16:28:00Z",
+   "src": "Times of India",
    "kind": "News"
   },
   {
@@ -891,8 +903,8 @@
    "t": "Block Anthropic traffic from your websites",
    "url": "https://news.ycombinator.com/item?id=50976255",
    "link": "https://github.com/LEXUGE/robotic",
-   "up": 1447,
-   "com": 611,
+   "up": 1463,
+   "com": 612,
    "at": "2026-12-20T12:37:23.000Z"
   },
   {
@@ -900,8 +912,8 @@
    "t": "Anthropic's developer backlash has officially broken a GitHub record",
    "url": "https://news.ycombinator.com/item?id=50983734",
    "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
-   "up": 265,
-   "com": 146,
+   "up": 303,
+   "com": 154,
    "at": "2026-12-21T00:50:08.000Z"
   },
   {
@@ -909,8 +921,8 @@
    "t": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
    "url": "https://news.ycombinator.com/item?id=50983657",
    "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-   "up": 258,
-   "com": 71,
+   "up": 312,
+   "com": 88,
    "at": "2026-12-21T00:41:17.000Z"
   },
   {
@@ -918,8 +930,8 @@
    "t": "Anthropic to block Claude from being used to pretrain new AI models",
    "url": "https://news.ycombinator.com/item?id=50984048",
    "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "up": 176,
-   "com": 36,
+   "up": 215,
+   "com": 44,
    "at": "2026-12-21T01:30:52.000Z"
   },
   {
@@ -927,7 +939,7 @@
    "t": "I got a live feed of everyone's Gemini chat titles",
    "url": "https://news.ycombinator.com/item?id=50980867",
    "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "up": 557,
+   "up": 569,
    "com": 170,
    "at": "2026-12-20T19:52:05.000Z"
   },
@@ -936,8 +948,8 @@
    "t": "It's already too late",
    "url": "https://news.ycombinator.com/item?id=50978627",
    "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-   "up": 693,
-   "com": 673,
+   "up": 694,
+   "com": 679,
    "at": "2026-12-20T16:41:00.000Z"
   }
  ]
