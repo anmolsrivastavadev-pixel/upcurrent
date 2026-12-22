@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-22T05:01:05.709Z"
+  "updated": "2026-12-22T05:31:06.077Z"
  },
  "pulse": {
   "trending": 85,
   "accelerating": 0,
   "newModels": 13,
-  "discussions": 44,
-  "stars": 5629
+  "discussions": 55,
+  "stars": 5614
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 96,
-   "grow": 11,
+   "grow": 12,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 20,134",
-    "+3,286 in 24h",
+    "★ 20,193",
+    "+3,271 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -41,8 +41,8 @@
    "grow": 8,
    "desc": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
    "meta": [
-    "★ 2,876",
-    "+338 in 24h",
+    "★ 2,882",
+    "+336 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-18T20:56:48Z",
@@ -55,7 +55,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 93,
-   "grow": null,
+   "grow": 0,
    "desc": "Model on Hugging Face · open weights · ♥ 2.3K",
    "meta": [
     "25K downloads",
@@ -74,8 +74,8 @@
    "grow": null,
    "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
    "meta": [
-    "★ 1,681",
-    "~723 in 24h",
+    "★ 1,685",
+    "~719 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-19T21:14:14Z",
@@ -91,8 +91,8 @@
    "grow": null,
    "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "meta": [
-    "★ 5,037",
-    "~740 in 24h",
+    "★ 5,041",
+    "~739 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-15T09:45:49Z",
@@ -122,7 +122,7 @@
    "cat": "Agents",
    "score": 89,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 756",
+   "desc": "Model on Hugging Face · open weights · ♥ 757",
    "meta": [
     "7.9K downloads",
     "Released 4 days ago"
@@ -172,7 +172,7 @@
    "grow": 2,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 2,540",
+    "★ 2,542",
     "+111 in 24h",
     "Created 6 days ago"
    ],
@@ -189,8 +189,8 @@
    "sources": [
     {
      "src": "Hacker News",
-     "t": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-     "url": "https://news.ycombinator.com/item?id=50995436"
+     "t": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+     "url": "https://news.ycombinator.com/item?id=51000903"
     },
     {
      "src": "Techmeme",
@@ -204,29 +204,6 @@
     }
    ],
    "since": "2026-12-21T22:31:18.800Z"
-  },
-  {
-   "key": "gpt 6.3",
-   "label": "GPT-6.3",
-   "n": 3,
-   "sources": [
-    {
-     "src": "OpenAI blog",
-     "t": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-     "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-    },
-    {
-     "src": "YouTube",
-     "t": "GPT-6.3 Astra for Developers",
-     "url": "https://www.youtube.com/watch?v=rULRmRt6UT0"
-    },
-    {
-     "src": "GitHub",
-     "t": "51bodila/101-percent-of-astra-6.3",
-     "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
-    }
-   ],
-   "since": "2026-12-11T20:30:55.611Z"
   }
  ],
  "hype": [
@@ -240,8 +217,8 @@
    "talk": [
     {
      "src": "Hacker News",
-     "t": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-     "url": "https://news.ycombinator.com/item?id=50995436"
+     "t": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+     "url": "https://news.ycombinator.com/item?id=51000903"
     },
     {
      "src": "Techmeme",
@@ -280,37 +257,21 @@
    "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "GPT-6.3",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "OpenAI blog",
-     "t": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-     "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-    },
-    {
-     "src": "YouTube",
-     "t": "GPT-6.3 Astra for Developers",
-     "url": "https://www.youtube.com/watch?v=rULRmRt6UT0"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
-  },
-  {
    "name": "mitnc",
    "url": "https://github.com/the-shop/mitnc",
    "from": "GitHub",
-   "use": 3286,
-   "useLabel": "+3,286 stars/day",
+   "use": 3271,
+   "useLabel": "+3,271 stars/day",
    "usePct": 1,
-   "talk": [],
-   "buzz": 0,
-   "verdict": "Used a lot, hardly talked about"
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "7,500 GitHub repos adopted MITNC in 48 hours",
+     "url": "https://news.ycombinator.com/item?id=50986383"
+    }
+   ],
+   "buzz": 1,
+   "verdict": "The hype matches real use"
   },
   {
    "name": "Qwen4-35B-A3B-GGUF",
@@ -330,6 +291,17 @@
    "use": 16469910,
    "useLabel": "16M downloads",
    "usePct": 0.9714285714285714,
+   "talk": [],
+   "buzz": 0,
+   "verdict": "Used a lot, hardly talked about"
+  },
+  {
+   "name": "Qwen4-35B-A3B-abliterated-UD-GGUF",
+   "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+   "from": "Hugging Face",
+   "use": 9687257,
+   "useLabel": "9.7M downloads",
+   "usePct": 0.9428571428571428,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -420,10 +392,10 @@
  "github": [
   {
    "repo": "the-shop/mitnc",
-   "stars": 20134,
-   "d24": 3286,
+   "stars": 20193,
+   "d24": 3271,
    "est": false,
-   "forks": 530,
+   "forks": 533,
    "contrib": 1,
    "score": 96,
    "cat": "Tools",
@@ -431,10 +403,10 @@
   },
   {
    "repo": "lymvista/DeskDive",
-   "stars": 5037,
-   "d24": 740,
+   "stars": 5041,
+   "d24": 739,
    "est": true,
-   "forks": 556,
+   "forks": 557,
    "contrib": 28,
    "score": 89,
    "cat": "Agents",
@@ -442,8 +414,8 @@
   },
   {
    "repo": "Sudhendra/pretrain-index",
-   "stars": 1681,
-   "d24": 723,
+   "stars": 1685,
+   "d24": 719,
    "est": true,
    "forks": 451,
    "contrib": null,
@@ -453,10 +425,10 @@
   },
   {
    "repo": "Bndrwe/bob",
-   "stars": 2876,
-   "d24": 338,
+   "stars": 2882,
+   "d24": 336,
    "est": false,
-   "forks": 253,
+   "forks": 254,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -464,8 +436,8 @@
   },
   {
    "repo": "yushu-ing/MacOverseas",
-   "stars": 1305,
-   "d24": 222,
+   "stars": 1308,
+   "d24": 221,
    "est": true,
    "forks": 101,
    "contrib": null,
@@ -474,20 +446,9 @@
    "desc": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)"
   },
   {
-   "repo": "SirilLM/siri-llm",
-   "stars": 2540,
-   "d24": 111,
-   "est": false,
-   "forks": 301,
-   "contrib": null,
-   "score": 86,
-   "cat": "LLMs",
-   "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
-  },
-  {
    "repo": "TiElixir/blender-anything",
-   "stars": 1875,
-   "d24": 106,
+   "stars": 1881,
+   "d24": 115,
    "est": false,
    "forks": 142,
    "contrib": null,
@@ -496,9 +457,20 @@
    "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."
   },
   {
+   "repo": "SirilLM/siri-llm",
+   "stars": 2542,
+   "d24": 111,
+   "est": false,
+   "forks": 302,
+   "contrib": null,
+   "score": 86,
+   "cat": "LLMs",
+   "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
+  },
+  {
    "repo": "51bodila/101-percent-of-astra-6.3",
-   "stars": 1515,
-   "d24": 53,
+   "stars": 1516,
+   "d24": 52,
    "est": false,
    "forks": 87,
    "contrib": null,
@@ -508,10 +480,10 @@
   },
   {
    "repo": "web-casa/divemakeup",
-   "stars": 1299,
+   "stars": 1300,
    "d24": 50,
    "est": false,
-   "forks": 89,
+   "forks": 88,
    "contrib": null,
    "score": 77,
    "cat": "Agents",
@@ -526,10 +498,10 @@
    "lic": "Open weights",
    "at": "2026-12-16T13:29:19.000Z",
    "dl": 24547,
-   "grow": null,
+   "grow": 0,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 2252
+   "likes": 2255
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -540,7 +512,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 4567
+   "likes": 4571
   },
   {
    "name": "Nemotron-Labs-Cascade-3-30B-A3B",
@@ -552,7 +524,7 @@
    "grow": null,
    "score": 89,
    "cat": "Agents",
-   "likes": 756
+   "likes": 757
   },
   {
    "name": "NemoChonk-Flash-422B-A24B-Preview",
@@ -576,7 +548,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Vision",
-   "likes": 1350
+   "likes": 1353
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -588,7 +560,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 11135
+   "likes": 11137
   }
  ],
  "free": [
@@ -1009,8 +981,8 @@
    "t": "\"I can't give you that tokenizer\"",
    "url": "https://news.ycombinator.com/item?id=50999227",
    "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-   "up": 1311,
-   "com": 400,
+   "up": 1404,
+   "com": 437,
    "at": "2026-12-21T23:34:20.000Z"
   },
   {
@@ -1018,8 +990,8 @@
    "t": "Opus 5.6 and Sonnet 5.6",
    "url": "https://news.ycombinator.com/item?id=50995718",
    "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "up": 1077,
-   "com": 1225,
+   "up": 1087,
+   "com": 1232,
    "at": "2026-12-21T19:36:02.000Z"
   },
   {
@@ -1027,17 +999,26 @@
    "t": "Kimi K3.2 Flash",
    "url": "https://news.ycombinator.com/item?id=51000756",
    "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-   "up": 300,
-   "com": 75,
+   "up": 337,
+   "com": 81,
    "at": "2026-12-22T02:10:43.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Sitting Congress members have ties to Anthropic",
+   "url": "https://news.ycombinator.com/item?id=51001448",
+   "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+   "up": 157,
+   "com": 43,
+   "at": "2026-12-22T03:33:41.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Upload your agent logs to accelerate open-source LLM research",
    "url": "https://news.ycombinator.com/item?id=50996047",
    "link": "https://commontraces.org/",
-   "up": 577,
-   "com": 229,
+   "up": 593,
+   "com": 231,
    "at": "2026-12-21T19:52:37.000Z"
   },
   {
@@ -1045,18 +1026,9 @@
    "t": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
    "url": "https://news.ycombinator.com/item?id=50999634",
    "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "up": 224,
-   "com": 41,
+   "up": 244,
+   "com": 45,
    "at": "2026-12-22T00:09:39.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Claude sabotaged latest Strata release?",
-   "url": "https://news.ycombinator.com/item?id=50994725",
-   "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-   "up": 401,
-   "com": 89,
-   "at": "2026-12-21T18:40:23.000Z"
   }
  ]
 }
