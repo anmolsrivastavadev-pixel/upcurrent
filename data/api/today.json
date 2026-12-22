@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-22T17:01:08.782Z"
+  "updated": "2026-12-22T17:31:01.688Z"
  },
  "pulse": {
   "trending": 85,
   "accelerating": 0,
   "newModels": 13,
-  "discussions": 58,
-  "stars": 3978
+  "discussions": 51,
+  "stars": 3893
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 3,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 21,563",
-    "+2,517 in 24h",
+    "★ 21,593",
+    "+2,441 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -41,8 +41,8 @@
    "grow": 2,
    "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
    "meta": [
-    "★ 2,985",
-    "+221 in 24h",
+    "★ 2,989",
+    "+219 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-18T20:56:48Z",
@@ -74,8 +74,8 @@
    "grow": 5,
    "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
    "meta": [
-    "★ 1,721",
-    "+120 in 24h",
+    "★ 1,722",
+    "+118 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-19T21:14:14Z",
@@ -89,7 +89,7 @@
    "cat": "Agents",
    "score": 90,
    "grow": 43,
-   "desc": "Model on Hugging Face · open weights · ♥ 806",
+   "desc": "Model on Hugging Face · open weights · ♥ 807",
    "meta": [
     "11K downloads",
     "Released 4 days ago"
@@ -105,7 +105,7 @@
    "cat": "Infrastructure",
    "score": 89,
    "grow": 14,
-   "desc": "Model on Hugging Face · open source · ♥ 4.6K",
+   "desc": "Model on Hugging Face · open source · ♥ 4.7K",
    "meta": [
     "153K downloads",
     "Released 10 days ago"
@@ -137,7 +137,7 @@
    "cat": "Infrastructure",
    "score": 87,
    "grow": 19,
-   "desc": "Model on Hugging Face · open weights · ♥ 844",
+   "desc": "Model on Hugging Face · open weights · ♥ 845",
    "meta": [
     "7.8K downloads",
     "Released 6 days ago"
@@ -171,8 +171,8 @@
    "grow": null,
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
-    "★ 2,611",
-    "~426 in 24h",
+    "★ 2,613",
+    "~425 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -184,22 +184,17 @@
   {
    "key": "opus 5.6",
    "label": "Opus 5.6",
-   "n": 5,
+   "n": 4,
    "sources": [
     {
      "src": "Hacker News",
-     "t": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-     "url": "https://news.ycombinator.com/item?id=51000903"
+     "t": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+     "url": "https://news.ycombinator.com/item?id=50995436"
     },
     {
      "src": "DEV",
      "t": "Claude Opus 5.6 Safeguards: Tokenizer Blocks, API Fallbacks & MITNC",
      "url": "https://dev.to/axrisi/claude-opus-56-safeguards-tokenizer-blocks-api-fallbacks-mitnc-16fe"
-    },
-    {
-     "src": "Times of India",
-     "t": "After issuing safety warning, Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved AI capabilities",
-     "url": "https://timesofindia.indiatimes.com/technology/tech-news/after-issuing-safety-warning-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-ai-capabilities/articleshow/136939491.cms"
     },
     {
      "src": "YouTube",
@@ -217,7 +212,7 @@
   {
    "key": "claude opus 5.6",
    "label": "Claude Opus 5.6",
-   "n": 5,
+   "n": 4,
    "sources": [
     {
      "src": "Product Hunt",
@@ -235,11 +230,6 @@
      "url": "https://dev.to/axrisi/claude-opus-56-safeguards-tokenizer-blocks-api-fallbacks-mitnc-16fe"
     },
     {
-     "src": "Times of India",
-     "t": "After issuing safety warning, Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved AI capabilities",
-     "url": "https://timesofindia.indiatimes.com/technology/tech-news/after-issuing-safety-warning-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-ai-capabilities/articleshow/136939491.cms"
-    },
-    {
      "src": "YouTube",
      "t": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
      "url": "https://www.youtube.com/watch?v=8uLH3ik23T0"
@@ -250,7 +240,7 @@
   {
    "key": "gpt-ada",
    "label": "GPT-Ada",
-   "n": 4,
+   "n": 3,
    "sources": [
     {
      "src": "Product Hunt",
@@ -266,11 +256,6 @@
      "src": "Techmeme",
      "t": "AI evaluator Vals details using 200 Codex agents running GPT-Ada to build 100M-parameter language model Loch Ericht by hand in 73 hours, without training",
      "url": "https://www.techmeme.com/261222/p24#a261222p24"
-    },
-    {
-     "src": "Livemint",
-     "t": "OpenAI launches Voyager programme, gives select companies access to powerful GPT-Ada AI model",
-     "url": "https://www.livemint.com/ai/openai-launches-voyager-programme-gives-select-companies-access-to-powerful-gpt-ada-ai-model-11797912659371.html"
     }
    ],
    "since": "2026-12-22T08:31:14.210Z"
@@ -287,8 +272,8 @@
    "talk": [
     {
      "src": "Hacker News",
-     "t": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-     "url": "https://news.ycombinator.com/item?id=51000903"
+     "t": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+     "url": "https://news.ycombinator.com/item?id=50995436"
     },
     {
      "src": "DEV",
@@ -296,17 +281,12 @@
      "url": "https://dev.to/axrisi/claude-opus-56-safeguards-tokenizer-blocks-api-fallbacks-mitnc-16fe"
     },
     {
-     "src": "Times of India",
-     "t": "After issuing safety warning, Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved AI capabilities",
-     "url": "https://timesofindia.indiatimes.com/technology/tech-news/after-issuing-safety-warning-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-ai-capabilities/articleshow/136939491.cms"
-    },
-    {
      "src": "YouTube",
      "t": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
      "url": "https://www.youtube.com/watch?v=8uLH3ik23T0"
     }
    ],
-   "buzz": 4,
+   "buzz": 3,
    "verdict": "Talk only, no public usage numbers"
   },
   {
@@ -328,21 +308,16 @@
      "url": "https://dev.to/axrisi/claude-opus-56-safeguards-tokenizer-blocks-api-fallbacks-mitnc-16fe"
     },
     {
-     "src": "Times of India",
-     "t": "After issuing safety warning, Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved AI capabilities",
-     "url": "https://timesofindia.indiatimes.com/technology/tech-news/after-issuing-safety-warning-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-ai-capabilities/articleshow/136939491.cms"
-    },
-    {
      "src": "YouTube",
      "t": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
      "url": "https://www.youtube.com/watch?v=8uLH3ik23T0"
     }
    ],
-   "buzz": 4,
+   "buzz": 3,
    "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "Sonnet 5.6",
+   "name": "GPT-6.2",
    "url": null,
    "from": null,
    "use": null,
@@ -351,13 +326,13 @@
    "talk": [
     {
      "src": "Hacker News",
-     "t": "The Verge seemingly leaks Opus and Sonnet 5.6",
-     "url": "https://news.ycombinator.com/item?id=50995188"
+     "t": "GPT-6.2 Cyber",
+     "url": "https://news.ycombinator.com/item?id=50996913"
     },
     {
-     "src": "Times of India",
-     "t": "After issuing safety warning, Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved AI capabilities",
-     "url": "https://timesofindia.indiatimes.com/technology/tech-news/after-issuing-safety-warning-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-ai-capabilities/articleshow/136939491.cms"
+     "src": "Times Now",
+     "t": "OpenAI Launches GPT-6.2 Cyber To Take On Gemini And Mythos: How It Finds And Fixes Security Flaws",
+     "url": "https://www.timesnownews.com/technology-science/openai-launches-gpt-6-2-cyber-to-take-on-gemini-and-mythos-how-it-finds-and-fixes-security-flaws-article-156710235"
     }
    ],
    "buzz": 2,
@@ -367,8 +342,8 @@
    "name": "mitnc",
    "url": "https://github.com/the-shop/mitnc",
    "from": "GitHub",
-   "use": 2517,
-   "useLabel": "+2,517 stars/day",
+   "use": 2441,
+   "useLabel": "+2,441 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -499,10 +474,10 @@
  "github": [
   {
    "repo": "the-shop/mitnc",
-   "stars": 21563,
-   "d24": 2517,
+   "stars": 21593,
+   "d24": 2441,
    "est": false,
-   "forks": 592,
+   "forks": 593,
    "contrib": 1,
    "score": 96,
    "cat": "Tools",
@@ -510,8 +485,8 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 2611,
-   "d24": 426,
+   "stars": 2613,
+   "d24": 425,
    "est": true,
    "forks": 308,
    "contrib": null,
@@ -521,8 +496,8 @@
   },
   {
    "repo": "TiElixir/blender-anything",
-   "stars": 1946,
-   "d24": 315,
+   "stars": 1947,
+   "d24": 314,
    "est": true,
    "forks": 148,
    "contrib": null,
@@ -532,8 +507,8 @@
   },
   {
    "repo": "web-casa/divemakeup",
-   "stars": 1350,
-   "d24": 244,
+   "stars": 1329,
+   "d24": 240,
    "est": true,
    "forks": 94,
    "contrib": null,
@@ -543,8 +518,8 @@
   },
   {
    "repo": "Bndrwe/bob",
-   "stars": 2985,
-   "d24": 221,
+   "stars": 2989,
+   "d24": 219,
    "est": false,
    "forks": 263,
    "contrib": null,
@@ -554,8 +529,8 @@
   },
   {
    "repo": "Sudhendra/pretrain-index",
-   "stars": 1721,
-   "d24": 120,
+   "stars": 1722,
+   "d24": 118,
    "est": false,
    "forks": 459,
    "contrib": null,
@@ -566,7 +541,7 @@
   {
    "repo": "yushu-ing/MacOverseas",
    "stars": 1357,
-   "d24": 108,
+   "d24": 104,
    "est": false,
    "forks": 104,
    "contrib": null,
@@ -576,8 +551,8 @@
   },
   {
    "repo": "51bodila/101-percent-of-astra-6.3",
-   "stars": 1532,
-   "d24": 27,
+   "stars": 1534,
+   "d24": 32,
    "est": false,
    "forks": 87,
    "contrib": null,
@@ -597,7 +572,7 @@
    "grow": 21,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 2335
+   "likes": 2337
   },
   {
    "name": "Nemotron-Labs-Cascade-3-30B-A3B",
@@ -609,7 +584,7 @@
    "grow": 43,
    "score": 90,
    "cat": "Agents",
-   "likes": 806
+   "likes": 807
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -620,7 +595,7 @@
    "grow": 14,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 4648
+   "likes": 4654
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
@@ -632,7 +607,7 @@
    "grow": 50,
    "score": 88,
    "cat": "Vision",
-   "likes": 1435
+   "likes": 1436
   },
   {
    "name": "NemoChonk-Flash-422B-A24B-Preview",
@@ -644,7 +619,7 @@
    "grow": 19,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 844
+   "likes": 845
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -656,7 +631,7 @@
    "grow": 4,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 11222
+   "likes": 11223
   }
  ],
  "free": [
@@ -979,10 +954,17 @@
  },
  "headlines": [
   {
-   "t": "New Israeli PM arrives in Florida for first meeting with Trump to discuss Iran and Gaza – live",
+   "t": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "at": "2026-12-22T17:00:39Z",
+   "at": "2026-12-22T17:16:18Z",
    "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more",
+   "url": "https://www.techmeme.com/261222/p32#a261222p32",
+   "at": "2026-12-22T17:01:00.000Z",
+   "src": "Techmeme",
    "kind": "News"
   },
   {
@@ -1082,13 +1064,6 @@
    "at": "2026-12-22T11:40:01.000Z",
    "src": "Techmeme",
    "kind": "News"
-  },
-  {
-   "t": "AI industry sources: Anthropic's pledge to \"pace the frontier\" by delaying AI pre-training is largely hollow and \"meaningless\", as its own RSI work continues",
-   "url": "https://www.techmeme.com/261222/p20#a261222p20",
-   "at": "2026-12-22T11:30:00.000Z",
-   "src": "Techmeme",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -1097,8 +1072,8 @@
    "t": "Mistral Discovery: Frontier AI in the hands of scientists",
    "url": "https://news.ycombinator.com/item?id=51008586",
    "link": "https://mistral.ai/news/mistral-discovery/",
-   "up": 180,
-   "com": 34,
+   "up": 341,
+   "com": 80,
    "at": "2026-12-22T15:58:09.000Z"
   },
   {
@@ -1106,8 +1081,8 @@
    "t": "\"I can't give you that tokenizer\"",
    "url": "https://news.ycombinator.com/item?id=50999227",
    "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-   "up": 2651,
-   "com": 726,
+   "up": 2685,
+   "com": 729,
    "at": "2026-12-21T23:34:20.000Z"
   },
   {
@@ -1115,8 +1090,8 @@
    "t": "Ask HN: Any way we could have an additional, non-AI frontpage?",
    "url": "https://news.ycombinator.com/item?id=51004044",
    "link": "",
-   "up": 1031,
-   "com": 453,
+   "up": 1065,
+   "com": 472,
    "at": "2026-12-22T09:36:14.000Z"
   },
   {
@@ -1124,8 +1099,8 @@
    "t": "Claude won't finish an XSS audit on my own website without “Defense Access”",
    "url": "https://news.ycombinator.com/item?id=51002442",
    "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "up": 1389,
-   "com": 418,
+   "up": 1428,
+   "com": 439,
    "at": "2026-12-22T06:05:14.000Z"
   },
   {
@@ -1133,8 +1108,8 @@
    "t": "Ask HN: Where did you move to from Claude Code",
    "url": "https://news.ycombinator.com/item?id=51002896",
    "link": "",
-   "up": 879,
-   "com": 391,
+   "up": 903,
+   "com": 407,
    "at": "2026-12-22T07:21:28.000Z"
   },
   {
@@ -1142,8 +1117,8 @@
    "t": "Opus 5.6 and Sonnet 5.6",
    "url": "https://news.ycombinator.com/item?id=50995718",
    "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "up": 1268,
-   "com": 1356,
+   "up": 1270,
+   "com": 1358,
    "at": "2026-12-21T19:36:02.000Z"
   }
  ]
