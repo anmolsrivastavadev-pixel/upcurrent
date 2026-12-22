@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-22T11:30:59.907Z"
+  "updated": "2026-12-22T12:01:11.255Z"
  },
  "pulse": {
   "trending": 85,
   "accelerating": 0,
   "newModels": 13,
   "discussions": 57,
-  "stars": 8948
+  "stars": 8902
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 21,006",
-    "~7,191 in 24h",
+    "★ 21,068",
+    "~7,161 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies.",
    "meta": [
-    "★ 2,933",
-    "~813 in 24h",
+    "★ 2,935",
+    "~809 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-18T20:56:48Z",
@@ -55,10 +55,10 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 93,
-   "grow": 0,
+   "grow": 21,
    "desc": "Model on Hugging Face · open weights · ♥ 2.3K",
    "meta": [
-    "25K downloads",
+    "30K downloads",
     "Released 6 days ago"
    ],
    "at": "2026-12-16T13:29:19.000Z",
@@ -74,8 +74,8 @@
    "grow": 4,
    "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
    "meta": [
-    "★ 1,704",
-    "+144 in 24h",
+    "★ 1,706",
+    "+142 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-19T21:14:14Z",
@@ -88,31 +88,15 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 89,
-   "grow": 0,
+   "grow": 14,
    "desc": "Model on Hugging Face · open source · ♥ 4.6K",
    "meta": [
-    "134K downloads",
+    "153K downloads",
     "Released 10 days ago"
    ],
    "at": "2026-12-12T15:40:56.000Z",
    "breakout": null,
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-  },
-  {
-   "name": "Nemotron-Labs-Cascade-3-30B-A3B",
-   "owner": "nvidia",
-   "src": "hf",
-   "cat": "Agents",
-   "score": 89,
-   "grow": 0,
-   "desc": "Model on Hugging Face · open weights · ♥ 779",
-   "meta": [
-    "7.9K downloads",
-    "Released 4 days ago"
-   ],
-   "at": "2026-12-18T05:31:50.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
@@ -123,7 +107,7 @@
    "grow": null,
    "desc": "Vision on Hugging Face · open source · ♥ 1.4K",
    "meta": [
-    "24K downloads",
+    "37K downloads",
     "Released 12 days ago"
    ],
    "at": "2026-12-10T21:32:05.000Z",
@@ -136,15 +120,31 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 88,
-   "grow": 0,
+   "grow": 19,
    "desc": "Model on Hugging Face · open weights · ♥ 836",
    "meta": [
-    "6.5K downloads",
+    "7.8K downloads",
     "Released 6 days ago"
    ],
    "at": "2026-12-16T13:27:53.000Z",
    "breakout": null,
    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+  },
+  {
+   "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+   "owner": "nvidia",
+   "src": "hf",
+   "cat": "Agents",
+   "score": 88,
+   "grow": 43,
+   "desc": "Model on Hugging Face · open weights · ♥ 779",
+   "meta": [
+    "11K downloads",
+    "Released 4 days ago"
+   ],
+   "at": "2026-12-18T05:31:50.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -172,7 +172,7 @@
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "meta": [
     "★ 2,578",
-    "+121 in 24h",
+    "+118 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-16T14:01:50Z",
@@ -253,28 +253,6 @@
  ],
  "hype": [
   {
-   "name": "GPT-6.2",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "Hacker News",
-     "t": "GPT-6.2 Cyber",
-     "url": "https://news.ycombinator.com/item?id=50996913"
-    },
-    {
-     "src": "NewsBytes",
-     "t": "OpenAI launches GPT-6.2 Cyber for finding software security vulnerabilities",
-     "url": "https://www.newsbytesapp.com/news/science/openai-launches-gpt-62-cyber-for-finding-software-security-vulnerabilities/tldr"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
-  },
-  {
    "name": "Opus 5.6",
    "url": null,
    "from": null,
@@ -322,8 +300,8 @@
    "name": "mitnc",
    "url": "https://github.com/the-shop/mitnc",
    "from": "GitHub",
-   "use": 7191,
-   "useLabel": "~7,191 stars/day",
+   "use": 7161,
+   "useLabel": "~7,161 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -353,6 +331,36 @@
   }
  ],
  "receipts": [
+  {
+   "name": "apple/FLiTo",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "kind": "downloads",
+   "first": "2026-12-18T00:30:59.773Z",
+   "firstV": 0,
+   "m": 10000,
+   "at": "2026-12-22T12:01:11.255Z",
+   "lead": 107.50318944444444
+  },
+  {
+   "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "kind": "downloads",
+   "first": "2026-12-19T12:01:06.971Z",
+   "firstV": 1392,
+   "m": 10000,
+   "at": "2026-12-22T12:01:11.255Z",
+   "lead": 72.00119
+  },
+  {
+   "name": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF",
+   "kind": "downloads",
+   "first": "2026-12-19T18:01:20.811Z",
+   "firstV": 160103,
+   "m": 1000000,
+   "at": "2026-12-22T12:01:11.255Z",
+   "lead": 65.99734555555555
+  },
   {
    "name": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
    "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
@@ -402,45 +410,15 @@
    "m": 5000,
    "at": "2026-12-21T20:01:10.387Z",
    "lead": 157.00085333333334
-  },
-  {
-   "name": "codeWithNitish01/OpenUltron",
-   "url": "https://github.com/codeWithNitish01/OpenUltron",
-   "kind": "stars",
-   "first": "2026-12-17T06:30:57.127Z",
-   "firstV": 980,
-   "m": 2500,
-   "at": "2026-12-21T14:31:00.630Z",
-   "lead": 104.00097305555556
-  },
-  {
-   "name": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-   "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-   "kind": "downloads",
-   "first": "2026-12-19T08:01:11.755Z",
-   "firstV": 0,
-   "m": 1000000,
-   "at": "2026-12-21T11:31:02.999Z",
-   "lead": 51.497567777777775
-  },
-  {
-   "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-   "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-   "kind": "downloads",
-   "first": "2026-12-19T23:01:32.453Z",
-   "firstV": 58407,
-   "m": 1000000,
-   "at": "2026-12-21T11:31:02.999Z",
-   "lead": 36.491818333333335
   }
  ],
  "github": [
   {
    "repo": "the-shop/mitnc",
-   "stars": 21006,
-   "d24": 7191,
+   "stars": 21068,
+   "d24": 7161,
    "est": true,
-   "forks": 565,
+   "forks": 568,
    "contrib": 1,
    "score": 96,
    "cat": "Tools",
@@ -448,8 +426,8 @@
   },
   {
    "repo": "Bndrwe/bob",
-   "stars": 2933,
-   "d24": 813,
+   "stars": 2935,
+   "d24": 809,
    "est": true,
    "forks": 257,
    "contrib": null,
@@ -460,7 +438,7 @@
   {
    "repo": "51bodila/101-percent-of-astra-6.3",
    "stars": 1526,
-   "d24": 322,
+   "d24": 320,
    "est": true,
    "forks": 87,
    "contrib": null,
@@ -470,8 +448,8 @@
   },
   {
    "repo": "yushu-ing/MacOverseas",
-   "stars": 1352,
-   "d24": 164,
+   "stars": 1354,
+   "d24": 160,
    "est": false,
    "forks": 103,
    "contrib": null,
@@ -481,10 +459,10 @@
   },
   {
    "repo": "Sudhendra/pretrain-index",
-   "stars": 1704,
-   "d24": 144,
+   "stars": 1706,
+   "d24": 142,
    "est": false,
-   "forks": 455,
+   "forks": 457,
    "contrib": null,
    "score": 91,
    "cat": "Agents",
@@ -492,8 +470,8 @@
   },
   {
    "repo": "TiElixir/blender-anything",
-   "stars": 1914,
-   "d24": 122,
+   "stars": 1916,
+   "d24": 121,
    "est": false,
    "forks": 144,
    "contrib": null,
@@ -504,7 +482,7 @@
   {
    "repo": "SirilLM/siri-llm",
    "stars": 2578,
-   "d24": 121,
+   "d24": 118,
    "est": false,
    "forks": 304,
    "contrib": null,
@@ -514,7 +492,7 @@
   },
   {
    "repo": "web-casa/divemakeup",
-   "stars": 1329,
+   "stars": 1331,
    "d24": 71,
    "est": false,
    "forks": 93,
@@ -531,34 +509,22 @@
    "size": "95B",
    "lic": "Open weights",
    "at": "2026-12-16T13:29:19.000Z",
-   "dl": 24547,
-   "grow": 0,
+   "dl": 29753,
+   "grow": 21,
    "score": 93,
    "cat": "Infrastructure",
-   "likes": 2296
+   "likes": 2297
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
    "org": "deepseek-ai",
    "lic": "Open source",
    "at": "2026-12-12T15:40:56.000Z",
-   "dl": 134345,
-   "grow": 0,
+   "dl": 152991,
+   "grow": 14,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 4611
-  },
-  {
-   "name": "Nemotron-Labs-Cascade-3-30B-A3B",
-   "org": "nvidia",
-   "size": "30B",
-   "lic": "Open weights",
-   "at": "2026-12-18T05:31:50.000Z",
-   "dl": 7907,
-   "grow": 0,
-   "score": 89,
-   "cat": "Agents",
-   "likes": 779
+   "likes": 4616
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
@@ -566,11 +532,11 @@
    "size": "30B",
    "lic": "Open source",
    "at": "2026-12-10T21:32:05.000Z",
-   "dl": 24309,
+   "dl": 36579,
    "grow": null,
    "score": 88,
    "cat": "Vision",
-   "likes": 1391
+   "likes": 1392
   },
   {
    "name": "NemoChonk-Flash-422B-A24B-Preview",
@@ -578,11 +544,23 @@
    "size": "422B",
    "lic": "Open weights",
    "at": "2026-12-16T13:27:53.000Z",
-   "dl": 6537,
-   "grow": 0,
+   "dl": 7771,
+   "grow": 19,
    "score": 88,
    "cat": "Infrastructure",
    "likes": 836
+  },
+  {
+   "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+   "org": "nvidia",
+   "size": "30B",
+   "lic": "Open weights",
+   "at": "2026-12-18T05:31:50.000Z",
+   "dl": 11344,
+   "grow": 43,
+   "score": 88,
+   "cat": "Agents",
+   "likes": 779
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -594,7 +572,7 @@
    "grow": 4,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 11176
+   "likes": 11183
   }
  ],
  "free": [
@@ -897,6 +875,20 @@
  },
  "headlines": [
   {
+   "t": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+   "at": "2026-12-22T11:53:07Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Palo Alto Networks, LevelBlue, TeamT5, and other cybersecurity incident response companies are hitting capacity and turning away clients as AI hacks explode",
+   "url": "https://www.techmeme.com/261222/p21#a261222p21",
+   "at": "2026-12-22T11:40:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "AI industry sources: Anthropic's pledge to \"pace the frontier\" by delaying AI pre-training is largely hollow and \"meaningless\", as its own RSI work continues",
    "url": "https://www.techmeme.com/261222/p20#a261222p20",
    "at": "2026-12-22T11:30:00.000Z",
@@ -988,23 +980,9 @@
    "kind": "News"
   },
   {
-   "t": "US studies show a slowdown in entry-level hiring in fields with major AI exposure, like software development, even as overall workforce numbers remain strong",
-   "url": "https://www.techmeme.com/261222/p6#a261222p6",
-   "at": "2026-12-22T07:30:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "‘Your data has been leaked.’ Has it really? Just another day in our new tech hellscape, then | Imogen West-Knights",
    "url": "https://www.theguardian.com/commentisfree/2026/dec/22/data-leaked-cybersecurity-technology",
    "at": "2026-12-22T07:00:59Z",
-   "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it? ",
-   "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
-   "at": "2026-12-22T03:55:45Z",
    "src": "The Guardian",
    "kind": "News"
   }
@@ -1015,8 +993,8 @@
    "t": "\"I can't give you that tokenizer\"",
    "url": "https://news.ycombinator.com/item?id=50999227",
    "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-   "up": 2209,
-   "com": 638,
+   "up": 2257,
+   "com": 646,
    "at": "2026-12-21T23:34:20.000Z"
   },
   {
@@ -1024,8 +1002,8 @@
    "t": "Ask HN: Any way we could have an additional, non-AI frontpage?",
    "url": "https://news.ycombinator.com/item?id=51004044",
    "link": "",
-   "up": 262,
-   "com": 100,
+   "up": 328,
+   "com": 136,
    "at": "2026-12-22T09:36:14.000Z"
   },
   {
@@ -1033,8 +1011,8 @@
    "t": "Claude won't finish an XSS audit on my own website without “Defense Access”",
    "url": "https://news.ycombinator.com/item?id=51002442",
    "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "up": 726,
-   "com": 185,
+   "up": 780,
+   "com": 208,
    "at": "2026-12-22T06:05:14.000Z"
   },
   {
@@ -1042,8 +1020,8 @@
    "t": "Ask HN: Where did you move to from Claude Code",
    "url": "https://news.ycombinator.com/item?id=51002896",
    "link": "",
-   "up": 426,
-   "com": 215,
+   "up": 460,
+   "com": 228,
    "at": "2026-12-22T07:21:28.000Z"
   },
   {
@@ -1051,8 +1029,8 @@
    "t": "Opus 5.6 and Sonnet 5.6",
    "url": "https://news.ycombinator.com/item?id=50995718",
    "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "up": 1193,
-   "com": 1288,
+   "up": 1199,
+   "com": 1297,
    "at": "2026-12-21T19:36:02.000Z"
   },
   {
@@ -1060,7 +1038,7 @@
    "t": "Kimi K3.2 Flash",
    "url": "https://news.ycombinator.com/item?id=51000756",
    "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-   "up": 650,
+   "up": 668,
    "com": 129,
    "at": "2026-12-22T02:10:43.000Z"
   }
