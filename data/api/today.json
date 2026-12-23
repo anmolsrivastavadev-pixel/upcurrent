@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-23T08:43:01.316Z"
+  "updated": "2026-12-23T09:01:12.235Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 0,
   "newModels": 10,
-  "discussions": 74,
-  "stars": 7237
+  "discussions": 72,
+  "stars": 7711
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 22,663",
-    "~5,957 in 24h",
+    "★ 22,687",
+    "~5,944 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -41,9 +41,9 @@
    "grow": null,
    "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
    "meta": [
-    "★ 3,260",
+    "★ 3,269",
     "~726 in 24h",
-    "Created 4 days ago"
+    "Created 5 days ago"
    ],
    "at": "2026-12-18T20:56:48Z",
    "breakout": null,
@@ -70,12 +70,12 @@
    "owner": "Sudhendra",
    "src": "gh",
    "cat": "Agents",
-   "score": 89,
+   "score": 90,
    "grow": 1,
    "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
    "meta": [
-    "★ 1,743",
-    "+29 in 24h",
+    "★ 1,744",
+    "+30 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-19T21:14:14Z",
@@ -153,7 +153,7 @@
    "cat": "Infrastructure",
    "score": 86,
    "grow": 0,
-   "desc": "Model on Hugging Face · open weights · ♥ 891",
+   "desc": "Model on Hugging Face · open weights · ♥ 892",
    "meta": [
     "7.8K downloads",
     "Released 7 days ago"
@@ -169,7 +169,7 @@
    "cat": "Infrastructure",
    "score": 86,
    "grow": 0,
-   "desc": "Model on Hugging Face · open source · ♥ 759",
+   "desc": "Model on Hugging Face · open source · ♥ 761",
    "meta": [
     "2M downloads",
     "Released 4 days ago"
@@ -374,8 +374,8 @@
    "name": "mitnc",
    "url": "https://github.com/the-shop/mitnc",
    "from": "GitHub",
-   "use": 5957,
-   "useLabel": "~5,957 stars/day",
+   "use": 5944,
+   "useLabel": "~5,944 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -506,10 +506,10 @@
  "github": [
   {
    "repo": "the-shop/mitnc",
-   "stars": 22663,
-   "d24": 5957,
+   "stars": 22687,
+   "d24": 5944,
    "est": true,
-   "forks": 628,
+   "forks": 630,
    "contrib": 1,
    "score": 95,
    "cat": "Tools",
@@ -517,53 +517,42 @@
   },
   {
    "repo": "Bndrwe/bob",
-   "stars": 3260,
+   "stars": 3269,
    "d24": 726,
    "est": true,
-   "forks": 283,
+   "forks": 285,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
    "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies."
   },
   {
-   "repo": "51bodila/101-percent-of-astra-6.3",
-   "stars": 1550,
-   "d24": 276,
-   "est": true,
-   "forks": 90,
-   "contrib": null,
-   "score": 80,
-   "cat": "Agents",
-   "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
-  },
-  {
-   "repo": "TiElixir/blender-anything",
-   "stars": 2028,
-   "d24": 124,
-   "est": false,
-   "forks": 156,
-   "contrib": null,
-   "score": 80,
-   "cat": "Agents",
-   "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."
-  },
-  {
    "repo": "SirilLM/siri-llm",
    "stars": 2657,
-   "d24": 90,
-   "est": false,
+   "d24": 391,
+   "est": true,
    "forks": 311,
    "contrib": null,
-   "score": 84,
+   "score": 85,
    "cat": "LLMs",
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
   },
   {
+   "repo": "51bodila/101-percent-of-astra-6.3",
+   "stars": 1551,
+   "d24": 275,
+   "est": true,
+   "forks": 90,
+   "contrib": null,
+   "score": 81,
+   "cat": "Agents",
+   "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
+  },
+  {
    "repo": "web-casa/divemakeup",
-   "stars": 1363,
-   "d24": 35,
-   "est": false,
+   "stars": 1364,
+   "d24": 220,
+   "est": true,
    "forks": 98,
    "contrib": null,
    "score": 76,
@@ -571,13 +560,24 @@
    "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP."
   },
   {
-   "repo": "Sudhendra/pretrain-index",
-   "stars": 1743,
-   "d24": 29,
+   "repo": "TiElixir/blender-anything",
+   "stars": 2030,
+   "d24": 125,
    "est": false,
-   "forks": 462,
+   "forks": 157,
    "contrib": null,
-   "score": 89,
+   "score": 80,
+   "cat": "Agents",
+   "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."
+  },
+  {
+   "repo": "Sudhendra/pretrain-index",
+   "stars": 1744,
+   "d24": 30,
+   "est": false,
+   "forks": 463,
+   "contrib": null,
+   "score": 90,
    "cat": "Agents",
    "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
   }
@@ -628,7 +628,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 4767
+   "likes": 4769
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -640,7 +640,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 11352
+   "likes": 11356
   },
   {
    "name": "NemoChonk-Flash-422B-A24B-Preview",
@@ -652,7 +652,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 891
+   "likes": 892
   }
  ],
  "free": [
@@ -972,6 +972,13 @@
  },
  "headlines": [
   {
+   "t": "PoliceAI, a police oversight body in England and Wales, says officers using AI transcription software spent more time checking for errors than they saved",
+   "url": "https://www.techmeme.com/261223/p5#a261223p5",
+   "at": "2026-12-23T08:55:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Analysis: 115 global life sciences equipment makers gained ~$270B in market value from early April to mid-December as investors bet on an AI drug discovery boom",
    "url": "https://www.techmeme.com/261223/p3#a261223p3",
    "at": "2026-12-23T07:10:02.000Z",
@@ -1000,7 +1007,7 @@
    "kind": "News"
   },
   {
-   "t": "Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials",
+   "t": "Ivanti takes its entire cloud-hosted IT Service Management platform offline after an AI-powered attack gives hackers access to customers' IT credentials",
    "url": "https://www.techmeme.com/261222/p55#a261222p55",
    "at": "2026-12-23T04:50:01.000Z",
    "src": "Techmeme",
@@ -1038,13 +1045,6 @@
    "t": "OpenAI's funding issues raise questions about whether Oracle's top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030",
    "url": "https://www.techmeme.com/261222/p46#a261222p46",
    "at": "2026-12-22T23:15:21.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Trump leaves world guessing on chip crackdown spurred by Nvidia",
-   "url": "https://www.techmeme.com/261222/p45#a261222p45",
-   "at": "2026-12-22T22:30:38.000Z",
    "src": "Techmeme",
    "kind": "News"
   },
@@ -1090,7 +1090,7 @@
    "t": "Mistral Discovery: Frontier AI in the hands of scientists",
    "url": "https://news.ycombinator.com/item?id=51008586",
    "link": "https://mistral.ai/news/mistral-discovery/",
-   "up": 1478,
+   "up": 1482,
    "com": 304,
    "at": "2026-12-22T15:58:09.000Z"
   },
@@ -1099,8 +1099,8 @@
    "t": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
    "url": "https://news.ycombinator.com/item?id=51016411",
    "link": "",
-   "up": 472,
-   "com": 52,
+   "up": 484,
+   "com": 53,
    "at": "2026-12-23T00:28:03.000Z"
   },
   {
@@ -1108,7 +1108,7 @@
    "t": "Ask HN: Any way we could have an additional, non-AI frontpage?",
    "url": "https://news.ycombinator.com/item?id=51004044",
    "link": "",
-   "up": 1274,
+   "up": 1276,
    "com": 568,
    "at": "2026-12-22T09:36:14.000Z"
   },
@@ -1126,8 +1126,8 @@
    "t": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
    "url": "https://news.ycombinator.com/item?id=51018472",
    "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-   "up": 155,
-   "com": 8,
+   "up": 165,
+   "com": 11,
    "at": "2026-12-23T04:44:21.000Z"
   },
   {
@@ -1135,8 +1135,8 @@
    "t": "The Blood programming language",
    "url": "https://news.ycombinator.com/item?id=51013015",
    "link": "https://github.com/anomalyco/blood",
-   "up": 469,
-   "com": 238,
+   "up": 477,
+   "com": 242,
    "at": "2026-12-22T20:37:35.000Z"
   }
  ]
