@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-23T20:01:03.835Z"
+  "updated": "2026-12-23T20:30:56.005Z"
  },
  "pulse": {
   "trending": 82,
   "accelerating": 1,
   "newModels": 9,
-  "discussions": 51,
-  "stars": 2849
+  "discussions": 61,
+  "stars": 2824
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 4,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 23,354",
-    "+1,521 in 24h",
+    "★ 23,367",
+    "+1,488 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -57,8 +57,8 @@
    "grow": 7,
    "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
    "meta": [
-    "★ 3,422",
-    "+401 in 24h",
+    "★ 3,434",
+    "+407 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-18T20:56:48Z",
@@ -75,7 +75,7 @@
    "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
    "meta": [
     "★ 1,767",
-    "~447 in 24h",
+    "~445 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-19T21:14:14Z",
@@ -105,7 +105,7 @@
    "cat": "Agents",
    "score": 88,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 898",
+   "desc": "Model on Hugging Face · open weights · ♥ 900",
    "meta": [
     "14K downloads",
     "Released 6 days ago"
@@ -123,8 +123,8 @@
    "grow": null,
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
    "meta": [
-    "★ 1,601",
-    "~412 in 24h",
+    "★ 1,638",
+    "~419 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-19T22:45:06Z",
@@ -137,7 +137,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 87,
-   "grow": 15,
+   "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 4.8K",
    "meta": [
     "176K downloads",
@@ -153,7 +153,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 86,
-   "grow": null,
+   "grow": 0,
    "desc": "Model on Hugging Face · open source · ♥ 11K",
    "meta": [
     "496K downloads",
@@ -170,7 +170,7 @@
    "cat": "Infrastructure",
    "score": 85,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 904",
+   "desc": "Model on Hugging Face · open weights · ♥ 907",
    "meta": [
     "8.8K downloads",
     "Released 7 days ago"
@@ -355,8 +355,8 @@
    "name": "mitnc",
    "url": "https://github.com/the-shop/mitnc",
    "from": "GitHub",
-   "use": 1521,
-   "useLabel": "+1,521 stars/day",
+   "use": 1488,
+   "useLabel": "+1,488 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -504,10 +504,10 @@
  "github": [
   {
    "repo": "the-shop/mitnc",
-   "stars": 23354,
-   "d24": 1521,
+   "stars": 23367,
+   "d24": 1488,
    "est": false,
-   "forks": 650,
+   "forks": 652,
    "contrib": 2,
    "score": 95,
    "cat": "Tools",
@@ -516,7 +516,7 @@
   {
    "repo": "Sudhendra/pretrain-index",
    "stars": 1767,
-   "d24": 447,
+   "d24": 445,
    "est": true,
    "forks": 468,
    "contrib": null,
@@ -526,10 +526,10 @@
   },
   {
    "repo": "PycKamil/skyfall",
-   "stars": 1601,
-   "d24": 412,
+   "stars": 1638,
+   "d24": 419,
    "est": true,
-   "forks": 97,
+   "forks": 98,
    "contrib": null,
    "score": 87,
    "cat": "Agents",
@@ -537,10 +537,10 @@
   },
   {
    "repo": "Bndrwe/bob",
-   "stars": 3422,
-   "d24": 401,
+   "stars": 3434,
+   "d24": 407,
    "est": false,
-   "forks": 305,
+   "forks": 306,
    "contrib": null,
    "score": 91,
    "cat": "Agents",
@@ -549,7 +549,7 @@
   {
    "repo": "web-casa/divemakeup",
    "stars": 1386,
-   "d24": 48,
+   "d24": 46,
    "est": false,
    "forks": 99,
    "contrib": null,
@@ -560,11 +560,11 @@
   {
    "repo": "51bodila/101-percent-of-astra-6.3",
    "stars": 1558,
-   "d24": 20,
+   "d24": 19,
    "est": false,
    "forks": 90,
    "contrib": null,
-   "score": 78,
+   "score": 77,
    "cat": "Agents",
    "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
   }
@@ -580,7 +580,7 @@
    "grow": null,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 2513
+   "likes": 2515
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
@@ -592,7 +592,7 @@
    "grow": 25,
    "score": 89,
    "cat": "Vision",
-   "likes": 1617
+   "likes": 1621
   },
   {
    "name": "Nemotron-Labs-Cascade-3-30B-A3B",
@@ -604,7 +604,7 @@
    "grow": null,
    "score": 88,
    "cat": "Agents",
-   "likes": 898
+   "likes": 900
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -612,10 +612,10 @@
    "lic": "Open source",
    "at": "2026-12-12T15:40:56.000Z",
    "dl": 175509,
-   "grow": 15,
+   "grow": null,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 4823
+   "likes": 4825
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -624,10 +624,10 @@
    "lic": "Open source",
    "at": "2026-12-03T02:45:46.000Z",
    "dl": 496288,
-   "grow": null,
+   "grow": 0,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 11427
+   "likes": 11433
   },
   {
    "name": "NemoChonk-Flash-422B-A24B-Preview",
@@ -639,7 +639,7 @@
    "grow": null,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 904
+   "likes": 907
   }
  ],
  "free": [
@@ -940,15 +940,7 @@
  ],
  "freeChanges": {
   "since": "2026-10-01T17:48:04.617Z",
-  "events": [
-   {
-    "type": "removed",
-    "name": "Toolcall Fast",
-    "prov": "OpenRouter",
-    "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
-    "at": "2026-12-22T20:01:07.513Z"
-   }
-  ]
+  "events": []
  },
  "headlines": [
   {
@@ -1057,10 +1049,10 @@
    "kind": "News"
   },
   {
-   "t": "Silicon Valley's newest consultants aren't coders, they are witches and astrologers",
-   "url": "https://www.indiatoday.in/technology/news/story/silicon-valleys-newest-consultants-arent-coders-they-are-witches-and-astrologers-3067315-2026-12-23",
-   "at": "2026-12-23T07:58:47Z",
-   "src": "India Today",
+   "t": "BRET STEPHENS: Why I’m not an AI doomer",
+   "url": "https://www.arkansasonline.com/news/2026/dec/23/bret-stephens-why-im-not-an-ai-doomer/",
+   "at": "2026-12-23T08:29:00Z",
+   "src": "Arkansas Online",
    "kind": "News"
   }
  ],
@@ -1070,8 +1062,8 @@
    "t": "Tell HN: Claude is stopping my everything",
    "url": "https://news.ycombinator.com/item?id=51019938",
    "link": "",
-   "up": 1536,
-   "com": 679,
+   "up": 1546,
+   "com": 680,
    "at": "2026-12-23T08:07:08.000Z"
   },
   {
@@ -1079,17 +1071,35 @@
    "t": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
    "url": "https://news.ycombinator.com/item?id=51022703",
    "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-   "up": 554,
-   "com": 174,
+   "up": 556,
+   "com": 175,
    "at": "2026-12-23T13:19:20.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+   "url": "https://news.ycombinator.com/item?id=51027369",
+   "link": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+   "up": 96,
+   "com": 69,
+   "at": "2026-12-23T19:02:35.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Undocumented Hacker News Features",
+   "url": "https://news.ycombinator.com/item?id=51022690",
+   "link": "https://github.com/minimaxir/hacker-news-undocumented",
+   "up": 460,
+   "com": 142,
+   "at": "2026-12-23T13:18:34.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Show HN: Tracking HN sentiment on AI labs and their models",
    "url": "https://news.ycombinator.com/item?id=51026332",
    "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "up": 135,
-   "com": 62,
+   "up": 170,
+   "com": 79,
    "at": "2026-12-23T17:46:50.000Z"
   },
   {
@@ -1097,27 +1107,9 @@
    "t": "GLM-5.4 Weights Released",
    "url": "https://news.ycombinator.com/item?id=51023701",
    "link": "https://huggingface.co/zai-org/GLM-5.4",
-   "up": 307,
-   "com": 61,
+   "up": 309,
+   "com": 62,
    "at": "2026-12-23T14:42:01.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Tell HN: Anthropic doesn't need you forever",
-   "url": "https://news.ycombinator.com/item?id=51025030",
-   "link": "",
-   "up": 199,
-   "com": 258,
-   "at": "2026-12-23T16:13:27.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-   "url": "https://news.ycombinator.com/item?id=51020354",
-   "link": "",
-   "up": 495,
-   "com": 382,
-   "at": "2026-12-23T08:57:45.000Z"
   }
  ]
 }
