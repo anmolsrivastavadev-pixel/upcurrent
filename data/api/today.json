@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-23T11:31:00.702Z"
+  "updated": "2026-12-23T12:01:25.786Z"
  },
  "pulse": {
   "trending": 83,
   "accelerating": 0,
   "newModels": 11,
   "discussions": 67,
-  "stars": 7601
+  "stars": 7736
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 22,906",
-    "~5,842 in 24h",
+    "★ 22,947",
+    "~5,821 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
    "meta": [
-    "★ 3,311",
-    "~719 in 24h",
+    "★ 3,319",
+    "~717 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-18T20:56:48Z",
@@ -75,7 +75,7 @@
    "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
    "meta": [
     "★ 1,748",
-    "+31 in 24h",
+    "+30 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-19T21:14:14Z",
@@ -105,7 +105,7 @@
    "cat": "Agents",
    "score": 89,
    "grow": 0,
-   "desc": "Model on Hugging Face · open weights · ♥ 877",
+   "desc": "Model on Hugging Face · open weights · ♥ 878",
    "meta": [
     "11K downloads",
     "Released 5 days ago"
@@ -136,10 +136,10 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 86,
-   "grow": 0,
+   "grow": 4,
    "desc": "Model on Hugging Face · open source · ♥ 11K",
    "meta": [
-    "476K downloads",
+    "496K downloads",
     "Released 20 days ago"
    ],
    "at": "2026-12-03T02:45:46.000Z",
@@ -260,27 +260,27 @@
    "since": "2026-12-11T20:30:55.611Z"
   },
   {
-   "key": "shell",
-   "label": "Shell",
+   "key": "gpt-ada",
+   "label": "GPT-Ada",
    "n": 3,
    "sources": [
     {
      "src": "Product Hunt",
-     "t": "Shell",
-     "url": "https://www.producthunt.com/products/shopify?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
+     "t": "GPT-Ada",
+     "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Upcurrent+%28ID%3A+302252%29"
     },
     {
-     "src": "Hacker News",
-     "t": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
-     "url": "https://news.ycombinator.com/item?id=51019509"
+     "src": "OpenAI blog",
+     "t": "GPT-Ada helps physicists make progress on decades-old problems",
+     "url": "https://openai.com/index/gpt-ada-physics"
     },
     {
-     "src": "DEV",
-     "t": "I gave OpenClaw a broken checkout and took away its shell",
-     "url": "https://dev.to/holasoymalva/i-gave-openclaw-a-broken-checkout-and-took-away-its-shell-eie"
+     "src": "YouTube",
+     "t": "OpenAl GPT-Ada just took us closer to the singularity🤯 #openai #chatgpt #ai #linux #claude",
+     "url": "https://www.youtube.com/watch?v=uMRolofMPEs"
     }
    ],
-   "since": "2026-12-23T10:31:06.408Z"
+   "since": "2026-12-22T08:31:14.210Z"
   }
  ],
  "hype": [
@@ -364,8 +364,8 @@
    "name": "mitnc",
    "url": "https://github.com/the-shop/mitnc",
    "from": "GitHub",
-   "use": 5842,
-   "useLabel": "~5,842 stars/day",
+   "use": 5821,
+   "useLabel": "~5,821 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -381,8 +381,8 @@
    "name": "Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "from": "Hugging Face",
-   "use": 41164875,
-   "useLabel": "41M downloads",
+   "use": 42293579,
+   "useLabel": "42M downloads",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -392,8 +392,8 @@
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "from": "Hugging Face",
-   "use": 17052958,
-   "useLabel": "17M downloads",
+   "use": 17709500,
+   "useLabel": "18M downloads",
    "usePct": 0.9714285714285714,
    "talk": [],
    "buzz": 0,
@@ -496,10 +496,10 @@
  "github": [
   {
    "repo": "the-shop/mitnc",
-   "stars": 22906,
-   "d24": 5842,
+   "stars": 22947,
+   "d24": 5821,
    "est": true,
-   "forks": 637,
+   "forks": 639,
    "contrib": 1,
    "score": 95,
    "cat": "Tools",
@@ -507,10 +507,10 @@
   },
   {
    "repo": "Bndrwe/bob",
-   "stars": 3311,
-   "d24": 719,
+   "stars": 3319,
+   "d24": 717,
    "est": true,
-   "forks": 289,
+   "forks": 291,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
@@ -518,19 +518,30 @@
   },
   {
    "repo": "SirilLM/siri-llm",
-   "stars": 2668,
-   "d24": 387,
+   "stars": 2670,
+   "d24": 386,
    "est": true,
-   "forks": 311,
+   "forks": 312,
    "contrib": null,
    "score": 84,
    "cat": "LLMs",
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
   },
   {
+   "repo": "TiElixir/blender-anything",
+   "stars": 2052,
+   "d24": 295,
+   "est": true,
+   "forks": 159,
+   "contrib": null,
+   "score": 80,
+   "cat": "Agents",
+   "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."
+  },
+  {
    "repo": "51bodila/101-percent-of-astra-6.3",
    "stars": 1554,
-   "d24": 271,
+   "d24": 270,
    "est": true,
    "forks": 90,
    "contrib": null,
@@ -540,8 +551,8 @@
   },
   {
    "repo": "web-casa/divemakeup",
-   "stars": 1369,
-   "d24": 218,
+   "stars": 1370,
+   "d24": 217,
    "est": true,
    "forks": 98,
    "contrib": null,
@@ -550,20 +561,9 @@
    "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP."
   },
   {
-   "repo": "TiElixir/blender-anything",
-   "stars": 2050,
-   "d24": 133,
-   "est": false,
-   "forks": 159,
-   "contrib": null,
-   "score": 80,
-   "cat": "Agents",
-   "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."
-  },
-  {
    "repo": "Sudhendra/pretrain-index",
    "stars": 1748,
-   "d24": 31,
+   "d24": 30,
    "est": false,
    "forks": 463,
    "contrib": null,
@@ -583,7 +583,7 @@
    "grow": 0,
    "score": 92,
    "cat": "Infrastructure",
-   "likes": 2454
+   "likes": 2456
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
@@ -595,7 +595,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Vision",
-   "likes": 1570
+   "likes": 1573
   },
   {
    "name": "Nemotron-Labs-Cascade-3-30B-A3B",
@@ -607,7 +607,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Agents",
-   "likes": 877
+   "likes": 878
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -618,7 +618,7 @@
    "grow": 0,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 4785
+   "likes": 4787
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -626,11 +626,11 @@
    "size": "35B",
    "lic": "Open source",
    "at": "2026-12-03T02:45:46.000Z",
-   "dl": 475674,
-   "grow": 0,
+   "dl": 496288,
+   "grow": 4,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 11371
+   "likes": 11376
   },
   {
    "name": "NemoChonk-Flash-422B-A24B-Preview",
@@ -962,6 +962,13 @@
  },
  "headlines": [
   {
+   "t": "Tech Transparency Project: a16z has invested hundreds of millions of dollars into AI companion and \"nudify\" platforms, including Character.AI, xAI, and Ex-Human",
+   "url": "https://www.techmeme.com/261223/p14#a261223p14",
+   "at": "2026-12-23T11:45:41.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Sources: McKinsey is moving to curb consultants' \"mindless\" AI spending, including via a \"token optimizer\", after its usage jumped 30x from January to September",
    "url": "https://www.techmeme.com/261223/p11#a261223p11",
    "at": "2026-12-23T11:01:22.000Z",
@@ -1039,20 +1046,6 @@
    "kind": "News"
   },
   {
-   "t": "Ivanti takes its entire cloud-hosted IT Service Management platform offline after an AI-powered attack gives hackers access to customers' IT credentials",
-   "url": "https://www.techmeme.com/261222/p55#a261222p55",
-   "at": "2026-12-23T04:50:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Chinese AI developers are adapting to US chip curbs and distillation crackdowns by shifting to Huawei and Alibaba chips and seeking real-world training data",
-   "url": "https://www.techmeme.com/261222/p54#a261222p54",
-   "at": "2026-12-23T04:30:25.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
    "at": "2026-12-23T00:59:26Z",
@@ -1072,6 +1065,13 @@
    "at": "2026-12-22T22:44:36Z",
    "src": "Pittsburgh Tribune-Review",
    "kind": "News"
+  },
+  {
+   "t": "AI personas give counselors-in-training a low-stakes empathy practice space",
+   "url": "https://phys.org/news/2026-12-ai-personas-counselors-stakes-empathy.html",
+   "at": "2026-12-22T22:40:01Z",
+   "src": "Phys.org",
+   "kind": "News"
   }
  ],
  "discussions": [
@@ -1080,8 +1080,8 @@
    "t": "Tell HN: Claude Is Stopping My Everything",
    "url": "https://news.ycombinator.com/item?id=51019938",
    "link": "",
-   "up": 272,
-   "com": 94,
+   "up": 391,
+   "com": 149,
    "at": "2026-12-23T08:07:08.000Z"
   },
   {
@@ -1089,8 +1089,8 @@
    "t": "Mistral Discovery: Frontier AI in the hands of scientists",
    "url": "https://news.ycombinator.com/item?id=51008586",
    "link": "https://mistral.ai/news/mistral-discovery/",
-   "up": 1511,
-   "com": 310,
+   "up": 1513,
+   "com": 311,
    "at": "2026-12-22T15:58:09.000Z"
   },
   {
@@ -1098,8 +1098,8 @@
    "t": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
    "url": "https://news.ycombinator.com/item?id=51016411",
    "link": "",
-   "up": 566,
-   "com": 61,
+   "up": 582,
+   "com": 63,
    "at": "2026-12-23T00:28:03.000Z"
   },
   {
@@ -1107,8 +1107,8 @@
    "t": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
    "url": "https://news.ycombinator.com/item?id=51020354",
    "link": "",
-   "up": 109,
-   "com": 69,
+   "up": 130,
+   "com": 79,
    "at": "2026-12-23T08:57:45.000Z"
   },
   {
@@ -1125,8 +1125,8 @@
    "t": "The Blood programming language",
    "url": "https://news.ycombinator.com/item?id=51013015",
    "link": "https://github.com/anomalyco/blood",
-   "up": 509,
-   "com": 258,
+   "up": 518,
+   "com": 260,
    "at": "2026-12-22T20:37:35.000Z"
   }
  ]
