@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-25T13:01:04.154Z"
+  "updated": "2026-12-25T13:30:54.961Z"
  },
  "pulse": {
-  "trending": 82,
-  "accelerating": 1,
+  "trending": 81,
+  "accelerating": 3,
   "newModels": 10,
-  "discussions": 31,
-  "stars": 7180
+  "discussions": 32,
+  "stars": 6760
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 172,
+   "grow": 179,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 3,634",
-    "+4,797 in 24h",
+    "★ 3,729",
+    "+4,788 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -41,7 +41,7 @@
    "grow": 2,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 24,531",
+    "★ 24,548",
     "+823 in 24h",
     "Created 6 days ago"
    ],
@@ -74,7 +74,7 @@
    "grow": null,
    "desc": "Model on Hugging Face · open weights · ♥ 2.7K",
    "meta": [
-    "39K downloads",
+    "47K downloads",
     "Released 9 days ago"
    ],
    "at": "2026-12-16T13:29:19.000Z",
@@ -90,8 +90,8 @@
    "grow": 4,
    "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
    "meta": [
-    "★ 3,994",
-    "+299 in 24h",
+    "★ 3,997",
+    "+293 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-18T20:56:48Z",
@@ -107,8 +107,8 @@
    "grow": null,
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
    "meta": [
-    "★ 2,834",
-    "~507 in 24h",
+    "★ 2,837",
+    "~505 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-19T22:45:06Z",
@@ -121,11 +121,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 88,
-   "grow": null,
+   "grow": 1,
    "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
    "meta": [
     "★ 1,570",
-    "~435 in 24h",
+    "+33 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-21T22:18:06Z",
@@ -141,7 +141,7 @@
    "grow": null,
    "desc": "Model on Hugging Face · open weights · ♥ 1.1K",
    "meta": [
-    "16K downloads",
+    "19K downloads",
     "Released 7 days ago"
    ],
    "at": "2026-12-18T05:31:50.000Z",
@@ -157,7 +157,7 @@
    "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 5.1K",
    "meta": [
-    "195K downloads",
+    "210K downloads",
     "Released 13 days ago"
    ],
    "at": "2026-12-12T15:40:56.000Z",
@@ -255,8 +255,8 @@
    "name": "alma",
    "url": "https://github.com/yetone/alma",
    "from": "GitHub",
-   "use": 4797,
-   "useLabel": "+4,797 stars/day",
+   "use": 4788,
+   "useLabel": "+4,788 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -279,13 +279,33 @@
    "from": "Hugging Face",
    "use": 18919426,
    "useLabel": "19M downloads",
-   "usePct": 0.9714285714285714,
+   "usePct": 0.9705882352941176,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
   }
  ],
  "receipts": [
+  {
+   "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "kind": "downloads",
+   "first": "2026-12-17T19:01:02.642Z",
+   "firstV": 0,
+   "m": 10000,
+   "at": "2026-12-25T13:30:54.961Z",
+   "lead": 186.4978663888889
+  },
+  {
+   "name": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+   "kind": "downloads",
+   "first": "2026-12-24T07:01:09.022Z",
+   "firstV": 57162,
+   "m": 1000000,
+   "at": "2026-12-25T13:30:54.961Z",
+   "lead": 30.496094166666666
+  },
   {
    "name": "future-agi/omega",
    "url": "https://github.com/future-agi/omega",
@@ -345,35 +365,15 @@
    "m": 100000,
    "at": "2026-12-23T12:31:15.634Z",
    "lead": 25.50130638888889
-  },
-  {
-   "name": "cloudspannerecosystem/spannercg",
-   "url": "https://github.com/cloudspannerecosystem/spannercg",
-   "kind": "stars",
-   "first": "2026-12-21T21:31:01.040Z",
-   "firstV": 1217,
-   "m": 2500,
-   "at": "2026-12-23T04:30:59.119Z",
-   "lead": 30.999466388888887
-  },
-  {
-   "name": "sai2fast/zword",
-   "url": "https://github.com/sai2fast/zword",
-   "kind": "stars",
-   "first": "2026-12-08T13:30:55.697Z",
-   "firstV": 881,
-   "m": 5000,
-   "at": "2026-12-22T15:31:03.238Z",
-   "lead": 338.00209472222224
   }
  ],
  "github": [
   {
    "repo": "yetone/alma",
-   "stars": 3634,
-   "d24": 4797,
+   "stars": 3729,
+   "d24": 4788,
    "est": false,
-   "forks": 599,
+   "forks": 614,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -381,10 +381,10 @@
   },
   {
    "repo": "the-shop/mitnc",
-   "stars": 24531,
+   "stars": 24548,
    "d24": 823,
    "est": false,
-   "forks": 688,
+   "forks": 689,
    "contrib": 2,
    "score": 92,
    "cat": "Tools",
@@ -392,8 +392,8 @@
   },
   {
    "repo": "PycKamil/skyfall",
-   "stars": 2834,
-   "d24": 507,
+   "stars": 2837,
+   "d24": 505,
    "est": true,
    "forks": 192,
    "contrib": null,
@@ -402,20 +402,9 @@
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud."
   },
   {
-   "repo": "vunokfertoas/codex-jailbreak",
-   "stars": 1570,
-   "d24": 435,
-   "est": true,
-   "forks": 19,
-   "contrib": null,
-   "score": 88,
-   "cat": "Agents",
-   "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
-  },
-  {
    "repo": "Sudhendra/pretrain-index",
    "stars": 1804,
-   "d24": 319,
+   "d24": 318,
    "est": true,
    "forks": 472,
    "contrib": null,
@@ -425,14 +414,25 @@
   },
   {
    "repo": "Bndrwe/bob",
-   "stars": 3994,
-   "d24": 299,
+   "stars": 3997,
+   "d24": 293,
    "est": false,
    "forks": 363,
    "contrib": null,
    "score": 88,
    "cat": "Agents",
    "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies."
+  },
+  {
+   "repo": "vunokfertoas/codex-jailbreak",
+   "stars": 1570,
+   "d24": 33,
+   "est": false,
+   "forks": 19,
+   "contrib": null,
+   "score": 88,
+   "cat": "Agents",
+   "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
   }
  ],
  "models": [
@@ -454,11 +454,11 @@
    "size": "95B",
    "lic": "Open weights",
    "at": "2026-12-16T13:29:19.000Z",
-   "dl": 38728,
+   "dl": 47052,
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 2726
+   "likes": 2728
   },
   {
    "name": "Nemotron-Labs-Cascade-3-30B-A3B",
@@ -466,22 +466,22 @@
    "size": "30B",
    "lic": "Open weights",
    "at": "2026-12-18T05:31:50.000Z",
-   "dl": 16410,
+   "dl": 18818,
    "grow": null,
    "score": 88,
    "cat": "Agents",
-   "likes": 1062
+   "likes": 1065
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
    "org": "deepseek-ai",
    "lic": "Open source",
    "at": "2026-12-12T15:40:56.000Z",
-   "dl": 195267,
+   "dl": 210061,
    "grow": null,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 5062
+   "likes": 5066
   },
   {
    "name": "GLM-5.4",
@@ -500,11 +500,11 @@
    "size": "30B",
    "lic": "Open source",
    "at": "2026-12-18T22:10:22.000Z",
-   "dl": 2784389,
-   "grow": 0,
-   "score": 85,
+   "dl": 3129709,
+   "grow": 12,
+   "score": 84,
    "cat": "Infrastructure",
-   "likes": 939
+   "likes": 942
   }
  ],
  "free": [
@@ -797,6 +797,13 @@
  },
  "headlines": [
   {
+   "t": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work",
+   "url": "https://www.techmeme.com/261225/p7#a261225p7",
+   "at": "2026-12-25T13:05:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers",
    "url": "https://www.techmeme.com/261225/p6#a261225p6",
    "at": "2026-12-25T11:50:00.000Z",
@@ -846,10 +853,24 @@
    "kind": "News"
   },
   {
+   "t": "Simplilearn and Nasscom partner for tech course",
+   "url": "https://www.deccanherald.com/business/simplilearn-nasscom-launch-10-week-ai-training-programme-for-tech-professionals-4266891",
+   "at": "2026-12-25T01:22:25Z",
+   "src": "Deccan Herald",
+   "kind": "News"
+  },
+  {
    "t": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\"",
    "url": "https://www.techmeme.com/261224/p26#a261224p26",
    "at": "2026-12-25T01:20:00.000Z",
    "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Bonds suddenly look like good protection against an AI selloff",
+   "url": "https://www.livemint.com/market/bonds-suddenly-look-like-good-protection-against-an-ai-selloff-11798160445943.html",
+   "at": "2026-12-25T01:09:11Z",
+   "src": "Livemint",
    "kind": "News"
   },
   {
@@ -886,27 +907,6 @@
    "at": "2026-12-24T23:56:14Z",
    "src": "Times Now",
    "kind": "News"
-  },
-  {
-   "t": "Etsy’s AI ambitions are driving artists away at the worst possible time",
-   "url": "https://www.twincities.com/2026/12/24/etsy-ai-artists-exodus/",
-   "at": "2026-12-24T22:35:35Z",
-   "src": "St. Paul Pioneer Press",
-   "kind": "News"
-  },
-  {
-   "t": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed",
-   "url": "https://www.techmeme.com/261224/p25#a261224p25",
-   "at": "2026-12-24T22:35:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers",
-   "url": "https://www.techmeme.com/261224/p24#a261224p24",
-   "at": "2026-12-24T20:30:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -915,33 +915,33 @@
    "t": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
    "url": "https://news.ycombinator.com/item?id=51042083",
    "link": "https://github.com/openai/codex/issues/70477",
-   "up": 492,
-   "com": 220,
+   "up": 495,
+   "com": 221,
    "at": "2026-12-24T20:02:13.000Z"
-  },
-  {
-   "src": "DEV",
-   "t": "Replying to a comment is much harder now 😖",
-   "url": "https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe",
-   "up": 34,
-   "com": 2,
-   "at": "2026-12-25T11:50:09Z"
   },
   {
    "src": "Hacker News",
    "t": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
    "url": "https://news.ycombinator.com/item?id=51039008",
    "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-   "up": 510,
+   "up": 514,
    "com": 233,
    "at": "2026-12-24T15:42:51.000Z"
+  },
+  {
+   "src": "DEV",
+   "t": "Replying to a comment is much harder now 😖",
+   "url": "https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe",
+   "up": 39,
+   "com": 2,
+   "at": "2026-12-25T11:50:09Z"
   },
   {
    "src": "Hacker News",
    "t": "A full 0-click AirDrop chain from a TLS bug",
    "url": "https://news.ycombinator.com/item?id=51043148",
    "link": "https://calif.io/research/airdrop",
-   "up": 361,
+   "up": 367,
    "com": 107,
    "at": "2026-12-24T21:42:31.000Z"
   },
@@ -949,17 +949,17 @@
    "src": "DEV",
    "t": "Free Coffee for Anyone Who Doesn't Ask",
    "url": "https://dev.to/shubhradev/free-coffee-for-anyone-who-doesnt-ask-2d1e",
-   "up": 35,
-   "com": 7,
+   "up": 36,
+   "com": 8,
    "at": "2026-12-25T11:20:18Z"
   },
   {
    "src": "DEV",
-   "t": "Show DEV: readme-common-sense v1.4.0 — Claude.ai Web, OpenCode/jcode Installer & Community Upgrades",
-   "url": "https://dev.to/necoz/show-dev-readme-common-sense-v140-claudeai-web-opencodejcode-installer-community-upgrades-4ic2",
-   "up": 28,
-   "com": 4,
-   "at": "2026-12-25T09:53:21Z"
+   "t": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
+   "url": "https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff",
+   "up": 27,
+   "com": 3,
+   "at": "2026-12-25T11:38:04Z"
   }
  ]
 }
