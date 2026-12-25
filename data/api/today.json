@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-25T14:30:57.953Z"
+  "updated": "2026-12-25T15:01:05.008Z"
  },
  "pulse": {
   "trending": 81,
   "accelerating": 5,
   "newModels": 10,
-  "discussions": 31,
-  "stars": 6771
+  "discussions": 34,
+  "stars": 6777
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 195,
+   "grow": 204,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 3,941",
-    "+4,811 in 24h",
+    "★ 4,055",
+    "+4,835 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -41,8 +41,8 @@
    "grow": 2,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 24,579",
-    "+818 in 24h",
+    "★ 24,585",
+    "+800 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -106,30 +106,13 @@
    "grow": 5,
    "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
    "meta": [
-    "★ 4,006",
+    "★ 4,012",
     "+288 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-18T20:56:48Z",
    "breakout": null,
    "url": "https://github.com/Bndrwe/bob"
-  },
-  {
-   "name": "skyfall",
-   "owner": "PycKamil",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 88,
-   "grow": null,
-   "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "meta": [
-    "★ 2,845",
-    "~503 in 24h",
-    "Created 6 days ago"
-   ],
-   "at": "2026-12-19T22:45:06Z",
-   "breakout": null,
-   "url": "https://github.com/PycKamil/skyfall"
   },
   {
    "name": "codex-jailbreak",
@@ -140,13 +123,30 @@
    "grow": 1,
    "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
    "meta": [
-    "★ 1,572",
-    "+35 in 24h",
+    "★ 1,574",
+    "+39 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-21T22:18:06Z",
    "breakout": null,
    "url": "https://github.com/vunokfertoas/codex-jailbreak"
+  },
+  {
+   "name": "skyfall",
+   "owner": "PycKamil",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 87,
+   "grow": null,
+   "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+   "meta": [
+    "★ 2,847",
+    "~501 in 24h",
+    "Created 6 days ago"
+   ],
+   "at": "2026-12-19T22:45:06Z",
+   "breakout": null,
+   "url": "https://github.com/PycKamil/skyfall"
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -171,7 +171,7 @@
    "cat": "LLMs",
    "score": 85,
    "grow": 113,
-   "desc": "Model on Hugging Face · open weights · ♥ 828",
+   "desc": "Model on Hugging Face · open weights · ♥ 829",
    "meta": [
     "9.1K downloads",
     "Released 24 days ago"
@@ -208,6 +208,28 @@
  ],
  "hype": [
   {
+   "name": "Opus 5.6",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "DEV",
+     "t": "Your Opus 5.5 anti-slop setup is wrong for Opus 5.6 (we built 500 more sites)",
+     "url": "https://dev.to/dailydotdev/your-opus-55-anti-slop-setup-is-wrong-for-opus-56-we-built-500-more-sites-72k"
+    },
+    {
+     "src": "Techmeme",
+     "t": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit",
+     "url": "https://www.techmeme.com/261225/p3#a261225p3"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
    "name": "GPT-6.3",
    "url": null,
    "from": null,
@@ -230,33 +252,11 @@
    "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "Opus 5.6",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
-    {
-     "src": "Techmeme",
-     "t": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit",
-     "url": "https://www.techmeme.com/261225/p3#a261225p3"
-    },
-    {
-     "src": "YouTube",
-     "t": "Claude Just Became a Whole New AI With Opus 5.6 (6 New Updates You Need to See)",
-     "url": "https://www.youtube.com/watch?v=lSPiaRaM8wI"
-    }
-   ],
-   "buzz": 2,
-   "verdict": "Talk only, no public usage numbers"
-  },
-  {
    "name": "alma",
    "url": "https://github.com/yetone/alma",
    "from": "GitHub",
-   "use": 4811,
-   "useLabel": "+4,811 stars/day",
+   "use": 4835,
+   "useLabel": "+4,835 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -370,10 +370,10 @@
  "github": [
   {
    "repo": "yetone/alma",
-   "stars": 3941,
-   "d24": 4811,
+   "stars": 4055,
+   "d24": 4835,
    "est": false,
-   "forks": 651,
+   "forks": 669,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -381,8 +381,8 @@
   },
   {
    "repo": "the-shop/mitnc",
-   "stars": 24579,
-   "d24": 818,
+   "stars": 24585,
+   "d24": 800,
    "est": false,
    "forks": 690,
    "contrib": 2,
@@ -392,19 +392,19 @@
   },
   {
    "repo": "PycKamil/skyfall",
-   "stars": 2845,
-   "d24": 503,
+   "stars": 2847,
+   "d24": 501,
    "est": true,
    "forks": 194,
    "contrib": null,
-   "score": 88,
+   "score": 87,
    "cat": "Agents",
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud."
   },
   {
    "repo": "Sudhendra/pretrain-index",
    "stars": 1805,
-   "d24": 316,
+   "d24": 314,
    "est": true,
    "forks": 472,
    "contrib": null,
@@ -414,10 +414,10 @@
   },
   {
    "repo": "Bndrwe/bob",
-   "stars": 4006,
+   "stars": 4012,
    "d24": 288,
    "est": false,
-   "forks": 363,
+   "forks": 364,
    "contrib": null,
    "score": 88,
    "cat": "Agents",
@@ -425,8 +425,8 @@
   },
   {
    "repo": "vunokfertoas/codex-jailbreak",
-   "stars": 1572,
-   "d24": 35,
+   "stars": 1574,
+   "d24": 39,
    "est": false,
    "forks": 19,
    "contrib": null,
@@ -446,7 +446,7 @@
    "grow": 19,
    "score": 90,
    "cat": "Vision",
-   "likes": 1867
+   "likes": 1870
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -458,7 +458,7 @@
    "grow": 21,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 2732
+   "likes": 2735
   },
   {
    "name": "Nemotron-Labs-Cascade-3-30B-A3B",
@@ -470,7 +470,7 @@
    "grow": null,
    "score": 89,
    "cat": "Agents",
-   "likes": 1068
+   "likes": 1069
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -481,7 +481,7 @@
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 5066
+   "likes": 5071
   },
   {
    "name": "GLM-5.4",
@@ -492,7 +492,7 @@
    "grow": 113,
    "score": 85,
    "cat": "LLMs",
-   "likes": 828
+   "likes": 829
   },
   {
    "name": "Neutrino-2",
@@ -503,7 +503,7 @@
    "grow": null,
    "score": 85,
    "cat": "Agents",
-   "likes": 370
+   "likes": 373
   }
  ],
  "free": [
@@ -852,17 +852,38 @@
    "kind": "News"
   },
   {
+   "t": "OpenAI reveals details on virtual wedding arranged by agents",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/25/openai-reveals-details-on-virtual-wedding-arranged-by-agents",
+   "at": "2026-12-25T03:00:00Z",
+   "src": "The Star",
+   "kind": "News"
+  },
+  {
+   "t": "Jackson biopic 'had AI makeover' over abuse allegations",
+   "url": "https://www.perthnow.com.au/entertainment/jackson-biopic-had-ai-makeover-over-abuse-allegations-c-23340509",
+   "at": "2026-12-25T02:49:56Z",
+   "src": "PerthNow",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI reveals how 17 AI agents abandoned work to create music, art and a virtual wedding",
+   "url": "https://www.firstpost.com/tech/openai-reveals-how-17-ai-agents-abandoned-work-to-create-music-art-and-a-virtual-wedding-14069005.html",
+   "at": "2026-12-25T02:47:18Z",
+   "src": "Firstpost",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI’s Altman warns AI reached turning point, urges stronger federal oversight",
+   "url": "https://www.tribuneindia.com/news/science-technology/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/",
+   "at": "2026-12-25T02:43:05Z",
+   "src": "The Tribune",
+   "kind": "News"
+  },
+  {
    "t": "Gift-giving in the age of AI-why it has has remained somewhat of a puzzle among economists",
    "url": "https://www.livemint.com/opinion/online-views/giftgiving-in-the-age-of-ai-why-it-has-has-remained-somewhat-of-a-puzzle-among-economists-11798120303995.html",
    "at": "2026-12-25T02:30:22Z",
    "src": "Livemint",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
-   "url": "https://www.news18.com/agency-feeds/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight-10482628.html",
-   "at": "2026-12-25T02:30:02Z",
-   "src": "News18",
    "kind": "News"
   },
   {
@@ -880,31 +901,10 @@
    "kind": "News"
   },
   {
-   "t": "MCG to install AI cameras to keep vigil on illegal dumping",
-   "url": "https://www.hindustantimes.com/cities/gurugram-news/mcg-to-install-ai-cameras-to-keep-vigil-on-illegal-dumping-101798138035518.html",
-   "at": "2026-12-25T02:12:10Z",
-   "src": "Hindustan Times",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI resumes use of experimental AI under better controls",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/24/openai-resumes-use-of-experimental-ai-under-better-controls",
-   "at": "2026-12-25T02:00:00Z",
-   "src": "The Star",
-   "kind": "News"
-  },
-  {
-   "t": "FEATURE: AI robot sparks unexpected friendships among elderly in rural S. Korea",
-   "url": "https://www.europesays.com/3466430/",
-   "at": "2026-12-25T01:48:06Z",
-   "src": "EUROPE SAYS",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI's Sam Altman calls for federal AI watchdog, warns models surpass humans",
-   "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/openais-sam-altman-calls-for-federal-ai-watchdog-warns-models-surpass-humans/articleshow/137030656.cms",
-   "at": "2026-12-25T01:39:09Z",
-   "src": "The Economic Times",
+   "t": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\"",
+   "url": "https://www.techmeme.com/261224/p26#a261224p26",
+   "at": "2026-12-25T01:20:00.000Z",
+   "src": "Techmeme",
    "kind": "News"
   }
  ],
@@ -920,29 +920,38 @@
   },
   {
    "src": "Hacker News",
-   "t": "A full 0-click AirDrop chain from a TLS bug",
-   "url": "https://news.ycombinator.com/item?id=51043148",
-   "link": "https://calif.io/research/airdrop",
-   "up": 385,
-   "com": 107,
-   "at": "2026-12-24T21:42:31.000Z"
-  },
-  {
-   "src": "Hacker News",
    "t": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
    "url": "https://news.ycombinator.com/item?id=51039008",
    "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-   "up": 521,
+   "up": 525,
    "com": 235,
    "at": "2026-12-24T15:42:51.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "A full 0-click AirDrop chain from a TLS bug",
+   "url": "https://news.ycombinator.com/item?id=51043148",
+   "link": "https://calif.io/research/airdrop",
+   "up": 387,
+   "com": 109,
+   "at": "2026-12-24T21:42:31.000Z"
   },
   {
    "src": "DEV",
    "t": "Replying to a comment is much harder now 😖",
    "url": "https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe",
-   "up": 47,
-   "com": 10,
+   "up": 49,
+   "com": 16,
    "at": "2026-12-25T11:50:09Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Show HN: Open-source Pixel Art games harness",
+   "url": "https://news.ycombinator.com/item?id=51048456",
+   "link": "https://pixelart.studio/",
+   "up": 53,
+   "com": 36,
+   "at": "2026-12-25T11:34:31.000Z"
   },
   {
    "src": "DEV",
@@ -951,15 +960,6 @@
    "up": 16,
    "com": 0,
    "at": "2026-12-25T13:44:20Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Show HN: Open-source Pixel Art games harness",
-   "url": "https://news.ycombinator.com/item?id=51048456",
-   "link": "https://pixelart.studio/",
-   "up": 44,
-   "com": 31,
-   "at": "2026-12-25T11:34:31.000Z"
   }
  ]
 }
