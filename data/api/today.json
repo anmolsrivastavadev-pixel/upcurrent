@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-25T15:30:53.616Z"
+  "updated": "2026-12-25T16:01:02.436Z"
  },
  "pulse": {
   "trending": 81,
-  "accelerating": 5,
+  "accelerating": 6,
   "newModels": 11,
   "discussions": 33,
-  "stars": 6764
+  "stars": 6180
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 211,
+   "grow": 220,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 4,157",
-    "+4,838 in 24h",
+    "★ 4,267",
+    "+4,852 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -41,8 +41,8 @@
    "grow": 2,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 24,597",
-    "+793 in 24h",
+    "★ 24,606",
+    "+782 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -87,7 +87,7 @@
    "src": "hf",
    "cat": "Agents",
    "score": 89,
-   "grow": null,
+   "grow": 15,
    "desc": "Model on Hugging Face · open weights · ♥ 1.1K",
    "meta": [
     "19K downloads",
@@ -106,8 +106,8 @@
    "grow": 5,
    "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
    "meta": [
-    "★ 4,015",
-    "+283 in 24h",
+    "★ 4,023",
+    "+287 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-18T20:56:48Z",
@@ -123,7 +123,7 @@
    "grow": 1,
    "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
    "meta": [
-    "★ 1,574",
+    "★ 1,575",
     "+37 in 24h",
     "Created 4 days ago"
    ],
@@ -137,11 +137,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 87,
-   "grow": null,
+   "grow": 2,
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
    "meta": [
-    "★ 2,850",
-    "~500 in 24h",
+    "★ 2,856",
+    "+207 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-19T22:45:06Z",
@@ -171,7 +171,7 @@
    "cat": "LLMs",
    "score": 85,
    "grow": 113,
-   "desc": "Model on Hugging Face · open weights · ♥ 830",
+   "desc": "Model on Hugging Face · open weights · ♥ 832",
    "meta": [
     "9.1K downloads",
     "Released 24 days ago"
@@ -265,8 +265,8 @@
    "name": "alma",
    "url": "https://github.com/yetone/alma",
    "from": "GitHub",
-   "use": 4838,
-   "useLabel": "+4,838 stars/day",
+   "use": 4852,
+   "useLabel": "+4,852 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -380,10 +380,10 @@
  "github": [
   {
    "repo": "yetone/alma",
-   "stars": 4157,
-   "d24": 4838,
+   "stars": 4267,
+   "d24": 4852,
    "est": false,
-   "forks": 681,
+   "forks": 699,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -391,8 +391,8 @@
   },
   {
    "repo": "the-shop/mitnc",
-   "stars": 24597,
-   "d24": 793,
+   "stars": 24606,
+   "d24": 782,
    "est": false,
    "forks": 690,
    "contrib": 2,
@@ -401,10 +401,21 @@
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
   },
   {
+   "repo": "Bndrwe/bob",
+   "stars": 4023,
+   "d24": 287,
+   "est": false,
+   "forks": 365,
+   "contrib": null,
+   "score": 88,
+   "cat": "Agents",
+   "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies."
+  },
+  {
    "repo": "PycKamil/skyfall",
-   "stars": 2850,
-   "d24": 500,
-   "est": true,
+   "stars": 2856,
+   "d24": 207,
+   "est": false,
    "forks": 195,
    "contrib": null,
    "score": 87,
@@ -412,30 +423,8 @@
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud."
   },
   {
-   "repo": "Sudhendra/pretrain-index",
-   "stars": 1805,
-   "d24": 313,
-   "est": true,
-   "forks": 472,
-   "contrib": null,
-   "score": 82,
-   "cat": "Agents",
-   "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
-  },
-  {
-   "repo": "Bndrwe/bob",
-   "stars": 4015,
-   "d24": 283,
-   "est": false,
-   "forks": 364,
-   "contrib": null,
-   "score": 88,
-   "cat": "Agents",
-   "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies."
-  },
-  {
    "repo": "vunokfertoas/codex-jailbreak",
-   "stars": 1574,
+   "stars": 1575,
    "d24": 37,
    "est": false,
    "forks": 19,
@@ -443,6 +432,17 @@
    "score": 88,
    "cat": "Agents",
    "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
+  },
+  {
+   "repo": "Sudhendra/pretrain-index",
+   "stars": 1805,
+   "d24": 15,
+   "est": false,
+   "forks": 472,
+   "contrib": null,
+   "score": 82,
+   "cat": "Agents",
+   "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
   }
  ],
  "models": [
@@ -456,7 +456,7 @@
    "grow": 19,
    "score": 90,
    "cat": "Vision",
-   "likes": 1872
+   "likes": 1878
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -468,7 +468,7 @@
    "grow": 21,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 2735
+   "likes": 2739
   },
   {
    "name": "Nemotron-Labs-Cascade-3-30B-A3B",
@@ -477,10 +477,10 @@
    "lic": "Open weights",
    "at": "2026-12-18T05:31:50.000Z",
    "dl": 18818,
-   "grow": null,
+   "grow": 15,
    "score": 89,
    "cat": "Agents",
-   "likes": 1070
+   "likes": 1071
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -491,7 +491,7 @@
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 5076
+   "likes": 5080
   },
   {
    "name": "GLM-5.4",
@@ -502,7 +502,7 @@
    "grow": 113,
    "score": 85,
    "cat": "LLMs",
-   "likes": 830
+   "likes": 832
   },
   {
    "name": "Neutrino-2",
@@ -510,10 +510,10 @@
    "lic": "Open weights",
    "at": "2026-12-23T13:48:21.000Z",
    "dl": 5666,
-   "grow": null,
+   "grow": 606,
    "score": 85,
    "cat": "Agents",
-   "likes": 378
+   "likes": 383
   }
  ],
  "free": [
@@ -806,6 +806,13 @@
  },
  "headlines": [
   {
+   "t": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions",
+   "url": "https://www.techmeme.com/261225/p10#a261225p10",
+   "at": "2026-12-25T15:35:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
    "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
    "at": "2026-12-25T15:10:36Z",
@@ -869,6 +876,27 @@
    "kind": "News"
   },
   {
+   "t": "Employee action prompted experimental AI agents to pursue own goals: OpenAI",
+   "url": "https://www.business-standard.com/technology/artificial-intelligence/employee-action-prompted-experimental-ai-agents-to-pursue-own-goals-openai-126122500103_1.html",
+   "at": "2026-12-25T03:52:32Z",
+   "src": "Business Standard",
+   "kind": "News"
+  },
+  {
+   "t": "‘This is an urgent moment’: OpenAI CEO Sam Altman wants US government to limit how smart AI can become",
+   "url": "https://www.moneycontrol.com/news/business/this-is-an-urgent-moment-openai-ceo-sam-altman-wants-us-government-to-limit-how-smart-ai-can-become-14111258.html",
+   "at": "2026-12-25T03:46:45Z",
+   "src": "Moneycontrol",
+   "kind": "News"
+  },
+  {
+   "t": "AI risks are mounting as Fitch warns of global credit pressures in 2027",
+   "url": "https://economictimes.indiatimes.com/news/international/business/ai-risks-are-mounting-as-fitch-warns-of-global-credit-pressures-in-2027/articleshow/137031686.cms",
+   "at": "2026-12-25T03:35:21Z",
+   "src": "The Economic Times",
+   "kind": "News"
+  },
+  {
    "t": "Pentagon unveils aggressive cyber strategy, plans to enlist private hackers and deploy AI against China",
    "url": "https://www.firstpost.com/tech/pentagon-unveils-aggressive-cyber-strategy-plans-to-enlist-private-hackers-and-deploy-ai-against-china-14069009.html",
    "at": "2026-12-25T03:20:07Z",
@@ -888,34 +916,6 @@
    "at": "2026-12-25T03:12:32Z",
    "src": "The Tribune",
    "kind": "News"
-  },
-  {
-   "t": "‘Urgent moment for AI’: OpenAI's Sam Altman says 'models are now smarter than people', urges stronger federal oversight",
-   "url": "https://www.livemint.com/ai/artificial-intelligence/urgent-moment-for-ai-openais-sam-altman-says-models-are-now-smarter-than-people-urges-stronger-federal-oversight-11798166930072.html",
-   "at": "2026-12-25T03:03:01Z",
-   "src": "Livemint",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI reveals details on virtual wedding arranged by agents",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/25/openai-reveals-details-on-virtual-wedding-arranged-by-agents",
-   "at": "2026-12-25T03:00:00Z",
-   "src": "The Star",
-   "kind": "News"
-  },
-  {
-   "t": "Jackson biopic 'had AI makeover' over abuse allegations",
-   "url": "https://www.perthnow.com.au/entertainment/jackson-biopic-had-ai-makeover-over-abuse-allegations-c-23340509",
-   "at": "2026-12-25T02:49:56Z",
-   "src": "PerthNow",
-   "kind": "News"
-  },
-  {
-   "t": "OpenAI reveals how 17 AI agents abandoned work to create music, art and a virtual wedding",
-   "url": "https://www.firstpost.com/tech/openai-reveals-how-17-ai-agents-abandoned-work-to-create-music-art-and-a-virtual-wedding-14069005.html",
-   "at": "2026-12-25T02:47:18Z",
-   "src": "Firstpost",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -924,27 +924,36 @@
    "t": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
    "url": "https://news.ycombinator.com/item?id=51042083",
    "link": "https://github.com/openai/codex/issues/70477",
-   "up": 500,
-   "com": 222,
+   "up": 501,
+   "com": 223,
    "at": "2026-12-24T20:02:13.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-   "url": "https://news.ycombinator.com/item?id=51039008",
-   "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-   "up": 528,
-   "com": 235,
-   "at": "2026-12-24T15:42:51.000Z"
+   "t": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "link": "",
+   "up": 22,
+   "com": 7,
+   "at": "2026-12-25T15:34:21.000Z"
   },
   {
    "src": "Hacker News",
    "t": "A full 0-click AirDrop chain from a TLS bug",
    "url": "https://news.ycombinator.com/item?id=51043148",
    "link": "https://calif.io/research/airdrop",
-   "up": 390,
+   "up": 394,
    "com": 113,
    "at": "2026-12-24T21:42:31.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "The Grug Brained AI-Developer: An LLM Appendix",
+   "url": "https://news.ycombinator.com/item?id=51050198",
+   "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "up": 22,
+   "com": 2,
+   "at": "2026-12-25T14:59:14.000Z"
   },
   {
    "src": "Hacker News",
@@ -962,14 +971,6 @@
    "up": 49,
    "com": 16,
    "at": "2026-12-25T11:50:09Z"
-  },
-  {
-   "src": "DEV",
-   "t": "Elon Musk's Advice on Learning Finally Made Sense to Me.",
-   "url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
-   "up": 21,
-   "com": 0,
-   "at": "2026-12-25T13:44:20Z"
   }
  ]
 }
