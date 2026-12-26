@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-26T19:01:06.539Z"
+  "updated": "2026-12-26T19:30:58.481Z"
  },
  "pulse": {
   "trending": 80,
   "accelerating": 1,
   "newModels": 10,
-  "discussions": 45,
-  "stars": 5162
+  "discussions": 44,
+  "stars": 5214
  },
  "rising": [
   {
@@ -21,12 +21,12 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": null,
+   "grow": 42,
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "meta": [
-    "★ 1,751",
-    "~2,059 in 24h",
-    "Created 20h ago"
+    "★ 1,795",
+    "+2,140 in 24h",
+    "Created 21h ago"
    ],
    "at": "2026-12-25T22:36:33Z",
    "breakout": null,
@@ -41,8 +41,8 @@
    "grow": null,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 6,093",
-    "~2,665 in 24h",
+    "★ 6,099",
+    "~2,644 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -88,7 +88,7 @@
    "cat": "LLMs",
    "score": 87,
    "grow": 30,
-   "desc": "Model on Hugging Face · open weights · ♥ 918",
+   "desc": "Model on Hugging Face · open weights · ♥ 919",
    "meta": [
     "12K downloads",
     "Released 25 days ago"
@@ -139,7 +139,7 @@
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
    "meta": [
     "★ 3,057",
-    "+179 in 24h",
+    "+172 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-19T22:45:06Z",
@@ -182,6 +182,28 @@
  "breakouts": [],
  "hype": [
   {
+   "name": "Opus 5.6",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+     "url": "https://news.ycombinator.com/item?id=51056347"
+    },
+    {
+     "src": "YouTube",
+     "t": "I gave Claude opus 5.6 and it built this video in just an hour #ai #animation #claude",
+     "url": "https://www.youtube.com/watch?v=_HaDb18Kaxc"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
    "name": "Hy4.1-flash",
    "url": "https://huggingface.co/tencent/Hy4.1-flash",
    "from": "Hugging Face",
@@ -202,8 +224,8 @@
    "name": "alma",
    "url": "https://github.com/yetone/alma",
    "from": "GitHub",
-   "use": 2665,
-   "useLabel": "~2,665 stars/day",
+   "use": 2644,
+   "useLabel": "~2,644 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -317,10 +339,10 @@
  "github": [
   {
    "repo": "yetone/alma",
-   "stars": 6093,
-   "d24": 2665,
+   "stars": 6099,
+   "d24": 2644,
    "est": true,
-   "forks": 962,
+   "forks": 963,
    "contrib": 5,
    "score": 95,
    "cat": "Agents",
@@ -328,10 +350,10 @@
   },
   {
    "repo": "context-dot-dev/blood-browser",
-   "stars": 1751,
-   "d24": 2059,
-   "est": true,
-   "forks": 110,
+   "stars": 1795,
+   "d24": 2140,
+   "est": false,
+   "forks": 114,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -339,10 +361,10 @@
   },
   {
    "repo": "pingdotgg/t3os",
-   "stars": 1265,
+   "stars": 1271,
    "d24": 234,
    "est": true,
-   "forks": 85,
+   "forks": 86,
    "contrib": null,
    "score": 79,
    "cat": "Agents",
@@ -351,7 +373,7 @@
   {
    "repo": "PycKamil/skyfall",
    "stars": 3057,
-   "d24": 179,
+   "d24": 172,
    "est": false,
    "forks": 227,
    "contrib": null,
@@ -362,7 +384,7 @@
   {
    "repo": "Sudhendra/pretrain-index",
    "stars": 1817,
-   "d24": 13,
+   "d24": 12,
    "est": false,
    "forks": 473,
    "contrib": null,
@@ -393,7 +415,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 1997
+   "likes": 1999
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -405,7 +427,7 @@
    "grow": 6,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 2816
+   "likes": 2821
   },
   {
    "name": "GLM-5.4",
@@ -416,7 +438,7 @@
    "grow": 30,
    "score": 87,
    "cat": "LLMs",
-   "likes": 918
+   "likes": 919
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -427,7 +449,7 @@
    "grow": 6,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 5170
+   "likes": 5171
   },
   {
    "name": "Neutrino-2",
@@ -450,7 +472,7 @@
    "grow": 3,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 11790
+   "likes": 11792
   }
  ],
  "free": [
@@ -806,6 +828,20 @@
    "kind": "News"
   },
   {
+   "t": "UK free trade deal implementation propels ties in 2026",
+   "url": "https://www.dailyexcelsior.com/india-uk-free-trade-deal-implementation-propels-ties-in-2026/",
+   "at": "2026-12-26T07:10:58Z",
+   "src": "Daily Excelsior",
+   "kind": "News"
+  },
+  {
+   "t": "Amazon CEO Andy Jassy told MGM Studios head Mike Hopkins to drop the film he was making on Sam Altman since over a year, and Hopkins 'agreed'; telling everyone that it is not a 'bad call'",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-ceo-andy-jassy-told-mgm-studios-head-mike-hopkins-to-drop-the-film-he-was-making-on-sam-altman-since-over-a-year-and-hopkins-agreed-telling-everyone-that-it-is-not-a-bad-call/articleshow/137056133.cms",
+   "at": "2026-12-26T07:10:00Z",
+   "src": "Times of India",
+   "kind": "News"
+  },
+  {
    "t": "Time Has Come To Regulate AI, Says Ashwini Vaishnaw Amid Rising Cyberattacks On Indian Banks",
    "url": "https://www.freepressjournal.in/business/time-has-come-to-regulate-ai-says-ashwini-vaishnaw-amid-rising-cyberattacks-on-indian-banks",
    "at": "2026-12-26T06:54:49Z",
@@ -839,20 +875,6 @@
    "at": "2026-12-26T06:19:15Z",
    "src": "The Economic Times",
    "kind": "News"
-  },
-  {
-   "t": "India’s new online safety proposal: What changes for WhatsApp, VPNs and your Instagram feed",
-   "url": "https://www.businesstoday.in/technology/story/indias-new-online-safety-proposal-what-changes-for-whatsapp-vpns-and-your-instagram-feed-575722-2026-12-26",
-   "at": "2026-12-26T06:10:58Z",
-   "src": "Business Today",
-   "kind": "News"
-  },
-  {
-   "t": "Humanity could lose control of AI in 2027, MIT expert warns as Elon Musk echoes concerns",
-   "url": "https://en.protothema.gr/2026/12/26/humanity-could-lose-control-of-ai-in-2027-mit-expert-warns-as-elon-musk-echoes-concerns/",
-   "at": "2026-12-26T06:10:18Z",
-   "src": "Proto Thema",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -861,8 +883,8 @@
    "t": "Everyone is building something and no one is using anything",
    "url": "https://news.ycombinator.com/item?id=51061881",
    "link": "",
-   "up": 633,
-   "com": 445,
+   "up": 726,
+   "com": 505,
    "at": "2026-12-26T15:10:46.000Z"
   },
   {
@@ -870,8 +892,8 @@
    "t": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "url": "https://news.ycombinator.com/item?id=51062875",
    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "up": 330,
-   "com": 129,
+   "up": 392,
+   "com": 152,
    "at": "2026-12-26T16:19:19.000Z"
   },
   {
@@ -879,8 +901,8 @@
    "t": "If using Opus 5.6, check your projects and skills with a different provider",
    "url": "https://news.ycombinator.com/item?id=51062162",
    "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-   "up": 326,
-   "com": 123,
+   "up": 351,
+   "com": 151,
    "at": "2026-12-26T15:33:02.000Z"
   },
   {
@@ -888,8 +910,8 @@
    "t": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
    "url": "https://news.ycombinator.com/item?id=51062008",
    "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-   "up": 218,
-   "com": 109,
+   "up": 225,
+   "com": 119,
    "at": "2026-12-26T15:20:23.000Z"
   },
   {
@@ -897,8 +919,8 @@
    "t": "Ask HN: What is with the whole stop reading code posts?",
    "url": "https://news.ycombinator.com/item?id=51063238",
    "link": "",
-   "up": 116,
-   "com": 116,
+   "up": 139,
+   "com": 138,
    "at": "2026-12-26T16:42:17.000Z"
   },
   {
@@ -906,8 +928,8 @@
    "t": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
    "url": "https://news.ycombinator.com/item?id=51062125",
    "link": "https://github.com/CyberTofue/Superintelligence-1",
-   "up": 160,
-   "com": 106,
+   "up": 170,
+   "com": 110,
    "at": "2026-12-26T15:29:30.000Z"
   }
  ]
