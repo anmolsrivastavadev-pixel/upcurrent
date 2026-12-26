@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-26T15:01:06.691Z"
+  "updated": "2026-12-26T15:15:11.581Z"
  },
  "pulse": {
   "trending": 79,
   "accelerating": 0,
   "newModels": 9,
-  "discussions": 42,
-  "stars": 3911
+  "discussions": 43,
+  "stars": 3899
  },
  "rising": [
   {
@@ -24,9 +24,9 @@
    "grow": null,
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "meta": [
-    "★ 1,402",
-    "~2,051 in 24h",
-    "Created 16h ago"
+    "★ 1,416",
+    "~2,042 in 24h",
+    "Created 17h ago"
    ],
    "at": "2026-12-25T22:36:33Z",
    "breakout": null,
@@ -41,8 +41,8 @@
    "grow": 26,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 5,942",
-    "+1,658 in 24h",
+    "★ 5,957",
+    "+1,656 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -122,8 +122,8 @@
    "grow": 2,
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
    "meta": [
-    "★ 3,026",
-    "+176 in 24h",
+    "★ 3,027",
+    "+174 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-19T22:45:06Z",
@@ -153,7 +153,7 @@
    "cat": "Agents",
    "score": 85,
    "grow": 59,
-   "desc": "Model on Hugging Face · open weights · ♥ 482",
+   "desc": "Model on Hugging Face · open weights · ♥ 484",
    "meta": [
     "9K downloads",
     "Released 3 days ago"
@@ -202,8 +202,8 @@
    "name": "blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "from": "GitHub",
-   "use": 2051,
-   "useLabel": "~2,051 stars/day",
+   "use": 2042,
+   "useLabel": "~2,042 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -317,10 +317,10 @@
  "github": [
   {
    "repo": "context-dot-dev/blood-browser",
-   "stars": 1402,
-   "d24": 2051,
+   "stars": 1416,
+   "d24": 2042,
    "est": true,
-   "forks": 84,
+   "forks": 85,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -328,10 +328,10 @@
   },
   {
    "repo": "yetone/alma",
-   "stars": 5942,
-   "d24": 1658,
+   "stars": 5957,
+   "d24": 1656,
    "est": false,
-   "forks": 938,
+   "forks": 942,
    "contrib": 5,
    "score": 95,
    "cat": "Agents",
@@ -339,14 +339,25 @@
   },
   {
    "repo": "PycKamil/skyfall",
-   "stars": 3026,
-   "d24": 176,
+   "stars": 3027,
+   "d24": 174,
    "est": false,
    "forks": 224,
    "contrib": null,
    "score": 85,
    "cat": "Agents",
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud."
+  },
+  {
+   "repo": "vunokfertoas/codex-jailbreak",
+   "stars": 1588,
+   "d24": 14,
+   "est": false,
+   "forks": 23,
+   "contrib": null,
+   "score": 84,
+   "cat": "Agents",
+   "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
   },
   {
    "repo": "Sudhendra/pretrain-index",
@@ -358,17 +369,6 @@
    "score": 80,
    "cat": "Agents",
    "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
-  },
-  {
-   "repo": "vunokfertoas/codex-jailbreak",
-   "stars": 1587,
-   "d24": 13,
-   "est": false,
-   "forks": 23,
-   "contrib": null,
-   "score": 84,
-   "cat": "Agents",
-   "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
   }
  ],
  "models": [
@@ -382,7 +382,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 1976
+   "likes": 1978
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -416,7 +416,7 @@
    "grow": 6,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 5151
+   "likes": 5153
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -439,7 +439,7 @@
    "grow": 59,
    "score": 85,
    "cat": "Agents",
-   "likes": 482
+   "likes": 484
   }
  ],
  "free": [
@@ -788,6 +788,13 @@
    "kind": "News"
   },
   {
+   "t": "Iran Threatens to Attack US AI Facilities and Energy Supplies in Middle East if Conflict Resumes",
+   "url": "https://www.lokmattimes.com/international/iran-threatens-to-attack-us-ai-facilities-and-energy-supplies-in-middle-east-if-conflict-resumes-a001-w02/",
+   "at": "2026-12-26T03:03:34Z",
+   "src": "Lokmat Times",
+   "kind": "News"
+  },
+  {
    "t": "A year of market shocks leaves Wall Street split on 2027 trades",
    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades/articleshow/137052309.cms",
    "at": "2026-12-26T02:59:32Z",
@@ -835,13 +842,6 @@
    "at": "2026-12-25T23:30:58Z",
    "src": "CP24 Toronto",
    "kind": "News"
-  },
-  {
-   "t": "enabled CCTV cameras, 19 police stations to secure Magh Mela; preparations by Jan 10: CM Yogi",
-   "url": "https://www.dailyexcelsior.com/450-ai-enabled-cctv-cameras-19-police-stations-to-secure-magh-mela-preparations-by-jan-10-cm-yogi/",
-   "at": "2026-12-25T22:37:51Z",
-   "src": "Daily Excelsior",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -850,8 +850,8 @@
    "t": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
    "url": "https://news.ycombinator.com/item?id=51059526",
    "link": "https://github.com/MaxGramser/homeassistant_espscreen",
-   "up": 136,
-   "com": 32,
+   "up": 146,
+   "com": 35,
    "at": "2026-12-26T10:26:18.000Z"
   },
   {
@@ -859,8 +859,8 @@
    "t": "Ask HN: Why are phone networks not compromised yet?",
    "url": "https://news.ycombinator.com/item?id=51061126",
    "link": "",
-   "up": 28,
-   "com": 26,
+   "up": 32,
+   "com": 36,
    "at": "2026-12-26T14:04:54.000Z"
   },
   {
@@ -868,8 +868,8 @@
    "t": "Ask HN: What fiction books have you been reading in 2026?",
    "url": "https://news.ycombinator.com/item?id=51053147",
    "link": "",
-   "up": 516,
-   "com": 763,
+   "up": 522,
+   "com": 764,
    "at": "2026-12-25T19:53:20.000Z"
   },
   {
@@ -877,8 +877,8 @@
    "t": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
    "url": "https://news.ycombinator.com/item?id=51060903",
    "link": "",
-   "up": 33,
-   "com": 59,
+   "up": 36,
+   "com": 64,
    "at": "2026-12-26T13:37:46.000Z"
   },
   {
@@ -886,8 +886,8 @@
    "t": "German voice actors who fear being dubbed out of existence by AI",
    "url": "https://news.ycombinator.com/item?id=51060978",
    "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-   "up": 26,
-   "com": 35,
+   "up": 29,
+   "com": 45,
    "at": "2026-12-26T13:48:56.000Z"
   },
   {
@@ -896,7 +896,7 @@
    "url": "https://news.ycombinator.com/item?id=51054983",
    "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
    "up": 232,
-   "com": 158,
+   "com": 159,
    "at": "2026-12-25T23:17:07.000Z"
   }
  ]
