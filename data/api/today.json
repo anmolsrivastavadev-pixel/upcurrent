@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-26T03:30:53.976Z"
+  "updated": "2026-12-26T04:01:11.622Z"
  },
  "pulse": {
   "trending": 81,
-  "accelerating": 3,
+  "accelerating": 1,
   "newModels": 10,
-  "discussions": 49,
-  "stars": 4056
+  "discussions": 25,
+  "stars": 2548
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": null,
+   "grow": 9,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 5,130",
-    "~3,128 in 24h",
+    "★ 5,172",
+    "+1,620 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -41,8 +41,8 @@
    "grow": 0,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 24,768",
-    "+353 in 24h",
+    "★ 24,778",
+    "+361 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -71,7 +71,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 89,
-   "grow": 21,
+   "grow": null,
    "desc": "Model on Hugging Face · open weights · ♥ 2.8K",
    "meta": [
     "47K downloads",
@@ -82,23 +82,6 @@
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
-   "name": "skyfall",
-   "owner": "PycKamil",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 87,
-   "grow": 5,
-   "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "meta": [
-    "★ 2,942",
-    "+189 in 24h",
-    "Created 6 days ago"
-   ],
-   "at": "2026-12-19T22:45:06Z",
-   "breakout": null,
-   "url": "https://github.com/PycKamil/skyfall"
-  },
-  {
    "name": "codex-jailbreak",
    "owner": "vunokfertoas",
    "src": "gh",
@@ -107,8 +90,8 @@
    "grow": null,
    "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
    "meta": [
-    "★ 1,581",
-    "~375 in 24h",
+    "★ 1,580",
+    "~373 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-21T22:18:06Z",
@@ -121,8 +104,8 @@
    "src": "hf",
    "cat": "LLMs",
    "score": 87,
-   "grow": 113,
-   "desc": "Model on Hugging Face · open weights · ♥ 861",
+   "grow": null,
+   "desc": "Model on Hugging Face · open weights · ♥ 862",
    "meta": [
     "9.1K downloads",
     "Released 25 days ago"
@@ -148,13 +131,30 @@
    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
   },
   {
+   "name": "skyfall",
+   "owner": "PycKamil",
+   "src": "gh",
+   "cat": "Agents",
+   "score": 86,
+   "grow": 5,
+   "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+   "meta": [
+    "★ 2,942",
+    "+184 in 24h",
+    "Created 6 days ago"
+   ],
+   "at": "2026-12-19T22:45:06Z",
+   "breakout": null,
+   "url": "https://github.com/PycKamil/skyfall"
+  },
+  {
    "name": "Neutrino-2",
    "owner": "FermionResearch",
    "src": "hf",
    "cat": "Agents",
    "score": 86,
    "grow": 606,
-   "desc": "Model on Hugging Face · open weights · ♥ 439",
+   "desc": "Model on Hugging Face · open weights · ♥ 441",
    "meta": [
     "5.7K downloads",
     "Released 3 days ago"
@@ -173,38 +173,14 @@
    "desc": "Model on Hugging Face · open source · ♥ 5.1K",
    "meta": [
     "210K downloads",
-    "Released 13 days ago"
+    "Released 14 days ago"
    ],
    "at": "2026-12-12T15:40:56.000Z",
    "breakout": null,
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
   }
  ],
- "breakouts": [
-  {
-   "key": "opus 5.6",
-   "label": "Opus 5.6",
-   "n": 3,
-   "sources": [
-    {
-     "src": "Hacker News",
-     "t": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-     "url": "https://news.ycombinator.com/item?id=51056347"
-    },
-    {
-     "src": "DEV",
-     "t": "Your Opus 5.5 anti-slop setup is wrong for Opus 5.6 (we built 500 more sites)",
-     "url": "https://dev.to/dailydotdev/your-opus-55-anti-slop-setup-is-wrong-for-opus-56-we-built-500-more-sites-72k"
-    },
-    {
-     "src": "Techmeme",
-     "t": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit",
-     "url": "https://www.techmeme.com/261225/p3#a261225p3"
-    }
-   ],
-   "since": "2026-12-21T22:31:18.800Z"
-  }
- ],
+ "breakouts": [],
  "hype": [
   {
    "name": "Opus 5.6",
@@ -215,11 +191,6 @@
    "usePct": null,
    "talk": [
     {
-     "src": "Hacker News",
-     "t": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-     "url": "https://news.ycombinator.com/item?id=51056347"
-    },
-    {
      "src": "DEV",
      "t": "Your Opus 5.5 anti-slop setup is wrong for Opus 5.6 (we built 500 more sites)",
      "url": "https://dev.to/dailydotdev/your-opus-55-anti-slop-setup-is-wrong-for-opus-56-we-built-500-more-sites-72k"
@@ -230,32 +201,15 @@
      "url": "https://www.techmeme.com/261225/p3#a261225p3"
     }
    ],
-   "buzz": 3,
+   "buzz": 2,
    "verdict": "Talk only, no public usage numbers"
-  },
-  {
-   "name": "Hy4.1-flash",
-   "url": "https://huggingface.co/tencent/Hy4.1-flash",
-   "from": "Hugging Face",
-   "use": 2967,
-   "useLabel": "3K downloads",
-   "usePct": 0.08571428571428572,
-   "talk": [
-    {
-     "src": "Hacker News",
-     "t": "Hy4.1 Flash",
-     "url": "https://news.ycombinator.com/item?id=51053113"
-    }
-   ],
-   "buzz": 1,
-   "verdict": "More talk than use"
   },
   {
    "name": "alma",
    "url": "https://github.com/yetone/alma",
    "from": "GitHub",
-   "use": 3128,
-   "useLabel": "~3,128 stars/day",
+   "use": 1620,
+   "useLabel": "+1,620 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -369,10 +323,10 @@
  "github": [
   {
    "repo": "yetone/alma",
-   "stars": 5130,
-   "d24": 3128,
-   "est": true,
-   "forks": 832,
+   "stars": 5172,
+   "d24": 1620,
+   "est": false,
+   "forks": 836,
    "contrib": 4,
    "score": 96,
    "cat": "Agents",
@@ -380,8 +334,8 @@
   },
   {
    "repo": "vunokfertoas/codex-jailbreak",
-   "stars": 1581,
-   "d24": 375,
+   "stars": 1580,
+   "d24": 373,
    "est": true,
    "forks": 21,
    "contrib": null,
@@ -391,8 +345,8 @@
   },
   {
    "repo": "the-shop/mitnc",
-   "stars": 24768,
-   "d24": 353,
+   "stars": 24778,
+   "d24": 361,
    "est": false,
    "forks": 697,
    "contrib": 2,
@@ -403,18 +357,18 @@
   {
    "repo": "PycKamil/skyfall",
    "stars": 2942,
-   "d24": 189,
+   "d24": 184,
    "est": false,
-   "forks": 207,
+   "forks": 208,
    "contrib": null,
-   "score": 87,
+   "score": 86,
    "cat": "Agents",
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud."
   },
   {
    "repo": "Sudhendra/pretrain-index",
    "stars": 1809,
-   "d24": 11,
+   "d24": 10,
    "est": false,
    "forks": 472,
    "contrib": null,
@@ -434,7 +388,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 1936
+   "likes": 1938
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -443,7 +397,7 @@
    "lic": "Open weights",
    "at": "2026-12-16T13:29:19.000Z",
    "dl": 47052,
-   "grow": 21,
+   "grow": null,
    "score": 89,
    "cat": "Infrastructure",
    "likes": 2783
@@ -454,10 +408,10 @@
    "lic": "Open weights",
    "at": "2026-12-01T12:44:53.000Z",
    "dl": 9103,
-   "grow": 113,
+   "grow": null,
    "score": 87,
    "cat": "LLMs",
-   "likes": 861
+   "likes": 862
   },
   {
    "name": "Nemotron-Labs-Cascade-3-30B-A3B",
@@ -480,7 +434,7 @@
    "grow": 606,
    "score": 86,
    "cat": "Agents",
-   "likes": 439
+   "likes": 441
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -491,7 +445,7 @@
    "grow": 8,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 5111
+   "likes": 5113
   }
  ],
  "free": [
@@ -805,6 +759,41 @@
    "kind": "News"
   },
   {
+   "t": "AI agents to pose bigger security risks in 2027",
+   "url": "https://www.manilatimes.net/2026/12/26/business/sunday-business-it/ai-agents-to-pose-bigger-security-risks-in-2027/2497638",
+   "at": "2026-12-25T16:00:00Z",
+   "src": "The Manila Times",
+   "kind": "News"
+  },
+  {
+   "t": "The hijacking of AI regulation",
+   "url": "https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4843943/ai-regulatory-capture-open-source/",
+   "at": "2026-12-25T16:00:00Z",
+   "src": "Washington Examiner",
+   "kind": "News"
+  },
+  {
+   "t": "Iran Warns US AI Investments Could Be ‘Reduced To Ashes’ If War Resumes",
+   "url": "https://www.outlookindia.com/international/iran-warns-us-ai-investments-could-be-reduced-to-ashes-if-war-resumes",
+   "at": "2026-12-25T15:47:41Z",
+   "src": "Outlook India",
+   "kind": "News"
+  },
+  {
+   "t": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+   "url": "https://nypost.com/2026/12/25/world-news/pope-leo-issues-christmas-wake-up-call-over-ai-and-global-wars/",
+   "at": "2026-12-25T15:44:22Z",
+   "src": "New York Post",
+   "kind": "News"
+  },
+  {
+   "t": "Govt seeks views on AI safety tests, liability and regulation in India",
+   "url": "https://economictimes.indiatimes.com/ai/ai-insights/india-seeks-views-on-mandatory-ai-safety-tests-liability-and-new-regulation/articleshow/137044356.cms",
+   "at": "2026-12-25T15:35:49Z",
+   "src": "The Economic Times",
+   "kind": "News"
+  },
+  {
    "t": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions",
    "url": "https://www.techmeme.com/261225/p10#a261225p10",
    "at": "2026-12-25T15:35:01.000Z",
@@ -854,41 +843,6 @@
    "kind": "News"
   },
   {
-   "t": "One of my favorite pieces I worked on this year was a feature on AI safety auditors.",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061548/one-of-my-favorite-pieces-i-worked-on-this-year-was-a-feature-on-ai-safety-auditors",
-   "at": "2026-12-25T15:00:00Z",
-   "src": "The Verge",
-   "kind": "News"
-  },
-  {
-   "t": "Silicon Valley’s newest retail job comes with a jaw-dropping $423K payday",
-   "url": "https://nypost.com/business/openai-offers-423k-salary-for-retail-executive-ahead-of-jony-ive-hardware-launch/",
-   "at": "2026-12-25T15:00:00Z",
-   "src": "New York Post",
-   "kind": "News"
-  },
-  {
-   "t": "Pope Leo’s Christmas message: ‘Wake",
-   "url": "https://wtop.com/world/2026/12/pope-leos-christmas-message-wake-up-call-needed-on-ai/",
-   "at": "2026-12-25T14:52:45Z",
-   "src": "WTOP",
-   "kind": "News"
-  },
-  {
-   "t": "BSA urges government to align AI governance with global standards",
-   "url": "https://www.deccanherald.com/business/bsa-urges-government-to-align-ai-governance-with-global-standards-4267637",
-   "at": "2026-12-25T14:38:00Z",
-   "src": "Deccan Herald",
-   "kind": "News"
-  },
-  {
-   "t": "AI traffic lights cause major chaos in Saint-Jerome, Que.",
-   "url": "https://www.cp24.com/news/canada/2026/12/24/ai-traffic-light-system-in-saint-jerome-causes-gridlock-and-holiday-shopper-chaos/",
-   "at": "2026-12-25T14:30:39Z",
-   "src": "CP24 Toronto",
-   "kind": "News"
-  },
-  {
    "t": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work",
    "url": "https://www.techmeme.com/261225/p7#a261225p7",
    "at": "2026-12-25T13:05:01.000Z",
@@ -899,20 +853,11 @@
  "discussions": [
   {
    "src": "Hacker News",
-   "t": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-   "url": "https://news.ycombinator.com/item?id=51056347",
-   "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-   "up": 60,
-   "com": 62,
-   "at": "2026-12-26T01:55:21.000Z"
-  },
-  {
-   "src": "Hacker News",
    "t": "Ask HN: What fiction books have you been reading in 2026?",
    "url": "https://news.ycombinator.com/item?id=51053147",
    "link": "",
-   "up": 210,
-   "com": 394,
+   "up": 230,
+   "com": 421,
    "at": "2026-12-25T19:53:20.000Z"
   },
   {
@@ -920,36 +865,43 @@
    "t": "Evil Attractor States in LLMs",
    "url": "https://news.ycombinator.com/item?id=51054983",
    "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-   "up": 108,
-   "com": 57,
+   "up": 122,
+   "com": 67,
    "at": "2026-12-25T23:17:07.000Z"
   },
   {
+   "src": "Mastodon",
+   "t": "# DoorDash is now AI-“enhancing” all the food photos, even the photos that were perfectly fine before. Now every dish looks like some nightmare shiny plastic…",
+   "url": "https://sfba.social/@drahardja/117850369110694044",
+   "up": 9,
+   "com": 2,
+   "at": "2026-12-26T02:58:43.000Z"
+  },
+  {
    "src": "Hacker News",
-   "t": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-   "url": "https://news.ycombinator.com/item?id=51050528",
+   "t": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+   "url": "https://news.ycombinator.com/item?id=51050198",
+   "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "up": 71,
+   "com": 13,
+   "at": "2026-12-25T14:59:14.000Z"
+  },
+  {
+   "src": "DEV",
+   "t": "Replying to a comment is much harder now 😖",
+   "url": "https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe",
+   "up": 56,
+   "com": 18,
+   "at": "2026-12-25T11:50:09Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Ask HN: How to use left over tokens of LLM subscriptions",
+   "url": "https://news.ycombinator.com/item?id=51053043",
    "link": "",
-   "up": 268,
-   "com": 179,
-   "at": "2026-12-25T15:34:21.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-   "url": "https://news.ycombinator.com/item?id=51053511",
-   "link": "https://github.com/daedlock/hyperbox",
-   "up": 134,
-   "com": 69,
-   "at": "2026-12-25T20:26:59.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Jev 1.16",
-   "url": "https://news.ycombinator.com/item?id=51052794",
-   "link": "https://typesafe.ai/blog/jev-1-16",
-   "up": 153,
-   "com": 83,
-   "at": "2026-12-25T19:15:02.000Z"
+   "up": 26,
+   "com": 18,
+   "at": "2026-12-25T19:42:37.000Z"
   }
  ]
 }
