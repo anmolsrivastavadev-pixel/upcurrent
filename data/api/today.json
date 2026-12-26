@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-26T07:01:03.112Z"
+  "updated": "2026-12-26T07:30:57.470Z"
  },
  "pulse": {
-  "trending": 81,
+  "trending": 80,
   "accelerating": 0,
   "newModels": 10,
   "discussions": 50,
-  "stars": 3247
+  "stars": 3270
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 14,
+   "grow": 15,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 5,414",
-    "+1,720 in 24h",
+    "★ 5,459",
+    "+1,742 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -41,8 +41,8 @@
    "grow": 1,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 24,846",
-    "+414 in 24h",
+    "★ 24,856",
+    "+417 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -88,7 +88,7 @@
    "cat": "LLMs",
    "score": 87,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 875",
+   "desc": "Model on Hugging Face · open weights · ♥ 878",
    "meta": [
     "9.1K downloads",
     "Released 25 days ago"
@@ -96,22 +96,6 @@
    "at": "2026-12-01T12:44:53.000Z",
    "breakout": null,
    "url": "https://huggingface.co/zai-org/GLM-5.4"
-  },
-  {
-   "name": "Nemotron-Labs-Cascade-3-30B-A3B",
-   "owner": "nvidia",
-   "src": "hf",
-   "cat": "Agents",
-   "score": 87,
-   "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 1.1K",
-   "meta": [
-    "19K downloads",
-    "Released 8 days ago"
-   ],
-   "at": "2026-12-18T05:31:50.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
   },
   {
    "name": "skyfall",
@@ -122,8 +106,8 @@
    "grow": null,
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
    "meta": [
-    "★ 2,970",
-    "~468 in 24h",
+    "★ 2,972",
+    "~467 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-19T22:45:06Z",
@@ -140,12 +124,28 @@
    "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
    "meta": [
     "★ 1,585",
-    "~363 in 24h",
+    "~362 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-21T22:18:06Z",
    "breakout": null,
    "url": "https://github.com/vunokfertoas/codex-jailbreak"
+  },
+  {
+   "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+   "owner": "nvidia",
+   "src": "hf",
+   "cat": "Agents",
+   "score": 86,
+   "grow": null,
+   "desc": "Model on Hugging Face · open weights · ♥ 1.1K",
+   "meta": [
+    "19K downloads",
+    "Released 8 days ago"
+   ],
+   "at": "2026-12-18T05:31:50.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
   },
   {
    "name": "Neutrino-2",
@@ -154,7 +154,7 @@
    "cat": "Agents",
    "score": 86,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 450",
+   "desc": "Model on Hugging Face · open weights · ♥ 451",
    "meta": [
     "5.7K downloads",
     "Released 3 days ago"
@@ -210,7 +210,7 @@
    "from": "Hugging Face",
    "use": 2967,
    "useLabel": "3K downloads",
-   "usePct": 0.11428571428571428,
+   "usePct": 0.11764705882352941,
    "talk": [
     {
      "src": "Hacker News",
@@ -225,8 +225,8 @@
    "name": "alma",
    "url": "https://github.com/yetone/alma",
    "from": "GitHub",
-   "use": 1720,
-   "useLabel": "+1,720 stars/day",
+   "use": 1742,
+   "useLabel": "+1,742 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -249,7 +249,7 @@
    "from": "Hugging Face",
    "use": 18919426,
    "useLabel": "19M downloads",
-   "usePct": 0.9714285714285714,
+   "usePct": 0.9705882352941176,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -340,10 +340,10 @@
  "github": [
   {
    "repo": "yetone/alma",
-   "stars": 5414,
-   "d24": 1720,
+   "stars": 5459,
+   "d24": 1742,
    "est": false,
-   "forks": 876,
+   "forks": 881,
    "contrib": 5,
    "score": 96,
    "cat": "Agents",
@@ -351,8 +351,8 @@
   },
   {
    "repo": "PycKamil/skyfall",
-   "stars": 2970,
-   "d24": 468,
+   "stars": 2972,
+   "d24": 467,
    "est": true,
    "forks": 214,
    "contrib": null,
@@ -362,10 +362,10 @@
   },
   {
    "repo": "the-shop/mitnc",
-   "stars": 24846,
-   "d24": 414,
+   "stars": 24856,
+   "d24": 417,
    "est": false,
-   "forks": 701,
+   "forks": 700,
    "contrib": 2,
    "score": 91,
    "cat": "Tools",
@@ -374,7 +374,7 @@
   {
    "repo": "vunokfertoas/codex-jailbreak",
    "stars": 1585,
-   "d24": 363,
+   "d24": 362,
    "est": true,
    "forks": 22,
    "contrib": null,
@@ -405,7 +405,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 1946
+   "likes": 1950
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -417,7 +417,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 2790
+   "likes": 2789
   },
   {
    "name": "GLM-5.4",
@@ -428,7 +428,7 @@
    "grow": null,
    "score": 87,
    "cat": "LLMs",
-   "likes": 875
+   "likes": 878
   },
   {
    "name": "Nemotron-Labs-Cascade-3-30B-A3B",
@@ -438,7 +438,7 @@
    "at": "2026-12-18T05:31:50.000Z",
    "dl": 18818,
    "grow": null,
-   "score": 87,
+   "score": 86,
    "cat": "Agents",
    "likes": 1101
   },
@@ -451,7 +451,7 @@
    "grow": null,
    "score": 86,
    "cat": "Agents",
-   "likes": 450
+   "likes": 451
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -462,7 +462,7 @@
    "grow": 8,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 5122
+   "likes": 5123
   }
  ],
  "free": [
@@ -776,6 +776,20 @@
    "kind": "News"
   },
   {
+   "t": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+   "url": "https://www.newsbreak.com/fox-news-510075/5091167085144-iran-vows-to-destroy-us-artificial-intelligence-infrastructure-if-war-resumes",
+   "at": "2026-12-25T19:15:48Z",
+   "src": "NewsBreak",
+   "kind": "News"
+  },
+  {
+   "t": "Iran's IRGC threatens to burn US AI infrastructure if strikes resume",
+   "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+   "at": "2026-12-25T19:15:48Z",
+   "src": "Fox News",
+   "kind": "News"
+  },
+  {
    "t": "Pope Leo Issues Christmas 'Wake-up' Call Over AI And Global Wars",
    "url": "https://www.huffpost.com/entry/pope-leo-ai-ukraine-gaza_n_6b2eb9bbe4b0a3316b864772",
    "at": "2026-12-25T18:57:09Z",
@@ -851,20 +865,6 @@
    "at": "2026-12-25T16:49:49Z",
    "src": "NewsBytes",
    "kind": "News"
-  },
-  {
-   "t": "AI agents fall in love? OpenAI reveals bizarre virtual wedding",
-   "url": "https://www.europesays.com/3467748/",
-   "at": "2026-12-25T16:39:05Z",
-   "src": "EUROPE SAYS",
-   "kind": "News"
-  },
-  {
-   "t": "Can ChatGPT use your computer while you sit back? What OpenAI's new Skydive tool can actually do",
-   "url": "https://economictimes.indiatimes.com/news/international/world-news/can-chatgpt-use-your-computer-while-you-sit-back-what-openais-new-skydive-tool-can-actually-do/articleshow/137044452.cms",
-   "at": "2026-12-25T16:33:21Z",
-   "src": "The Economic Times",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -873,8 +873,8 @@
    "t": "Ask HN: What fiction books have you been reading in 2026?",
    "url": "https://news.ycombinator.com/item?id=51053147",
    "link": "",
-   "up": 319,
-   "com": 528,
+   "up": 335,
+   "com": 543,
    "at": "2026-12-25T19:53:20.000Z"
   },
   {
@@ -882,8 +882,8 @@
    "t": "Evil Attractor States in LLMs",
    "url": "https://news.ycombinator.com/item?id=51054983",
    "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-   "up": 164,
-   "com": 102,
+   "up": 167,
+   "com": 105,
    "at": "2026-12-25T23:17:07.000Z"
   },
   {
@@ -891,8 +891,8 @@
    "t": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
    "url": "https://news.ycombinator.com/item?id=51050528",
    "link": "",
-   "up": 288,
-   "com": 198,
+   "up": 294,
+   "com": 202,
    "at": "2026-12-25T15:34:21.000Z"
   },
   {
@@ -900,8 +900,8 @@
    "t": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
    "url": "https://news.ycombinator.com/item?id=51056347",
    "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-   "up": 80,
-   "com": 94,
+   "up": 83,
+   "com": 93,
    "at": "2026-12-26T01:55:21.000Z"
   },
   {
@@ -909,18 +909,18 @@
    "t": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
    "url": "https://news.ycombinator.com/item?id=51053511",
    "link": "https://github.com/daedlock/hyperbox",
-   "up": 153,
-   "com": 86,
+   "up": 159,
+   "com": 87,
    "at": "2026-12-25T20:26:59.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Jev 1.16",
-   "url": "https://news.ycombinator.com/item?id=51052794",
-   "link": "https://typesafe.ai/blog/jev-1-16",
-   "up": 157,
-   "com": 86,
-   "at": "2026-12-25T19:15:02.000Z"
+   "t": "Hy4.1 Flash",
+   "url": "https://news.ycombinator.com/item?id=51053113",
+   "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "up": 156,
+   "com": 39,
+   "at": "2026-12-25T19:50:33.000Z"
   }
  ]
 }
