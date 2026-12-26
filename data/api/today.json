@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-26T05:31:04.098Z"
+  "updated": "2026-12-26T06:01:08.302Z"
  },
  "pulse": {
   "trending": 81,
-  "accelerating": 1,
+  "accelerating": 0,
   "newModels": 10,
-  "discussions": 46,
-  "stars": 2602
+  "discussions": 45,
+  "stars": 3188
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 12,
+   "grow": 13,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 5,287",
-    "+1,662 in 24h",
+    "★ 5,326",
+    "+1,674 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -41,8 +41,8 @@
    "grow": 1,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 24,806",
-    "+376 in 24h",
+    "★ 24,821",
+    "+394 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -88,7 +88,7 @@
    "cat": "LLMs",
    "score": 87,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 867",
+   "desc": "Model on Hugging Face · open weights · ♥ 869",
    "meta": [
     "9.1K downloads",
     "Released 25 days ago"
@@ -103,7 +103,7 @@
    "src": "hf",
    "cat": "Agents",
    "score": 87,
-   "grow": 15,
+   "grow": null,
    "desc": "Model on Hugging Face · open weights · ♥ 1.1K",
    "meta": [
     "19K downloads",
@@ -119,11 +119,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 86,
-   "grow": 6,
+   "grow": null,
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
    "meta": [
-    "★ 2,955",
-    "+186 in 24h",
+    "★ 2,960",
+    "~470 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-19T22:45:06Z",
@@ -139,8 +139,8 @@
    "grow": null,
    "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
    "meta": [
-    "★ 1,582",
-    "~368 in 24h",
+    "★ 1,583",
+    "~366 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-21T22:18:06Z",
@@ -153,8 +153,8 @@
    "src": "hf",
    "cat": "Agents",
    "score": 86,
-   "grow": 606,
-   "desc": "Model on Hugging Face · open weights · ♥ 446",
+   "grow": null,
+   "desc": "Model on Hugging Face · open weights · ♥ 449",
    "meta": [
     "5.7K downloads",
     "Released 3 days ago"
@@ -254,8 +254,8 @@
    "name": "alma",
    "url": "https://github.com/yetone/alma",
    "from": "GitHub",
-   "use": 1662,
-   "useLabel": "+1,662 stars/day",
+   "use": 1674,
+   "useLabel": "+1,674 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -369,21 +369,32 @@
  "github": [
   {
    "repo": "yetone/alma",
-   "stars": 5287,
-   "d24": 1662,
+   "stars": 5326,
+   "d24": 1674,
    "est": false,
-   "forks": 851,
+   "forks": 857,
    "contrib": 4,
    "score": 96,
    "cat": "Agents",
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
   },
   {
+   "repo": "PycKamil/skyfall",
+   "stars": 2960,
+   "d24": 470,
+   "est": true,
+   "forks": 213,
+   "contrib": null,
+   "score": 86,
+   "cat": "Agents",
+   "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud."
+  },
+  {
    "repo": "the-shop/mitnc",
-   "stars": 24806,
-   "d24": 376,
+   "stars": 24821,
+   "d24": 394,
    "est": false,
-   "forks": 698,
+   "forks": 699,
    "contrib": 2,
    "score": 91,
    "cat": "Tools",
@@ -391,8 +402,8 @@
   },
   {
    "repo": "vunokfertoas/codex-jailbreak",
-   "stars": 1582,
-   "d24": 368,
+   "stars": 1583,
+   "d24": 366,
    "est": true,
    "forks": 22,
    "contrib": null,
@@ -401,21 +412,10 @@
    "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
   },
   {
-   "repo": "PycKamil/skyfall",
-   "stars": 2955,
-   "d24": 186,
-   "est": false,
-   "forks": 211,
-   "contrib": null,
-   "score": 86,
-   "cat": "Agents",
-   "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud."
-  },
-  {
    "repo": "Sudhendra/pretrain-index",
-   "stars": 1809,
-   "d24": 10,
-   "est": false,
+   "stars": 1810,
+   "d24": 284,
+   "est": true,
    "forks": 472,
    "contrib": null,
    "score": 81,
@@ -434,7 +434,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 1942
+   "likes": 1945
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -446,7 +446,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 2786
+   "likes": 2788
   },
   {
    "name": "GLM-5.4",
@@ -457,7 +457,7 @@
    "grow": null,
    "score": 87,
    "cat": "LLMs",
-   "likes": 867
+   "likes": 869
   },
   {
    "name": "Nemotron-Labs-Cascade-3-30B-A3B",
@@ -466,10 +466,10 @@
    "lic": "Open weights",
    "at": "2026-12-18T05:31:50.000Z",
    "dl": 18818,
-   "grow": 15,
+   "grow": null,
    "score": 87,
    "cat": "Agents",
-   "likes": 1098
+   "likes": 1100
   },
   {
    "name": "Neutrino-2",
@@ -477,10 +477,10 @@
    "lic": "Open weights",
    "at": "2026-12-23T13:48:21.000Z",
    "dl": 5666,
-   "grow": 606,
+   "grow": null,
    "score": 86,
    "cat": "Agents",
-   "likes": 446
+   "likes": 449
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -491,7 +491,7 @@
    "grow": 8,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 5116
+   "likes": 5120
   }
  ],
  "free": [
@@ -791,6 +791,20 @@
    "kind": "News"
   },
   {
+   "t": "King Charles III says new technology must not 'eclipse' our humanity",
+   "url": "https://www.bangkokpost.com/world/3378601/king-charles-iii-says-new-technology-must-not-eclipse-our-humanity",
+   "at": "2026-12-25T17:45:00Z",
+   "src": "Bangkok Post",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
+   "url": "https://www.latimes.com/business/story/2026-12-25/openais-altman-warns-ai-has-reached-turning-point-urges-stronger-federal-oversight",
+   "at": "2026-12-25T17:41:25Z",
+   "src": "Los Angeles Times",
+   "kind": "News"
+  },
+  {
    "t": "I connected my local LLM to LibreOffice, and it finally feels like a real Microsoft 365 rival",
    "url": "https://www.xda-developers.com/connected-local-llm-to-libreoffice-it-finally-feels-like-real-microsoft-365-rival/",
    "at": "2026-12-25T17:30:20Z",
@@ -861,20 +875,6 @@
    "kind": "News"
   },
   {
-   "t": "Copyright rules for works made with AI being finalized - IPOPHL chief",
-   "url": "https://www.manilatimes.net/2026/12/26/business/top-business/copyright-rules-for-works-made-with-ai-being-finalized-ipophl-chief/2497535",
-   "at": "2026-12-25T16:02:00Z",
-   "src": "The Manila Times",
-   "kind": "News"
-  },
-  {
-   "t": "Preventing an AI apocalypse",
-   "url": "https://www.manilatimes.net/2026/12/26/opinion/columns/preventing-an-ai-apocalypse/2497546",
-   "at": "2026-12-25T16:02:00Z",
-   "src": "The Manila Times",
-   "kind": "News"
-  },
-  {
    "t": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions",
    "url": "https://www.techmeme.com/261225/p10#a261225p10",
    "at": "2026-12-25T15:35:01.000Z",
@@ -902,8 +902,8 @@
    "t": "Ask HN: What fiction books have you been reading in 2026?",
    "url": "https://news.ycombinator.com/item?id=51053147",
    "link": "",
-   "up": 274,
-   "com": 485,
+   "up": 292,
+   "com": 498,
    "at": "2026-12-25T19:53:20.000Z"
   },
   {
@@ -911,35 +911,35 @@
    "t": "Evil Attractor States in LLMs",
    "url": "https://news.ycombinator.com/item?id=51054983",
    "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-   "up": 151,
-   "com": 97,
+   "up": 155,
+   "com": 100,
    "at": "2026-12-25T23:17:07.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-   "url": "https://news.ycombinator.com/item?id=51056347",
-   "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-   "up": 77,
-   "com": 92,
-   "at": "2026-12-26T01:55:21.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
    "url": "https://news.ycombinator.com/item?id=51050528",
    "link": "",
-   "up": 280,
-   "com": 186,
+   "up": 283,
+   "com": 191,
    "at": "2026-12-25T15:34:21.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "url": "https://news.ycombinator.com/item?id=51056347",
+   "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "up": 78,
+   "com": 92,
+   "at": "2026-12-26T01:55:21.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
    "url": "https://news.ycombinator.com/item?id=51053511",
    "link": "https://github.com/daedlock/hyperbox",
-   "up": 148,
-   "com": 78,
+   "up": 151,
+   "com": 80,
    "at": "2026-12-25T20:26:59.000Z"
   },
   {
@@ -947,7 +947,7 @@
    "t": "Jev 1.16",
    "url": "https://news.ycombinator.com/item?id=51052794",
    "link": "https://typesafe.ai/blog/jev-1-16",
-   "up": 155,
+   "up": 156,
    "com": 86,
    "at": "2026-12-25T19:15:02.000Z"
   }
