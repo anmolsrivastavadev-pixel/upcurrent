@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-26T15:15:11.581Z"
+  "updated": "2026-12-26T15:31:13.862Z"
  },
  "pulse": {
-  "trending": 79,
+  "trending": 80,
   "accelerating": 0,
-  "newModels": 9,
-  "discussions": 43,
-  "stars": 3899
+  "newModels": 10,
+  "discussions": 41,
+  "stars": 3897
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "meta": [
-    "★ 1,416",
-    "~2,042 in 24h",
+    "★ 1,440",
+    "~2,044 in 24h",
     "Created 17h ago"
    ],
    "at": "2026-12-25T22:36:33Z",
@@ -41,8 +41,8 @@
    "grow": 26,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 5,957",
-    "+1,656 in 24h",
+    "★ 5,972",
+    "+1,652 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -88,7 +88,7 @@
    "cat": "LLMs",
    "score": 87,
    "grow": 30,
-   "desc": "Model on Hugging Face · open weights · ♥ 901",
+   "desc": "Model on Hugging Face · open weights · ♥ 903",
    "meta": [
     "12K downloads",
     "Released 25 days ago"
@@ -122,7 +122,7 @@
    "grow": 2,
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
    "meta": [
-    "★ 3,027",
+    "★ 3,029",
     "+174 in 24h",
     "Created 7 days ago"
    ],
@@ -187,7 +187,7 @@
    "from": "Hugging Face",
    "use": 4769,
    "useLabel": "4.8K downloads",
-   "usePct": 0.12121212121212122,
+   "usePct": 0.11764705882352941,
    "talk": [
     {
      "src": "Hacker News",
@@ -202,8 +202,8 @@
    "name": "blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "from": "GitHub",
-   "use": 2042,
-   "useLabel": "~2,042 stars/day",
+   "use": 2044,
+   "useLabel": "~2,044 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -226,7 +226,7 @@
    "from": "Hugging Face",
    "use": 19472717,
    "useLabel": "19M downloads",
-   "usePct": 0.9696969696969697,
+   "usePct": 0.9705882352941176,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -317,10 +317,10 @@
  "github": [
   {
    "repo": "context-dot-dev/blood-browser",
-   "stars": 1416,
-   "d24": 2042,
+   "stars": 1440,
+   "d24": 2044,
    "est": true,
-   "forks": 85,
+   "forks": 88,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -328,10 +328,10 @@
   },
   {
    "repo": "yetone/alma",
-   "stars": 5957,
-   "d24": 1656,
+   "stars": 5972,
+   "d24": 1652,
    "est": false,
-   "forks": 942,
+   "forks": 944,
    "contrib": 5,
    "score": 95,
    "cat": "Agents",
@@ -339,7 +339,7 @@
   },
   {
    "repo": "PycKamil/skyfall",
-   "stars": 3027,
+   "stars": 3029,
    "d24": 174,
    "est": false,
    "forks": 224,
@@ -394,7 +394,7 @@
    "grow": 6,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 2799
+   "likes": 2800
   },
   {
    "name": "GLM-5.4",
@@ -405,7 +405,7 @@
    "grow": 30,
    "score": 87,
    "cat": "LLMs",
-   "likes": 901
+   "likes": 903
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -428,7 +428,7 @@
    "grow": 3,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 11771
+   "likes": 11772
   },
   {
    "name": "Neutrino-2",
@@ -788,6 +788,13 @@
    "kind": "News"
   },
   {
+   "t": "up' call over AI and global wars",
+   "url": "https://www.cnbctv18.com/world/pope-leo-issues-christmas-wake-up-call-over-ai-and-global-wars-20060868.htm",
+   "at": "2026-12-26T03:27:19Z",
+   "src": "CNBC TV18",
+   "kind": "News"
+  },
+  {
    "t": "Iran Threatens to Attack US AI Facilities and Energy Supplies in Middle East if Conflict Resumes",
    "url": "https://www.lokmattimes.com/international/iran-threatens-to-attack-us-ai-facilities-and-energy-supplies-in-middle-east-if-conflict-resumes-a001-w02/",
    "at": "2026-12-26T03:03:34Z",
@@ -835,13 +842,6 @@
    "at": "2026-12-25T23:54:08Z",
    "src": "EUROPE SAYS",
    "kind": "News"
-  },
-  {
-   "t": "HelloFresh says AI hack exposed data across its brands",
-   "url": "https://www.cp24.com/news/canada/2026/12/25/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/",
-   "at": "2026-12-25T23:30:58Z",
-   "src": "CP24 Toronto",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -850,27 +850,27 @@
    "t": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
    "url": "https://news.ycombinator.com/item?id=51059526",
    "link": "https://github.com/MaxGramser/homeassistant_espscreen",
-   "up": 146,
-   "com": 35,
+   "up": 150,
+   "com": 38,
    "at": "2026-12-26T10:26:18.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Ask HN: Why are phone networks not compromised yet?",
-   "url": "https://news.ycombinator.com/item?id=51061126",
-   "link": "",
-   "up": 32,
-   "com": 36,
-   "at": "2026-12-26T14:04:54.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Ask HN: What fiction books have you been reading in 2026?",
    "url": "https://news.ycombinator.com/item?id=51053147",
    "link": "",
-   "up": 522,
+   "up": 524,
    "com": 764,
    "at": "2026-12-25T19:53:20.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Ask HN: Why are phone networks not compromised yet?",
+   "url": "https://news.ycombinator.com/item?id=51061126",
+   "link": "",
+   "up": 36,
+   "com": 43,
+   "at": "2026-12-26T14:04:54.000Z"
   },
   {
    "src": "Hacker News",
