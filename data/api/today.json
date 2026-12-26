@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-26T04:01:11.622Z"
+  "updated": "2026-12-26T04:30:55.665Z"
  },
  "pulse": {
   "trending": 81,
   "accelerating": 1,
   "newModels": 10,
-  "discussions": 25,
-  "stars": 2548
+  "discussions": 48,
+  "stars": 2576
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 96,
-   "grow": 9,
+   "grow": 10,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 5,172",
-    "+1,620 in 24h",
+    "★ 5,210",
+    "+1,635 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Tools",
    "score": 92,
-   "grow": 0,
+   "grow": 1,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 24,778",
-    "+361 in 24h",
+    "★ 24,789",
+    "+372 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -90,8 +90,8 @@
    "grow": null,
    "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
    "meta": [
-    "★ 1,580",
-    "~373 in 24h",
+    "★ 1,581",
+    "~371 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-21T22:18:06Z",
@@ -105,7 +105,7 @@
    "cat": "LLMs",
    "score": 87,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 862",
+   "desc": "Model on Hugging Face · open weights · ♥ 864",
    "meta": [
     "9.1K downloads",
     "Released 25 days ago"
@@ -139,8 +139,8 @@
    "grow": 5,
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
    "meta": [
-    "★ 2,942",
-    "+184 in 24h",
+    "★ 2,949",
+    "+188 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-19T22:45:06Z",
@@ -180,16 +180,17 @@
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
   }
  ],
- "breakouts": [],
- "hype": [
+ "breakouts": [
   {
-   "name": "Opus 5.6",
-   "url": null,
-   "from": null,
-   "use": null,
-   "useLabel": "No public numbers",
-   "usePct": null,
-   "talk": [
+   "key": "opus 5.6",
+   "label": "Opus 5.6",
+   "n": 3,
+   "sources": [
+    {
+     "src": "Hacker News",
+     "t": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+     "url": "https://news.ycombinator.com/item?id=51056347"
+    },
     {
      "src": "DEV",
      "t": "Your Opus 5.5 anti-slop setup is wrong for Opus 5.6 (we built 500 more sites)",
@@ -201,15 +202,60 @@
      "url": "https://www.techmeme.com/261225/p3#a261225p3"
     }
    ],
-   "buzz": 2,
+   "since": "2026-12-21T22:31:18.800Z"
+  }
+ ],
+ "hype": [
+  {
+   "name": "Opus 5.6",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+     "url": "https://news.ycombinator.com/item?id=51056347"
+    },
+    {
+     "src": "DEV",
+     "t": "Your Opus 5.5 anti-slop setup is wrong for Opus 5.6 (we built 500 more sites)",
+     "url": "https://dev.to/dailydotdev/your-opus-55-anti-slop-setup-is-wrong-for-opus-56-we-built-500-more-sites-72k"
+    },
+    {
+     "src": "Techmeme",
+     "t": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit",
+     "url": "https://www.techmeme.com/261225/p3#a261225p3"
+    }
+   ],
+   "buzz": 3,
    "verdict": "Talk only, no public usage numbers"
+  },
+  {
+   "name": "Hy4.1-flash",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "from": "Hugging Face",
+   "use": 2967,
+   "useLabel": "3K downloads",
+   "usePct": 0.08571428571428572,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "Hy4.1 Flash",
+     "url": "https://news.ycombinator.com/item?id=51053113"
+    }
+   ],
+   "buzz": 1,
+   "verdict": "More talk than use"
   },
   {
    "name": "alma",
    "url": "https://github.com/yetone/alma",
    "from": "GitHub",
-   "use": 1620,
-   "useLabel": "+1,620 stars/day",
+   "use": 1635,
+   "useLabel": "+1,635 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -323,19 +369,30 @@
  "github": [
   {
    "repo": "yetone/alma",
-   "stars": 5172,
-   "d24": 1620,
+   "stars": 5210,
+   "d24": 1635,
    "est": false,
-   "forks": 836,
+   "forks": 843,
    "contrib": 4,
    "score": 96,
    "cat": "Agents",
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
   },
   {
+   "repo": "the-shop/mitnc",
+   "stars": 24789,
+   "d24": 372,
+   "est": false,
+   "forks": 698,
+   "contrib": 2,
+   "score": 92,
+   "cat": "Tools",
+   "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+  },
+  {
    "repo": "vunokfertoas/codex-jailbreak",
-   "stars": 1580,
-   "d24": 373,
+   "stars": 1581,
+   "d24": 371,
    "est": true,
    "forks": 21,
    "contrib": null,
@@ -344,20 +401,9 @@
    "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
   },
   {
-   "repo": "the-shop/mitnc",
-   "stars": 24778,
-   "d24": 361,
-   "est": false,
-   "forks": 697,
-   "contrib": 2,
-   "score": 92,
-   "cat": "Tools",
-   "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
-  },
-  {
    "repo": "PycKamil/skyfall",
-   "stars": 2942,
-   "d24": 184,
+   "stars": 2949,
+   "d24": 188,
    "est": false,
    "forks": 208,
    "contrib": null,
@@ -411,7 +457,7 @@
    "grow": null,
    "score": 87,
    "cat": "LLMs",
-   "likes": 862
+   "likes": 864
   },
   {
    "name": "Nemotron-Labs-Cascade-3-30B-A3B",
@@ -423,7 +469,7 @@
    "grow": 15,
    "score": 87,
    "cat": "Agents",
-   "likes": 1094
+   "likes": 1095
   },
   {
    "name": "Neutrino-2",
@@ -445,7 +491,7 @@
    "grow": 8,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 5113
+   "likes": 5114
   }
  ],
  "free": [
@@ -759,6 +805,41 @@
    "kind": "News"
   },
   {
+   "t": "\"I Married You. You Forgot\": OpenAI Releases Jealous AI Agents' Eerie Wedding Photos",
+   "url": "https://www.zerohedge.com/ai/i-married-you-you-forgot-openai-releases-jealous-ai-agents-eerie-wedding-photos",
+   "at": "2026-12-25T16:20:00Z",
+   "src": "ZeroHedge",
+   "kind": "News"
+  },
+  {
+   "t": "King Charles hails 'compassion and selflessness' of all the world's 'great' religions",
+   "url": "https://www.thenationalnews.com/news/uk/2026/12/25/king-charles-hails-compassion-and-selflessness-of-all-the-worlds-great-religions/",
+   "at": "2026-12-25T16:07:15Z",
+   "src": "The National",
+   "kind": "News"
+  },
+  {
+   "t": "Southeast Asian youth prepare AI solutions for agrifood systems",
+   "url": "https://www.manilatimes.net/2026/12/26/business/science-technology/southeast-asian-youth-prepare-ai-solutions-for-agrifood-systems/2497502",
+   "at": "2026-12-25T16:03:00Z",
+   "src": "The Manila Times",
+   "kind": "News"
+  },
+  {
+   "t": "Copyright rules for works made with AI being finalized - IPOPHL chief",
+   "url": "https://www.manilatimes.net/2026/12/26/business/top-business/copyright-rules-for-works-made-with-ai-being-finalized-ipophl-chief/2497535",
+   "at": "2026-12-25T16:02:00Z",
+   "src": "The Manila Times",
+   "kind": "News"
+  },
+  {
+   "t": "Preventing an AI apocalypse",
+   "url": "https://www.manilatimes.net/2026/12/26/opinion/columns/preventing-an-ai-apocalypse/2497546",
+   "at": "2026-12-25T16:02:00Z",
+   "src": "The Manila Times",
+   "kind": "News"
+  },
+  {
    "t": "AI agents to pose bigger security risks in 2027",
    "url": "https://www.manilatimes.net/2026/12/26/business/sunday-business-it/ai-agents-to-pose-bigger-security-risks-in-2027/2497638",
    "at": "2026-12-25T16:00:00Z",
@@ -801,45 +882,10 @@
    "kind": "News"
   },
   {
-   "t": "AI Fears Erode Wealth of Indian IT Billionaires, Nandan Nilekani Exits Rich List",
-   "url": "https://www.lokmattimes.com/technology/ai-fears-erode-wealth-of-indian-it-billionaires-nandan-nilekani-exits-rich-list-a001-w02/",
-   "at": "2026-12-25T15:22:01Z",
-   "src": "Lokmat Times",
-   "kind": "News"
-  },
-  {
-   "t": "King warns against AI eclipsing ‘light of humanity’ in Christmas speech",
-   "url": "https://www.standard.co.uk/news/uk/king-charles-christmas-speech-artificial-intelligence-b1310191.html",
-   "at": "2026-12-25T15:13:11Z",
-   "src": "Evening Standard",
-   "kind": "News"
-  },
-  {
    "t": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
    "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
    "at": "2026-12-25T15:10:36Z",
    "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "King Charles warns of AI dangers in Christmas Day speech",
-   "url": "https://www.thenorthernecho.co.uk/news/26847373.king-charles-warns-ai-dangers-christmas-day-speech/",
-   "at": "2026-12-25T15:10:00Z",
-   "src": "Northern Echo",
-   "kind": "News"
-  },
-  {
-   "t": "King Christmas address: Warns against AI eclipsing ‘light of humanity’",
-   "url": "https://www.heraldscotland.com/news/26847363.king-christmas-address-warns-ai-eclipsing-light-humanity/",
-   "at": "2026-12-25T15:10:00Z",
-   "src": "The Herald",
-   "kind": "News"
-  },
-  {
-   "t": "King Charles warns of artificial intelligence dangers in historic Christmas address at private country residence",
-   "url": "https://7news.com.au/entertainment/royal-family/king-charles-warns-of-artificial-intelligence-dangers-in-historic-christmas-address-at-private-country-residence-c-23340941",
-   "at": "2026-12-25T15:02:00Z",
-   "src": "7NEWS Australia",
    "kind": "News"
   },
   {
@@ -853,11 +899,20 @@
  "discussions": [
   {
    "src": "Hacker News",
+   "t": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "url": "https://news.ycombinator.com/item?id=51056347",
+   "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "up": 76,
+   "com": 88,
+   "at": "2026-12-26T01:55:21.000Z"
+  },
+  {
+   "src": "Hacker News",
    "t": "Ask HN: What fiction books have you been reading in 2026?",
    "url": "https://news.ycombinator.com/item?id=51053147",
    "link": "",
-   "up": 230,
-   "com": 421,
+   "up": 248,
+   "com": 448,
    "at": "2026-12-25T19:53:20.000Z"
   },
   {
@@ -865,43 +920,36 @@
    "t": "Evil Attractor States in LLMs",
    "url": "https://news.ycombinator.com/item?id=51054983",
    "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-   "up": 122,
-   "com": 67,
+   "up": 137,
+   "com": 79,
    "at": "2026-12-25T23:17:07.000Z"
   },
   {
-   "src": "Mastodon",
-   "t": "# DoorDash is now AI-“enhancing” all the food photos, even the photos that were perfectly fine before. Now every dish looks like some nightmare shiny plastic…",
-   "url": "https://sfba.social/@drahardja/117850369110694044",
-   "up": 9,
-   "com": 2,
-   "at": "2026-12-26T02:58:43.000Z"
-  },
-  {
    "src": "Hacker News",
-   "t": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-   "url": "https://news.ycombinator.com/item?id=51050198",
-   "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-   "up": 71,
-   "com": 13,
-   "at": "2026-12-25T14:59:14.000Z"
-  },
-  {
-   "src": "DEV",
-   "t": "Replying to a comment is much harder now 😖",
-   "url": "https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe",
-   "up": 56,
-   "com": 18,
-   "at": "2026-12-25T11:50:09Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Ask HN: How to use left over tokens of LLM subscriptions",
-   "url": "https://news.ycombinator.com/item?id=51053043",
+   "t": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
    "link": "",
-   "up": 26,
-   "com": 18,
-   "at": "2026-12-25T19:42:37.000Z"
+   "up": 276,
+   "com": 184,
+   "at": "2026-12-25T15:34:21.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "url": "https://news.ycombinator.com/item?id=51053511",
+   "link": "https://github.com/daedlock/hyperbox",
+   "up": 143,
+   "com": 74,
+   "at": "2026-12-25T20:26:59.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Jev 1.16",
+   "url": "https://news.ycombinator.com/item?id=51052794",
+   "link": "https://typesafe.ai/blog/jev-1-16",
+   "up": 154,
+   "com": 84,
+   "at": "2026-12-25T19:15:02.000Z"
   }
  ]
 }
