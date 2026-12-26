@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-26T11:30:54.144Z"
+  "updated": "2026-12-26T12:01:05.421Z"
  },
  "pulse": {
   "trending": 80,
   "accelerating": 0,
   "newModels": 10,
-  "discussions": 48,
-  "stars": 2889
+  "discussions": 45,
+  "stars": 2870
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": 21,
+   "grow": 22,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 5,735",
-    "+1,718 in 24h",
+    "★ 5,757",
+    "+1,695 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -41,8 +41,8 @@
    "grow": 1,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 24,929",
-    "+422 in 24h",
+    "★ 24,942",
+    "+429 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -55,10 +55,10 @@
    "src": "hf",
    "cat": "Vision",
    "score": 90,
-   "grow": 0,
+   "grow": 16,
    "desc": "Vision on Hugging Face · open source · ♥ 2K",
    "meta": [
-    "65K downloads",
+    "75K downloads",
     "Released 16 days ago"
    ],
    "at": "2026-12-10T21:32:05.000Z",
@@ -87,10 +87,10 @@
    "src": "hf",
    "cat": "LLMs",
    "score": 87,
-   "grow": 0,
-   "desc": "Model on Hugging Face · open weights · ♥ 885",
+   "grow": 30,
+   "desc": "Model on Hugging Face · open weights · ♥ 886",
    "meta": [
-    "9.1K downloads",
+    "12K downloads",
     "Released 25 days ago"
    ],
    "at": "2026-12-01T12:44:53.000Z",
@@ -106,8 +106,8 @@
    "grow": null,
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
    "meta": [
-    "★ 3,000",
-    "~459 in 24h",
+    "★ 3,001",
+    "~458 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-19T22:45:06Z",
@@ -124,7 +124,7 @@
    "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
    "meta": [
     "★ 1,586",
-    "+15 in 24h",
+    "+14 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-21T22:18:06Z",
@@ -140,7 +140,7 @@
    "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 5.1K",
    "meta": [
-    "210K downloads",
+    "222K downloads",
     "Released 14 days ago"
    ],
    "at": "2026-12-12T15:40:56.000Z",
@@ -148,13 +148,29 @@
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
+   "name": "Qwen4-35B-A3B",
+   "owner": "Qwen",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 85,
+   "grow": 3,
+   "desc": "Model on Hugging Face · open source · ♥ 12K",
+   "meta": [
+    "552K downloads",
+    "Released 23 days ago"
+   ],
+   "at": "2026-12-03T02:45:46.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
    "name": "Neutrino-2",
    "owner": "FermionResearch",
    "src": "hf",
    "cat": "Agents",
-   "score": 86,
+   "score": 85,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 466",
+   "desc": "Model on Hugging Face · open weights · ♥ 468",
    "meta": [
     "5.7K downloads",
     "Released 3 days ago"
@@ -162,22 +178,6 @@
    "at": "2026-12-23T13:48:21.000Z",
    "breakout": null,
    "url": "https://huggingface.co/FermionResearch/Neutrino-2"
-  },
-  {
-   "name": "Qwen4-35B-A3B",
-   "owner": "Qwen",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 85,
-   "grow": 0,
-   "desc": "Model on Hugging Face · open source · ♥ 12K",
-   "meta": [
-    "536K downloads",
-    "Released 23 days ago"
-   ],
-   "at": "2026-12-03T02:45:46.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   }
  ],
  "breakouts": [],
@@ -203,8 +203,8 @@
    "name": "alma",
    "url": "https://github.com/yetone/alma",
    "from": "GitHub",
-   "use": 1718,
-   "useLabel": "+1,718 stars/day",
+   "use": 1695,
+   "useLabel": "+1,695 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -214,8 +214,8 @@
    "name": "Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "from": "Hugging Face",
-   "use": 44439967,
-   "useLabel": "44M downloads",
+   "use": 45416287,
+   "useLabel": "45M downloads",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -225,7 +225,7 @@
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "from": "Hugging Face",
-   "use": 18919426,
+   "use": 19472717,
    "useLabel": "19M downloads",
    "usePct": 0.9705882352941176,
    "talk": [],
@@ -234,6 +234,26 @@
   }
  ],
  "receipts": [
+  {
+   "name": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+   "kind": "downloads",
+   "first": "2026-12-15T16:31:09.866Z",
+   "firstV": 20800,
+   "m": 1000000,
+   "at": "2026-12-26T12:01:05.421Z",
+   "lead": 259.49876527777775
+  },
+  {
+   "name": "zai-org/GLM-5.4",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "kind": "downloads",
+   "first": "2026-12-23T15:30:58.422Z",
+   "firstV": 328,
+   "m": 10000,
+   "at": "2026-12-26T12:01:05.421Z",
+   "lead": 68.50194416666666
+  },
   {
    "name": "yetone/alma",
    "url": "https://github.com/yetone/alma",
@@ -293,35 +313,15 @@
    "m": 2500,
    "at": "2026-12-25T01:01:02.214Z",
    "lead": 339.9990183333333
-  },
-  {
-   "name": "PycKamil/skyfall",
-   "url": "https://github.com/PycKamil/skyfall",
-   "kind": "stars",
-   "first": "2026-12-23T16:32:16.284Z",
-   "firstV": 1298,
-   "m": 2500,
-   "at": "2026-12-24T16:01:23.369Z",
-   "lead": 23.48530138888889
-  },
-  {
-   "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-   "kind": "downloads",
-   "first": "2026-12-24T06:01:08.264Z",
-   "firstV": 3037,
-   "m": 10000,
-   "at": "2026-12-24T12:31:00.461Z",
-   "lead": 6.4978325
   }
  ],
  "github": [
   {
    "repo": "yetone/alma",
-   "stars": 5735,
-   "d24": 1718,
+   "stars": 5757,
+   "d24": 1695,
    "est": false,
-   "forks": 905,
+   "forks": 912,
    "contrib": 5,
    "score": 95,
    "cat": "Agents",
@@ -329,10 +329,10 @@
   },
   {
    "repo": "PycKamil/skyfall",
-   "stars": 3000,
-   "d24": 459,
+   "stars": 3001,
+   "d24": 458,
    "est": true,
-   "forks": 220,
+   "forks": 221,
    "contrib": null,
    "score": 86,
    "cat": "Agents",
@@ -340,8 +340,8 @@
   },
   {
    "repo": "the-shop/mitnc",
-   "stars": 24929,
-   "d24": 422,
+   "stars": 24942,
+   "d24": 429,
    "est": false,
    "forks": 705,
    "contrib": 2,
@@ -352,7 +352,7 @@
   {
    "repo": "Sudhendra/pretrain-index",
    "stars": 1811,
-   "d24": 275,
+   "d24": 274,
    "est": true,
    "forks": 473,
    "contrib": null,
@@ -363,7 +363,7 @@
   {
    "repo": "vunokfertoas/codex-jailbreak",
    "stars": 1586,
-   "d24": 15,
+   "d24": 14,
    "est": false,
    "forks": 23,
    "contrib": null,
@@ -379,11 +379,11 @@
    "size": "30B",
    "lic": "Open source",
    "at": "2026-12-10T21:32:05.000Z",
-   "dl": 64525,
-   "grow": 0,
+   "dl": 74938,
+   "grow": 16,
    "score": 90,
    "cat": "Vision",
-   "likes": 1965
+   "likes": 1966
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -402,22 +402,34 @@
    "org": "zai-org",
    "lic": "Open weights",
    "at": "2026-12-01T12:44:53.000Z",
-   "dl": 9103,
-   "grow": 0,
+   "dl": 11852,
+   "grow": 30,
    "score": 87,
    "cat": "LLMs",
-   "likes": 885
+   "likes": 886
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
    "org": "deepseek-ai",
    "lic": "Open source",
    "at": "2026-12-12T15:40:56.000Z",
-   "dl": 210061,
+   "dl": 222338,
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 5135
+   "likes": 5136
+  },
+  {
+   "name": "Qwen4-35B-A3B",
+   "org": "Qwen",
+   "size": "35B",
+   "lic": "Open source",
+   "at": "2026-12-03T02:45:46.000Z",
+   "dl": 552260,
+   "grow": 3,
+   "score": 85,
+   "cat": "Infrastructure",
+   "likes": 11765
   },
   {
    "name": "Neutrino-2",
@@ -426,21 +438,9 @@
    "at": "2026-12-23T13:48:21.000Z",
    "dl": 5666,
    "grow": null,
-   "score": 86,
-   "cat": "Agents",
-   "likes": 466
-  },
-  {
-   "name": "Qwen4-35B-A3B",
-   "org": "Qwen",
-   "size": "35B",
-   "lic": "Open source",
-   "at": "2026-12-03T02:45:46.000Z",
-   "dl": 536454,
-   "grow": 0,
    "score": 85,
-   "cat": "Infrastructure",
-   "likes": 11763
+   "cat": "Agents",
+   "likes": 468
   }
  ],
  "free": [
@@ -782,6 +782,27 @@
    "kind": "News"
   },
   {
+   "t": "OpenAI agents wrote poetry and held virtual wedding in experiment gone awry",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/26/openai-agents-wrote-poetry-and-held-virtual-wedding-in-experiment-gone-awry",
+   "at": "2026-12-26T00:00:00Z",
+   "src": "The Star",
+   "kind": "News"
+  },
+  {
+   "t": "Beijing vows to hit back at US over AI chip curbs, raising trade war fears - The Irish Times",
+   "url": "https://www.europesays.com/3468383/",
+   "at": "2026-12-25T23:54:08Z",
+   "src": "EUROPE SAYS",
+   "kind": "News"
+  },
+  {
+   "t": "HelloFresh says AI hack exposed data across its brands",
+   "url": "https://www.cp24.com/news/canada/2026/12/25/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/",
+   "at": "2026-12-25T23:30:58Z",
+   "src": "CP24 Toronto",
+   "kind": "News"
+  },
+  {
    "t": "enabled CCTV cameras, 19 police stations to secure Magh Mela; preparations by Jan 10: CM Yogi",
    "url": "https://www.dailyexcelsior.com/450-ai-enabled-cctv-cameras-19-police-stations-to-secure-magh-mela-preparations-by-jan-10-cm-yogi/",
    "at": "2026-12-25T22:37:51Z",
@@ -817,32 +838,11 @@
    "kind": "News"
   },
   {
-   "t": "Pope Leo XIV Again Warns of AI in Christmas Day Message",
-   "url": "https://www.rollingstone.com/culture/culture-news/pope-leo-xiv-ai-warning-christmas-day-message-1235683489/",
-   "at": "2026-12-25T21:19:39Z",
-   "src": "Rolling Stone",
-   "kind": "News"
-  },
-  {
-   "t": "Artificial Intelligence Is Coming for Your Favorite Christmas Songs",
-   "url": "https://www.vice.com/en/article/artificial-intelligence-is-coming-for-your-favorite-christmas-songs/",
-   "at": "2026-12-25T20:00:00Z",
-   "src": "VICE",
-   "kind": "News"
-  },
-  {
-   "t": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-   "url": "https://www.newsbreak.com/fox-news-510075/5091167085144-iran-vows-to-destroy-us-artificial-intelligence-infrastructure-if-war-resumes",
-   "at": "2026-12-25T19:15:48Z",
-   "src": "NewsBreak",
-   "kind": "News"
-  },
-  {
-   "t": "Iran's IRGC threatens to burn US AI infrastructure if strikes resume",
-   "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-   "at": "2026-12-25T19:15:48Z",
-   "src": "Fox News",
-   "kind": "News"
+   "t": "Las noticias dicen que has robado #IA #deepfake #estafas",
+   "url": "https://www.youtube.com/watch?v=d-vJC2hxSsA",
+   "at": "2026-12-25T17:45:37Z",
+   "src": "Lo Que No Ves",
+   "kind": "Video"
   }
  ],
  "discussions": [
@@ -851,17 +851,26 @@
    "t": "Ask HN: What fiction books have you been reading in 2026?",
    "url": "https://news.ycombinator.com/item?id=51053147",
    "link": "",
-   "up": 442,
-   "com": 686,
+   "up": 451,
+   "com": 701,
    "at": "2026-12-25T19:53:20.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+   "url": "https://news.ycombinator.com/item?id=51059526",
+   "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+   "up": 27,
+   "com": 4,
+   "at": "2026-12-26T10:26:18.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Evil Attractor States in LLMs",
    "url": "https://news.ycombinator.com/item?id=51054983",
    "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-   "up": 206,
-   "com": 127,
+   "up": 215,
+   "com": 129,
    "at": "2026-12-25T23:17:07.000Z"
   },
   {
@@ -869,8 +878,8 @@
    "t": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
    "url": "https://news.ycombinator.com/item?id=51050528",
    "link": "",
-   "up": 317,
-   "com": 214,
+   "up": 321,
+   "com": 217,
    "at": "2026-12-25T15:34:21.000Z"
   },
   {
@@ -878,8 +887,8 @@
    "t": "Abandonment of safe medical advice by LLMs under patient resistance",
    "url": "https://news.ycombinator.com/item?id=51058031",
    "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-   "up": 69,
-   "com": 60,
+   "up": 79,
+   "com": 80,
    "at": "2026-12-26T06:21:09.000Z"
   },
   {
@@ -887,18 +896,9 @@
    "t": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
    "url": "https://news.ycombinator.com/item?id=51053511",
    "link": "https://github.com/daedlock/hyperbox",
-   "up": 187,
-   "com": 111,
+   "up": 188,
+   "com": 112,
    "at": "2026-12-25T20:26:59.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Hy4.1 Flash",
-   "url": "https://news.ycombinator.com/item?id=51053113",
-   "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-   "up": 175,
-   "com": 51,
-   "at": "2026-12-25T19:50:33.000Z"
   }
  ]
 }
