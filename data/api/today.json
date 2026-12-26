@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-26T08:01:06.000Z"
+  "updated": "2026-12-26T08:30:55.244Z"
  },
  "pulse": {
   "trending": 80,
   "accelerating": 0,
   "newModels": 10,
-  "discussions": 47,
-  "stars": 3274
+  "discussions": 37,
+  "stars": 3279
  },
  "rising": [
   {
@@ -20,12 +20,12 @@
    "owner": "yetone",
    "src": "gh",
    "cat": "Agents",
-   "score": 96,
-   "grow": 16,
+   "score": 95,
+   "grow": 17,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 5,498",
-    "+1,748 in 24h",
+    "★ 5,537",
+    "+1,754 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -41,8 +41,8 @@
    "grow": 1,
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "meta": [
-    "★ 24,866",
-    "+419 in 24h",
+    "★ 24,876",
+    "+422 in 24h",
     "Created 7 days ago"
    ],
    "at": "2026-12-19T13:24:49Z",
@@ -88,7 +88,7 @@
    "cat": "LLMs",
    "score": 87,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 879",
+   "desc": "Model on Hugging Face · open weights · ♥ 880",
    "meta": [
     "9.1K downloads",
     "Released 25 days ago"
@@ -96,6 +96,22 @@
    "at": "2026-12-01T12:44:53.000Z",
    "breakout": null,
    "url": "https://huggingface.co/zai-org/GLM-5.4"
+  },
+  {
+   "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+   "owner": "nvidia",
+   "src": "hf",
+   "cat": "Agents",
+   "score": 87,
+   "grow": null,
+   "desc": "Model on Hugging Face · open weights · ♥ 1.1K",
+   "meta": [
+    "19K downloads",
+    "Released 8 days ago"
+   ],
+   "at": "2026-12-18T05:31:50.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
   },
   {
    "name": "skyfall",
@@ -106,8 +122,8 @@
    "grow": null,
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
    "meta": [
-    "★ 2,976",
-    "~466 in 24h",
+    "★ 2,979",
+    "~465 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-19T22:45:06Z",
@@ -123,29 +139,13 @@
    "grow": null,
    "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
    "meta": [
-    "★ 1,585",
-    "~360 in 24h",
+    "★ 1,584",
+    "~358 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-21T22:18:06Z",
    "breakout": null,
    "url": "https://github.com/vunokfertoas/codex-jailbreak"
-  },
-  {
-   "name": "Nemotron-Labs-Cascade-3-30B-A3B",
-   "owner": "nvidia",
-   "src": "hf",
-   "cat": "Agents",
-   "score": 86,
-   "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 1.1K",
-   "meta": [
-    "19K downloads",
-    "Released 8 days ago"
-   ],
-   "at": "2026-12-18T05:31:50.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
   },
   {
    "name": "Neutrino-2",
@@ -154,7 +154,7 @@
    "cat": "Agents",
    "score": 86,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 452",
+   "desc": "Model on Hugging Face · open weights · ♥ 454",
    "meta": [
     "5.7K downloads",
     "Released 3 days ago"
@@ -205,28 +205,11 @@
    "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "Hy4.1-flash",
-   "url": "https://huggingface.co/tencent/Hy4.1-flash",
-   "from": "Hugging Face",
-   "use": 2967,
-   "useLabel": "3K downloads",
-   "usePct": 0.11764705882352941,
-   "talk": [
-    {
-     "src": "Hacker News",
-     "t": "Hy4.1 Flash",
-     "url": "https://news.ycombinator.com/item?id=51053113"
-    }
-   ],
-   "buzz": 1,
-   "verdict": "More talk than use"
-  },
-  {
    "name": "alma",
    "url": "https://github.com/yetone/alma",
    "from": "GitHub",
-   "use": 1748,
-   "useLabel": "+1,748 stars/day",
+   "use": 1754,
+   "useLabel": "+1,754 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -340,19 +323,19 @@
  "github": [
   {
    "repo": "yetone/alma",
-   "stars": 5498,
-   "d24": 1748,
+   "stars": 5537,
+   "d24": 1754,
    "est": false,
-   "forks": 886,
+   "forks": 891,
    "contrib": 5,
-   "score": 96,
+   "score": 95,
    "cat": "Agents",
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
   },
   {
    "repo": "PycKamil/skyfall",
-   "stars": 2976,
-   "d24": 466,
+   "stars": 2979,
+   "d24": 465,
    "est": true,
    "forks": 215,
    "contrib": null,
@@ -362,10 +345,10 @@
   },
   {
    "repo": "the-shop/mitnc",
-   "stars": 24866,
-   "d24": 419,
+   "stars": 24876,
+   "d24": 422,
    "est": false,
-   "forks": 701,
+   "forks": 702,
    "contrib": 2,
    "score": 91,
    "cat": "Tools",
@@ -373,8 +356,8 @@
   },
   {
    "repo": "vunokfertoas/codex-jailbreak",
-   "stars": 1585,
-   "d24": 360,
+   "stars": 1584,
+   "d24": 358,
    "est": true,
    "forks": 22,
    "contrib": null,
@@ -385,7 +368,7 @@
   {
    "repo": "Sudhendra/pretrain-index",
    "stars": 1810,
-   "d24": 281,
+   "d24": 280,
    "est": true,
    "forks": 472,
    "contrib": null,
@@ -405,7 +388,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 1951
+   "likes": 1952
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -428,7 +411,7 @@
    "grow": null,
    "score": 87,
    "cat": "LLMs",
-   "likes": 879
+   "likes": 880
   },
   {
    "name": "Nemotron-Labs-Cascade-3-30B-A3B",
@@ -438,9 +421,9 @@
    "at": "2026-12-18T05:31:50.000Z",
    "dl": 18818,
    "grow": null,
-   "score": 86,
+   "score": 87,
    "cat": "Agents",
-   "likes": 1101
+   "likes": 1102
   },
   {
    "name": "Neutrino-2",
@@ -451,7 +434,7 @@
    "grow": null,
    "score": 86,
    "cat": "Agents",
-   "likes": 452
+   "likes": 454
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -462,7 +445,7 @@
    "grow": 8,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 5123
+   "likes": 5124
   }
  ],
  "free": [
@@ -755,6 +738,13 @@
  },
  "headlines": [
   {
+   "t": "Western public opinion towards AI defined by distrust, survey finds",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+   "at": "2026-12-26T08:08:11Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "From AI crash to El Niño: five threats to the global economy in 2027",
    "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
    "at": "2026-12-26T08:00:16Z",
@@ -858,13 +848,6 @@
    "at": "2026-12-25T17:30:01Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "OpenAI plans its own retail spaces for its devices, job listings show",
-   "url": "https://thenextweb.com/news/openai-retail-spaces-hardware-job-listings",
-   "at": "2026-12-25T17:28:54Z",
-   "src": "TNW",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -873,8 +856,8 @@
    "t": "Ask HN: What fiction books have you been reading in 2026?",
    "url": "https://news.ycombinator.com/item?id=51053147",
    "link": "",
-   "up": 348,
-   "com": 558,
+   "up": 366,
+   "com": 585,
    "at": "2026-12-25T19:53:20.000Z"
   },
   {
@@ -882,8 +865,8 @@
    "t": "Evil Attractor States in LLMs",
    "url": "https://news.ycombinator.com/item?id=51054983",
    "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-   "up": 177,
-   "com": 110,
+   "up": 182,
+   "com": 113,
    "at": "2026-12-25T23:17:07.000Z"
   },
   {
@@ -891,7 +874,7 @@
    "t": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
    "url": "https://news.ycombinator.com/item?id=51050528",
    "link": "",
-   "up": 301,
+   "up": 305,
    "com": 203,
    "at": "2026-12-25T15:34:21.000Z"
   },
@@ -900,8 +883,8 @@
    "t": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
    "url": "https://news.ycombinator.com/item?id=51053511",
    "link": "https://github.com/daedlock/hyperbox",
-   "up": 161,
-   "com": 90,
+   "up": 166,
+   "com": 92,
    "at": "2026-12-25T20:26:59.000Z"
   },
   {
@@ -915,12 +898,12 @@
   },
   {
    "src": "Hacker News",
-   "t": "Hy4.1 Flash",
-   "url": "https://news.ycombinator.com/item?id=51053113",
-   "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "t": "Jev 1.16",
+   "url": "https://news.ycombinator.com/item?id=51052794",
+   "link": "https://typesafe.ai/blog/jev-1-16",
    "up": 162,
-   "com": 43,
-   "at": "2026-12-25T19:50:33.000Z"
+   "com": 88,
+   "at": "2026-12-25T19:15:02.000Z"
   }
  ]
 }
