@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-27T13:01:04.875Z"
+  "updated": "2026-12-27T13:30:57.570Z"
  },
  "pulse": {
   "trending": 78,
   "accelerating": 0,
   "newModels": 11,
-  "discussions": 56,
-  "stars": 2657
+  "discussions": 57,
+  "stars": 2653
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "meta": [
-    "★ 2,738",
-    "~1,711 in 24h",
+    "★ 2,763",
+    "~1,704 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-25T22:36:33Z",
@@ -41,8 +41,8 @@
    "grow": 8,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 6,536",
-    "+581 in 24h",
+    "★ 6,554",
+    "+588 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -58,7 +58,7 @@
    "grow": null,
    "desc": "Vision on Hugging Face · open source · ♥ 2.1K",
    "meta": [
-    "75K downloads",
+    "84K downloads",
     "Released 17 days ago"
    ],
    "at": "2026-12-10T21:32:05.000Z",
@@ -71,10 +71,10 @@
    "src": "hf",
    "cat": "LLMs",
    "score": 89,
-   "grow": 0,
+   "grow": 19,
    "desc": "Model on Hugging Face · open weights · ♥ 1K",
    "meta": [
-    "12K downloads",
+    "14K downloads",
     "Released 26 days ago"
    ],
    "at": "2026-12-01T12:44:53.000Z",
@@ -87,10 +87,10 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 87,
-   "grow": 0,
+   "grow": 5,
    "desc": "Model on Hugging Face · open weights · ♥ 2.9K",
    "meta": [
-    "50K downloads",
+    "52K downloads",
     "Released 11 days ago"
    ],
    "at": "2026-12-16T13:29:19.000Z",
@@ -103,10 +103,10 @@
    "src": "hf",
    "cat": "Agents",
    "score": 87,
-   "grow": 0,
-   "desc": "Model on Hugging Face · open weights · ♥ 576",
+   "grow": 34,
+   "desc": "Model on Hugging Face · open weights · ♥ 578",
    "meta": [
-    "9K downloads",
+    "12K downloads",
     "Released 4 days ago"
    ],
    "at": "2026-12-23T13:48:21.000Z",
@@ -119,10 +119,10 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 86,
-   "grow": 0,
+   "grow": 3,
    "desc": "Model on Hugging Face · open source · ♥ 12K",
    "meta": [
-    "552K downloads",
+    "568K downloads",
     "Released 24 days ago"
    ],
    "at": "2026-12-03T02:45:46.000Z",
@@ -135,10 +135,10 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 85,
-   "grow": 0,
+   "grow": 6,
    "desc": "Model on Hugging Face · open source · ♥ 5.3K",
    "meta": [
-    "222K downloads",
+    "236K downloads",
     "Released 15 days ago"
    ],
    "at": "2026-12-12T15:40:56.000Z",
@@ -155,7 +155,7 @@
    "grow": null,
    "desc": "Coding agents can now turn natural language descriptions into playable 3D games.",
    "meta": [
-    "▲ 223 upvotes",
+    "▲ 226 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-12-23T19:00:00.000Z",
@@ -207,8 +207,8 @@
    "name": "blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "from": "GitHub",
-   "use": 1711,
-   "useLabel": "~1,711 stars/day",
+   "use": 1704,
+   "useLabel": "~1,704 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -218,8 +218,8 @@
    "name": "Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "from": "Hugging Face",
-   "use": 45416287,
-   "useLabel": "45M downloads",
+   "use": 46486217,
+   "useLabel": "46M downloads",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -229,8 +229,8 @@
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "from": "Hugging Face",
-   "use": 19472717,
-   "useLabel": "19M downloads",
+   "use": 19971665,
+   "useLabel": "20M downloads",
    "usePct": 0.9696969696969697,
    "talk": [],
    "buzz": 0,
@@ -238,6 +238,46 @@
   }
  ],
  "receipts": [
+  {
+   "name": "apple/FLiTo",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "kind": "downloads",
+   "first": "2026-12-18T00:30:59.773Z",
+   "firstV": 0,
+   "m": 100000,
+   "at": "2026-12-27T13:30:57.570Z",
+   "lead": 228.99938805555556
+  },
+  {
+   "name": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+   "kind": "downloads",
+   "first": "2026-12-22T11:01:10.931Z",
+   "firstV": 0,
+   "m": 1000000,
+   "at": "2026-12-27T13:30:57.570Z",
+   "lead": 122.49628861111111
+  },
+  {
+   "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "kind": "downloads",
+   "first": "2026-12-24T06:01:08.264Z",
+   "firstV": 3037,
+   "m": 100000,
+   "at": "2026-12-27T13:30:57.570Z",
+   "lead": 79.49702944444445
+  },
+  {
+   "name": "FermionResearch/Neutrino-2",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "kind": "downloads",
+   "first": "2026-12-24T13:01:10.415Z",
+   "firstV": 802,
+   "m": 10000,
+   "at": "2026-12-27T13:30:57.570Z",
+   "lead": 72.49643194444444
+  },
   {
    "name": "context-dot-dev/blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
@@ -277,55 +317,15 @@
    "m": 1000000,
    "at": "2026-12-26T12:01:05.421Z",
    "lead": 259.49876527777775
-  },
-  {
-   "name": "zai-org/GLM-5.4",
-   "url": "https://huggingface.co/zai-org/GLM-5.4",
-   "kind": "downloads",
-   "first": "2026-12-23T15:30:58.422Z",
-   "firstV": 328,
-   "m": 10000,
-   "at": "2026-12-26T12:01:05.421Z",
-   "lead": 68.50194416666666
-  },
-  {
-   "name": "yetone/alma",
-   "url": "https://github.com/yetone/alma",
-   "kind": "stars",
-   "first": "2026-12-25T01:30:54.670Z",
-   "firstV": 1335,
-   "m": 5000,
-   "at": "2026-12-26T02:31:13.366Z",
-   "lead": 25.005193333333334
-  },
-  {
-   "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "kind": "downloads",
-   "first": "2026-12-17T19:01:02.642Z",
-   "firstV": 0,
-   "m": 10000,
-   "at": "2026-12-25T13:30:54.961Z",
-   "lead": 186.4978663888889
-  },
-  {
-   "name": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
-   "url": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
-   "kind": "downloads",
-   "first": "2026-12-24T07:01:09.022Z",
-   "firstV": 57162,
-   "m": 1000000,
-   "at": "2026-12-25T13:30:54.961Z",
-   "lead": 30.496094166666666
   }
  ],
  "github": [
   {
    "repo": "context-dot-dev/blood-browser",
-   "stars": 2738,
-   "d24": 1711,
+   "stars": 2763,
+   "d24": 1704,
    "est": true,
-   "forks": 176,
+   "forks": 178,
    "contrib": null,
    "score": 95,
    "cat": "Agents",
@@ -333,8 +333,8 @@
   },
   {
    "repo": "yetone/alma",
-   "stars": 6536,
-   "d24": 581,
+   "stars": 6554,
+   "d24": 588,
    "est": false,
    "forks": 1031,
    "contrib": 71,
@@ -344,8 +344,8 @@
   },
   {
    "repo": "pingdotgg/t3os",
-   "stars": 1520,
-   "d24": 340,
+   "stars": 1525,
+   "d24": 337,
    "est": false,
    "forks": 113,
    "contrib": null,
@@ -356,7 +356,7 @@
   {
    "repo": "vunokfertoas/codex-jailbreak",
    "stars": 1605,
-   "d24": 25,
+   "d24": 24,
    "est": false,
    "forks": 24,
    "contrib": null,
@@ -372,22 +372,22 @@
    "size": "30B",
    "lic": "Open source",
    "at": "2026-12-10T21:32:05.000Z",
-   "dl": 74938,
+   "dl": 83905,
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 2099
+   "likes": 2103
   },
   {
    "name": "GLM-5.4",
    "org": "zai-org",
    "lic": "Open weights",
    "at": "2026-12-01T12:44:53.000Z",
-   "dl": 11852,
-   "grow": 0,
+   "dl": 14124,
+   "grow": 19,
    "score": 89,
    "cat": "LLMs",
-   "likes": 1001
+   "likes": 1003
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -395,22 +395,22 @@
    "size": "95B",
    "lic": "Open weights",
    "at": "2026-12-16T13:29:19.000Z",
-   "dl": 49818,
-   "grow": 0,
+   "dl": 52407,
+   "grow": 5,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 2892
+   "likes": 2895
   },
   {
    "name": "Neutrino-2",
    "org": "FermionResearch",
    "lic": "Open weights",
    "at": "2026-12-23T13:48:21.000Z",
-   "dl": 8989,
-   "grow": 0,
+   "dl": 12050,
+   "grow": 34,
    "score": 87,
    "cat": "Agents",
-   "likes": 576
+   "likes": 578
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -418,22 +418,22 @@
    "size": "35B",
    "lic": "Open source",
    "at": "2026-12-03T02:45:46.000Z",
-   "dl": 552260,
-   "grow": 0,
+   "dl": 567520,
+   "grow": 3,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 11895
+   "likes": 11897
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
    "org": "deepseek-ai",
    "lic": "Open source",
    "at": "2026-12-12T15:40:56.000Z",
-   "dl": 222338,
-   "grow": 0,
+   "dl": 235891,
+   "grow": 6,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 5259
+   "likes": 5262
   }
  ],
  "free": [
@@ -754,6 +754,13 @@
    "kind": "News"
   },
   {
+   "t": "Google's AI-powered traffic light project aims to save drivers time and gas",
+   "url": "https://abc7.com/story/googles-ai-powered-traffic-light-project-aims-save-drivers-time-gas/20198398/",
+   "at": "2026-12-27T01:20:41Z",
+   "src": "KABC-TV",
+   "kind": "News"
+  },
+  {
    "t": "Why OpenAI and Anthropic are restricting access to their most powerful AI models",
    "url": "https://indianexpress.com/article/explained/explained-ai/openai-anthropic-frontier-ai-models-selective-access-pricing-11022109/",
    "at": "2026-12-27T00:25:53Z",
@@ -817,13 +824,6 @@
    "kind": "News"
   },
   {
-   "t": "OpenAI killed off Sora, Claude got dumber and Samsung made an AI fridge nobody wanted - the 5 biggest AI fails of 2026",
-   "url": "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026",
-   "at": "2026-12-26T19:00:00Z",
-   "src": "TechRadar",
-   "kind": "News"
-  },
-  {
    "t": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated",
    "url": "https://www.techmeme.com/261226/p8#a261226p8",
    "at": "2026-12-26T18:01:17.000Z",
@@ -844,8 +844,8 @@
    "t": "Tell HN: Everyone is building something and no one is using anything",
    "url": "https://news.ycombinator.com/item?id=51061881",
    "link": "",
-   "up": 1709,
-   "com": 1229,
+   "up": 1715,
+   "com": 1236,
    "at": "2026-12-26T15:10:46.000Z"
   },
   {
@@ -853,8 +853,8 @@
    "t": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "url": "https://news.ycombinator.com/item?id=51062875",
    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "up": 1083,
-   "com": 425,
+   "up": 1091,
+   "com": 428,
    "at": "2026-12-26T16:19:19.000Z"
   },
   {
@@ -862,26 +862,26 @@
    "t": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
    "url": "https://news.ycombinator.com/item?id=51072023",
    "link": "https://www.nippon.com/en/articles/-/58275",
-   "up": 170,
-   "com": 115,
+   "up": 204,
+   "com": 130,
    "at": "2026-12-27T09:16:39.000Z"
+  },
+  {
+   "src": "DEV",
+   "t": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+   "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+   "up": 38,
+   "com": 16,
+   "at": "2026-12-27T12:20:18Z"
   },
   {
    "src": "Hacker News",
    "t": "If using Opus 5.6, check your projects and skills with a different provider",
    "url": "https://news.ycombinator.com/item?id=51062162",
    "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-   "up": 598,
-   "com": 305,
+   "up": 600,
+   "com": 306,
    "at": "2026-12-26T15:33:02.000Z"
-  },
-  {
-   "src": "DEV",
-   "t": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
-   "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
-   "up": 26,
-   "com": 3,
-   "at": "2026-12-27T12:20:18Z"
   },
   {
    "src": "Hacker News",
@@ -889,7 +889,7 @@
    "url": "https://news.ycombinator.com/item?id=51063238",
    "link": "",
    "up": 318,
-   "com": 303,
+   "com": 306,
    "at": "2026-12-26T16:42:17.000Z"
   }
  ]
