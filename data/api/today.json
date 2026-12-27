@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-27T02:01:11.227Z"
+  "updated": "2026-12-27T02:30:54.015Z"
  },
  "pulse": {
-  "trending": 79,
+  "trending": 78,
   "accelerating": 1,
   "newModels": 10,
-  "discussions": 46,
-  "stars": 2588
+  "discussions": 45,
+  "stars": 2585
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 2,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 6,172",
-    "+288 in 24h",
+    "★ 6,184",
+    "+305 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": 70,
+   "grow": 72,
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "meta": [
-    "★ 2,142",
-    "+1,693 in 24h",
+    "★ 2,165",
+    "+1,671 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-25T22:36:33Z",
@@ -56,7 +56,7 @@
    "cat": "Vision",
    "score": 90,
    "grow": 0,
-   "desc": "Vision on Hugging Face · open source · ♥ 2K",
+   "desc": "Vision on Hugging Face · open source · ♥ 2.1K",
    "meta": [
     "75K downloads",
     "Released 16 days ago"
@@ -72,7 +72,7 @@
    "cat": "LLMs",
    "score": 89,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 969",
+   "desc": "Model on Hugging Face · open weights · ♥ 973",
    "meta": [
     "12K downloads",
     "Released 26 days ago"
@@ -80,22 +80,6 @@
    "at": "2026-12-01T12:44:53.000Z",
    "breakout": null,
    "url": "https://huggingface.co/zai-org/GLM-5.4"
-  },
-  {
-   "name": "Neutrino-2",
-   "owner": "FermionResearch",
-   "src": "hf",
-   "cat": "Agents",
-   "score": 88,
-   "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 542",
-   "meta": [
-    "9K downloads",
-    "Released 4 days ago"
-   ],
-   "at": "2026-12-23T13:48:21.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/FermionResearch/Neutrino-2"
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -112,6 +96,22 @@
    "at": "2026-12-16T13:29:19.000Z",
    "breakout": null,
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
+   "name": "Neutrino-2",
+   "owner": "FermionResearch",
+   "src": "hf",
+   "cat": "Agents",
+   "score": 87,
+   "grow": null,
+   "desc": "Model on Hugging Face · open weights · ♥ 546",
+   "meta": [
+    "9K downloads",
+    "Released 4 days ago"
+   ],
+   "at": "2026-12-23T13:48:21.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2"
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -207,8 +207,8 @@
    "name": "blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "from": "GitHub",
-   "use": 1693,
-   "useLabel": "+1,693 stars/day",
+   "use": 1671,
+   "useLabel": "+1,671 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -231,7 +231,7 @@
    "from": "Hugging Face",
    "use": 19472717,
    "useLabel": "19M downloads",
-   "usePct": 0.9705882352941176,
+   "usePct": 0.9696969696969697,
    "talk": [],
    "buzz": 0,
    "verdict": "Used a lot, hardly talked about"
@@ -322,10 +322,10 @@
  "github": [
   {
    "repo": "context-dot-dev/blood-browser",
-   "stars": 2142,
-   "d24": 1693,
+   "stars": 2165,
+   "d24": 1671,
    "est": false,
-   "forks": 135,
+   "forks": 138,
    "contrib": null,
    "score": 95,
    "cat": "Agents",
@@ -333,8 +333,8 @@
   },
   {
    "repo": "vunokfertoas/codex-jailbreak",
-   "stars": 1593,
-   "d24": 309,
+   "stars": 1594,
+   "d24": 308,
    "est": true,
    "forks": 23,
    "contrib": null,
@@ -343,26 +343,26 @@
    "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
   },
   {
-   "repo": "pingdotgg/t3os",
-   "stars": 1352,
-   "d24": 298,
-   "est": false,
-   "forks": 95,
-   "contrib": null,
-   "score": 79,
-   "cat": "Agents",
-   "desc": "An OS for your agents. Pretty sloppy. Early alpha. Be careful."
-  },
-  {
    "repo": "yetone/alma",
-   "stars": 6172,
-   "d24": 288,
+   "stars": 6184,
+   "d24": 305,
    "est": false,
-   "forks": 981,
+   "forks": 984,
    "contrib": 71,
    "score": 95,
    "cat": "Agents",
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+  },
+  {
+   "repo": "pingdotgg/t3os",
+   "stars": 1359,
+   "d24": 301,
+   "est": false,
+   "forks": 96,
+   "contrib": null,
+   "score": 79,
+   "cat": "Agents",
+   "desc": "An OS for your agents. Pretty sloppy. Early alpha. Be careful."
   }
  ],
  "models": [
@@ -376,7 +376,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 2046
+   "likes": 2051
   },
   {
    "name": "GLM-5.4",
@@ -387,18 +387,7 @@
    "grow": null,
    "score": 89,
    "cat": "LLMs",
-   "likes": 969
-  },
-  {
-   "name": "Neutrino-2",
-   "org": "FermionResearch",
-   "lic": "Open weights",
-   "at": "2026-12-23T13:48:21.000Z",
-   "dl": 8989,
-   "grow": null,
-   "score": 88,
-   "cat": "Agents",
-   "likes": 542
+   "likes": 973
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -410,7 +399,18 @@
    "grow": null,
    "score": 87,
    "cat": "Infrastructure",
-   "likes": 2862
+   "likes": 2864
+  },
+  {
+   "name": "Neutrino-2",
+   "org": "FermionResearch",
+   "lic": "Open weights",
+   "at": "2026-12-23T13:48:21.000Z",
+   "dl": 8989,
+   "grow": null,
+   "score": 87,
+   "cat": "Agents",
+   "likes": 546
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -422,7 +422,7 @@
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 11853
+   "likes": 11857
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -433,7 +433,7 @@
    "grow": 6,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 5221
+   "likes": 5222
   }
  ],
  "free": [
@@ -761,6 +761,27 @@
    "kind": "News"
   },
   {
+   "t": "OpenAI GPT-6.3 Astra’s latest trick is playing a vinyl record just by scanning a video of the grooves as the LP spins",
+   "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins",
+   "at": "2026-12-26T14:30:00Z",
+   "src": "TechRadar",
+   "kind": "News"
+  },
+  {
+   "t": "CyberPeace pushes for human oversight of AI",
+   "url": "https://www.tribuneindia.com/news/business/cyberpeace-pushes-for-human-oversight-of-ai-driven-decisions-flags-risks-of-over-reliance-on-technology/",
+   "at": "2026-12-26T14:17:28Z",
+   "src": "The Tribune",
+   "kind": "News"
+  },
+  {
+   "t": "CyberPeace emphasizes human oversight in AI",
+   "url": "https://www.lokmattimes.com/business/cyberpeace-emphasizes-human-oversight-in-ai-driven-decisions-to-prevent-over-reliance-a001-w01/",
+   "at": "2026-12-26T14:12:57Z",
+   "src": "Lokmat Times",
+   "kind": "News"
+  },
+  {
    "t": "TRUMP-XI POWER GAMES: The Friendship, The Trade War and the Battle for Global Power | Explained",
    "url": "https://www.moneycontrol.com/world/trump-xi-power-games-the-friendship-the-trade-war-and-the-battle-for-global-power-explained-article-14111691.html",
    "at": "2026-12-26T13:18:17Z",
@@ -815,27 +836,6 @@
    "at": "2026-12-26T13:00:00Z",
    "src": "Salt Lake Tribune",
    "kind": "News"
-  },
-  {
-   "t": "More states rolling out safeguards for kids' use of social media in 2027",
-   "url": "https://nypost.com/2026/12/26/us-news/more-states-rolling-out-safeguards-for-kids-use-of-social-media-in-2027/",
-   "at": "2026-12-26T13:00:00Z",
-   "src": "New York Post",
-   "kind": "News"
-  },
-  {
-   "t": "A lawmaker in Texas wants to make sure that the state does not treat AI agents as humans, tells AI companies ‘human-like’ is not human, asks for ban on …",
-   "url": "https://timesofindia.indiatimes.com/technology/tech-news/a-lawmaker-in-texas-wants-to-make-sure-that-the-state-does-not-treat-ai-agents-as-humans-tells-ai-companies-human-like-is-not-human-asks-for-ban-on-/articleshow/137062653.cms",
-   "at": "2026-12-26T12:55:00Z",
-   "src": "Times of India",
-   "kind": "News"
-  },
-  {
-   "t": "CyEile Technologies Widens Its Integrated IT and Cybersecurity Portfolio",
-   "url": "https://www.tribuneindia.com/news/business/cyeile-technologies-widens-its-integrated-it-and-cybersecurity-portfolio/",
-   "at": "2026-12-26T12:37:28Z",
-   "src": "The Tribune",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -844,8 +844,8 @@
    "t": "Tell HN: Everyone is building something and no one is using anything",
    "url": "https://news.ycombinator.com/item?id=51061881",
    "link": "",
-   "up": 1318,
-   "com": 959,
+   "up": 1349,
+   "com": 979,
    "at": "2026-12-26T15:10:46.000Z"
   },
   {
@@ -853,8 +853,8 @@
    "t": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "url": "https://news.ycombinator.com/item?id=51062875",
    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "up": 790,
-   "com": 331,
+   "up": 805,
+   "com": 339,
    "at": "2026-12-26T16:19:19.000Z"
   },
   {
@@ -862,8 +862,8 @@
    "t": "If using Opus 5.6, check your projects and skills with a different provider",
    "url": "https://news.ycombinator.com/item?id=51062162",
    "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-   "up": 531,
-   "com": 272,
+   "up": 543,
+   "com": 278,
    "at": "2026-12-26T15:33:02.000Z"
   },
   {
@@ -871,8 +871,8 @@
    "t": "US bill would require identity checks to download certain AI models",
    "url": "https://news.ycombinator.com/item?id=51068225",
    "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-   "up": 77,
-   "com": 26,
+   "up": 96,
+   "com": 38,
    "at": "2026-12-26T23:38:35.000Z"
   },
   {
@@ -880,8 +880,8 @@
    "t": "Ask HN: What is with the whole stop reading code posts?",
    "url": "https://news.ycombinator.com/item?id=51063238",
    "link": "",
-   "up": 275,
-   "com": 272,
+   "up": 277,
+   "com": 275,
    "at": "2026-12-26T16:42:17.000Z"
   },
   {
