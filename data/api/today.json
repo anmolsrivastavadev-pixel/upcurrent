@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-26T23:37:41.535Z"
+  "updated": "2026-12-27T00:01:08.228Z"
  },
  "pulse": {
   "trending": 78,
   "accelerating": 1,
-  "newModels": 10,
-  "discussions": 39,
-  "stars": 4871
+  "newModels": 11,
+  "discussions": 28,
+  "stars": 2597
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": null,
+   "grow": 1,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 6,130",
-    "~2,474 in 24h",
+    "★ 6,135",
+    "+236 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 95,
-   "grow": 62,
+   "grow": 63,
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "meta": [
-    "★ 2,038",
-    "+1,846 in 24h",
+    "★ 2,052",
+    "+1,810 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-25T22:36:33Z",
@@ -88,7 +88,7 @@
    "cat": "LLMs",
    "score": 87,
    "grow": 30,
-   "desc": "Model on Hugging Face · open weights · ♥ 945",
+   "desc": "Model on Hugging Face · open weights · ♥ 948",
    "meta": [
     "12K downloads",
     "Released 25 days ago"
@@ -104,7 +104,7 @@
    "cat": "Agents",
    "score": 87,
    "grow": 59,
-   "desc": "Model on Hugging Face · open weights · ♥ 527",
+   "desc": "Model on Hugging Face · open weights · ♥ 530",
    "meta": [
     "9K downloads",
     "Released 3 days ago"
@@ -182,11 +182,33 @@
  "breakouts": [],
  "hype": [
   {
-   "name": "alma",
-   "url": "https://github.com/yetone/alma",
+   "name": "Opus 5.6",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Hacker News",
+     "t": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+     "url": "https://news.ycombinator.com/item?id=51056347"
+    },
+    {
+     "src": "YouTube",
+     "t": "I gave Claude opus 5.6 and it built this video in just an hour #ai #animation #claude",
+     "url": "https://www.youtube.com/watch?v=_HaDb18Kaxc"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
+   "name": "blood-browser",
+   "url": "https://github.com/context-dot-dev/blood-browser",
    "from": "GitHub",
-   "use": 2474,
-   "useLabel": "~2,474 stars/day",
+   "use": 1810,
+   "useLabel": "+1,810 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -299,22 +321,11 @@
  ],
  "github": [
   {
-   "repo": "yetone/alma",
-   "stars": 6130,
-   "d24": 2474,
-   "est": true,
-   "forks": 971,
-   "contrib": 71,
-   "score": 95,
-   "cat": "Agents",
-   "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
-  },
-  {
    "repo": "context-dot-dev/blood-browser",
-   "stars": 2038,
-   "d24": 1846,
+   "stars": 2052,
+   "d24": 1810,
    "est": false,
-   "forks": 128,
+   "forks": 130,
    "contrib": null,
    "score": 95,
    "cat": "Agents",
@@ -323,7 +334,7 @@
   {
    "repo": "vunokfertoas/codex-jailbreak",
    "stars": 1591,
-   "d24": 315,
+   "d24": 314,
    "est": true,
    "forks": 23,
    "contrib": null,
@@ -333,14 +344,25 @@
   },
   {
    "repo": "pingdotgg/t3os",
-   "stars": 1323,
-   "d24": 236,
+   "stars": 1329,
+   "d24": 237,
    "est": true,
-   "forks": 90,
+   "forks": 91,
    "contrib": null,
    "score": 79,
    "cat": "Agents",
    "desc": "An OS for your agents. Pretty sloppy. Early alpha. Be careful."
+  },
+  {
+   "repo": "yetone/alma",
+   "stars": 6135,
+   "d24": 236,
+   "est": false,
+   "forks": 972,
+   "contrib": 71,
+   "score": 95,
+   "cat": "Agents",
+   "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
   }
  ],
  "models": [
@@ -354,7 +376,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Vision",
-   "likes": 2028
+   "likes": 2029
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -377,7 +399,7 @@
    "grow": 30,
    "score": 87,
    "cat": "LLMs",
-   "likes": 945
+   "likes": 948
   },
   {
    "name": "Neutrino-2",
@@ -388,7 +410,7 @@
    "grow": 59,
    "score": 87,
    "cat": "Agents",
-   "likes": 527
+   "likes": 530
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -400,7 +422,7 @@
    "grow": null,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 11833
+   "likes": 11836
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -411,7 +433,7 @@
    "grow": 6,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 5204
+   "likes": 5209
   }
  ],
  "free": [
@@ -760,6 +782,20 @@
    "kind": "News"
   },
   {
+   "t": "AI pushes global 2026 venture capital mega rounds to record $410 billion: S&P Global",
+   "url": "https://www.thehindubusinessline.com/info-tech/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-410-billion-sp-global/article71859019.ece",
+   "at": "2026-12-26T11:57:24Z",
+   "src": "The Hindu Business Line",
+   "kind": "News"
+  },
+  {
+   "t": "AI, thermal drones to bolster wildlife watch during Haridwar Kumbh in Uttarakhand",
+   "url": "https://www.newindianexpress.com/india/2026/Dec/26/ai-thermal-drones-to-bolster-wildlife-watch-during-haridwar-kumbh-in-uttarakhand",
+   "at": "2026-12-26T11:39:37Z",
+   "src": "The New Indian Express",
+   "kind": "News"
+  },
+  {
    "t": "Palantir Technologies CEO Alex Karp believes that Americans will be willing to accept AI risks, if they know that they are getting to participate in ...",
    "url": "https://timesofindia.indiatimes.com/technology/tech-news/palantir-technologies-ceo-alex-karp-believes-that-americans-will-be-willing-to-accept-ai-risks-if-they-know-that-they-are-getting-to-participate-in-/articleshow/137060942.cms",
    "at": "2026-12-26T11:33:00Z",
@@ -800,20 +836,6 @@
    "at": "2026-12-26T11:00:20Z",
    "src": "The Guardian",
    "kind": "News"
-  },
-  {
-   "t": "Sam Altman’s comparison between AI and almonds misses the forest for the trees",
-   "url": "https://www.theglobeandmail.com/opinion/article-sam-altmans-comparison-between-ai-and-almonds-misses-the-forest-for/",
-   "at": "2026-12-26T11:00:00Z",
-   "src": "The Globe and Mail",
-   "kind": "News"
-  },
-  {
-   "t": "Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works-and can it keep your data safe?",
-   "url": "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html",
-   "at": "2026-12-26T10:56:55Z",
-   "src": "Livemint",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -822,26 +844,17 @@
    "t": "Tell HN: Everyone is building something and no one is using anything",
    "url": "https://news.ycombinator.com/item?id=51061881",
    "link": "",
-   "up": 1166,
-   "com": 856,
+   "up": 1188,
+   "com": 873,
    "at": "2026-12-26T15:10:46.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "url": "https://news.ycombinator.com/item?id=51062875",
-   "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "up": 690,
-   "com": 289,
-   "at": "2026-12-26T16:19:19.000Z"
   },
   {
    "src": "Hacker News",
    "t": "If using Opus 5.6, check your projects and skills with a different provider",
    "url": "https://news.ycombinator.com/item?id=51062162",
    "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-   "up": 500,
-   "com": 238,
+   "up": 501,
+   "com": 242,
    "at": "2026-12-26T15:33:02.000Z"
   },
   {
@@ -849,27 +862,36 @@
    "t": "Ask HN: What is with the whole stop reading code posts?",
    "url": "https://news.ycombinator.com/item?id=51063238",
    "link": "",
-   "up": 262,
-   "com": 255,
+   "up": 263,
+   "com": 259,
    "at": "2026-12-26T16:42:17.000Z"
   },
   {
    "src": "Hacker News",
-   "t": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-   "url": "https://news.ycombinator.com/item?id=51062008",
-   "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-   "up": 244,
-   "com": 140,
-   "at": "2026-12-26T15:20:23.000Z"
+   "t": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+   "url": "https://news.ycombinator.com/item?id=51062125",
+   "link": "https://github.com/CyberTofue/Superintelligence-1",
+   "up": 216,
+   "com": 131,
+   "at": "2026-12-26T15:29:30.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Embrace the suck",
    "url": "https://news.ycombinator.com/item?id=51066780",
    "link": "https://arslan.io/2026/12/25/embrace-the-suck/",
-   "up": 63,
-   "com": 65,
+   "up": 69,
+   "com": 74,
    "at": "2026-12-26T21:16:53.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+   "url": "https://news.ycombinator.com/item?id=51059526",
+   "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+   "up": 220,
+   "com": 63,
+   "at": "2026-12-26T10:26:18.000Z"
   }
  ]
 }
