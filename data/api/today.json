@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-27T13:30:57.570Z"
+  "updated": "2026-12-27T14:01:04.835Z"
  },
  "pulse": {
   "trending": 78,
   "accelerating": 0,
-  "newModels": 11,
-  "discussions": 57,
-  "stars": 2653
+  "newModels": 10,
+  "discussions": 45,
+  "stars": 4189
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "meta": [
-    "★ 2,763",
-    "~1,704 in 24h",
+    "★ 2,782",
+    "~1,694 in 24h",
     "Created 2 days ago"
    ],
    "at": "2026-12-25T22:36:33Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 94,
-   "grow": 8,
+   "grow": null,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 6,554",
-    "+588 in 24h",
+    "★ 6,576",
+    "~2,137 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -104,7 +104,7 @@
    "cat": "Agents",
    "score": 87,
    "grow": 34,
-   "desc": "Model on Hugging Face · open weights · ♥ 578",
+   "desc": "Model on Hugging Face · open weights · ♥ 580",
    "meta": [
     "12K downloads",
     "Released 4 days ago"
@@ -204,11 +204,11 @@
    "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "blood-browser",
-   "url": "https://github.com/context-dot-dev/blood-browser",
+   "name": "alma",
+   "url": "https://github.com/yetone/alma",
    "from": "GitHub",
-   "use": 1704,
-   "useLabel": "~1,704 stars/day",
+   "use": 2137,
+   "useLabel": "~2,137 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -238,6 +238,26 @@
   }
  ],
  "receipts": [
+  {
+   "name": "datawhalechina/how-agentic",
+   "url": "https://github.com/datawhalechina/how-agentic",
+   "kind": "stars",
+   "first": "2026-12-08T02:30:52.540Z",
+   "firstV": 847,
+   "m": 2500,
+   "at": "2026-12-27T14:01:04.835Z",
+   "lead": 467.5034152777778
+  },
+  {
+   "name": "TiElixir/blender-anything",
+   "url": "https://github.com/TiElixir/blender-anything",
+   "kind": "stars",
+   "first": "2026-12-20T03:01:09.442Z",
+   "firstV": 1069,
+   "m": 2500,
+   "at": "2026-12-27T14:01:04.835Z",
+   "lead": 178.99872027777778
+  },
   {
    "name": "apple/FLiTo",
    "url": "https://huggingface.co/apple/FLiTo",
@@ -297,45 +317,14 @@
    "m": 5000,
    "at": "2026-12-27T07:01:23.096Z",
    "lead": 240.5072136111111
-  },
-  {
-   "name": "the-shop/mitnc",
-   "url": "https://github.com/the-shop/mitnc",
-   "kind": "stars",
-   "first": "2026-12-19T21:30:56.604Z",
-   "firstV": 1107,
-   "m": 25000,
-   "at": "2026-12-26T14:31:01.057Z",
-   "lead": 161.00123694444446
-  },
-  {
-   "name": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-   "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-   "kind": "downloads",
-   "first": "2026-12-15T16:31:09.866Z",
-   "firstV": 20800,
-   "m": 1000000,
-   "at": "2026-12-26T12:01:05.421Z",
-   "lead": 259.49876527777775
   }
  ],
  "github": [
   {
-   "repo": "context-dot-dev/blood-browser",
-   "stars": 2763,
-   "d24": 1704,
-   "est": true,
-   "forks": 178,
-   "contrib": null,
-   "score": 95,
-   "cat": "Agents",
-   "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
-  },
-  {
    "repo": "yetone/alma",
-   "stars": 6554,
-   "d24": 588,
-   "est": false,
+   "stars": 6576,
+   "d24": 2137,
+   "est": true,
    "forks": 1031,
    "contrib": 71,
    "score": 94,
@@ -343,9 +332,20 @@
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
   },
   {
+   "repo": "context-dot-dev/blood-browser",
+   "stars": 2782,
+   "d24": 1694,
+   "est": true,
+   "forks": 180,
+   "contrib": null,
+   "score": 95,
+   "cat": "Agents",
+   "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
+  },
+  {
    "repo": "pingdotgg/t3os",
-   "stars": 1525,
-   "d24": 337,
+   "stars": 1529,
+   "d24": 333,
    "est": false,
    "forks": 113,
    "contrib": null,
@@ -355,8 +355,8 @@
   },
   {
    "repo": "vunokfertoas/codex-jailbreak",
-   "stars": 1605,
-   "d24": 24,
+   "stars": 1606,
+   "d24": 25,
    "est": false,
    "forks": 24,
    "contrib": null,
@@ -376,7 +376,7 @@
    "grow": null,
    "score": 90,
    "cat": "Vision",
-   "likes": 2103
+   "likes": 2106
   },
   {
    "name": "GLM-5.4",
@@ -387,7 +387,7 @@
    "grow": 19,
    "score": 89,
    "cat": "LLMs",
-   "likes": 1003
+   "likes": 1004
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -410,7 +410,7 @@
    "grow": 34,
    "score": 87,
    "cat": "Agents",
-   "likes": 578
+   "likes": 580
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -422,7 +422,7 @@
    "grow": 3,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 11897
+   "likes": 11900
   },
   {
    "name": "DeepSeek-V4.1-Flash-1214",
@@ -433,7 +433,7 @@
    "grow": 6,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 5262
+   "likes": 5264
   }
  ],
  "free": [
@@ -754,6 +754,13 @@
    "kind": "News"
   },
   {
+   "t": "AI toys win hearts in China despite safety concerns",
+   "url": "https://www.japantimes.co.jp/business/2026/12/27/tech/ai-toys-china-safety-concerns/",
+   "at": "2026-12-27T01:46:50Z",
+   "src": "The Japan Times ",
+   "kind": "News"
+  },
+  {
    "t": "Google's AI-powered traffic light project aims to save drivers time and gas",
    "url": "https://abc7.com/story/googles-ai-powered-traffic-light-project-aims-save-drivers-time-gas/20198398/",
    "at": "2026-12-27T01:20:41Z",
@@ -810,13 +817,6 @@
    "kind": "News"
   },
   {
-   "t": "Training workshop on climate change awareness, effective communication, fact-checking held in",
-   "url": "https://www.nation.com.pk/27-Dec-2026/training-workshop-climate-change-awareness-effective-communication-fact-checking-held-nawabshah",
-   "at": "2026-12-26T20:41:00Z",
-   "src": "The Nation",
-   "kind": "News"
-  },
-  {
    "t": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry",
    "url": "https://www.techmeme.com/261226/p9#a261226p9",
    "at": "2026-12-26T20:10:03.000Z",
@@ -841,20 +841,11 @@
  "discussions": [
   {
    "src": "Hacker News",
-   "t": "Tell HN: Everyone is building something and no one is using anything",
-   "url": "https://news.ycombinator.com/item?id=51061881",
-   "link": "",
-   "up": 1715,
-   "com": 1236,
-   "at": "2026-12-26T15:10:46.000Z"
-  },
-  {
-   "src": "Hacker News",
    "t": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "url": "https://news.ycombinator.com/item?id=51062875",
    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "up": 1091,
-   "com": 428,
+   "up": 1097,
+   "com": 434,
    "at": "2026-12-26T16:19:19.000Z"
   },
   {
@@ -862,35 +853,44 @@
    "t": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
    "url": "https://news.ycombinator.com/item?id=51072023",
    "link": "https://www.nippon.com/en/articles/-/58275",
-   "up": 204,
-   "com": 130,
+   "up": 220,
+   "com": 151,
    "at": "2026-12-27T09:16:39.000Z"
-  },
-  {
-   "src": "DEV",
-   "t": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
-   "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
-   "up": 38,
-   "com": 16,
-   "at": "2026-12-27T12:20:18Z"
   },
   {
    "src": "Hacker News",
    "t": "If using Opus 5.6, check your projects and skills with a different provider",
    "url": "https://news.ycombinator.com/item?id=51062162",
    "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-   "up": 600,
+   "up": 601,
    "com": 306,
    "at": "2026-12-26T15:33:02.000Z"
+  },
+  {
+   "src": "DEV",
+   "t": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+   "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+   "up": 38,
+   "com": 25,
+   "at": "2026-12-27T12:20:18Z"
   },
   {
    "src": "Hacker News",
    "t": "Ask HN: What is with the whole stop reading code posts?",
    "url": "https://news.ycombinator.com/item?id=51063238",
    "link": "",
-   "up": 318,
-   "com": 306,
+   "up": 320,
+   "com": 307,
    "at": "2026-12-26T16:42:17.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "url": "https://news.ycombinator.com/item?id=51062008",
+   "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "up": 262,
+   "com": 146,
+   "at": "2026-12-26T15:20:23.000Z"
   }
  ]
 }
