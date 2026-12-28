@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-28T14:31:03.797Z"
+  "updated": "2026-12-28T15:01:13.891Z"
  },
  "pulse": {
   "trending": 78,
   "accelerating": 0,
   "newModels": 13,
-  "discussions": 45,
-  "stars": 5549
+  "discussions": 47,
+  "stars": 5530
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 7,551",
-    "~1,842 in 24h",
+    "★ 7,569",
+    "~1,837 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 93,
-   "grow": 11,
+   "grow": 12,
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "meta": [
-    "★ 3,917",
-    "+1,152 in 24h",
+    "★ 3,945",
+    "+1,163 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-25T22:36:33Z",
@@ -66,11 +66,27 @@
    "url": "https://huggingface.co/zai-org/GLM-5.4"
   },
   {
+   "name": "TinyASR",
+   "owner": "TelegramMessenger",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 89,
+   "grow": null,
+   "desc": "Model on Hugging Face · open source · ♥ 910",
+   "meta": [
+    "0 downloads",
+    "Released 11 days ago"
+   ],
+   "at": "2026-12-17T03:48:21.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+  },
+  {
    "name": "Muse-Glimmer-1.5-30B",
    "owner": "meta-models",
    "src": "hf",
    "cat": "Vision",
-   "score": 89,
+   "score": 87,
    "grow": 8,
    "desc": "Vision on Hugging Face · open source · ♥ 2.2K",
    "meta": [
@@ -82,29 +98,13 @@
    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
   },
   {
-   "name": "TinyASR",
-   "owner": "TelegramMessenger",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 87,
-   "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 902",
-   "meta": [
-    "0 downloads",
-    "Released 11 days ago"
-   ],
-   "at": "2026-12-17T03:48:21.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/TelegramMessenger/TinyASR"
-  },
-  {
    "name": "Neutrino-2",
    "owner": "FermionResearch",
    "src": "hf",
    "cat": "Agents",
    "score": 87,
    "grow": 23,
-   "desc": "Model on Hugging Face · open weights · ♥ 663",
+   "desc": "Model on Hugging Face · open weights · ♥ 664",
    "meta": [
     "15K downloads",
     "Released 5 days ago"
@@ -119,11 +119,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 86,
-   "grow": 61,
+   "grow": 63,
    "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
    "meta": [
-    "★ 2,150",
-    "+2,162 in 24h",
+    "★ 2,189",
+    "+2,147 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-23T04:35:10Z",
@@ -156,7 +156,7 @@
    "desc": "Model on Hugging Face · open source · ♥ 12K",
    "meta": [
     "583K downloads",
-    "Released 25 days ago"
+    "Released 26 days ago"
    ],
    "at": "2026-12-03T02:45:46.000Z",
    "breakout": null,
@@ -172,7 +172,7 @@
    "grow": null,
    "desc": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit.",
    "meta": [
-    "▲ 79 upvotes",
+    "▲ 80 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-12-23T19:00:00.000Z",
@@ -207,8 +207,8 @@
    "name": "LiteloaderCC",
    "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
    "from": "GitHub",
-   "use": 2162,
-   "useLabel": "+2,162 stars/day",
+   "use": 2147,
+   "useLabel": "+2,147 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -356,10 +356,10 @@
  "github": [
   {
    "repo": "LiteLoaderCC/LiteloaderCC",
-   "stars": 2150,
-   "d24": 2162,
+   "stars": 2189,
+   "d24": 2147,
    "est": false,
-   "forks": 242,
+   "forks": 245,
    "contrib": null,
    "score": 86,
    "cat": "Agents",
@@ -367,10 +367,10 @@
   },
   {
    "repo": "yetone/alma",
-   "stars": 7551,
-   "d24": 1842,
+   "stars": 7569,
+   "d24": 1837,
    "est": true,
-   "forks": 1161,
+   "forks": 1162,
    "contrib": 72,
    "score": 93,
    "cat": "Agents",
@@ -378,10 +378,10 @@
   },
   {
    "repo": "context-dot-dev/blood-browser",
-   "stars": 3917,
-   "d24": 1152,
+   "stars": 3945,
+   "d24": 1163,
    "est": false,
-   "forks": 268,
+   "forks": 270,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -390,7 +390,7 @@
   {
    "repo": "vunokfertoas/codex-jailbreak",
    "stars": 1919,
-   "d24": 393,
+   "d24": 383,
    "est": false,
    "forks": 241,
    "contrib": null,
@@ -409,7 +409,18 @@
    "grow": 17,
    "score": 90,
    "cat": "LLMs",
-   "likes": 1142
+   "likes": 1144
+  },
+  {
+   "name": "TinyASR",
+   "org": "TelegramMessenger",
+   "lic": "Open source",
+   "at": "2026-12-17T03:48:21.000Z",
+   "dl": 0,
+   "grow": null,
+   "score": 89,
+   "cat": "Infrastructure",
+   "likes": 910
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
@@ -419,20 +430,9 @@
    "at": "2026-12-10T21:32:05.000Z",
    "dl": 90848,
    "grow": 8,
-   "score": 89,
-   "cat": "Vision",
-   "likes": 2242
-  },
-  {
-   "name": "TinyASR",
-   "org": "TelegramMessenger",
-   "lic": "Open source",
-   "at": "2026-12-17T03:48:21.000Z",
-   "dl": 0,
-   "grow": null,
    "score": 87,
-   "cat": "Infrastructure",
-   "likes": 902
+   "cat": "Vision",
+   "likes": 2244
   },
   {
    "name": "Neutrino-2",
@@ -443,7 +443,7 @@
    "grow": 23,
    "score": 87,
    "cat": "Agents",
-   "likes": 663
+   "likes": 664
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -455,7 +455,7 @@
    "grow": 5,
    "score": 86,
    "cat": "Infrastructure",
-   "likes": 3013
+   "likes": 3015
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -467,7 +467,7 @@
    "grow": 3,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 12057
+   "likes": 12062
   }
  ],
  "free": [
@@ -760,6 +760,13 @@
  },
  "headlines": [
   {
+   "t": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+   "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+   "at": "2026-12-28T14:35:19Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney",
    "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
    "at": "2026-12-28T14:00:23Z",
@@ -858,13 +865,6 @@
    "kind": "News"
   },
   {
-   "t": "Hong Kong's $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows; nine of this year's 10 largest listings are trading underwater",
-   "url": "https://www.techmeme.com/261228/p1#a261228p1",
-   "at": "2026-12-28T05:10:00.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
    "t": "world impact, not model benchmarks: Satya Nadella",
    "url": "https://www.tribuneindia.com/news/business/ai-progress-must-be-judged-by-real-world-impact-not-model-benchmarks-satya-nadella/",
    "at": "2026-12-28T02:17:33Z",
@@ -878,8 +878,8 @@
    "t": "I'm Exhausted",
    "url": "https://news.ycombinator.com/item?id=51083345",
    "link": "",
-   "up": 1335,
-   "com": 506,
+   "up": 1500,
+   "com": 596,
    "at": "2026-12-28T07:38:47.000Z"
   },
   {
@@ -887,35 +887,35 @@
    "t": "Anthropic engineer confirms putting a trojan in Claude Desktop",
    "url": "https://news.ycombinator.com/item?id=51080837",
    "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "up": 1891,
-   "com": 537,
+   "up": 2006,
+   "com": 568,
    "at": "2026-12-28T02:32:15.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "M4 Max on Linux: up to 2.8× the battery life",
-   "url": "https://news.ycombinator.com/item?id=51080048",
-   "link": "https://axxzywastaken.github.io/aurora-feed/",
-   "up": 619,
-   "com": 311,
-   "at": "2026-12-28T00:56:44.000Z"
   },
   {
    "src": "Hacker News",
    "t": "SomebodyGPT – Humans Replace AI",
    "url": "https://news.ycombinator.com/item?id=51086663",
    "link": "https://somebodygpt.com/",
-   "up": 61,
-   "com": 29,
+   "up": 147,
+   "com": 75,
    "at": "2026-12-28T12:39:41.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "M4 Max on Linux: up to 2.8× the battery life",
+   "url": "https://news.ycombinator.com/item?id=51080048",
+   "link": "https://axxzywastaken.github.io/aurora-feed/",
+   "up": 642,
+   "com": 322,
+   "at": "2026-12-28T00:56:44.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
    "url": "https://news.ycombinator.com/item?id=51079241",
    "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
-   "up": 496,
-   "com": 354,
+   "up": 510,
+   "com": 360,
    "at": "2026-12-27T23:05:55.000Z"
   },
   {
@@ -923,7 +923,7 @@
    "t": "JSON Huang: an algorithm for parsing JSON on GPUs",
    "url": "https://news.ycombinator.com/item?id=51075712",
    "link": "http://chunkofcoal.com/posts/gpu-json/",
-   "up": 610,
+   "up": 615,
    "com": 105,
    "at": "2026-12-27T16:51:00.000Z"
   }
