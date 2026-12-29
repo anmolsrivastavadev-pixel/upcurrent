@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-29T08:31:01.523Z"
+  "updated": "2026-12-29T09:01:12.943Z"
  },
  "pulse": {
   "trending": 77,
   "accelerating": 0,
   "newModels": 9,
-  "discussions": 59,
-  "stars": 3913
+  "discussions": 58,
+  "stars": 3345
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 7,884",
-    "~1,626 in 24h",
+    "★ 7,890",
+    "~1,620 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": null,
+   "grow": 4,
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "meta": [
-    "★ 4,502",
-    "~1,319 in 24h",
+    "★ 4,519",
+    "+755 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-25T22:36:33Z",
@@ -103,11 +103,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 87,
-   "grow": 10,
+   "grow": 11,
    "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
    "meta": [
-    "★ 2,781",
-    "+968 in 24h",
+    "★ 2,802",
+    "+970 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-23T04:35:10Z",
@@ -147,19 +147,19 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
-   "name": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+   "name": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
    "owner": "Paper",
    "src": "paper",
-   "url": "https://huggingface.co/papers/2612.37545",
+   "url": "https://huggingface.co/papers/2612.44721",
    "cat": "Research",
    "score": 85,
    "grow": null,
-   "desc": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science.",
+   "desc": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker).",
    "meta": [
-    "▲ 16 upvotes",
+    "▲ 31 upvotes",
     "Hugging Face Papers"
    ],
-   "at": "2026-12-21T19:00:00.000Z",
+   "at": "2026-12-27T19:00:00.000Z",
    "breakout": null
   },
   {
@@ -172,7 +172,7 @@
    "grow": null,
    "desc": "From neural nets to production AI in 542 free lessons",
    "meta": [
-    "▲ 247 votes",
+    "▲ 248 votes",
     "22 comments",
     "Launched yesterday"
    ],
@@ -208,8 +208,8 @@
    "name": "alma",
    "url": "https://github.com/yetone/alma",
    "from": "GitHub",
-   "use": 1626,
-   "useLabel": "~1,626 stars/day",
+   "use": 1620,
+   "useLabel": "~1,620 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -323,36 +323,36 @@
  "github": [
   {
    "repo": "yetone/alma",
-   "stars": 7884,
-   "d24": 1626,
+   "stars": 7890,
+   "d24": 1620,
    "est": true,
-   "forks": 1224,
+   "forks": 1227,
    "contrib": 72,
    "score": 92,
    "cat": "Agents",
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
   },
   {
-   "repo": "context-dot-dev/blood-browser",
-   "stars": 4502,
-   "d24": 1319,
-   "est": true,
-   "forks": 319,
-   "contrib": null,
-   "score": 92,
-   "cat": "Agents",
-   "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
-  },
-  {
    "repo": "LiteLoaderCC/LiteloaderCC",
-   "stars": 2781,
-   "d24": 968,
+   "stars": 2802,
+   "d24": 970,
    "est": false,
-   "forks": 290,
+   "forks": 291,
    "contrib": null,
    "score": 87,
    "cat": "Agents",
    "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"
+  },
+  {
+   "repo": "context-dot-dev/blood-browser",
+   "stars": 4519,
+   "d24": 755,
+   "est": false,
+   "forks": 321,
+   "contrib": null,
+   "score": 92,
+   "cat": "Agents",
+   "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
   }
  ],
  "models": [
@@ -365,7 +365,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1282
+   "likes": 1296
   },
   {
    "name": "GLM-5.4",
@@ -376,7 +376,7 @@
    "grow": 0,
    "score": 89,
    "cat": "LLMs",
-   "likes": 1254
+   "likes": 1255
   },
   {
    "name": "Neutrino-2",
@@ -399,7 +399,7 @@
    "grow": null,
    "score": 87,
    "cat": "Vision",
-   "likes": 2324
+   "likes": 2325
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -411,7 +411,7 @@
    "grow": 0,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 12200
+   "likes": 12203
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -730,7 +730,7 @@
    "kind": "News"
   },
   {
-   "t": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test",
+   "t": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts and says iOS and Android apps had a similar test",
    "url": "https://www.techmeme.com/261228/p23#a261228p23",
    "at": "2026-12-29T01:41:52.000Z",
    "src": "Techmeme",
@@ -741,6 +741,27 @@
    "url": "https://www.techmeme.com/261228/p22#a261228p22",
    "at": "2026-12-29T00:50:32.000Z",
    "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI Employees Invited to Watch a Screening of 'Artificial'",
+   "url": "https://www.businessinsider.com/openai-artificial-movie-sam-altman-andrew-garfield-invites-employees-screening-2026-12",
+   "at": "2026-12-28T21:00:12Z",
+   "src": "Business Insider",
+   "kind": "News"
+  },
+  {
+   "t": "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed",
+   "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode",
+   "at": "2026-12-28T20:59:13Z",
+   "src": "TNW",
+   "kind": "News"
+  },
+  {
+   "t": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "at": "2026-12-28T20:33:01Z",
+   "src": "TechCrunch",
    "kind": "News"
   },
   {
@@ -800,30 +821,9 @@
    "kind": "News"
   },
   {
-   "t": "AWS details its Codex-powered OpenAI agents, free during preview",
-   "url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
-   "at": "2026-12-28T18:34:28Z",
-   "src": "TNW",
-   "kind": "News"
-  },
-  {
-   "t": "State attorneys general sue OpenAI and Anthropic over AI risks",
-   "url": "https://www.newsbytesapp.com/news/science/state-attorneys-general-sue-openai-and-anthropic-over-ai-risks/tldr",
-   "at": "2026-12-28T18:30:34Z",
-   "src": "NewsBytes",
-   "kind": "News"
-  },
-  {
    "t": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
    "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
    "at": "2026-12-28T14:35:19Z",
-   "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
-   "at": "2026-12-28T14:00:23Z",
    "src": "The Guardian",
    "kind": "News"
   }
@@ -834,8 +834,8 @@
    "t": "Time to DeClaude",
    "url": "https://news.ycombinator.com/item?id=51093837",
    "link": "https://de-claude.net/",
-   "up": 1643,
-   "com": 366,
+   "up": 1666,
+   "com": 375,
    "at": "2026-12-28T20:36:07.000Z"
   },
   {
@@ -843,8 +843,8 @@
    "t": "Check if Claude Desktop's hidden device check ran on your computer",
    "url": "https://news.ycombinator.com/item?id=51093851",
    "link": "https://github.com/LayoutXML/Umber-Finch-check",
-   "up": 923,
-   "com": 320,
+   "up": 935,
+   "com": 324,
    "at": "2026-12-28T20:36:56.000Z"
   },
   {
@@ -852,8 +852,8 @@
    "t": "Removing a fraud prevention test from Claude",
    "url": "https://news.ycombinator.com/item?id=51097445",
    "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "up": 511,
-   "com": 345,
+   "up": 545,
+   "com": 370,
    "at": "2026-12-29T01:18:53.000Z"
   },
   {
@@ -861,8 +861,8 @@
    "t": "Every \"rogue AI\" incident was prompted to go rogue",
    "url": "https://news.ycombinator.com/item?id=51098769",
    "link": "https://emeraldbook.org/news/dec-2526-2/",
-   "up": 300,
-   "com": 144,
+   "up": 321,
+   "com": 149,
    "at": "2026-12-29T04:13:21.000Z"
   },
   {
@@ -870,8 +870,8 @@
    "t": "Claymation with Three.js",
    "url": "https://news.ycombinator.com/item?id=51090336",
    "link": "https://github.com/fournarin/claymation",
-   "up": 805,
-   "com": 137,
+   "up": 820,
+   "com": 139,
    "at": "2026-12-28T16:52:49.000Z"
   },
   {
@@ -879,8 +879,8 @@
    "t": "The Mind of a DeepSeek Engineer",
    "url": "https://news.ycombinator.com/item?id=51093131",
    "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-   "up": 546,
-   "com": 266,
+   "up": 566,
+   "com": 274,
    "at": "2026-12-28T19:51:59.000Z"
   }
  ]
