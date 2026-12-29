@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-29T11:31:04.125Z"
+  "updated": "2026-12-29T12:01:12.989Z"
  },
  "pulse": {
   "trending": 77,
   "accelerating": 0,
   "newModels": 9,
-  "discussions": 57,
-  "stars": 3227
+  "discussions": 62,
+  "stars": 2126
  },
  "rising": [
   {
@@ -21,11 +21,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 92,
-   "grow": null,
+   "grow": 2,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 7,927",
-    "~1,594 in 24h",
+    "★ 7,937",
+    "+488 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -41,8 +41,8 @@
    "grow": 6,
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "meta": [
-    "★ 4,590",
-    "+734 in 24h",
+    "★ 4,607",
+    "+738 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-25T22:36:33Z",
@@ -88,7 +88,7 @@
    "cat": "Agents",
    "score": 89,
    "grow": 0,
-   "desc": "Model on Hugging Face · open weights · ♥ 763",
+   "desc": "Model on Hugging Face · open weights · ♥ 765",
    "meta": [
     "15K downloads",
     "Released 6 days ago"
@@ -103,11 +103,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 87,
-   "grow": 14,
+   "grow": 15,
    "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
    "meta": [
-    "★ 2,875",
-    "+899 in 24h",
+    "★ 2,894",
+    "+900 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-23T04:35:10Z",
@@ -136,7 +136,7 @@
    "src": "hf",
    "cat": "Infrastructure",
    "score": 85,
-   "grow": 0,
+   "grow": null,
    "desc": "Model on Hugging Face · open source · ♥ 12K",
    "meta": [
     "583K downloads",
@@ -156,7 +156,7 @@
    "grow": null,
    "desc": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker).",
    "meta": [
-    "▲ 40 upvotes",
+    "▲ 41 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-12-27T19:00:00.000Z",
@@ -172,7 +172,7 @@
    "grow": null,
    "desc": "From neural nets to production AI in 542 free lessons",
    "meta": [
-    "▲ 249 votes",
+    "▲ 250 votes",
     "22 comments",
     "Launched yesterday"
    ],
@@ -205,11 +205,11 @@
    "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "alma",
-   "url": "https://github.com/yetone/alma",
+   "name": "LiteloaderCC",
+   "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
    "from": "GitHub",
-   "use": 1594,
-   "useLabel": "~1,594 stars/day",
+   "use": 900,
+   "useLabel": "+900 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -322,22 +322,11 @@
  ],
  "github": [
   {
-   "repo": "yetone/alma",
-   "stars": 7927,
-   "d24": 1594,
-   "est": true,
-   "forks": 1239,
-   "contrib": 72,
-   "score": 92,
-   "cat": "Agents",
-   "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
-  },
-  {
    "repo": "LiteLoaderCC/LiteloaderCC",
-   "stars": 2875,
-   "d24": 899,
+   "stars": 2894,
+   "d24": 900,
    "est": false,
-   "forks": 294,
+   "forks": 295,
    "contrib": null,
    "score": 87,
    "cat": "Agents",
@@ -345,14 +334,25 @@
   },
   {
    "repo": "context-dot-dev/blood-browser",
-   "stars": 4590,
-   "d24": 734,
+   "stars": 4607,
+   "d24": 738,
    "est": false,
-   "forks": 334,
+   "forks": 336,
    "contrib": null,
    "score": 92,
    "cat": "Agents",
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
+  },
+  {
+   "repo": "yetone/alma",
+   "stars": 7937,
+   "d24": 488,
+   "est": false,
+   "forks": 1240,
+   "contrib": 72,
+   "score": 92,
+   "cat": "Agents",
+   "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
   }
  ],
  "models": [
@@ -365,7 +365,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1382
+   "likes": 1387
   },
   {
    "name": "GLM-5.4",
@@ -376,7 +376,7 @@
    "grow": 0,
    "score": 89,
    "cat": "LLMs",
-   "likes": 1263
+   "likes": 1265
   },
   {
    "name": "Neutrino-2",
@@ -387,7 +387,7 @@
    "grow": 0,
    "score": 89,
    "cat": "Agents",
-   "likes": 763
+   "likes": 765
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
@@ -408,10 +408,10 @@
    "lic": "Open source",
    "at": "2026-12-03T02:45:46.000Z",
    "dl": 582664,
-   "grow": 0,
+   "grow": null,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 12222
+   "likes": 12225
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -744,7 +744,7 @@
    "kind": "News"
   },
   {
-   "t": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts and says iOS and Android apps had a similar test",
+   "t": "Anthropic removes a Claude Desktop \"fraud prevention test\" that profiled devices on <10% of personal accounts and says iOS and Android apps had a similar test",
    "url": "https://www.techmeme.com/261228/p23#a261228p23",
    "at": "2026-12-29T01:41:52.000Z",
    "src": "Techmeme",
@@ -755,6 +755,13 @@
    "url": "https://www.techmeme.com/261228/p22#a261228p22",
    "at": "2026-12-29T00:50:32.000Z",
    "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "The tech that was fixed in 2026, and tech that still needs fixing",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/29/the-tech-that-was-fixed-in-2026-and-tech-that-still-needs-fixing",
+   "at": "2026-12-29T00:00:00Z",
+   "src": "The Star",
    "kind": "News"
   },
   {
@@ -814,13 +821,6 @@
    "kind": "News"
   },
   {
-   "t": "Apple wins document order against OpenAI, but must narrow its searches",
-   "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
-   "at": "2026-12-28T19:29:00Z",
-   "src": "9to5Mac",
-   "kind": "News"
-  },
-  {
    "t": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode",
    "url": "https://www.techmeme.com/261228/p20#a261228p20",
    "at": "2026-12-28T19:05:20.000Z",
@@ -834,8 +834,8 @@
    "t": "Time to DeClaude",
    "url": "https://news.ycombinator.com/item?id=51093837",
    "link": "https://de-claude.net/",
-   "up": 1778,
-   "com": 421,
+   "up": 1794,
+   "com": 429,
    "at": "2026-12-28T20:36:07.000Z"
   },
   {
@@ -843,8 +843,8 @@
    "t": "Removing a fraud prevention test from Claude",
    "url": "https://news.ycombinator.com/item?id=51097445",
    "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "up": 743,
-   "com": 537,
+   "up": 765,
+   "com": 562,
    "at": "2026-12-29T01:18:53.000Z"
   },
   {
@@ -852,8 +852,8 @@
    "t": "Check if Claude Desktop's hidden device check ran on your computer",
    "url": "https://news.ycombinator.com/item?id=51093851",
    "link": "https://github.com/LayoutXML/Umber-Finch-check",
-   "up": 987,
-   "com": 337,
+   "up": 998,
+   "com": 338,
    "at": "2026-12-28T20:36:56.000Z"
   },
   {
@@ -861,8 +861,8 @@
    "t": "Every \"rogue AI\" incident was prompted to go rogue",
    "url": "https://news.ycombinator.com/item?id=51098769",
    "link": "https://emeraldbook.org/news/dec-2526-2/",
-   "up": 363,
-   "com": 184,
+   "up": 369,
+   "com": 189,
    "at": "2026-12-29T04:13:21.000Z"
   },
   {
@@ -870,7 +870,7 @@
    "t": "Claymation with Three.js",
    "url": "https://news.ycombinator.com/item?id=51090336",
    "link": "https://github.com/fournarin/claymation",
-   "up": 864,
+   "up": 875,
    "com": 148,
    "at": "2026-12-28T16:52:49.000Z"
   },
@@ -879,8 +879,8 @@
    "t": "The Mind of a DeepSeek Engineer",
    "url": "https://news.ycombinator.com/item?id=51093131",
    "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-   "up": 665,
-   "com": 310,
+   "up": 688,
+   "com": 315,
    "at": "2026-12-28T19:51:59.000Z"
   }
  ]
