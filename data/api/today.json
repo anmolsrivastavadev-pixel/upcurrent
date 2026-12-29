@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-29T17:30:58.008Z"
+  "updated": "2026-12-29T18:01:09.513Z"
  },
  "pulse": {
   "trending": 78,
   "accelerating": 0,
-  "newModels": 7,
-  "discussions": 60,
-  "stars": 6048
+  "newModels": 8,
+  "discussions": 59,
+  "stars": 6042
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
    "meta": [
-    "★ 2,057",
-    "~4,114 in 24h",
+    "★ 2,058",
+    "~4,116 in 24h",
     "Created 8h ago"
    ],
    "at": "2026-12-29T09:47:29Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 91,
-   "grow": 10,
+   "grow": 11,
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "meta": [
-    "★ 4,770",
-    "+728 in 24h",
+    "★ 4,796",
+    "+745 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-25T22:36:33Z",
@@ -58,8 +58,8 @@
    "grow": 3,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 8,015",
-    "+418 in 24h",
+    "★ 8,017",
+    "+404 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -73,7 +73,7 @@
    "cat": "Infrastructure",
    "score": 90,
    "grow": null,
-   "desc": "Model on Hugging Face · open source · ♥ 1.6K",
+   "desc": "Model on Hugging Face · open source · ♥ 1.7K",
    "meta": [
     "0 downloads",
     "Released 13 days ago"
@@ -81,6 +81,22 @@
    "at": "2026-12-17T03:48:21.000Z",
    "breakout": null,
    "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+  },
+  {
+   "name": "Neutrino-2",
+   "owner": "FermionResearch",
+   "src": "hf",
+   "cat": "Agents",
+   "score": 90,
+   "grow": null,
+   "desc": "Model on Hugging Face · open weights · ♥ 849",
+   "meta": [
+    "17K downloads",
+    "Released 6 days ago"
+   ],
+   "at": "2026-12-23T13:48:21.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2"
   },
   {
    "name": "GLM-5.4",
@@ -99,27 +115,28 @@
    "url": "https://huggingface.co/zai-org/GLM-5.4"
   },
   {
-   "name": "Neutrino-2",
-   "owner": "FermionResearch",
-   "src": "hf",
+   "name": "LiteloaderCC",
+   "owner": "LiteLoaderCC",
+   "src": "gh",
    "cat": "Agents",
-   "score": 89,
-   "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 829",
+   "score": 86,
+   "grow": 21,
+   "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
    "meta": [
-    "17K downloads",
-    "Released 6 days ago"
+    "★ 3,037",
+    "+777 in 24h",
+    "Created 7 days ago"
    ],
-   "at": "2026-12-23T13:48:21.000Z",
+   "at": "2026-12-23T04:35:10Z",
    "breakout": null,
-   "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+   "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
    "owner": "meta-models",
    "src": "hf",
    "cat": "Vision",
-   "score": 87,
+   "score": 86,
    "grow": 9,
    "desc": "Vision on Hugging Face · open source · ♥ 2.4K",
    "meta": [
@@ -129,23 +146,6 @@
    "at": "2026-12-10T21:32:05.000Z",
    "breakout": null,
    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
-  },
-  {
-   "name": "LiteloaderCC",
-   "owner": "LiteLoaderCC",
-   "src": "gh",
-   "cat": "Agents",
-   "score": 86,
-   "grow": 20,
-   "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-   "meta": [
-    "★ 3,028",
-    "+788 in 24h",
-    "Created 7 days ago"
-   ],
-   "at": "2026-12-23T04:35:10Z",
-   "breakout": null,
-   "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -208,8 +208,8 @@
    "name": "gflow4ai",
    "url": "https://github.com/andrew-babo/gflow4ai",
    "from": "GitHub",
-   "use": 4114,
-   "useLabel": "~4,114 stars/day",
+   "use": 4116,
+   "useLabel": "~4,116 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -323,8 +323,8 @@
  "github": [
   {
    "repo": "andrew-babo/gflow4ai",
-   "stars": 2057,
-   "d24": 4114,
+   "stars": 2058,
+   "d24": 4116,
    "est": true,
    "forks": 39,
    "contrib": null,
@@ -334,8 +334,8 @@
   },
   {
    "repo": "LiteLoaderCC/LiteloaderCC",
-   "stars": 3028,
-   "d24": 788,
+   "stars": 3037,
+   "d24": 777,
    "est": false,
    "forks": 307,
    "contrib": null,
@@ -345,8 +345,8 @@
   },
   {
    "repo": "context-dot-dev/blood-browser",
-   "stars": 4770,
-   "d24": 728,
+   "stars": 4796,
+   "d24": 745,
    "est": false,
    "forks": 355,
    "contrib": null,
@@ -356,10 +356,10 @@
   },
   {
    "repo": "yetone/alma",
-   "stars": 8015,
-   "d24": 418,
+   "stars": 8017,
+   "d24": 404,
    "est": false,
-   "forks": 1258,
+   "forks": 1260,
    "contrib": 72,
    "score": 90,
    "cat": "Agents",
@@ -376,7 +376,18 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 1626
+   "likes": 1663
+  },
+  {
+   "name": "Neutrino-2",
+   "org": "FermionResearch",
+   "lic": "Open weights",
+   "at": "2026-12-23T13:48:21.000Z",
+   "dl": 17366,
+   "grow": null,
+   "score": 90,
+   "cat": "Agents",
+   "likes": 849
   },
   {
    "name": "GLM-5.4",
@@ -387,18 +398,7 @@
    "grow": null,
    "score": 89,
    "cat": "LLMs",
-   "likes": 1284
-  },
-  {
-   "name": "Neutrino-2",
-   "org": "FermionResearch",
-   "lic": "Open weights",
-   "at": "2026-12-23T13:48:21.000Z",
-   "dl": 17366,
-   "grow": null,
-   "score": 89,
-   "cat": "Agents",
-   "likes": 829
+   "likes": 1285
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
@@ -408,7 +408,7 @@
    "at": "2026-12-10T21:32:05.000Z",
    "dl": 99263,
    "grow": 9,
-   "score": 87,
+   "score": 86,
    "cat": "Vision",
    "likes": 2354
   },
@@ -422,7 +422,7 @@
    "grow": null,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 12246
+   "likes": 12250
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -434,7 +434,7 @@
    "grow": null,
    "score": 83,
    "cat": "Infrastructure",
-   "likes": 3133
+   "likes": 3134
   }
  ],
  "free": [
@@ -727,6 +727,13 @@
  },
  "headlines": [
   {
+   "t": "Google says hackers stole code linked to Gemini AI models over Christmas ",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "at": "2026-12-29T17:50:11Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "Beyond the UK, 1975 was also a landmark year | Brief letters",
    "url": "https://www.theguardian.com/us-news/2026/dec/29/in-the-wider-world-beyond-the-uk-1975-was-also-a-landmark-year",
    "at": "2026-12-29T17:23:37Z",
@@ -766,13 +773,6 @@
    "url": "https://www.techmeme.com/261229/p11#a261229p11",
    "at": "2026-12-29T16:25:01.000Z",
    "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "Google says hackers stole code linked to Gemini AI models over Christmas ",
-   "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-   "at": "2026-12-29T16:12:23Z",
-   "src": "The Guardian",
    "kind": "News"
   },
   {
@@ -832,10 +832,10 @@
    "kind": "News"
   },
   {
-   "t": "How useful is AI outside the office? 10 practical ways to use ChatGPT, Claude and Gemini in everyday life, from understanding confusing bills and planning a budget to preparing for job interviews and",
-   "url": "https://timesofindia.indiatimes.com/technology/aiq/how-useful-is-ai-outside-the-office-10-practical-ways-to-use-chatgpt-claude-and-gemini-in-everyday-life-from-understanding-confusing-bills-and-planning-a-budget-to-preparing-for-job-interviews-and-making-sense-of-complicated-documents/articleshow/137126171.cms",
-   "at": "2026-12-29T05:30:00Z",
-   "src": "Times of India",
+   "t": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+   "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+   "at": "2026-12-29T06:00:44Z",
+   "src": "The Guardian",
    "kind": "News"
   }
  ],
@@ -845,8 +845,8 @@
    "t": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
    "url": "https://news.ycombinator.com/item?id=51104011",
    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "up": 775,
-   "com": 439,
+   "up": 862,
+   "com": 492,
    "at": "2026-12-29T14:16:35.000Z"
   },
   {
@@ -854,8 +854,8 @@
    "t": "I'm starting to feel like I need a lawyer present when talking to Claude",
    "url": "https://news.ycombinator.com/item?id=51104148",
    "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
-   "up": 410,
-   "com": 184,
+   "up": 506,
+   "com": 208,
    "at": "2026-12-29T14:26:54.000Z"
   },
   {
@@ -863,35 +863,35 @@
    "t": "Time to DeClaude",
    "url": "https://news.ycombinator.com/item?id=51093837",
    "link": "https://de-claude.net/",
-   "up": 1986,
-   "com": 490,
+   "up": 1993,
+   "com": 491,
    "at": "2026-12-28T20:36:07.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "url": "https://news.ycombinator.com/item?id=51102198",
-   "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-   "up": 506,
-   "com": 271,
-   "at": "2026-12-29T11:37:46.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
    "url": "https://news.ycombinator.com/item?id=51105330",
    "link": "https://github.com/simeronAI/marlin",
-   "up": 142,
-   "com": 43,
+   "up": 189,
+   "com": 55,
    "at": "2026-12-29T15:45:09.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "url": "https://news.ycombinator.com/item?id=51102198",
+   "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "up": 529,
+   "com": 292,
+   "at": "2026-12-29T11:37:46.000Z"
   },
   {
    "src": "Hacker News",
    "t": "Anthropic removes Claude feature that silently scanned your devices",
    "url": "https://news.ycombinator.com/item?id=51101985",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "up": 422,
-   "com": 162,
+   "up": 460,
+   "com": 183,
    "at": "2026-12-29T11:12:53.000Z"
   }
  ]
