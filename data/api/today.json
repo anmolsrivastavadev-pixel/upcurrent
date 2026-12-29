@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-28T23:30:55.469Z"
+  "updated": "2026-12-29T00:01:13.135Z"
  },
  "pulse": {
   "trending": 77,
   "accelerating": 0,
   "newModels": 11,
   "discussions": 48,
-  "stars": 2885
+  "stars": 2838
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": 3,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 7,659",
-    "+404 in 24h",
+    "★ 7,665",
+    "+399 in 24h",
     "Created 4 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -41,8 +41,8 @@
    "grow": 20,
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "meta": [
-    "★ 4,244",
-    "+1,004 in 24h",
+    "★ 4,251",
+    "+984 in 24h",
     "Created 3 days ago"
    ],
    "at": "2026-12-25T22:36:33Z",
@@ -104,7 +104,7 @@
    "cat": "Agents",
    "score": 87,
    "grow": null,
-   "desc": "Model on Hugging Face · open weights · ♥ 701",
+   "desc": "Model on Hugging Face · open weights · ♥ 703",
    "meta": [
     "15K downloads",
     "Released 5 days ago"
@@ -119,11 +119,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 86,
-   "grow": 83,
+   "grow": 84,
    "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
    "meta": [
-    "★ 2,447",
-    "+1,477 in 24h",
+    "★ 2,461",
+    "+1,455 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-23T04:35:10Z",
@@ -131,27 +131,11 @@
    "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
   },
   {
-   "name": "NemoChonk-Nano-95B-A7B-Preview",
-   "owner": "mistralai",
-   "src": "hf",
-   "cat": "Infrastructure",
-   "score": 86,
-   "grow": 0,
-   "desc": "Model on Hugging Face · open weights · ♥ 3.1K",
-   "meta": [
-    "55K downloads",
-    "Released 12 days ago"
-   ],
-   "at": "2026-12-16T13:29:19.000Z",
-   "breakout": null,
-   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
-  },
-  {
    "name": "Qwen4-35B-A3B",
    "owner": "Qwen",
    "src": "hf",
    "cat": "Infrastructure",
-   "score": 85,
+   "score": 86,
    "grow": 0,
    "desc": "Model on Hugging Face · open source · ♥ 12K",
    "meta": [
@@ -161,6 +145,22 @@
    "at": "2026-12-03T02:45:46.000Z",
    "breakout": null,
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "name": "NemoChonk-Nano-95B-A7B-Preview",
+   "owner": "mistralai",
+   "src": "hf",
+   "cat": "Infrastructure",
+   "score": 85,
+   "grow": 0,
+   "desc": "Model on Hugging Face · open weights · ♥ 3.1K",
+   "meta": [
+    "55K downloads",
+    "Released 12 days ago"
+   ],
+   "at": "2026-12-16T13:29:19.000Z",
+   "breakout": null,
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
    "name": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
@@ -182,11 +182,33 @@
  "breakouts": [],
  "hype": [
   {
+   "name": "Opus 5.6",
+   "url": null,
+   "from": null,
+   "use": null,
+   "useLabel": "No public numbers",
+   "usePct": null,
+   "talk": [
+    {
+     "src": "Techmeme",
+     "t": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\"",
+     "url": "https://www.techmeme.com/261228/p15#a261228p15"
+    },
+    {
+     "src": "YouTube",
+     "t": "I Used 10 Billion Tokens to Build One Game With Claude Opus 5.6",
+     "url": "https://www.youtube.com/watch?v=ZxOz0cq-Lz4"
+    }
+   ],
+   "buzz": 2,
+   "verdict": "Talk only, no public usage numbers"
+  },
+  {
    "name": "LiteloaderCC",
    "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
    "from": "GitHub",
-   "use": 1477,
-   "useLabel": "+1,477 stars/day",
+   "use": 1455,
+   "useLabel": "+1,455 stars/day",
    "usePct": 1,
    "talk": [
     {
@@ -317,10 +339,10 @@
  "github": [
   {
    "repo": "LiteLoaderCC/LiteloaderCC",
-   "stars": 2447,
-   "d24": 1477,
+   "stars": 2461,
+   "d24": 1455,
    "est": false,
-   "forks": 269,
+   "forks": 270,
    "contrib": null,
    "score": 86,
    "cat": "Agents",
@@ -328,10 +350,10 @@
   },
   {
    "repo": "context-dot-dev/blood-browser",
-   "stars": 4244,
-   "d24": 1004,
+   "stars": 4251,
+   "d24": 984,
    "est": false,
-   "forks": 293,
+   "forks": 294,
    "contrib": null,
    "score": 93,
    "cat": "Agents",
@@ -339,10 +361,10 @@
   },
   {
    "repo": "yetone/alma",
-   "stars": 7659,
-   "d24": 404,
+   "stars": 7665,
+   "d24": 399,
    "est": false,
-   "forks": 1178,
+   "forks": 1180,
    "contrib": 72,
    "score": 93,
    "cat": "Agents",
@@ -359,7 +381,7 @@
    "grow": 0,
    "score": 90,
    "cat": "LLMs",
-   "likes": 1194
+   "likes": 1199
   },
   {
    "name": "TinyASR",
@@ -370,7 +392,7 @@
    "grow": null,
    "score": 89,
    "cat": "Infrastructure",
-   "likes": 1092
+   "likes": 1102
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
@@ -382,7 +404,7 @@
    "grow": 8,
    "score": 87,
    "cat": "Vision",
-   "likes": 2279
+   "likes": 2283
   },
   {
    "name": "Neutrino-2",
@@ -393,19 +415,7 @@
    "grow": null,
    "score": 87,
    "cat": "Agents",
-   "likes": 701
-  },
-  {
-   "name": "NemoChonk-Nano-95B-A7B-Preview",
-   "org": "mistralai",
-   "size": "95B",
-   "lic": "Open weights",
-   "at": "2026-12-16T13:29:19.000Z",
-   "dl": 55069,
-   "grow": 0,
-   "score": 86,
-   "cat": "Infrastructure",
-   "likes": 3060
+   "likes": 703
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -415,9 +425,21 @@
    "at": "2026-12-03T02:45:46.000Z",
    "dl": 582664,
    "grow": 0,
+   "score": 86,
+   "cat": "Infrastructure",
+   "likes": 12138
+  },
+  {
+   "name": "NemoChonk-Nano-95B-A7B-Preview",
+   "org": "mistralai",
+   "size": "95B",
+   "lic": "Open weights",
+   "at": "2026-12-16T13:29:19.000Z",
+   "dl": 55069,
+   "grow": 0,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 12134
+   "likes": 3066
   }
  ],
  "free": [
@@ -766,10 +788,31 @@
    "kind": "News"
   },
   {
+   "t": "Why Are Sam Altman & Other Billionaires Preparing For Doomsday? Bernie Sanders Raises Questions",
+   "url": "https://www.freepressjournal.in/tech/why-are-sam-altman-other-billionaires-preparing-for-doomsday-bernie-sanders-raises-questions",
+   "at": "2026-12-28T11:56:00Z",
+   "src": "Free Press Journal",
+   "kind": "News"
+  },
+  {
+   "t": "Singapore charges Megaspeed for alleged Nvidia transfers",
+   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/",
+   "at": "2026-12-28T11:38:36Z",
+   "src": "Bnn Bloomberg",
+   "kind": "News"
+  },
+  {
    "t": "Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex",
    "url": "https://www.techmeme.com/261228/p11#a261228p11",
    "at": "2026-12-28T11:35:02.000Z",
    "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc.",
+   "url": "https://www.manilatimes.net/2026/12/28/tmt-newswire/globenewswire/simpple-ltd-announces-commencement-of-ai-platform-development-through-us-subsidiary-vectnex-inc/2498131",
+   "at": "2026-12-28T11:32:07Z",
+   "src": "The Manila Times",
    "kind": "News"
   },
   {
@@ -798,27 +841,6 @@
    "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/28/south-korea-mounts-all-out-efforts-to-fix-errors-in-homegrown-ai-service/",
    "at": "2026-12-28T11:22:18Z",
    "src": "Bnn Bloomberg",
-   "kind": "News"
-  },
-  {
-   "t": "AI had a wedding, a wild year and a few brushes with disaster: Here's 2026 in review",
-   "url": "https://www.cnbctv18.com/technology/ai-had-a-wedding-a-wild-year-and-a-few-brushes-with-disaster-heres-2026-in-review-20061580.htm",
-   "at": "2026-12-28T11:21:52Z",
-   "src": "CNBC TV18",
-   "kind": "News"
-  },
-  {
-   "t": "Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations",
-   "url": "https://www.techmeme.com/261228/p9#a261228p9",
-   "at": "2026-12-28T11:15:01.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "When engineers build AI gods that kill: The Anthropic engineer who said Claude should be allowed to execute humans",
-   "url": "https://www.naturalnews.com/2026-12-28-when-engineers-build-ai-gods-that-kill.html",
-   "at": "2026-12-28T11:10:20Z",
-   "src": "Natural News",
    "kind": "News"
   }
  ],
@@ -870,12 +892,12 @@
   },
   {
    "src": "Hacker News",
-   "t": "The Mind of a DeepSeek Engineer",
-   "url": "https://news.ycombinator.com/item?id=51093131",
-   "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-   "up": 196,
-   "com": 82,
-   "at": "2026-12-28T19:51:59.000Z"
+   "t": "US launches airstrikes on Cuba",
+   "url": "https://news.ycombinator.com/item?id=51083354",
+   "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+   "up": 817,
+   "com": 1901,
+   "at": "2026-12-28T07:39:31.000Z"
   }
  ]
 }
