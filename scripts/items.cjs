@@ -53,6 +53,24 @@ module.exports = function buildItems(days, data, ROOT) {
     (D.discussions || []).filter(t => t.src === "Hacker News").forEach(t => hn.push([day, t.at, String(t.link || "").toLowerCase(), t.url, t.t, t.up]));
   }
 
+  // Moved or renamed repos (history.json "formerly", matched by GitHub repo id since 30 Dec 2026): the old
+  // name's days join the new name's record, and the old id points to the new one.
+  const alias = {};
+  for (const [key, t] of Object.entries(tracked)) {
+    if (!key.startsWith("gh:") || !(t.formerly || []).length) continue;
+    const to = items.get(key) || get(key, { name: key.slice(3), url: "https://github.com/" + key.slice(3) });
+    for (const old of t.formerly) {
+      const from = items.get("gh:" + old);
+      alias["gh:" + old] = key;
+      if (!from) continue;
+      for (const d of from.days) if (!to.days.some(o => o.d === d.d)) to.days.push(d);
+      to.days.sort((a, b) => a.d.localeCompare(b.d));
+      to.desc = to.desc || from.desc; to.cat = to.cat || from.cat;
+      items.delete("gh:" + old);
+    }
+    to.formerly = t.formerly;
+  }
+
   // Free models and prices, matched to Hugging Face models by name (exact after normalising, or the name plus a
   // short version number such as "ergo" -> "ergo-1.0"), and by lab.
   const lastDay = days[days.length - 1], freeNow = (data[lastDay] || {}).free || [];
@@ -96,7 +114,7 @@ module.exports = function buildItems(days, data, ROOT) {
     const t = tracked[x.id];
     const first = t?.first || (x.days[0] && x.days[0].d + "T23:59:00Z");
     const rec = {
-      id: x.id, kind: x.kind, name: x.name, url: x.url, desc: x.desc, cat: x.cat,
+      id: x.id, kind: x.kind, name: x.name, url: x.url, desc: x.desc, cat: x.cat, ...(x.formerly ? { formerly: x.formerly } : {}),
       first, firstV: t?.firstV ?? null, metric: t?.kind || null, nowV: t?.v ?? null, nowAt: t?.at ?? null, hits: t?.hits || [],
       daysOnList: x.days.filter(d => d.rank).length, bestRank: Math.min(...x.days.map(d => d.rank || 999)),
       peak, beat: pool.length > 1 ? Math.round(100 * pool.filter(p => p < peak).length / (pool.length - 1)) : null, pool: pool.length,
@@ -122,6 +140,6 @@ module.exports = function buildItems(days, data, ROOT) {
     }
     out[x.id] = rec;
   }
-  return { updated: new Date().toISOString(), trackingSince: days[0], count: all.length, items: out };
+  return { updated: new Date().toISOString(), trackingSince: days[0], count: all.length, items: out, alias };
 };
 module.exports.KIND = KIND;

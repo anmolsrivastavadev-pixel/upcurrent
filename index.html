@@ -180,6 +180,16 @@ section.block.is-empty .empty { padding: 14px 0; }
 .heat .gauge { width: 112px; height: 5px; border-radius: 3px; background: linear-gradient(90deg, var(--cool), var(--warm), var(--hot)); position: relative; opacity: .9; }
 .heat .gauge i { position: absolute; top: -3px; width: 2px; height: 11px; background: var(--ink); border-radius: 1px; }
 .grow { font: 600 13px var(--font-mono); color: var(--up-text); }
+button.score { border: 0; cursor: pointer; }
+button.score:hover, button.score[aria-expanded="true"] { box-shadow: inset 3px 0 0 var(--h), 0 0 0 2px var(--h); }
+.score-how { margin: 6px 0 0; font-size: 14px; color: var(--muted); max-width: 72ch; }
+.row .why { grid-column: 2 / -1; margin: -4px 0 0; padding: 10px 14px; border-radius: var(--radius-md); background: var(--chip); font-size: 14px; color: var(--muted); }
+.row .why ul { margin: 6px 0 0; padding-left: 18px; }
+.row .why b { color: var(--ink); }
+.formerly { font: 500 12px var(--font-mono); color: var(--faint); }
+.fm .code-tag { font: 700 10px var(--font-mono); letter-spacing: .06em; padding: 2px 5px; border-radius: 4px; background: var(--chip); color: var(--up-text); vertical-align: 2px; margin-left: 6px; cursor: help; }
+.fm .lim { font: 500 12px var(--font-mono); color: var(--faint); }
+@media (max-width: 640px) { .row .why { grid-column: 1 / -1; } }
 .grow.flat { color: var(--faint); font-weight: 400; }
 .note { font: 12.5px var(--font-mono); color: var(--faint); margin-top: 12px; }
 details.how { margin-top: 18px; color: var(--muted); font-size: 14.5px; max-width: 72ch; }
@@ -572,7 +582,7 @@ body.filtering #how, body.filtering #nudge, body.filtering #tools, body.filterin
 
   <section class="block" id="rising">
     <div class="sec-head">
-      <div><div class="eyebrow">Ranked by momentum score</div><h2>Climbing fastest</h2></div>
+      <div><div class="eyebrow">Ranked by momentum score</div><h2>Climbing fastest</h2><p class="score-how">The score (out of 100) compares how fast each item is gaining stars, downloads or votes with everything else tracked today, plus up to 9 points for being new. Tap a score to see its numbers.</p></div>
       <div class="controls">
         <div class="seg" role="group" aria-label="Time window">
           <button type="button" data-w="24h" aria-pressed="true">24H</button>
@@ -587,7 +597,7 @@ body.filtering #how, body.filtering #nudge, body.filtering #tools, body.filterin
     <div class="note" id="winNote" hidden>Only the 24-hour ranking is in the snapshot, so 7D and 30D show the same list until live data loads.</div>
     <details class="how">
       <summary>How the momentum score works</summary>
-      <p>Each item gets a 0–100 score. It is ranked against other items from the same source by attention per day (GitHub stars, Hugging Face trending score, paper upvotes), then gets a small boost if it is less than nine days old. The colour runs from cool blue to hot red with the score. Growth % appears once the page has seen an item on an earlier visit.</p>
+      <p>Each item gets a 0–100 score. It is ranked against other items from the same source by attention per day (GitHub stars, Hugging Face trending score, paper upvotes), then gets a small boost if it is less than nine days old. A GitHub repo under two days old has its stars averaged over two days, so one viral day doesn't push a brand new repo past ones that have kept climbing. Tap any score to see its numbers. The colour runs from cool blue to hot red with the score. Growth % appears once the page has seen an item on an earlier visit.</p>
     </details>
   </section>
   <aside class="sponsor" aria-labelledby="sponsorTitle">
@@ -1050,7 +1060,7 @@ function renderFeed(D) {
   const all = list.dataset.all === "1", shown = all ? hits : hits.slice(0, 8);
   list.innerHTML = hits.length ? `<ol class="fy-list">${shown.map(h => `<li><span class="fy-k">${KL[h.kind]}</span><div><a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(h.title)}</a>${h.hist ? ` <a class="wi hist" href="item/?id=${encodeURIComponent(h.hist)}">History</a>` : ""}<div class="fy-m">${esc(h.meta)} · <span class="fy-why">${esc(h.why.join(", "))}</span></div></div></li>`).join("")}</ol>${hits.length > 8 ? `<button type="button" class="fy-more" id="fyMore">${all ? "Show fewer" : `Show all ${hits.length}`}</button>` : ""}`
     : `<p class="fy-hint">Nothing from ${esc([...topics, ...labs].map(x => x[1]).join(", "))} on the page right now. It refreshes every 30 minutes.</p>`;
-  list.insertAdjacentHTML("beforeend", `<p class="fy-rss">RSS for your picks: ${[...topics, ...labs].map(x => `<a href="feeds/${x[0]}.xml">${esc(x[1])}</a>`).join(" · ")} · <a href="feeds/">all feeds</a> · <a href="newtab/">use as your new tab</a></p>`);
+  list.insertAdjacentHTML("beforeend", `<p class="fy-rss">RSS for your picks: ${[...topics, ...labs].map(x => `<a href="feeds/${x[0]}.xml">${esc(x[1])}</a>`).join(" · ")} · <a href="feeds/">all feeds</a> · <a href="newtab/">use as your new tab</a></p>${topics.length ? `<p class="fy-rss"><a href="email.html?topics=${encodeURIComponent(topics.map(t => t[0]).join(","))}#topics">Get ${esc(topics.map(t => t[1]).join(", "))} in your 7am email</a></p>` : ""}`);
 }
 document.addEventListener("click", e => {
   const c = e.target.closest("[data-fy]");
@@ -1106,15 +1116,16 @@ function render() {
       <div class="rank">${r.rank}</div>
       <div style="min-width:0">
         <h3>${NEW("r:" + r.name)}<a href="${esc(linkFor(r))}" target="_blank" rel="noopener">${esc(r.name)}</a>${EXPLAINED[linkFor(r)] ? ` <a class="wi" href="what-is/${esc(EXPLAINED[linkFor(r)])}/">What is it?</a>` : ""} <a class="wi hist" href="item/?id=${encodeURIComponent(r.src + ":" + r.owner + "/" + r.name)}" title="Full Upcurrent history, rank and stats">History</a></h3>
-        <div class="tags">${r.breakout ? `<a class="badge-bo" href="#breakouts" title="Named on ${r.breakout} separate sources">BREAKOUT · ${r.breakout} SOURCES</a>` : ""}<span class="src">${SRC_LABEL[r.src] || "SOURCE"}</span>${r.owner !== "Paper" && r.owner !== "Product Hunt" ? `<span>${esc(r.owner)}</span>` : ""}<span class="cat">${r.cat}</span></div>
+        <div class="tags">${r.breakout ? `<a class="badge-bo" href="#breakouts" title="Named on ${r.breakout} separate sources">BREAKOUT · ${r.breakout} SOURCES</a>` : ""}<span class="src">${SRC_LABEL[r.src] || "SOURCE"}</span>${r.owner !== "Paper" && r.owner !== "Product Hunt" ? `<span>${esc(r.owner)}</span>` : ""}<span class="cat">${r.cat}</span>${r.formerly ? `<span class="formerly" title="This repo was renamed or moved. Its Upcurrent history carried over.">formerly ${esc(r.formerly)}</span>` : ""}</div>
         <p class="desc">${esc(r.desc)}</p>
         <div class="meta">${r.meta.map(m => `<span>${esc(m)}</span>`).join("")}</div>
       </div>
       <div class="heat">
-        <span class="score" style="--h:${heat(r.score)}" title="Momentum score">${r.score}<small>/100</small></span>
+        ${r.why ? `<button type="button" class="score" style="--h:${heat(r.score)}" aria-expanded="false" aria-controls="why${r.rank}" data-why="why${r.rank}" title="Why this score?">${r.score}<small>/100</small></button>` : `<span class="score" style="--h:${heat(r.score)}" title="Momentum score">${r.score}<small>/100</small></span>`}
         <span class="gauge" aria-hidden="true"><i style="left:calc(${Math.max(0, Math.min(100, r.score))}% - 1px)"></i></span>
         ${growLabel(r.grow, " in 24h")}
       </div>
+      ${r.why ? `<div class="why" id="why${r.rank}" hidden><b>Why ${r.score}?</b><ul>${r.why.map(w => `<li>${esc(w)}</li>`).join("")}</ul></div>` : ""}
     </article>`).join("") : `<div class="empty">Nothing in this category matches. Try All.</div>`;
 
   const MS = { stars: "stars", downloads: "downloads" };
@@ -1203,8 +1214,8 @@ function render() {
   const showAll = $("freeBody").dataset.all === "1";
   const logC = c => c ? Math.max(4, (Math.log2(c) - 13) / (Math.log2(2e6) - 13) * 100) : 0;
   $("freeBody").innerHTML = (showAll ? fr : fr.slice(0, 10)).map(f => `<div class="fm">
-    <span class="n">${f.added ? `<span class="new-tag">NEW TODAY</span>` : ""}${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.name)}</a>` : esc(f.name)}</span>
-    <span class="p">${f.prov} · ${added(f.at)}</span>
+    <span class="n">${f.added ? `<span class="new-tag">NEW TODAY</span>` : ""}${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.name)}</a>` : esc(f.name)}${f.coding ? `<span class="code-tag" title="${esc(f.coding)}">GOOD FOR CODING</span>` : ""}</span>
+    <span class="p">${f.prov} · ${added(f.at)}${f.limit ? `<br><span class="lim" title="${f.prov === "OpenRouter" ? "Free models on OpenRouter: 20 requests a minute and 50 a day, or 1,000 a day once you have bought 10 credits" : "OpenCode doesn't publish a rate limit for its free models"}">${esc(f.limit)}</span>` : ""}</span>
     <span class="ctx">${f.ctx ? `<span class="b" title="Context window, log scale"><i style="width:${logC(f.ctx)}%"></i></span>${fmt(f.ctx)} context` : ""}${[...new Set(f.caps.flatMap(x => /\//.test(x) ? x.split("/").filter((_, i) => i % 2 === 0).map(t => t === "application" || t === "text" ? "files" : t) : [x]))].map(x => `<span class="cap">${esc(x)}</span>`).join("")}</span></div>`).join("") || `<div class="empty">No models match.</div>`;
   $("freeNote").innerHTML = fr.length > 10 ? `<button type="button" class="more-btn" id="freeToggle">${showAll ? "Show fewer" : `Show all ${fr.length}`}</button>` : (D.isSnapshot && fr.length < fc.zen + fc.or ? `<div class="note">The snapshot holds ${fr.length} of ${fc.zen + fc.or}. The full list loads with live data.</div>` : "");
 
@@ -1292,6 +1303,8 @@ document.addEventListener("click", e => {
     state.win = w.dataset.w; $("winNote").hidden = w.dataset.w === "24h" || !DATA.isSnapshot;
     if (!DATA.isSnapshot && lastRaw) { rebuild(); render(); }
   }
+  const sc = e.target.closest("button.score[data-why]");
+  if (sc) { const box = $(sc.dataset.why), open = sc.getAttribute("aria-expanded") !== "true"; sc.setAttribute("aria-expanded", String(open)); if (box) box.hidden = !open; }
   if (e.target.id === "risingToggle") { $("risingList").dataset.all = $("risingList").dataset.all === "1" ? "" : "1"; render(); }
   if (e.target.id === "freeToggle") { $("freeBody").dataset.all = $("freeBody").dataset.all === "1" ? "" : "1"; render(); }
 });

@@ -16,12 +16,28 @@ function writeOpenData(out) {
   const D = C.build(out.raw, { hist: out.hist, spotted: out.spotted, fetchedAt: out.fetchedAt, now, fallback: empty });
   const about = { name: "Upcurrent", site: SITE, docs: SITE + "data.html", license: "CC BY 4.0", attribution: `Data from Upcurrent (${SITE})`, updated: out.fetchedAt };
   const today = { about, pulse: D.pulse, rising: D.rising.map(r => ({ ...r, url: r.url || (r.src === "gh" ? `https://github.com/${r.owner}/${r.name}` : r.src === "hf" ? `https://huggingface.co/${r.owner}/${r.name}` : null) })), breakouts: D.breakouts, hype: D.hype, receipts: D.receipts, github: D.github, models: D.models,
-    free: D.free.map(({ name, prov, ctx, url, caps, added }) => ({ name, prov, ctx, url: url || null, caps, added })), freeChanges: D.freeChanges, headlines: D.headlines, discussions: D.discussions.map(({ vel, ...d }) => d) };
+    free: D.free.map(({ name, prov, ctx, url, caps, added, coding, limit }) => ({ name, prov, ctx, url: url || null, caps, added, coding: coding || null, limit: limit || null })), freeChanges: D.freeChanges, headlines: D.headlines, discussions: D.discussions.map(({ vel, ...d }) => d) };
   const history = { about, trackingSince: out.spotted.since, tracked: out.spotted.items, breakouts: out.spotted.breakouts, freeModels: out.spotted.free };
   const dir = path.join(__dirname, "..", "data", "api");
   fs.mkdirSync(path.join(dir, "daily"), { recursive: true });
   fs.writeFileSync(path.join(dir, "today.json"), JSON.stringify(today, null, 1));
   fs.writeFileSync(path.join(dir, "history.json"), JSON.stringify(history));
+  // One file per source (data/api/sources/<name>.json), for people who want just arXiv, just Hacker News, etc.
+  // Each holds that source's items exactly as Upcurrent fetched them, plus when they were fetched.
+  const SRC = { github: ["github", "GitHub: new AI repos by stars"], hfModels: ["hf-models", "Hugging Face trending models"], hfPapers: ["hf-papers", "Hugging Face daily papers"], arxiv: ["arxiv", "arXiv: new cs.AI, cs.CL and cs.LG papers"],
+    producthunt: ["product-hunt", "Product Hunt AI launches"], hn: ["hacker-news", "Hacker News AI stories"], reddit: ["reddit", "Reddit"], bluesky: ["bluesky", "Bluesky"], x: ["x", "X"], lobsters: ["lobsters", "Lobsters"],
+    dev: ["dev", "DEV Community"], mastodon: ["mastodon", "Mastodon"], blogs: ["lab-blogs", "AI lab blogs"], techmeme: ["techmeme", "Techmeme"], guardian: ["guardian", "The Guardian"], gnews: ["gnews", "GNews"],
+    youtube: ["youtube", "YouTube"], openrouter: ["openrouter-free", "Free models on OpenRouter"], zen: ["opencode-zen-free", "Free models on OpenCode Zen"] };
+  fs.mkdirSync(path.join(dir, "sources"), { recursive: true });
+  const index = [];
+  for (const n of C.SOURCE_NAMES) {
+    const [file, label] = SRC[n] || [n, n];
+    if (!out.raw[n]) continue;
+    const fetched = (out.sourceTimes || {})[n] || out.fetchedAt;
+    fs.writeFileSync(path.join(dir, "sources", file + ".json"), JSON.stringify({ about, source: label, fetched, stale: (out.stale || []).includes(n), count: out.raw[n].length, items: out.raw[n] }, null, 1));
+    index.push({ source: label, file: `${SITE}data/api/sources/${file}.json`, count: out.raw[n].length, fetched });
+  }
+  fs.writeFileSync(path.join(dir, "sources", "index.json"), JSON.stringify({ about, sources: index }, null, 1));
   // One file per UTC day; later runs that day overwrite it, so it ends as that day's final picture.
   fs.writeFileSync(path.join(dir, "daily", out.fetchedAt.slice(0, 10) + ".json"), JSON.stringify(today));
 }
@@ -62,7 +78,10 @@ function writeOpenData(out) {
   const live = C.SOURCE_NAMES.filter(n => raw[n]);
   if (!live.length) { console.error("Every source failed and there is no earlier data:", errors); process.exit(1); }
 
-  const hist = C.updateHistory(prev.hist || {}, raw, now);
+  // A repo that moved or was renamed keeps its history (matched by GitHub's repo id, see updateSpotted).
+  const moves = C.ghMoves(prev.spotted, raw);
+  if (moves.length) console.log(`Moved repos: ${moves.map(m => m.join(" -> ")).join(", ")}`);
+  const hist = C.updateHistory(C.moveHistory(prev.hist || {}, moves), raw, now);
   // Long-lived record of what Upcurrent tracked and when, for the "Called it" receipts.
   const spotted = C.updateSpotted(prev.spotted || {}, raw, now, { stale });
   // Belt and braces: strip anything key-like from saved errors.
