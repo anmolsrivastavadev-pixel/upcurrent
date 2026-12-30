@@ -1234,8 +1234,11 @@ function catHeat() {
 }
 function drawSetup() {
   const r = cv.getBoundingClientRect(), dpr = window.devicePixelRatio || 1;
+  // While the chart is hidden (typing in "Filter this page" hides the top of the page) it has no size.
+  // Keep the last good size and pause the animation; the ResizeObserver below restarts it when it shows again.
+  // (Setting W and H to 0 here made paint() clear nothing, so the dots left white trails.)
+  if (!r.width || !r.height) { cancelAnimationFrame(raf); raf = 0; return; }
   W = r.width; H = r.height;
-  if (!W || !H) return;
   cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   const entries = Object.entries(DATA.activity).sort((a, b) => b[1] - a[1]).slice(0, 8);
   const max = Math.max(1, ...entries.map(e => e[1]));
@@ -1250,7 +1253,8 @@ function drawSetup() {
   if (!raf) frame();
 }
 function paint() {
-  ctx.clearRect(0, 0, W, H);
+  // Clear the whole bitmap in device pixels, whatever the current transform or size.
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height); ctx.restore();
   const gapPx = 10, base = H - 40, ink = cssVar("--ink"), faint = cssVar("--faint"), line = cssVar("--line");
   ctx.strokeStyle = line; ctx.lineWidth = 1;
   [0.25, 0.5, 0.75].forEach(f => { const y = Math.round(base - (base - 20) * f) + .5; ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); });
@@ -1291,6 +1295,9 @@ cv.addEventListener("click", e => {
   if (hit) { state.cat = state.cat === hit.c ? "all" : hit.c; render(); }
 });
 addEventListener("resize", () => drawSetup());
+// Redo the layout whenever the chart's own box changes size, e.g. when it reappears after filtering or the
+// boxes beside it load and change the row height.
+if (window.ResizeObserver) { let rw = 0, rh = 0; new ResizeObserver(([e]) => { const { width, height } = e.contentRect; if (width === rw && height === rh) return; rw = width; rh = height; drawSetup(); }).observe(cv); }
 matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", () => render());
 
 document.addEventListener("click", e => {
