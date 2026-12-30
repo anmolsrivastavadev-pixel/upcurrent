@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-30T12:01:09.753Z"
+  "updated": "2026-12-30T12:31:02.225Z"
  },
  "pulse": {
   "trending": 77,
   "accelerating": 0,
   "newModels": 7,
-  "discussions": 56,
-  "stars": 2789
+  "discussions": 58,
+  "stars": 2751
  },
  "rising": [
   {
@@ -24,8 +24,8 @@
    "grow": null,
    "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
    "meta": [
-    "★ 2,130",
-    "~1,949 in 24h",
+    "★ 2,131",
+    "~1,914 in 24h",
     "Created yesterday"
    ],
    "at": "2026-12-29T09:47:29Z",
@@ -38,11 +38,11 @@
    "src": "gh",
    "cat": "Agents",
    "score": 90,
-   "grow": 1,
+   "grow": 2,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 8,196",
-    "+303 in 24h",
+    "★ 8,200",
+    "+298 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -58,8 +58,8 @@
    "grow": 6,
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "meta": [
-    "★ 5,214",
-    "+537 in 24h",
+    "★ 5,226",
+    "+539 in 24h",
     "Created 5 days ago"
    ],
    "at": "2026-12-25T22:36:33Z",
@@ -119,9 +119,9 @@
    "owner": "openbmb",
    "src": "hf",
    "cat": "Agents",
-   "score": 87,
+   "score": 89,
    "grow": 0,
-   "desc": "Model on Hugging Face · open source · ♥ 544",
+   "desc": "Model on Hugging Face · open source · ♥ 553",
    "meta": [
     "43 downloads",
     "Released 2 days ago"
@@ -172,7 +172,7 @@
    "grow": null,
    "desc": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500.",
    "meta": [
-    "▲ 71 upvotes",
+    "▲ 72 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-12-27T19:00:00.000Z",
@@ -196,36 +196,19 @@
     },
     {
      "src": "YouTube",
-     "t": "JAK ZROBIĆ GRĘ WYŚCIGOWĄ Z AI - Claude Opus 5.6 i three.js",
-     "url": "https://www.youtube.com/watch?v=DiAliieFNYY"
+     "t": "How to Make Crazy Video Editing With Opus 5.6 (Claude Motion)",
+     "url": "https://www.youtube.com/watch?v=exDMmwHpd7Q"
     }
    ],
    "buzz": 2,
    "verdict": "Talk only, no public usage numbers"
   },
   {
-   "name": "Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "from": "Hugging Face",
-   "use": 600651,
-   "useLabel": "601K downloads",
-   "usePct": 0.696969696969697,
-   "talk": [
-    {
-     "src": "Hacker News",
-     "t": "Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU",
-     "url": "https://news.ycombinator.com/item?id=51102408"
-    }
-   ],
-   "buzz": 1,
-   "verdict": "The hype matches real use"
-  },
-  {
    "name": "gflow4ai",
    "url": "https://github.com/andrew-babo/gflow4ai",
    "from": "GitHub",
-   "use": 1949,
-   "useLabel": "~1,949 stars/day",
+   "use": 1914,
+   "useLabel": "~1,914 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -339,10 +322,10 @@
  "github": [
   {
    "repo": "andrew-babo/gflow4ai",
-   "stars": 2130,
-   "d24": 1949,
+   "stars": 2131,
+   "d24": 1914,
    "est": true,
-   "forks": 56,
+   "forks": 57,
    "contrib": null,
    "score": 96,
    "cat": "Agents",
@@ -350,10 +333,10 @@
   },
   {
    "repo": "context-dot-dev/blood-browser",
-   "stars": 5214,
-   "d24": 537,
+   "stars": 5226,
+   "d24": 539,
    "est": false,
-   "forks": 392,
+   "forks": 396,
    "contrib": 47,
    "score": 90,
    "cat": "Agents",
@@ -361,8 +344,8 @@
   },
   {
    "repo": "yetone/alma",
-   "stars": 8196,
-   "d24": 303,
+   "stars": 8200,
+   "d24": 298,
    "est": false,
    "forks": 1309,
    "contrib": 72,
@@ -381,7 +364,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 2457
+   "likes": 2487
   },
   {
    "name": "GLM-5.4",
@@ -403,7 +386,7 @@
    "grow": null,
    "score": 89,
    "cat": "Agents",
-   "likes": 1063
+   "likes": 1064
   },
   {
    "name": "MiniCPM-o-5_5",
@@ -412,9 +395,9 @@
    "at": "2026-12-28T07:14:29.000Z",
    "dl": 43,
    "grow": 0,
-   "score": 87,
+   "score": 89,
    "cat": "Agents",
-   "likes": 544
+   "likes": 553
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
@@ -426,7 +409,7 @@
    "grow": 0,
    "score": 86,
    "cat": "Vision",
-   "likes": 2451
+   "likes": 2456
   },
   {
    "name": "Qwen4-35B-A3B",
@@ -438,7 +421,7 @@
    "grow": null,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 12391
+   "likes": 12394
   }
  ],
  "free": [
@@ -731,6 +714,20 @@
  },
  "headlines": [
   {
+   "t": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up",
+   "url": "https://www.techmeme.com/261230/p18#a261230p18",
+   "at": "2026-12-30T12:15:00.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "Gigs, AI and the hellish job hunt in today’s San Francisco ",
+   "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+   "at": "2026-12-30T12:00:20Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
    "t": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
    "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
    "at": "2026-12-30T11:46:55Z",
@@ -757,6 +754,13 @@
    "at": "2026-12-30T09:35:02.000Z",
    "src": "Techmeme",
    "kind": "News"
+  },
+  {
+   "t": "🔴LIVE : Sanjay | நாட்டையே உலுக்கிய சுவாதி கொலை நடந்தது எப்படி? - ஈரக்குலையை அதிரவிடும் AI வீடியோ",
+   "url": "https://www.youtube.com/watch?v=Gym1_wQLSYI",
+   "at": "2026-12-30T09:25:27Z",
+   "src": "Thanthi TV",
+   "kind": "Video"
   },
   {
    "t": "AI predictions for 2027: frontier labs pull ahead with 100x more compute, RSI causes an \"intelligence takeoff,\" open-weight models fall behind, and more",
@@ -820,27 +824,6 @@
    "at": "2026-12-30T06:45:01.000Z",
    "src": "Techmeme",
    "kind": "News"
-  },
-  {
-   "t": "Filings: Oracle is borrowing up to $15.7B from Broadcom; sources say Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom",
-   "url": "https://www.techmeme.com/261230/p4#a261230p4",
-   "at": "2026-12-30T06:10:16.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-   "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-   "at": "2026-12-30T06:00:13Z",
-   "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "‘Turbocharging of AI culture’ in workplace ‘could create new digital divide’",
-   "url": "https://www.itv.com/news/2027-12-29/turbocharging-of-ai-culture-in-workplace-could-create-new-digital-divide",
-   "at": "2026-12-30T00:01:00Z",
-   "src": "ITV News",
-   "kind": "News"
   }
  ],
  "discussions": [
@@ -849,8 +832,8 @@
    "t": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
    "url": "https://news.ycombinator.com/item?id=51114459",
    "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-   "up": 627,
-   "com": 255,
+   "up": 676,
+   "com": 274,
    "at": "2026-12-30T04:39:27.000Z"
   },
   {
@@ -858,8 +841,8 @@
    "t": "Unauthorized exfiltration from a testing environment",
    "url": "https://news.ycombinator.com/item?id=51104011",
    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "up": 1687,
-   "com": 849,
+   "up": 1696,
+   "com": 852,
    "at": "2026-12-29T14:16:35.000Z"
   },
   {
@@ -867,7 +850,7 @@
    "t": "I'm starting to feel like I need a lawyer present when talking to Claude",
    "url": "https://news.ycombinator.com/item?id=51104148",
    "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
-   "up": 964,
+   "up": 968,
    "com": 426,
    "at": "2026-12-29T14:26:54.000Z"
   },
@@ -876,8 +859,8 @@
    "t": "Why Anthropic is a bad company",
    "url": "https://news.ycombinator.com/item?id=51107845",
    "link": "https://osano.ai/words/anthropic-is-evil",
-   "up": 728,
-   "com": 341,
+   "up": 731,
+   "com": 343,
    "at": "2026-12-29T18:35:08.000Z"
   },
   {
@@ -885,8 +868,8 @@
    "t": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
    "url": "https://news.ycombinator.com/item?id=51105330",
    "link": "https://github.com/simeronAI/marlin",
-   "up": 545,
-   "com": 135,
+   "up": 548,
+   "com": 136,
    "at": "2026-12-29T15:45:09.000Z"
   },
   {
@@ -894,8 +877,8 @@
    "t": "Beating Neural Nets with Code",
    "url": "https://news.ycombinator.com/item?id=51115249",
    "link": "https://trinkle23897.github.io/beating-neural-nets/",
-   "up": 142,
-   "com": 56,
+   "up": 148,
+   "com": 60,
    "at": "2026-12-30T06:35:19.000Z"
   }
  ]
