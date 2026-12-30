@@ -5,14 +5,14 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-30T06:31:08.900Z"
+  "updated": "2026-12-30T07:01:08.856Z"
  },
  "pulse": {
   "trending": 77,
   "accelerating": 0,
   "newModels": 8,
-  "discussions": 59,
-  "stars": 2825
+  "discussions": 56,
+  "stars": 2796
  },
  "rising": [
   {
@@ -25,7 +25,7 @@
    "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
    "meta": [
     "★ 2,091",
-    "+884 in 24h",
+    "+858 in 24h",
     "Created 21h ago"
    ],
    "at": "2026-12-29T09:47:29Z",
@@ -38,10 +38,10 @@
    "src": "gh",
    "cat": "Agents",
    "score": 91,
-   "grow": 3,
+   "grow": 4,
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "meta": [
-    "★ 5,089",
+    "★ 5,100",
     "+531 in 24h",
     "Created 4 days ago"
    ],
@@ -58,8 +58,8 @@
    "grow": null,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "meta": [
-    "★ 8,127",
-    "~1,410 in 24h",
+    "★ 8,141",
+    "~1,407 in 24h",
     "Created 6 days ago"
    ],
    "at": "2026-12-24T12:09:19Z",
@@ -147,16 +147,16 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
-   "name": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+   "name": "When Agents Can Rewrite Model Weights",
    "owner": "Paper",
    "src": "paper",
-   "url": "https://huggingface.co/papers/2612.45408",
+   "url": "https://huggingface.co/papers/2612.44245",
    "cat": "Research",
    "score": 85,
    "grow": null,
-   "desc": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions.",
+   "desc": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500.",
    "meta": [
-    "▲ 55 upvotes",
+    "▲ 47 upvotes",
     "Hugging Face Papers"
    ],
    "at": "2026-12-27T19:00:00.000Z",
@@ -172,7 +172,7 @@
    "grow": null,
    "desc": "Let Claude sign in to websites and keep working for you",
    "meta": [
-    "▲ 260 votes",
+    "▲ 263 votes",
     "9 comments",
     "Launched 23h ago"
    ],
@@ -254,8 +254,8 @@
    "name": "alma",
    "url": "https://github.com/yetone/alma",
    "from": "GitHub",
-   "use": 1410,
-   "useLabel": "~1,410 stars/day",
+   "use": 1407,
+   "useLabel": "~1,407 stars/day",
    "usePct": 1,
    "talk": [],
    "buzz": 0,
@@ -369,10 +369,10 @@
  "github": [
   {
    "repo": "yetone/alma",
-   "stars": 8127,
-   "d24": 1410,
+   "stars": 8141,
+   "d24": 1407,
    "est": true,
-   "forks": 1293,
+   "forks": 1296,
    "contrib": 72,
    "score": 90,
    "cat": "Agents",
@@ -381,9 +381,9 @@
   {
    "repo": "andrew-babo/gflow4ai",
    "stars": 2091,
-   "d24": 884,
+   "d24": 858,
    "est": false,
-   "forks": 50,
+   "forks": 52,
    "contrib": null,
    "score": 97,
    "cat": "Agents",
@@ -391,10 +391,10 @@
   },
   {
    "repo": "context-dot-dev/blood-browser",
-   "stars": 5089,
+   "stars": 5100,
    "d24": 531,
    "est": false,
-   "forks": 383,
+   "forks": 385,
    "contrib": 47,
    "score": 91,
    "cat": "Agents",
@@ -411,7 +411,7 @@
    "grow": null,
    "score": 90,
    "cat": "Infrastructure",
-   "likes": 2169
+   "likes": 2193
   },
   {
    "name": "Neutrino-2",
@@ -422,7 +422,7 @@
    "grow": 0,
    "score": 90,
    "cat": "Agents",
-   "likes": 1037
+   "likes": 1039
   },
   {
    "name": "GLM-5.4",
@@ -433,7 +433,7 @@
    "grow": 19,
    "score": 89,
    "cat": "LLMs",
-   "likes": 1356
+   "likes": 1357
   },
   {
    "name": "Muse-Glimmer-1.5-30B",
@@ -457,7 +457,7 @@
    "grow": 3,
    "score": 85,
    "cat": "Infrastructure",
-   "likes": 12347
+   "likes": 12351
   },
   {
    "name": "NemoChonk-Nano-95B-A7B-Preview",
@@ -762,6 +762,27 @@
  },
  "headlines": [
   {
+   "t": "The Last Best Place on the Internet by Richard Cooke review – how Wikipedia conquered the world",
+   "url": "https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world",
+   "at": "2026-12-30T07:00:14Z",
+   "src": "The Guardian",
+   "kind": "News"
+  },
+  {
+   "t": "Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center",
+   "url": "https://www.techmeme.com/261230/p6#a261230p6",
+   "at": "2026-12-30T06:50:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
+   "t": "China accuses Taiwan of betraying its own interests over a US bill to curb Beijing's access to advanced AI chips, saying it will hurt Taiwan's chip supply chain",
+   "url": "https://www.techmeme.com/261230/p5#a261230p5",
+   "at": "2026-12-30T06:45:01.000Z",
+   "src": "Techmeme",
+   "kind": "News"
+  },
+  {
    "t": "Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom",
    "url": "https://www.techmeme.com/261230/p4#a261230p4",
    "at": "2026-12-30T06:10:16.000Z",
@@ -846,31 +867,10 @@
    "kind": "News"
   },
   {
-   "t": "At an event this summer, Alexandr Wang said AI will create \"incredible abundance\", build better businesses than humans, show \"capitalism is a false aim\", more",
-   "url": "https://www.techmeme.com/261229/p18#a261229p18",
-   "at": "2026-12-29T21:15:04.000Z",
-   "src": "Techmeme",
-   "kind": "News"
-  },
-  {
-   "t": "AI leaders set to testify before Congress as security fears grow",
-   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/leaders-of-top-ai-companies-are-set-to-testify-before-us-congress-in-february-as-security-fears-grow/",
-   "at": "2026-12-29T18:12:41Z",
-   "src": "Bnn Bloomberg",
-   "kind": "News"
-  },
-  {
-   "t": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
-   "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
-   "at": "2026-12-29T18:11:47Z",
-   "src": "The Guardian",
-   "kind": "News"
-  },
-  {
-   "t": "Leaders of top AI companies set to testify before US Congress in February as security fears grow",
-   "url": "https://www.cnbctv18.com/technology/leaders-of-top-ai-companies-set-to-testify-before-us-congress-in-february-as-security-fears-grow-20062407.htm",
-   "at": "2026-12-29T18:08:27Z",
-   "src": "CNBC TV18",
+   "t": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
+   "url": "https://www.breitbart.com/news/leaders-of-top-ai-companies-are-set-to-testify-before-congress-in-february-as-security-fears-grow/",
+   "at": "2026-12-29T18:46:06Z",
+   "src": "Breitbart News Network",
    "kind": "News"
   }
  ],
@@ -880,16 +880,25 @@
    "t": "Unauthorized exfiltration from a testing environment",
    "url": "https://news.ycombinator.com/item?id=51104011",
    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "up": 1622,
-   "com": 811,
+   "up": 1628,
+   "com": 820,
    "at": "2026-12-29T14:16:35.000Z"
+  },
+  {
+   "src": "Hacker News",
+   "t": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "url": "https://news.ycombinator.com/item?id=51114459",
+   "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "up": 164,
+   "com": 66,
+   "at": "2026-12-30T04:39:27.000Z"
   },
   {
    "src": "Hacker News",
    "t": "I'm starting to feel like I need a lawyer present when talking to Claude",
    "url": "https://news.ycombinator.com/item?id=51104148",
    "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
-   "up": 932,
+   "up": 933,
    "com": 413,
    "at": "2026-12-29T14:26:54.000Z"
   },
@@ -898,18 +907,9 @@
    "t": "Why Anthropic is a bad company",
    "url": "https://news.ycombinator.com/item?id=51107845",
    "link": "https://osano.ai/words/anthropic-is-evil",
-   "up": 679,
-   "com": 308,
+   "up": 684,
+   "com": 309,
    "at": "2026-12-29T18:35:08.000Z"
-  },
-  {
-   "src": "Hacker News",
-   "t": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-   "url": "https://news.ycombinator.com/item?id=51114459",
-   "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-   "up": 97,
-   "com": 40,
-   "at": "2026-12-30T04:39:27.000Z"
   },
   {
    "src": "Hacker News",
@@ -917,7 +917,7 @@
    "url": "https://news.ycombinator.com/item?id=51102198",
    "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
    "up": 704,
-   "com": 405,
+   "com": 407,
    "at": "2026-12-29T11:37:46.000Z"
   },
   {
@@ -925,8 +925,8 @@
    "t": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
    "url": "https://news.ycombinator.com/item?id=51105330",
    "link": "https://github.com/simeronAI/marlin",
-   "up": 495,
-   "com": 124,
+   "up": 498,
+   "com": 126,
    "at": "2026-12-29T15:45:09.000Z"
   }
  ]
