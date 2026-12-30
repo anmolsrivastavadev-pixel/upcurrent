@@ -68,7 +68,7 @@
         const j = await getJSON(`https://api.github.com/search/repositories?q=${encodeURIComponent(q)}&sort=stars&order=desc&per_page=60`, ghHeaders);
         // Bought-star guard: real repos with hundreds of stars always get forked (lowest real ratio seen
         // Oct-Nov 2026 was ~0.9%). 300+ stars with under 0.5% forks is almost always fake stars, often a malware lure.
-        return j.items.filter(x => !(x.stargazers_count >= 300 && x.forks_count / x.stargazers_count < 0.005)).map(x => ({ repo: x.full_name, owner: x.owner.login, name: x.name, desc: x.description || "", stars: x.stargazers_count, forks: x.forks_count, created: x.created_at, topics: x.topics || [], lang: x.language }));
+        return j.items.filter(x => !(x.stargazers_count >= 300 && x.forks_count / x.stargazers_count < 0.005)).map(x => ({ id: x.id, repo: x.full_name, owner: x.owner.login, name: x.name, desc: x.description || "", stars: x.stargazers_count, forks: x.forks_count, created: x.created_at, topics: x.topics || [], lang: x.language }));
       },
       async hfModels() {
         const j = await getJSON("https://huggingface.co/api/models?sort=trendingScore&direction=-1&limit=40");
@@ -206,13 +206,18 @@
       },
       async openrouter() {
         const j = await getJSON("https://openrouter.ai/api/v1/models");
+        // OpenRouter's "programming" category: the models most used for code on OpenRouter (paid ids, no ":free").
+        let prog = new Set();
+        try { prog = new Set((await getJSON("https://openrouter.ai/api/v1/models?category=programming")).data.map(m => m.id)); } catch {}
         return j.data.filter(m => m.id.endsWith(":free") || (Number(m.pricing?.prompt) === 0 && Number(m.pricing?.completion) === 0 && !m.id.startsWith("openrouter/auto")))
-          .map(m => ({ name: m.name.replace(/\s*\(free\)\s*$/i, "").replace(/^[^:]+:\s*/, ""), prov: "OpenRouter", ctx: m.context_length, at: new Date((m.created || 0) * 1000).toISOString(), url: `https://openrouter.ai/${m.id}`, caps: caps(m.architecture?.input_modalities, m.supported_parameters) }));
+          .map(m => ({ name: m.name.replace(/\s*\(free\)\s*$/i, "").replace(/^[^:]+:\s*/, ""), prov: "OpenRouter", ctx: m.context_length, at: new Date((m.created || 0) * 1000).toISOString(), url: `https://openrouter.ai/${m.id}`, caps: caps(m.architecture?.input_modalities, m.supported_parameters),
+            coding: codingWhy({ prov: "OpenRouter", name: m.name, desc: m.description, tools: (m.supported_parameters || []).includes("tools"), popular: prog.has(m.id.replace(/:free$/, "")) }) }));
       },
       async zen() {
         const j = await getJSON("https://opencode.ai/zen/v1/models");
         return (j.data || j).filter(m => /free/i.test(m.id) || Number(m.pricing?.prompt ?? m.cost?.input ?? 1) === 0)
-          .map(m => ({ name: m.name || m.id.replace(/-free$/i, ""), prov: "OpenCode Zen", ctx: m.context_length || m.limit?.context || null, at: new Date((m.created || 0) * 1000).toISOString(), caps: caps(m.modalities?.input || m.architecture?.input_modalities, m.supported_parameters || [m.reasoning && "reasoning", m.tool_call && "tools"].filter(Boolean)) }));
+          .map(m => ({ name: m.name || m.id.replace(/-free$/i, ""), prov: "OpenCode Zen", ctx: m.context_length || m.limit?.context || null, at: new Date((m.created || 0) * 1000).toISOString(), caps: caps(m.modalities?.input || m.architecture?.input_modalities, m.supported_parameters || [m.reasoning && "reasoning", (m.tool_call || m.capabilities?.tools?.supported) && "tools"].filter(Boolean)),
+            coding: codingWhy({ prov: "OpenCode Zen", name: m.name || m.id, desc: m.description, tools: !!(m.tool_call || m.capabilities?.tools?.supported || (m.supported_parameters || []).includes("tools")) }) }));
       },
       async contributors(repos) {
         const c = await Promise.allSettled(repos.map(repo => fetch(`https://api.github.com/repos/${repo}/contributors?per_page=1&anon=1`, { headers: { ...ua, ...ghHeaders } })
@@ -221,6 +226,26 @@
       }
     };
   }
+  /* ---------- free models: "good for coding" and rate limits ---------- */
+  // A free model is tagged "good for coding" only for a reason that can be checked, given as the tag's tooltip.
+  // Every one needs tool calling, which coding agents depend on.
+  const CODE_NAME = /(^|[^a-z])(cod(e|er|ing|estral)|devstral|swe|programming)([^a-z]|$)/i;
+  function codingWhy({ prov, name = "", desc = "", tools, popular }) {
+    if (!tools) return null;
+    if (CODE_NAME.test(name)) return "Built for code (it says so in its name)";
+    if (popular) return "Its paid version is one of the most-used programming models on OpenRouter";
+    if (prov === "OpenCode Zen") return "Free inside OpenCode, a coding agent, and supports tool calling";
+    if (/\bcod(e|ing)\b|software engineer|agentic coding/i.test(desc || "")) return "Its maker describes it as a coding model";
+    return null;
+  }
+  // Published limits for free models, checked 30 December 2026. OpenRouter: openrouter.ai/docs/api/reference/limits.
+  // OpenCode doesn't publish a number for its free models, so the page says that instead of guessing.
+  const FREE_LIMITS = {
+    "OpenRouter": { short: "Limit: 20/min · 50/day", text: "20 requests a minute and 50 a day, or 1,000 a day once you have bought at least 10 credits", src: "https://openrouter.ai/docs/api/reference/limits" },
+    "OpenCode Zen": { short: "Rate limit not published", text: "OpenCode doesn't publish a rate limit for its free models, and they only work inside the OpenCode app", src: "https://opencode.ai/docs/zen/" }
+  };
+  const freeLimit = prov => FREE_LIMITS[prov] || null;
+
   const SOURCE_NAMES = ["github", "hfModels", "hfPapers", "arxiv", "producthunt", "hn", "reddit", "bluesky", "x", "lobsters", "dev", "mastodon", "blogs", "techmeme", "guardian", "gnews", "youtube", "openrouter", "zen"];
   // Sources that only run when their key is configured.
   const KEYED = { x: o => o.xToken, guardian: o => o.keys?.guardian, gnews: o => o.keys?.gnews, youtube: o => o.keys?.youtube, producthunt: o => o.keys?.producthunt };
@@ -332,6 +357,17 @@
   /* ---------- receipts: what Upcurrent was tracking before it hit a milestone ---------- */
   const MILESTONES = { stars: [1e3, 2.5e3, 5e3, 1e4, 2.5e4, 5e4, 1e5], downloads: [1e4, 1e5, 1e6, 1e7] };
   // Keeps, per repo or model, when Upcurrent first saw it and when it later passed each milestone.
+  // [[oldRepo, newRepo]] for every repo in this fetch whose GitHub id was last seen under another name.
+  function ghMoves(sp, raw) {
+    const ids = (sp && sp.ids) || {};
+    return (raw.github || []).filter(g => g.id != null && ids[g.id] && ids[g.id].toLowerCase() !== g.repo.toLowerCase()).map(g => [ids[g.id], g.repo]);
+  }
+  // Moves the 24h star history of moved repos to their new key, so "+N in 24h" keeps working after a rename.
+  function moveHistory(hist, moves) {
+    hist = { ...hist };
+    for (const [from, to] of moves) { if (hist["gh:" + from] && !hist["gh:" + to]) hist["gh:" + to] = hist["gh:" + from]; delete hist["gh:" + from]; }
+    return hist;
+  }
   function updateSpotted(sp = {}, raw, now = Date.now(), { stale = [] } = {}) {
     const iso = new Date(now).toISOString();
     const items = { ...(sp.items || {}) }, breakouts = { ...(sp.breakouts || {}) };
@@ -343,12 +379,25 @@
       MILESTONES[kind].forEach(m => { if (p.firstV < m && v >= m && !hits.some(h => h.m === m)) hits.push({ m, at: iso }); });
       items[key] = { ...p, v: Math.max(p.v, v), at: iso, hits };
     };
+    // Renamed or moved repos: GitHub's numeric repo id never changes, so a known id under a new owner/name
+    // carries its "first spotted" record over, with the old name kept in "formerly". Only catches moves
+    // after ids started being saved (30 Dec 2026).
+    const ids = { ...(sp.ids || {}) }, moved = { ...(sp.moved || {}) };
+    for (const [from, to] of ghMoves(sp, raw)) {
+      const ok = "gh:" + from, nk = "gh:" + to;
+      if (items[ok] && !items[nk]) items[nk] = { ...items[ok], name: to, url: `https://github.com/${to}`, formerly: [...(items[ok].formerly || []), from] };
+      delete items[ok];
+      moved[from] = { to, at: iso };
+    }
+    (raw.github || []).forEach(g => { if (g.id != null) ids[g.id] = g.repo; });
     (raw.github || []).forEach(g => track("gh:" + g.repo, g.repo, `https://github.com/${g.repo}`, "stars", g.stars));
     (raw.hfModels || []).forEach(m => track("hf:" + m.id, m.id, `https://huggingface.co/${m.id}`, "downloads", m.downloads));
     findBreakouts(raw, now).forEach(b => { const p = breakouts[b.key]; breakouts[b.key] = { label: b.label, first: p ? p.first : iso, last: iso, max: Math.max(p ? p.max : 0, b.n) }; });
     for (const k in items) { const it = items[k], lastHit = it.hits.length ? Date.parse(it.hits[it.hits.length - 1].at) : 0; if (now - Date.parse(it.at) > 14 * DAY && now - lastHit > 60 * DAY) delete items[k]; }
     for (const k in breakouts) if (now - Date.parse(breakouts[k].last) > 14 * DAY) delete breakouts[k];
-    return { since: sp.since || iso, items, breakouts, free: updateFree(sp.free, raw, now, stale) };
+    for (const id in ids) if (!items["gh:" + ids[id]]) delete ids[id];
+    for (const k in moved) if (now - Date.parse(moved[k].at) > 180 * DAY) delete moved[k];
+    return { since: sp.since || iso, items, breakouts, ids, moved, free: updateFree(sp.free, raw, now, stale) };
   }
   /* ---------- free models watch: which zero-cost models appeared or disappeared ---------- */
   const freeKey = f => `${f.prov}|${f.url || f.name}`;
@@ -397,6 +446,11 @@
     if (/llm|language model|gguf|instruct|chat|text-generation|reasoning|\bgpt\b|qwen|llama|mistral/.test(t)) return "LLMs";
     return "Tools";
   }
+  // Momentum score parts, in words, for the "why this score" note: 45 to start, the rest from real numbers.
+  const SPIKE_DAYS = 2;
+  const ageTxt = d => d < 1 ? `${Math.max(1, Math.round(d * 24))} hours` : `${Math.round(d)} day${Math.round(d) === 1 ? "" : "s"}`;
+  const scoreWhy = (score, parts, cap = 99) => ["45: every item starts at 45", ...parts.filter(Boolean), score >= cap && `Capped at ${cap}`].filter(Boolean);
+  const than = (pct, word, of) => pct >= 0.995 ? `the top of ${of}` : `${word} ${Math.round(pct * 100)}% of ${of}`;
   const pctRank = arr => { const s = [...arr].sort((a, b) => a - b); return v => arr.length < 2 ? 1 : s.indexOf(v) / (s.length - 1); };
   const license = tags => { const l = (tags.find(t => t.startsWith("license:")) || "").slice(8); return !l ? "Open weights" : /apache|mit|bsd|gpl|cc-by|openrail|mpl/.test(l) ? "Open source" : "Open weights"; };
 
@@ -410,18 +464,24 @@
     const items = [];
 
     const gh = raw.github || [];
-    const ghVel = gh.map(g => g.stars / Math.max(0.5, (now - Date.parse(g.created)) / DAY));
+    // Speed = stars per day since the repo was created. A repo under 2 days old is averaged over 2 days,
+    // so one viral day on a brand new repo doesn't outrank repos that have kept climbing for days (SPIKE_DAYS).
+    const ghVel = gh.map(g => g.stars / Math.max(SPIKE_DAYS, (now - Date.parse(g.created)) / DAY));
     const ghPct = pctRank(ghVel);
     const ghRows = gh.map((g, i) => {
       const age = (now - Date.parse(g.created)) / DAY;
       const p = prev("gh:" + g.repo);
       const hrs = p ? (now - p.ts) / 36e5 : 0;
-      const d24 = p && hrs >= 6 ? Math.round((g.stars - p.v) * 24 / hrs) : Math.round(ghVel[i]);
       const grow = p && hrs >= 6 && p.v > 0 ? Math.round((g.stars - p.v) / p.v * 100 * Math.min(1, 24 / hrs)) : null;
-      const score = Math.min(99, Math.round(45 + 45 * ghPct(ghVel[i]) + Math.max(0, 9 - age)));
-      return { ...g, d24, est: !(p && hrs >= 6), grow, score, age, cat: category(g.desc + " " + g.topics.join(" ") + " " + g.name) };
+      const d24 = p && hrs >= 6 ? Math.round((g.stars - p.v) * 24 / hrs) : Math.round(g.stars / Math.max(0.5, age));
+      const rank = 45 * ghPct(ghVel[i]), fresh = Math.max(0, 9 - age);
+      const score = Math.min(99, Math.round(45 + rank + fresh));
+      const why = scoreWhy(score, [`+${Math.round(rank)}: gaining about ${comma(Math.round(ghVel[i]))} stars a day since it was created, ${than(ghPct(ghVel[i]), "faster than", `the ${gh.length} new AI repos tracked today`)}`,
+        fresh >= 0.5 && `+${Math.round(fresh)}: it is ${ageTxt(age)} old (anything under 9 days old gets up to +9)`,
+        age < SPIKE_DAYS && `Under ${SPIKE_DAYS} days old, so its stars are averaged over ${SPIKE_DAYS} days to soften a one-day spike`]);
+      return { ...g, d24, est: !(p && hrs >= 6), grow, score, why, age, formerly: (spotted?.items?.["gh:" + g.repo]?.formerly || []).slice(-1)[0] || null, cat: category(g.desc + " " + g.topics.join(" ") + " " + g.name) };
     }).filter(g => win !== "24h" || g.age <= 7);
-    ghRows.forEach(g => items.push({ name: g.name, owner: g.owner, src: "gh", cat: g.cat, score: g.score, grow: g.grow, desc: g.desc, meta: [`★ ${comma(g.stars)}`, `${g.est ? "~" : "+"}${comma(g.d24)} in 24h`, `Created ${ago(g.created, now)}`], at: g.created }));
+    ghRows.forEach(g => items.push({ name: g.name, owner: g.owner, src: "gh", cat: g.cat, score: g.score, why: g.why, formerly: g.formerly, grow: g.grow, desc: g.desc, meta: [`★ ${comma(g.stars)}`, `${g.est ? "~" : "+"}${comma(g.d24)} in 24h`, `Created ${ago(g.created, now)}`], at: g.created }));
 
     const hf = (raw.hfModels || []).filter(m => (now - Date.parse(m.created)) / DAY <= Math.max(winDays, 30) * 2);
     const hfPct = pctRank(hf.map(m => m.trending));
@@ -431,17 +491,20 @@
       const grow = p && hrs >= 6 && p.v > 0 ? Math.round((m.downloads - p.v) / p.v * 100) : null;
       const age = (now - Date.parse(m.created)) / DAY;
       const size = (m.id.match(/(\d+(?:\.\d+)?[BM])\b/i) || [])[1];
-      return { name, org, size, lic: license(m.tags), at: m.created, dl: m.downloads, grow, score: Math.min(99, Math.round(45 + 45 * hfPct(m.trending) + Math.max(0, 9 - age))), cat: category(name + " " + m.tags.join(" "), m.task), likes: m.likes };
+      const rank = 45 * hfPct(m.trending), fresh = Math.max(0, 9 - age), score = Math.min(99, Math.round(45 + rank + fresh));
+      const why = scoreWhy(score, [`+${Math.round(rank)}: its Hugging Face trending score (${comma(Math.round(m.trending))}) is ${than(hfPct(m.trending), "higher than", `the ${hf.length} trending models tracked today`)}`,
+        fresh >= 0.5 && `+${Math.round(fresh)}: it is ${ageTxt(age)} old (anything under 9 days old gets up to +9)`]);
+      return { name, org, size, lic: license(m.tags), at: m.created, dl: m.downloads, grow, score, why, cat: category(name + " " + m.tags.join(" "), m.task), likes: m.likes };
     }).sort((a, b) => b.score - a.score);
-    models.forEach(m => items.push({ name: m.name, owner: m.org, src: "hf", cat: m.cat, score: m.score, grow: m.grow, desc: `${m.cat === "Vision" ? "Vision" : "Model"} on Hugging Face · ${m.lic.toLowerCase()} · ♥ ${fmt(m.likes)}`, meta: [`${fmt(m.dl)} downloads`, `Released ${ago(m.at, now)}`], at: m.at }));
+    models.forEach(m => items.push({ name: m.name, owner: m.org, src: "hf", cat: m.cat, score: m.score, why: m.why, grow: m.grow, desc: `${m.cat === "Vision" ? "Vision" : "Model"} on Hugging Face · ${m.lic.toLowerCase()} · ♥ ${fmt(m.likes)}`, meta: [`${fmt(m.dl)} downloads`, `Released ${ago(m.at, now)}`], at: m.at }));
 
     const papers = raw.hfPapers || [];
     const ppPct = pctRank(papers.map(p => p.upvotes));
-    papers.forEach(p => items.push({ name: p.title, owner: "Paper", src: "paper", url: `https://huggingface.co/papers/${p.id}`, cat: "Research", score: Math.min(95, Math.round(45 + 40 * ppPct(p.upvotes))), grow: null, desc: p.summary.split(/(?<=\.)\s/)[0] || "", meta: [`▲ ${p.upvotes} upvotes`, "Hugging Face Papers"], at: p.at }));
+    papers.forEach(p => items.push({ name: p.title, owner: "Paper", src: "paper", url: `https://huggingface.co/papers/${p.id}`, cat: "Research", score: Math.min(95, Math.round(45 + 40 * ppPct(p.upvotes))), why: scoreWhy(Math.min(95, Math.round(45 + 40 * ppPct(p.upvotes))), [`+${Math.round(40 * ppPct(p.upvotes))}: ${comma(p.upvotes)} upvotes, ${than(ppPct(p.upvotes), "more than", `today's ${papers.length} Hugging Face papers`)}`], 95), grow: null, desc: p.summary.split(/(?<=\.)\s/)[0] || "", meta: [`▲ ${p.upvotes} upvotes`, "Hugging Face Papers"], at: p.at }));
 
     const ph = raw.producthunt || [];
     const phPct = pctRank(ph.map(p => p.votes));
-    ph.forEach(p => items.push({ name: p.name, owner: "Product Hunt", src: "ph", url: p.url, cat: category(p.name + " " + p.tagline), score: Math.min(95, Math.round(45 + 40 * phPct(p.votes))), grow: null, desc: p.tagline, meta: [`▲ ${comma(p.votes)} votes`, `${p.comments} comments`, `Launched ${ago(p.at, now)}`], at: p.at }));
+    ph.forEach(p => items.push({ name: p.name, owner: "Product Hunt", src: "ph", url: p.url, cat: category(p.name + " " + p.tagline), score: Math.min(95, Math.round(45 + 40 * phPct(p.votes))), why: scoreWhy(Math.min(95, Math.round(45 + 40 * phPct(p.votes))), [`+${Math.round(40 * phPct(p.votes))}: ${comma(p.votes)} votes, ${than(phPct(p.votes), "more than", `today's ${ph.length} Product Hunt launches`)}`], 95), grow: null, desc: p.tagline, meta: [`▲ ${comma(p.votes)} votes`, `${p.comments} comments`, `Launched ${ago(p.at, now)}`], at: p.at }));
 
     const S = fallback;
     const breakouts = findBreakouts(raw, now).map(b => ({ ...b, since: spotted?.breakouts?.[b.key]?.first || null }));
@@ -494,7 +557,7 @@
       updated: fetchedAt, generated: fetchedAt, live, total: counted.length, isSnapshot: false,
       pulse, brief: brief.length ? brief : S.brief, freeCounts, rising, activity,
       models: models.length ? models.slice(0, 6) : S.models, github, discussions, newToday: newToday.length ? newToday : S.newToday,
-      free: freeRows.map(f => ({ ...f, added: spotted?.free?.events?.some(e => e.type === "added" && e.name === f.name && e.prov === f.prov && now - Date.parse(e.at) < DAY) || false })),
+      free: freeRows.map(f => ({ ...f, coding: f.coding || null, limit: freeLimit(f.prov)?.short || null, added: spotted?.free?.events?.some(e => e.type === "added" && e.name === f.name && e.prov === f.prov && now - Date.parse(e.at) < DAY) || false })),
       freeChanges: spotted?.free ? { since: spotted.free.since, events: spotted.free.events.filter(e => now - Date.parse(e.at) < DAY).reverse() } : null,
       headlines, breakouts, hype: hypeCheck(raw, ghRows, models, now), receipts: receipts(spotted, now), trackingSince: spotted?.since || null
     };
@@ -511,7 +574,10 @@
   /* ---------- follow: topics and labs (Your feed, per-topic RSS, new-tab page) ---------- */
   const FOLLOW_TOPICS = [["agents", "Agents", r => r.cat === "Agents"], ["coding", "Coding", r => r.cat === "Coding"], ["vision", "Vision", r => r.cat === "Vision"],
     ["research", "Research", r => r.cat === "Research" || r.kind === "paper"], ["tools", "Tools", r => r.cat === "Tools" || r.cat === "Infrastructure"],
-    ["open", "Open models", r => r.kind === "model"], ["free", "Free models", r => r.kind === "free"], ["repos", "GitHub repos", r => r.kind === "repo"]];
+    ["open", "Open models", r => r.kind === "model"], ["free", "Free models", r => r.kind === "free"], ["repos", "GitHub repos", r => r.kind === "repo"],
+    ["ondevice", "On-device", r => r.kind !== "news" && ON_DEVICE.test(`${r.text} ${r.desc || ""} ${r.meta || ""}`)]];
+  // On-device: models and tools that run on your own laptop, phone or edge box. Small models (up to 8B) count too.
+  const ON_DEVICE = /on[- ]device|offline|local[- ]?(llm|ai|first|model)|runs? (locally|on your)|gguf|\bmlx\b|llama\.cpp|whisper\.cpp|ollama|lm ?studio|onnx|webgpu|edge (ai|device)|mobile|iphone|android|raspberry|jetson|(^|[^0-9a-z.])(0?\.\d+|[1-8](\.\d+)?) ?b\b/i;
   const FOLLOW_LABS = [["anthropic", "Anthropic", "anthropic|claude"], ["openai", "OpenAI", "openai|gpt-?\\d|chatgpt|sora|codex"], ["google", "Google", "google|gemini|gemma|deepmind"],
     ["meta", "Meta", "meta|llama|facebook"], ["qwen", "Qwen", "qwen|alibaba"], ["deepseek", "DeepSeek", "deepseek"], ["mistral", "Mistral", "mistral|magistral|devstral|codestral"],
     ["microsoft", "Microsoft", "microsoft|phi-\\d"], ["nvidia", "NVIDIA", "nvidia|nemotron"], ["xai", "xAI", "xai|grok"], ["moonshot", "Moonshot", "moonshot|kimi"],
@@ -556,6 +622,6 @@
     return out;
   }
 
-  root.UpcurrentCore = { fetchAll, fetchOne, parseFeed, build, updateHistory, updateSpotted, findBreakouts, receipts, todayInAI, FOLLOW_TOPICS, FOLLOW_LABS, feedItems, matchFollow, MILESTONES, SOURCE_NAMES, fmt, comma, ago };
+  root.UpcurrentCore = { fetchAll, fetchOne, parseFeed, build, updateHistory, updateSpotted, ghMoves, moveHistory, FREE_LIMITS, freeLimit, codingWhy, findBreakouts, receipts, todayInAI, FOLLOW_TOPICS, FOLLOW_LABS, feedItems, matchFollow, MILESTONES, SOURCE_NAMES, fmt, comma, ago };
   if (typeof module !== "undefined" && module.exports) module.exports = root.UpcurrentCore;
 })(typeof globalThis !== "undefined" ? globalThis : this);

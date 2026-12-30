@@ -31,6 +31,7 @@ const paid = f => {
   return m ? `$${m.in} in / $${m.out} out per million tokens` : null;
 };
 const { modelAlerts, alertLine } = require("./model-alerts.cjs");
+const { FREE_LIMITS } = require("../core.js");
 const ctx = n => !n ? "" : n >= 1e6 ? `${+(n / 1e6).toFixed(1)}M tokens` : `${Math.round(n / 1000)}K tokens`;
 
 async function main() {
@@ -47,28 +48,41 @@ async function main() {
   if (!added.length && !ended.length) return console.log(`Free alerts: no free model changes on ${dayStr(y)}`);
 
   const day = new Date(dayStr(y) + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "UTC" });
-  const subject = added.length && ended.length ? `${added.length} went free, ${ended.length} stopped being free (${day})`
+  // Everyone on free alerts (metadata free_alerts = "yes") gets every change. People who ticked "only coding
+  // models" (free_alerts = "coding") get a second email with just the models tagged good for coding, if any.
+  await sendFree(dayStr(y), day, added, ended, "yes", "free-model-alert-");
+  const addedC = added.filter(f => f.coding), endedC = ended.filter(f => f.coding);
+  if (addedC.length || endedC.length) await sendFree(dayStr(y), day, addedC, endedC, "coding", "free-model-alert-coding-");
+  else console.log(`Free alerts (coding only): no coding model changes on ${dayStr(y)}`);
+}
+
+const limitTxt = f => f.prov === "OpenRouter" ? " (limit: 20 requests a minute, 50 a day)" : f.prov === "OpenCode Zen" ? " (rate limit not published)" : "";
+async function sendFree(ymd, day, added, ended, who, slugPrefix) {
+  const coding = who === "coding";
+  const subject = (coding ? "Coding: " : "") + (added.length && ended.length ? `${added.length} went free, ${ended.length} stopped being free (${day})`
     : added.length ? (added.length === 1 ? `Now free: ${added[0].name}` : `${added.length} AI models went free on ${day}`)
-    : (ended.length === 1 ? `No longer free: ${ended[0].name}` : `${ended.length} AI models stopped being free on ${day}`);
-  const lines = added.map(f => `- **${f.url ? `[${f.name}](${f.url})` : f.name}** on ${f.prov}${f.ctx ? `, ${ctx(f.ctx)} context` : ""}${f.prov === "OpenCode Zen" ? " (works inside OpenCode)" : ""}`);
+    : (ended.length === 1 ? `No longer free: ${ended[0].name}` : `${ended.length} AI models stopped being free on ${day}`));
+  const lines = added.map(f => `- **${f.url ? `[${f.name}](${f.url})` : f.name}** on ${f.prov}${f.ctx ? `, ${ctx(f.ctx)} context` : ""}${f.prov === "OpenCode Zen" ? " (works inside OpenCode)" : ""}${f.coding ? ", good for coding" : ""}${limitTxt(f)}`);
   const endLines = ended.map(f => { const p = paid(f); return `- **${f.url ? `[${f.name}](${p ? f.url.replace(/:free$/, "") : f.url})` : f.name}** on ${f.prov}${p ? `: now paid, ${p}` : ": no longer free"}`; });
-  const body = [added.length ? `These AI models became free on ${day}:\n\n${lines.join("\n")}` : "",
+  const body = [added.length ? `These ${coding ? "coding " : ""}AI models became free on ${day}:\n\n${lines.join("\n")}` : "",
     ended.length ? `**These stopped being free on ${day}.** If you use one, switch to another free model or check the paid price before your next request:\n\n${endLines.join("\n")}` : "",
+    `Rate limits: OpenRouter's free models allow ${FREE_LIMITS.OpenRouter.text}. ${FREE_LIMITS["OpenCode Zen"].text}.`,
     `Free offers often end within a couple of weeks. [See every free model right now](${SITE}free-ai-models/) or [how long free models usually last](${SITE}free-ai-models/history/).`,
-    "You're getting this because you signed up for Upcurrent's free model alerts."].filter(Boolean).join("\n\n");
-  console.log(`::notice::Free alert for ${dayStr(y)}: ${subject}`);
+    coding ? `You're getting this because you signed up for Upcurrent's free model alerts for coding models only. "Good for coding" means the model supports tool calling and is built for code, is one of OpenRouter's most-used programming models, or is served free in the OpenCode coding agent.`
+      : "You're getting this because you signed up for Upcurrent's free model alerts."].filter(Boolean).join("\n\n");
+  console.log(`::notice::Free alert${coding ? " (coding only)" : ""} for ${ymd}: ${subject}`);
   console.log(body);
   if (!key || process.env.DRY_RUN === "1") return console.log("Free alerts: dry run, not sending");
 
   const headers = { Authorization: `Token ${key}`, "Content-Type": "application/json", "X-Buttondown-Live-Dangerously": "true" };
   const r = await fetch(API + "/emails", { method: "POST", headers, body: JSON.stringify({
     // Kept off the public archive page, which shows the morning email only (one per day).
-    subject, body, status: "about_to_send", slug: `free-model-alert-${dayStr(y)}`, archival_mode: "disabled",
-    filters: { filters: [{ field: "subscriber.metadata.free_alerts", operator: "equals", value: "yes" }], groups: [], predicate: "and" },
-    metadata: { kind: "free-alert", day: dayStr(y) } }) });
+    subject, body, status: "about_to_send", slug: slugPrefix + ymd, archival_mode: "disabled",
+    filters: { filters: [{ field: "subscriber.metadata.free_alerts", operator: "equals", value: who }], groups: [], predicate: "and" },
+    metadata: { kind: coding ? "free-alert-coding" : "free-alert", day: ymd } }) });
   const t = await r.text();
-  if (r.ok) return console.log(`::notice::Free alert sent for ${dayStr(y)}`);
-  if (/slug|email_duplicate/i.test(t)) return console.log(`Free alerts: already sent for ${dayStr(y)}`);
+  if (r.ok) return console.log(`::notice::Free alert${coding ? " (coding only)" : ""} sent for ${ymd}`);
+  if (/slug|email_duplicate/i.test(t)) return console.log(`Free alerts: already sent for ${ymd} (${who})`);
   throw new Error(`Buttondown ${r.status}: ${t.slice(0, 300)}`);
 }
 // All model alerts: free changes + price drops + new models from big labs, for price_alerts subscribers.
