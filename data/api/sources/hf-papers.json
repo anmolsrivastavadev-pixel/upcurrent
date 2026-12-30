@@ -5,13 +5,20 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-30T23:01:06.554Z"
+  "updated": "2026-12-30T23:30:55.686Z"
  },
  "source": "Hugging Face daily papers",
- "fetched": "2026-12-30T23:01:06.554Z",
+ "fetched": "2026-12-30T23:30:55.686Z",
  "stale": false,
  "count": 20,
  "items": [
+  {
+   "id": "2612.43775",
+   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+   "summary": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a cataloging skill for organizing and continuously expanding the template library, a coarse-to-fine retrieval skill for efficiently identifying relevant templates, and a generation skill that adapts templates according to user requirements. We also introduce a preference memory that makes recommendations more personalized with each interaction. Beyond raster-only generation, we introduce a raster image decomposition framework consisting of a vision-language model (VLM), an RGBA-based diffusion transformer (DiT), and a text-attribute predictor. Specifically, we design a structured decomposition protocol that enables the VLM to parse visual design into six editable elements with positions and descriptions while directly generating code for simple vector primitives. The RGBA-based DiT extracts individual layers from VLM descriptions and completes occluded regions, while the text-attribute predictor jointly predicts typography attributes through a multi-head Transformer architecture. Furthermore, we introduce synthetic collage data augmentation to improve model robustness. Finally, we establish a comprehensive visual design benchmark spanning diverse categories to facilitate future research.",
+   "upvotes": 3,
+   "at": "2026-12-26T19:00:00.000Z"
+  },
   {
    "id": "2612.45362",
    "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
@@ -143,13 +150,6 @@
    "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
    "summary": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabling efficient and end-to-end trainable memory management. However, existing native memory architectures often suffer from information loss due to latent compression and limited adaptability due to predefined memory management strategies. To address these challenges, we propose MemGist, a native memory architecture featuring hybrid memory representations and autonomous memory management. MemGist encodes historical information into contextualized hidden states of selected memory tokens that serve both as compact working representations and as native indices for retrieving paired verbatim text, balancing efficiency and information fidelity. Through dedicated memory tokens, MemGist autonomously determines what to retain, when to recall latent memories, and when to retrieve verbatim details, enabling adaptive memory management across diverse scenarios. Through three stages of supervised fine-tuning, MemGist progressively learns to encode and utilize latent memories, autonomously manage memory storage and recall, and retrieve verbatim details when needed. We then employ reinforcement learning to further explore and refine memory management strategies. Across diverse benchmarks, MemGist outperforms other native memory architectures. With a 128K-token history, MemGist achieves a 3.66times decoding speedup over the full KV cache baseline. Further analysis also shows that MemGist exhibits strong contextualized recall capabilities. These results demonstrate the effectiveness and efficiency of MemGist in long-term memory tasks.",
    "upvotes": 14,
-   "at": "2026-12-28T19:00:00.000Z"
-  },
-  {
-   "id": "2612.46308",
-   "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
-   "summary": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent through an explicit perception harness. From RGB alone, it reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours, compared with 73.6% in 13k+ for the RL-trained agent PEAR. On all four suites, it reaches 71.3% in 6k+, compared with 74.4% in 20k+. It also lowers PEAR's 3D localization error on real images from 3.30 to 2.85 cm and preserves the general capabilities of the base model.",
-   "upvotes": 5,
    "at": "2026-12-28T19:00:00.000Z"
   }
  ]
