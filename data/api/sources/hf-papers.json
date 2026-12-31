@@ -5,10 +5,10 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-31T21:30:55.482Z"
+  "updated": "2026-12-31T22:01:04.071Z"
  },
  "source": "Hugging Face daily papers",
- "fetched": "2026-12-31T21:30:55.482Z",
+ "fetched": "2026-12-31T22:01:04.071Z",
  "stale": false,
  "count": 20,
  "items": [
@@ -72,7 +72,7 @@
    "id": "2611.02440",
    "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
    "summary": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries. We present SessionFarmer, an automated framework that harvests wild coding sessions into self-contained, executable software engineering (SWE) tasks. SessionFarmer aligns dialogues with commit history to consolidate related interactions into goal-centered work episodes, recovering each task's specification and execution environment. To ensure reliable evaluation, it pairs code-quality rubrics with unit tests refined through closed-loop calibration. With SessionFarmer, we construct CropChat (242 tasks across 61 public repositories) and CropEnterprise from proprietary enterprise logs. Controlled experiments and expert audits confirm that episode-level consolidation and test calibration yield faithful, non-redundant tasks and reliable verifiers. Across 12 model-harness configurations on CropChat, even the strongest setup reaches only 39.3% Pass@1, with performance sensitive to harness choice and rollout variance.",
-   "upvotes": 4,
+   "upvotes": 5,
    "at": "2026-12-25T19:00:00.000Z"
   },
   {
@@ -135,7 +135,7 @@
    "id": "2612.36549",
    "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
    "summary": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a coarse signal for credit assignment. Cheaper alternatives to process reward models and Monte Carlo sampling use the likelihood of the correct answer as a prefix-level signal, but this likelihood also reflects spurious context and answer syntax rather than reasoning progress alone. We introduce the correct-incorrect prefix score (CIPS), which uses the likelihood of plausible incorrect answers from the same rollout group as a control for these effects. A prefix counts as progress only if it raises the likelihood of correct answers relative to incorrect ones. We show that CIPS is robust to spurious prefix content, retains the prompt-difficulty information of the group-mean baseline, and additionally distinguishes rollouts within a group and along the reasoning trace. Used as a prefix-dependent baseline in place of the group mean, CIPS requires neither a learned reward model nor additional rollouts. For many model scales, two model families, and multiple reasoning tasks, CIPS consistently outperforms outcome-only training and prior dense-credit methods. Additionally, with essentially unchanged step time, it reaches the final performance of Dr. GRPO with about 25% shorter training time. The code is available at https://github.com/aweers/cips.",
-   "upvotes": 1,
+   "upvotes": 2,
    "at": "2026-12-21T19:00:00.000Z"
   },
   {
