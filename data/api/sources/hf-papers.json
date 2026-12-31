@@ -5,13 +5,20 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-31T01:01:21.058Z"
+  "updated": "2026-12-31T01:30:56.429Z"
  },
  "source": "Hugging Face daily papers",
- "fetched": "2026-12-31T01:01:21.058Z",
+ "fetched": "2026-12-31T01:30:56.429Z",
  "stale": false,
  "count": 20,
  "items": [
+  {
+   "id": "2612.41708",
+   "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+   "summary": "Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish letters, handwriting and degraded scans. Metrics based on edit distance average these errors out. On a page of 2,000 characters, 32 wrong characters lower the score by only 1.6 points. In our data, about 41 percent of the errors on Turkish characters turn one valid word into another, which a spell checker does not catch. We present a model and a benchmark for Turkish document OCR. MoganOCR-TR is a 2B-parameter vision-language model that converts a page image into Markdown with HTML tables and LaTeX formulas. It was obtained by fine-tuning all weights of Qwen3.5-2B on 357,763 samples, 77 percent of them Turkish. TurkishOCR-Bench contains 488 difficult pages from 368 documents in 10 categories, with transcriptions checked word by word by three annotators. The benchmark score is the mean of a text, a table and a formula component. The text component combines the pass rate of automatic unit tests with an estimate of how much correction a page needs. We evaluate 18 models. GPT-6.1 Sol has the highest score (96.2). MoganOCR-TR scores 89.9, compared with 51.0 for its base model, and ranks fourth overall and second on text. Model weights, page images, unit tests and all model outputs are publicly available.",
+   "upvotes": 2,
+   "at": "2026-12-24T19:00:00.000Z"
+  },
   {
    "id": "2612.46914",
    "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
@@ -23,7 +30,7 @@
    "id": "2612.43775",
    "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
    "summary": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a cataloging skill for organizing and continuously expanding the template library, a coarse-to-fine retrieval skill for efficiently identifying relevant templates, and a generation skill that adapts templates according to user requirements. We also introduce a preference memory that makes recommendations more personalized with each interaction. Beyond raster-only generation, we introduce a raster image decomposition framework consisting of a vision-language model (VLM), an RGBA-based diffusion transformer (DiT), and a text-attribute predictor. Specifically, we design a structured decomposition protocol that enables the VLM to parse visual design into six editable elements with positions and descriptions while directly generating code for simple vector primitives. The RGBA-based DiT extracts individual layers from VLM descriptions and completes occluded regions, while the text-attribute predictor jointly predicts typography attributes through a multi-head Transformer architecture. Furthermore, we introduce synthetic collage data augmentation to improve model robustness. Finally, we establish a comprehensive visual design benchmark spanning diverse categories to facilitate future research.",
-   "upvotes": 18,
+   "upvotes": 20,
    "at": "2026-12-26T19:00:00.000Z"
   },
   {
@@ -143,13 +150,6 @@
    "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation",
    "summary": "Though diffusion models can generate 360^circ equirectangular projection (ERP) videos, adapting them to specific target domains, such as driving scenes, remains challenging due to the scarcity of 360^circ ERP videos in such domains, whereas calibrated perspective multi-view videos are abundant. We introduce PwP, a two-stage framework for 360^circ video generation that adapts to a target domain without complete target-domain panoramas. Stage I learns a panoramic prior from curated general-domain 360^circ videos and trains the model to generate complete ERP videos from partial initial observations with camera control. Stage II adapts this prior with target-domain perspective multi-view videos only. PwP accepts diverse initial observations at inference, from a single perspective view to a full ERP, and generates a full 360^circ ERP video. Extensive experiments show that PwP attains the state of the art compared with prior 360^circ video generation on either target-domain or general-domain evaluation with explicit performance gain at nearly all metrics, showing our framework successfully adapts 360^circ generation to the target driving domain using only its perspective videos. Video results are on our project page: https://pwp-360.github.io/",
    "upvotes": 8,
-   "at": "2026-12-28T19:00:00.000Z"
-  },
-  {
-   "id": "2612.47147",
-   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-   "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes and executes Python code to compute scene dynamics and output raw RGB frames directly, without external physics engines, 3D renderers, or diffusion models. Across 9 benchmarks covering physical video, embodied video, and image tasks, PixelWorld with GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics. Evaluating 14 LLMs on the physical video tasks further shows that multiple LLM backbones broadly surpass existing video generators, while PixelWorld consistently outperforms both Blender and Blender-guided diffusion in controlled comparisons with GPT-6.2-Sol. Notably, PixelWorld can achieve lower generation costs than commercial video APIs, and with GPT-6.3-Astra still outperforms video diffusion baselines even without visual tokens. Our work establishes pixel programming as a simple, general paradigm for physical world modeling with LLMs directly in pixel space.",
-   "upvotes": 20,
    "at": "2026-12-28T19:00:00.000Z"
   }
  ]
