@@ -5,18 +5,25 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-31T15:01:04.795Z"
+  "updated": "2026-12-31T15:31:07.799Z"
  },
  "source": "Hugging Face daily papers",
- "fetched": "2026-12-31T15:01:04.795Z",
+ "fetched": "2026-12-31T15:31:07.799Z",
  "stale": false,
  "count": 20,
  "items": [
   {
+   "id": "2612.44631",
+   "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+   "summary": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a message circulated may tell us little about who coordinated its spread or what effect it had. The MISP standard lets analysts record these as separate questions and link each assessment to the evidence that supports or challenges it. Recent additions to MISP and its data libraries support this work from initial collection through review, correction and sharing with partners. We map guidance from the European External Action Service to MISP records and illustrate their use with examples from the Mueller report and VIGINUM's investigation of Rokh Solis. In a fictional case, we test whether a partner can trace a correction back to the original assessment and a reviewer's objection. In MISP 3.0.2, the Event JSON export preserved both source links and the link to the original assessment. The tested STIX 2.1 conversion lost all three. These results show why analysts need to check that recipients can reconstruct the reasoning behind a shared assessment.",
+   "upvotes": 0,
+   "at": "2026-12-27T19:00:00.000Z"
+  },
+  {
    "id": "2612.46643",
    "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
    "summary": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining editable and extensible. Although spatial layout, asset modeling, and animation traditionally require substantial manual effort, recent advances in large multimodal models enable agents to automate these processes by operating 3D tools and inspecting rendered results. In this paper, we present VividWorld, a multi-agent framework for constructing freely explorable dynamic 3D worlds from a single text prompt. A planner agent first conducts subject-specific research and develops a shared world specification encompassing scene composition, navigable regions, visual quality requirements, and dynamic behaviors. To promote visual completeness throughout the navigable space, the framework allocates modeling detail according to asset visibility from reachable viewpoints. Guided by this specification and predefined reference designs, builder agents model and animate assets to promote spatial and temporal coherence. Independent reviewer agents evaluate rendered views, traversal sequences, and motion clips sampled throughout the navigable space, while a supervisor agent oversees the construction process and directs revisions based on their feedback. The resulting worlds can be freely explored, edited, and extended.",
-   "upvotes": 1,
+   "upvotes": 2,
    "at": "2026-12-28T19:00:00.000Z"
   },
   {
@@ -144,13 +151,6 @@
    "summary": "AI-generated images can exhibit faint, non-periodic luminance blotches across large flat skies. Replacing the sky through a hard mask can leave adjacent sky pixels under different processing rules, creating a gray-blue canopy halo that global edge metrics miss. We present soft-matte sky purification (SMSP), a training-free post-processing method that fits a robust quadratic sky field, composites it through a continuous color-likelihood matte, recalls foliage-enclosed sky under chroma and vertical extent constraints, and withholds blending when an applicability gate finds the sky core too complex for the field. On one 3840 by 2160 scene with a structure-aware base, mean lightness at the canopy rim falls from 82.92 to 79.47 with the hard mask and to 82.65 with the soft matte. Gap recall then reduces the color difference between canopy gaps and open sky from 4.84 to 1.98 CIE76 units while modifying 3.23% of the frame. On 36 controlled pairs from three scenes with quadratic sky targets, SMSP reaches 0.692 flat-error reduction with 99.86% edge retention, outperforming guided filtering (0.463) and the debanding baseline (0.296). On the three open-sky cases in a ten-image stress set, the standard deviation of the filtered lightness residual falls by 81.5% to 95.0%. Cloud texture can also be lost. The canopy example shows why sky cleanup needs local boundary measurements alongside global edge scores.",
    "upvotes": 1,
    "at": "2026-12-28T19:00:00.000Z"
-  },
-  {
-   "id": "2612.48821",
-   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-   "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps. SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks.",
-   "upvotes": 47,
-   "at": "2026-12-29T19:00:00.000Z"
   }
  ]
 }
