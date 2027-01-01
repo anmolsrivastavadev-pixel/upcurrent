@@ -5,10 +5,10 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2027-01-01T03:01:01.089Z"
+  "updated": "2027-01-01T03:30:53.310Z"
  },
  "source": "Hugging Face daily papers",
- "fetched": "2027-01-01T03:01:01.089Z",
+ "fetched": "2027-01-01T03:30:53.310Z",
  "stale": false,
  "count": 20,
  "items": [
@@ -149,7 +149,7 @@
    "id": "2612.47762",
    "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
    "summary": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline combines curated data, progressive fine-tuning, and preference optimization to improve visual fidelity and motion quality before distillation. For streaming generation, Diffusion Forcing adaptation followed by Rolling Forcing distillation enables few-step generation with self-generated history. In addition, hardware-specific training and inference optimizations on Huawei Ascend accelerators further reduce resource requirements. On a single Ascend 910B4, DofiAvatar-5B generates 832x480 video at 24 FPS with a real-time factor of 0.85 and an estimated cost of $0.005 per generated video minute. This cost is 6-34 times lower than those of the evaluated real-time configurations. Automatic and human evaluations on public and in-house datasets demonstrate strong visual quality, natural motion, and instruction following.",
-   "upvotes": 6,
+   "upvotes": 7,
    "at": "2026-12-29T19:00:00.000Z"
   }
  ]
