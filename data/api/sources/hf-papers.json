@@ -5,13 +5,27 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2026-12-31T23:30:58.467Z"
+  "updated": "2027-01-01T00:01:28.075Z"
  },
  "source": "Hugging Face daily papers",
- "fetched": "2026-12-31T23:30:58.467Z",
+ "fetched": "2027-01-01T00:01:28.075Z",
  "stale": false,
  "count": 20,
  "items": [
+  {
+   "id": "2612.36047",
+   "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+   "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo (KMC) that builds its event catalog on the fly, without assuming a lattice or a predefined set of mechanisms. Local atomic environments are classified by the topology of their neighbor graphs using NAUTY, so that mechanisms discovered once are reused wherever the same environment recurs. Saddle points are found with the Activation-Relaxation Technique nouveau plugin (pARTn) for LAMMPS, symmetry-equivalent events are generated with the Symmetry Operation Finder, and cataloged events are mapped onto the current configuration with the Iterative Rotations and Assignments algorithm, then refined to capture local elastic distortions. Only events contributing significantly to the total rate are refined, basins of low-barrier states are resolved on the fly with a first-passage-time method, and calculations can be restricted to local active volumes. Event searches and refinements are distributed through an MPI manager-worker scheme, and a strategy-pattern architecture allows algorithms and energy backends to be swapped. We validate pyKMC against MD for vacancy diffusion in Fe and Cu, self-interstitial diffusion in Cu, vacancy clustering in Fe, and vacancy-interstitial recombination in Si, reaching millisecond time scales at a fraction of the computational cost of MD. On a Ni benchmark, pyKMC runs 39 times faster than its predecessor, the kinetic ART.",
+   "upvotes": 0,
+   "at": "2026-12-21T19:00:00.000Z"
+  },
+  {
+   "id": "2612.33914",
+   "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+   "summary": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds break. Here, we present a Riemannian metric obtained by pulling symmetry-invariant descriptors back through their analytic Jacobians, regularized in closed form by Oracle Approximating Shrinkage. Any positive-definite metric preserves every stationary point, its Morse index and the barriers entering adaptive kinetic Monte Carlo. The basins of attraction, and with them the saddle a search reaches, depend on it. On two machine-learned interatomic potentials, Riemannian climbing-image nudged elastic bands reach 52/54 certified index-1 saddles with 0.56x (SOAP) to 0.71x (ACE) the Cartesian force calls, against 12/18 concerted saddles for Cartesian bands. With its hand-off measured in the same metric, off-path climbing-image NEB certifies 18/18. It also serves relaxation and multi-saddle search.",
+   "upvotes": 0,
+   "at": "2026-12-20T19:00:00.000Z"
+  },
   {
    "id": "2612.47693",
    "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
@@ -137,20 +151,6 @@
    "summary": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a coarse signal for credit assignment. Cheaper alternatives to process reward models and Monte Carlo sampling use the likelihood of the correct answer as a prefix-level signal, but this likelihood also reflects spurious context and answer syntax rather than reasoning progress alone. We introduce the correct-incorrect prefix score (CIPS), which uses the likelihood of plausible incorrect answers from the same rollout group as a control for these effects. A prefix counts as progress only if it raises the likelihood of correct answers relative to incorrect ones. We show that CIPS is robust to spurious prefix content, retains the prompt-difficulty information of the group-mean baseline, and additionally distinguishes rollouts within a group and along the reasoning trace. Used as a prefix-dependent baseline in place of the group mean, CIPS requires neither a learned reward model nor additional rollouts. For many model scales, two model families, and multiple reasoning tasks, CIPS consistently outperforms outcome-only training and prior dense-credit methods. Additionally, with essentially unchanged step time, it reaches the final performance of Dr. GRPO with about 25% shorter training time. The code is available at https://github.com/aweers/cips.",
    "upvotes": 2,
    "at": "2026-12-21T19:00:00.000Z"
-  },
-  {
-   "id": "2612.44926",
-   "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
-   "summary": "World action models (WAMs) predict future observations alongside the actions that induce them, yet they typically learn joint-to-pixel mappings purely from appearance without explicit 3D spatial grounding. A robot, however, already knows its own kinematics, and its camera parameters can be readily calibrated. We introduce Kinvas-WAM, which exploits this self-knowledge by rendering the robot's geometry and camera viewing rays into image space as a kinematic canvas, predicted jointly with future observations and actions. This canvas bridges action and observation spaces: predicting the wrist-camera canvas visually draws the action in pixels, while decoupling active robot motion from passive scene dynamics. We further introduce agent-centric foveation, dynamically cropping static views around the end-effector to concentrate visual attention on interaction regions. Across different benchmarks, Kinvas-WAM consistently improves over an RGB-only baseline, and is competitive with the state-of-the-art policies.",
-   "upvotes": 1,
-   "at": "2026-12-27T19:00:00.000Z"
-  },
-  {
-   "id": "2612.48479",
-   "title": "R-DiT: Recursive Diffusion Transformers",
-   "summary": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth grows, while the latter improves generation at the cost of increasingly large parameter and memory footprints. We introduce Recursive Diffusion Transformer (R-DiT), which introduces recursion depth as an additional compute-scaling axis. R-DiT repeatedly refines its hidden representation through shared Transformer blocks, increasing within-step computational depth without a proportional increase in the number of unique parameters. To make shared computation effective, we introduce recursion modulation, which conditions the denoiser jointly on diffusion time and recursion time. We further propose time-adaptive recursion, allocating different amounts of recursive computation across the denoising trajectory under a fixed compute budget. Remarkably, R-DiT achieves FIDs of 2.25 and 1.65 with only one and three Transformer blocks, respectively, on ImageNet 256times256. For text-to-image generation, scaling recursion within a single multimodal Transformer block improves GenEval from 13.46 to 81.12. Across image, language, and molecular diffusion, R-DiT consistently improves the quality-compute-parameter trade-off.",
-   "upvotes": 23,
-   "at": "2026-12-29T19:00:00.000Z"
   }
  ]
 }
