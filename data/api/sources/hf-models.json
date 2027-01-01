@@ -5,18 +5,18 @@
   "docs": "https://upcurrent.dev/data.html",
   "license": "CC BY 4.0",
   "attribution": "Data from Upcurrent (https://upcurrent.dev/)",
-  "updated": "2027-01-01T02:01:19.431Z"
+  "updated": "2027-01-01T02:30:53.962Z"
  },
  "source": "Hugging Face trending models",
- "fetched": "2027-01-01T02:01:19.431Z",
+ "fetched": "2027-01-01T02:30:53.962Z",
  "stale": false,
  "count": 40,
  "items": [
   {
    "id": "TelegramMessenger/TinyASR",
-   "likes": 3747,
+   "likes": 3753,
    "downloads": 0,
-   "trending": 3070,
+   "trending": 3076,
    "task": "automatic-speech-recognition",
    "tags": [
     "tinyasr",
@@ -112,9 +112,9 @@
   },
   {
    "id": "openbmb/MiniCPM-o-5_5",
-   "likes": 955,
+   "likes": 958,
    "downloads": 3182,
-   "trending": 800,
+   "trending": 803,
    "task": "any-to-any",
    "tags": [
     "transformers",
@@ -141,9 +141,9 @@
   },
   {
    "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 12685,
+   "likes": 12688,
    "downloads": 639930,
-   "trending": 593,
+   "trending": 595,
    "task": "image-text-to-text",
    "tags": [
     "transformers",
@@ -162,7 +162,7 @@
    "id": "FermionResearch/Neutrino-2",
    "likes": 1243,
    "downloads": 21384,
-   "trending": 567,
+   "trending": 562,
    "task": "text-generation",
    "tags": [
     "neutrino2",
@@ -214,31 +214,10 @@
    "created": "2026-12-20T10:55:29.000Z"
   },
   {
-   "id": "meta-models/Muse-Glimmer-1.5-30B",
-   "likes": 2609,
-   "downloads": 115570,
-   "trending": 499,
-   "task": "image-text-to-text",
-   "tags": [
-    "transformers",
-    "safetensors",
-    "muse_glimmer",
-    "image-text-to-text",
-    "conversational",
-    "arxiv:2504.13181",
-    "arxiv:2609.19969",
-    "license:apache-2.0",
-    "eval-results",
-    "endpoints_compatible",
-    "region:us"
-   ],
-   "created": "2026-12-10T21:32:05.000Z"
-  },
-  {
    "id": "neuphonic/neutts-mini-1",
-   "likes": 1016,
+   "likes": 1017,
    "downloads": 22587,
-   "trending": 499,
+   "trending": 500,
    "task": "text-to-speech",
    "tags": [
     "gguf",
@@ -262,10 +241,31 @@
    "created": "2026-12-15T14:57:55.000Z"
   },
   {
+   "id": "meta-models/Muse-Glimmer-1.5-30B",
+   "likes": 2609,
+   "downloads": 115570,
+   "trending": 499,
+   "task": "image-text-to-text",
+   "tags": [
+    "transformers",
+    "safetensors",
+    "muse_glimmer",
+    "image-text-to-text",
+    "conversational",
+    "arxiv:2504.13181",
+    "arxiv:2609.19969",
+    "license:apache-2.0",
+    "eval-results",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "created": "2026-12-10T21:32:05.000Z"
+  },
+  {
    "id": "inclusionAI/Ling-3.3-flash",
-   "likes": 668,
+   "likes": 669,
    "downloads": 7607,
-   "trending": 453,
+   "trending": 454,
    "task": "image-text-to-text",
    "tags": [
     "safetensors",
@@ -283,9 +283,9 @@
   },
   {
    "id": "unsloth/Qwen4-35B-A3B-GGUF",
-   "likes": 5456,
+   "likes": 5457,
    "downloads": 52172787,
-   "trending": 417,
+   "trending": 418,
    "task": "image-text-to-text",
    "tags": [
     "gguf",
@@ -305,7 +305,7 @@
   },
   {
    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "likes": 3311,
+   "likes": 3312,
    "downloads": 63506,
    "trending": 397,
    "task": "image-text-to-text",
@@ -372,7 +372,7 @@
    "id": "zai-org/GLM-5.4",
    "likes": 1453,
    "downloads": 26325,
-   "trending": 395,
+   "trending": 393,
    "task": "image-text-to-text",
    "tags": [
     "transformers",
@@ -433,9 +433,9 @@
   },
   {
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "likes": 5737,
+   "likes": 5738,
    "downloads": 279586,
-   "trending": 372,
+   "trending": 373,
    "task": "image-text-to-text",
    "tags": [
     "transformers",
@@ -456,9 +456,9 @@
   },
   {
    "id": "facebook/stem-fission",
-   "likes": 374,
+   "likes": 377,
    "downloads": 0,
-   "trending": 276,
+   "trending": 278,
    "task": "audio-to-audio",
    "tags": [
     "stem-fission",
@@ -473,7 +473,7 @@
   },
   {
    "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-   "likes": 747,
+   "likes": 748,
    "downloads": 227064,
    "trending": 245,
    "task": "text-generation",
@@ -500,7 +500,7 @@
    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "likes": 5538,
    "downloads": 22086841,
-   "trending": 230.29999999999998,
+   "trending": 228.89999999999998,
    "task": "image-text-to-text",
    "tags": [
     "gguf",
@@ -523,7 +523,7 @@
    "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
    "likes": 1466,
    "downloads": 29808,
-   "trending": 227,
+   "trending": 226,
    "task": "text-generation",
    "tags": [
     "transformers",
@@ -551,7 +551,7 @@
    "id": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
    "likes": 521,
    "downloads": 1293264,
-   "trending": 216,
+   "trending": 215,
    "task": "image-text-to-text",
    "tags": [
     "gguf",
@@ -603,7 +603,7 @@
    "id": "tencent/Hy4.1-flash",
    "likes": 758,
    "downloads": 12120,
-   "trending": 201,
+   "trending": 199,
    "task": "image-text-to-text",
    "tags": [
     "transformers",
@@ -647,10 +647,55 @@
    "created": "2026-10-14T12:00:13.000Z"
   },
   {
+   "id": "riverai-org/River-1-Base",
+   "likes": 203,
+   "downloads": 0,
+   "trending": 194,
+   "task": "text-generation",
+   "tags": [
+    "transformers",
+    "safetensors",
+    "river_1",
+    "text-generation",
+    "custom_code",
+    "license:other",
+    "region:us"
+   ],
+   "created": "2026-12-31T02:52:44.000Z"
+  },
+  {
+   "id": "Agnes-AI/Agnes-3.1-Flash",
+   "likes": 198,
+   "downloads": 0,
+   "trending": 188,
+   "task": "image-text-to-text",
+   "tags": [
+    "transformers",
+    "safetensors",
+    "agnes_moe",
+    "text-generation",
+    "agnes-ai",
+    "conversational",
+    "reasoning",
+    "coding",
+    "agentic",
+    "multimodal",
+    "long-context",
+    "mixture-of-experts",
+    "custom_code",
+    "image-text-to-text",
+    "en",
+    "zh",
+    "license:apache-2.0",
+    "region:us"
+   ],
+   "created": "2026-12-31T09:49:16.000Z"
+  },
+  {
    "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
    "likes": 1501,
    "downloads": 5681879,
-   "trending": 186.89999999999998,
+   "trending": 184.79999999999998,
    "task": "image-text-to-text",
    "tags": [
     "gguf",
@@ -679,55 +724,10 @@
    "created": "2026-12-18T22:33:28.000Z"
   },
   {
-   "id": "Agnes-AI/Agnes-3.1-Flash",
-   "likes": 195,
-   "downloads": 0,
-   "trending": 186,
-   "task": "image-text-to-text",
-   "tags": [
-    "transformers",
-    "safetensors",
-    "agnes_moe",
-    "text-generation",
-    "agnes-ai",
-    "conversational",
-    "reasoning",
-    "coding",
-    "agentic",
-    "multimodal",
-    "long-context",
-    "mixture-of-experts",
-    "custom_code",
-    "image-text-to-text",
-    "en",
-    "zh",
-    "license:apache-2.0",
-    "region:us"
-   ],
-   "created": "2026-12-31T09:49:16.000Z"
-  },
-  {
-   "id": "riverai-org/River-1-Base",
-   "likes": 193,
-   "downloads": 0,
-   "trending": 184,
-   "task": "text-generation",
-   "tags": [
-    "transformers",
-    "safetensors",
-    "river_1",
-    "text-generation",
-    "custom_code",
-    "license:other",
-    "region:us"
-   ],
-   "created": "2026-12-31T02:52:44.000Z"
-  },
-  {
    "id": "vllm-sr/mobius-1-flash",
-   "likes": 268,
+   "likes": 269,
    "downloads": 1191,
-   "trending": 172,
+   "trending": 173,
    "task": "zero-shot-classification",
    "tags": [
     "transformers",
@@ -761,7 +761,7 @@
    "id": "inclusionAI/Agent-Venus-35BA3B",
    "likes": 432,
    "downloads": 11008,
-   "trending": 171,
+   "trending": 169,
    "task": "image-text-to-text",
    "tags": [
     "transformers",
@@ -791,9 +791,9 @@
   },
   {
    "id": "LoyalAI/loyal-6gb",
-   "likes": 1321,
+   "likes": 1322,
    "downloads": 627716,
-   "trending": 166,
+   "trending": 167,
    "task": "text-generation",
    "tags": [
     "gguf",
@@ -841,7 +841,7 @@
   },
   {
    "id": "facebook/sam-3d-body-dinov3",
-   "likes": 4405,
+   "likes": 4406,
    "downloads": 27899,
    "trending": 164,
    "task": "",
@@ -885,7 +885,7 @@
   },
   {
    "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-   "likes": 1279,
+   "likes": 1280,
    "downloads": 4787401,
    "trending": 156,
    "task": "image-text-to-text",
@@ -927,7 +927,7 @@
   },
   {
    "id": "facebook/sam3",
-   "likes": 9950,
+   "likes": 9951,
    "downloads": 842045,
    "trending": 148,
    "task": "mask-generation",
@@ -948,9 +948,9 @@
   },
   {
    "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-   "likes": 2361,
+   "likes": 2362,
    "downloads": 13778348,
-   "trending": 144.89999999999998,
+   "trending": 145.6,
    "task": "image-text-to-text",
    "tags": [
     "gguf",
@@ -980,9 +980,9 @@
   },
   {
    "id": "Alissonerdx/MAGI-2-ComfyUI",
-   "likes": 237,
+   "likes": 238,
    "downloads": 0,
-   "trending": 139,
+   "trending": 140,
    "task": "text-to-video",
    "tags": [
     "magi-2",
@@ -1006,9 +1006,9 @@
   },
   {
    "id": "facebook/dinov3-vitl16-pretrain-lvd1689m",
-   "likes": 4315,
+   "likes": 4316,
    "downloads": 567351,
-   "trending": 137,
+   "trending": 138,
    "task": "image-feature-extraction",
    "tags": [
     "transformers",
@@ -1029,9 +1029,9 @@
   },
   {
    "id": "openbmb/MiniCPM-o-5_5-gguf",
-   "likes": 178,
+   "likes": 180,
    "downloads": 247962,
-   "trending": 136,
+   "trending": 138,
    "task": "any-to-any",
    "tags": [
     "llama.cpp",
@@ -1058,9 +1058,9 @@
   },
   {
    "id": "inclusionAI/LLaDA3.0-Live",
-   "likes": 207,
+   "likes": 208,
    "downloads": 1106,
-   "trending": 135,
+   "trending": 136,
    "task": "text-to-speech",
    "tags": [
     "transformers",
@@ -1106,9 +1106,9 @@
   },
   {
    "id": "apple/FLiTo",
-   "likes": 1282,
+   "likes": 1283,
    "downloads": 116020,
-   "trending": 122,
+   "trending": 123,
    "task": "image-to-3d",
    "tags": [
     "ml-flito",
